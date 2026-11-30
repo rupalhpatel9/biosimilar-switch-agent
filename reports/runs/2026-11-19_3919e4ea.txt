@@ -1,0 +1,62 @@
+Question: Should we switch patients from Humira to a biosimilar adalimumab?
+Session 3919e4ea-0c66-4e07-a900-0e7957c0fdf1 (stored: True)
+
+[01] THOUGHT  Thought: Start by resolving the drug name.   (3120/68 tok, $0.0069)
+[02] ACTION   resolve_drug({'name': 'Humira'})
+[03] OBSERVE  resolve_drug: EXACT route=purple_book family=adalimumab reference=Humira   (2192 ms)
+[04] THOUGHT  (no text)   (4369/29 tok, $0.0090)
+[05] ACTION   gather_evidence({})
+[06] OBSERVE  gather_evidence: NOT_IN_CORPUS family=adalimumab next=ensure_evidence   (85 ms)
+[07] THOUGHT  (no text)   (4444/55 tok, $0.0094)
+[08] ACTION   ensure_evidence({'family': 'adalimumab'})
+[09] OBSERVE  ensure_evidence: STARTED family=adalimumab next=report the regulatory facts and the evidence gap now; re-run the question when loading has finished   (101 ms)
+[10] THOUGHT  **Drug and route**
+Humira (adalimumab) is a biologic. Its regulatory route is the FDA Purple Book.
+
+**Regulatory status** (FDA Purple Book, 2026-10)
+- **Abrilada:** licensed biosimilar of adalimumab, VERIFIED. Designated interchangeable, VERIFIED.
+- **Amjevita:** licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.
+- **Cyltezo:** licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.
+- **Hadlima:** licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.
+- **Other adalimumab biosimilars (listed, not checked individually):** Hulio, Hyrimoz and Simlandi are listed as interchangeable. Idacio is listed as not interchangeable. Only the first 4 biosimilars were checked, so these rest on the resolver's alternatives list.
+- The Purple Book snapshot is from 2026-10. Confirm in the live Purple Book before acting. Approval is not the same as commercial availability.
+
+**Clinical switching evidence**
+I have no clinical evidence to report. The evidence store has no adalimumab studies yet. I started loading it in the background, and that takes several minutes. No studies were retrieved or verified, so I can't cite any switching outcomes, sizes, durations or PMIDs. Please re-run the question once loading has finished.
+
+**Flags for the pharmacist**
+- The resolver checked only 4 of the 8 listed biosimilars, so the other four are unchecked (see above).
+- Idacio is listed as non-interchangeable. Check this if it is a formulary candidate.
+- Nothing has been through extract_and_verify, so   (4612/730 tok, $0.0165)
+
+STATUS: done
+tool calls 3 · tokens 16545/882 · est $0.042 · 14.4 s
+queries tried: 
+gaps: patent_timing; cost_analysis; state_rules; patient_fit; switch_strategy; clinical_evidence
+
+ANSWER
+------
+**Drug and route**
+Humira (adalimumab) is a biologic. Its regulatory route is the FDA Purple Book.
+
+**Regulatory status** (FDA Purple Book, 2026-10)
+- **Abrilada:** licensed biosimilar of adalimumab, VERIFIED. Designated interchangeable, VERIFIED.
+- **Amjevita:** licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.
+- **Cyltezo:** licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.
+- **Hadlima:** licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.
+- **Other adalimumab biosimilars (listed, not checked individually):** Hulio, Hyrimoz and Simlandi are listed as interchangeable. Idacio is listed as not interchangeable. Only the first 4 biosimilars were checked, so these rest on the resolver's alternatives list.
+- The Purple Book snapshot is from 2026-10. Confirm in the live Purple Book before acting. Approval is not the same as commercial availability.
+
+**Clinical switching evidence**
+I have no clinical evidence to report. The evidence store has no adalimumab studies yet. I started loading it in the background, and that takes several minutes. No studies were retrieved or verified, so I can't cite any switching outcomes, sizes, durations or PMIDs. Please re-run the question once loading has finished.
+
+**Flags for the pharmacist**
+- The resolver checked only 4 of the 8 listed biosimilars, so the other four are unchecked (see above).
+- Idacio is listed as non-interchangeable. Check this if it is a formulary candidate.
+- Nothing has been through extract_and_verify, so no clinical claim has been verified.
+
+**Gaps**
+- Clinical switching evidence: not yet loaded (see above).
+- Planned gaps that were not assessed: patent timing, cost analysis, state rules (such as substitution laws), patient fit and switch strategy.
+
+I can't answer whether to switch, because that comes in a later phase and the clinical evidence isn't loaded yet.

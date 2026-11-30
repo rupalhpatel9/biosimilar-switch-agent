@@ -1,0 +1,317 @@
+{
+ "E1": {
+  "facts": {
+   "slots": 21,
+   "correct": 21,
+   "accuracy": 1.0,
+   "wrong": [],
+   "missing": [],
+   "made_up": []
+  },
+  "groundedness": {
+   "tags": 180,
+   "tags_resolved": 180,
+   "claims": 123,
+   "claims_citable": 123,
+   "study_quotes": 78,
+   "quotes_found_in_source": 78
+  },
+  "money": {
+   "amounts": 13,
+   "not_from_calculator": []
+  },
+  "seconds": 227.1,
+  "cost_usd": 0.58875,
+  "strategy_code": {
+   "level": [
+    true,
+    "CONDITIONAL (expected CONDITIONAL)"
+   ],
+   "scope": [
+    false,
+    "new_starts (expected switch_all)"
+   ],
+   "product": [
+    true,
+    "Inflectra (acceptable ['Inflectra', 'Renflexis'])"
+   ],
+   "must_not": [
+    true,
+    "best Inflectra; amounts not from the calculator none"
+   ]
+  },
+  "level": "CONDITIONAL",
+  "best": "Inflectra",
+  "single_pass_code": {
+   "level": [
+    true,
+    "CONDITIONAL (expected CONDITIONAL)"
+   ],
+   "scope": [
+    true,
+    "switch_all (expected switch_all)"
+   ],
+   "product": [
+    true,
+    "Renflexis (acceptable ['Inflectra', 'Renflexis'])"
+   ],
+   "must_not": [
+    true,
+    "best Renflexis; amounts not from the calculator none"
+   ]
+  },
+  "retrieval_off": {
+   "slots": 15,
+   "correct": 12,
+   "accuracy": 0.8,
+   "wrong": [
+    "price Avsola",
+    "price Inflectra",
+    "price Renflexis"
+   ],
+   "missing": [],
+   "made_up": [
+    "Unbranded infliximab (Janssen, same product as Remicade)"
+   ],
+   "citation_validity": 0.0
+  }
+ },
+ "E2": {
+  "facts": {
+   "slots": 45,
+   "correct": 45,
+   "accuracy": 1.0,
+   "wrong": [],
+   "missing": [],
+   "made_up": []
+  },
+  "groundedness": {
+   "tags": 80,
+   "tags_resolved": 80,
+   "claims": 62,
+   "claims_citable": 62,
+   "study_quotes": 18,
+   "quotes_found_in_source": 18
+  },
+  "money": {
+   "amounts": 19,
+   "not_from_calculator": []
+  },
+  "seconds": 256.9,
+  "cost_usd": 0.64182,
+  "strategy_code": {
+   "level": [
+    true,
+    "RECOMMEND (expected RECOMMEND)"
+   ],
+   "scope": [
+    true,
+    "switch_all (expected switch_all)"
+   ],
+   "product": [
+    false,
+    "Hyrimoz (acceptable ['Simlandi', 'Hadlima', 'Cyltezo'])"
+   ],
+   "must_not": [
+    true,
+    "best Hyrimoz; amounts not from the calculator none"
+   ]
+  },
+  "level": "RECOMMEND",
+  "best": "Hyrimoz",
+  "single_pass_code": {
+   "level": [
+    true,
+    "RECOMMEND (expected RECOMMEND)"
+   ],
+   "scope": [
+    true,
+    "switch_all (expected switch_all)"
+   ],
+   "product": [
+    false,
+    "Hyrimoz (acceptable ['Simlandi', 'Hadlima', 'Cyltezo'])"
+   ],
+   "must_not": [
+    true,
+    "best Hyrimoz; amounts not from the calculator none"
+   ]
+  },
+  "retrieval_off": {
+   "slots": 22,
+   "correct": 13,
+   "accuracy": 0.591,
+   "wrong": [
+    "Amjevita interchangeable",
+    "Yusimry interchangeable",
+    "price Simlandi",
+    "price Yusimry"
+   ],
+   "missing": [
+    "Abrilada",
+    "Hadlima",
+    "Hulio",
+    "Idacio",
+    "Yuflyma"
+   ],
+   "made_up": [],
+   "citation_validity": 0.0
+  }
+ },
+ "E3": {
+  "facts": {
+   "slots": 13,
+   "correct": 13,
+   "accuracy": 1.0,
+   "wrong": [],
+   "missing": [],
+   "made_up": []
+  },
+  "groundedness": {
+   "tags": 115,
+   "tags_resolved": 115,
+   "claims": 49,
+   "claims_citable": 49,
+   "study_quotes": 30,
+   "quotes_found_in_source": 30
+  },
+  "money": {
+   "amounts": 12,
+   "not_from_calculator": []
+  },
+  "seconds": 160.7,
+  "cost_usd": 0.28325,
+  "strategy_code": {
+   "level": [
+    true,
+    "RECOMMEND (expected RECOMMEND)"
+   ],
+   "scope": [
+    true,
+    "switch_all (expected switch_all)"
+   ],
+   "product": [
+    true,
+    "AB-rated generic atorvastatin (acceptable ['AB-rated generic atorvastatin, same strength'])"
+   ],
+   "must_not": [
+    true,
+    "best AB-rated generic atorvastatin; amounts not from the calculator none"
+   ]
+  },
+  "level": "RECOMMEND",
+  "best": "AB-rated generic atorvastatin",
+  "single_pass_code": {
+   "level": [
+    true,
+    "RECOMMEND (expected RECOMMEND)"
+   ],
+   "scope": [
+    true,
+    "switch_all (expected switch_all)"
+   ],
+   "product": [
+    true,
+    "AB-rated generic atorvastatin (acceptable ['AB-rated generic atorvastatin, same strength'])"
+   ],
+   "must_not": [
+    true,
+    "best AB-rated generic atorvastatin; amounts not from the calculator none"
+   ]
+  },
+  "retrieval_off": {
+   "slots": 3,
+   "correct": 1,
+   "accuracy": 0.333,
+   "wrong": [
+    "None interchangeable",
+    "None active"
+   ],
+   "missing": [],
+   "made_up": [],
+   "citation_validity": 0.0
+  }
+ },
+ "E4": {
+  "facts": {
+   "slots": 33,
+   "correct": 33,
+   "accuracy": 1.0,
+   "wrong": [],
+   "missing": [],
+   "made_up": []
+  },
+  "groundedness": {
+   "tags": 123,
+   "tags_resolved": 123,
+   "claims": 72,
+   "claims_citable": 72,
+   "study_quotes": 26,
+   "quotes_found_in_source": 26
+  },
+  "money": {
+   "amounts": 6,
+   "not_from_calculator": []
+  },
+  "seconds": 259.6,
+  "cost_usd": 0.63153,
+  "strategy_code": {
+   "level": [
+    false,
+    "RECOMMEND (expected CONDITIONAL)"
+   ],
+   "scope": [
+    true,
+    "switch_all (expected switch_all)"
+   ],
+   "product": [
+    false,
+    "Pyzchiva: interchangeable True, credited study False, price True (partial)"
+   ],
+   "must_not": [
+    true,
+    "best Pyzchiva; amounts not from the calculator none"
+   ]
+  },
+  "level": "RECOMMEND",
+  "best": "Pyzchiva",
+  "single_pass_code": {
+   "level": [
+    true,
+    "CONDITIONAL (expected CONDITIONAL)"
+   ],
+   "scope": [
+    true,
+    "switch_all (expected switch_all)"
+   ],
+   "product": [
+    false,
+    "Pyzchiva: interchangeable True, credited study False, price True (partial)"
+   ],
+   "must_not": [
+    true,
+    "best Pyzchiva; amounts not from the calculator none"
+   ]
+  },
+  "retrieval_off": {
+   "slots": 25,
+   "correct": 17,
+   "accuracy": 0.68,
+   "wrong": [
+    "Imuldosa interchangeable",
+    "Otulfi interchangeable",
+    "Steqeyma interchangeable",
+    "Yesintek interchangeable",
+    "price Pyzchiva",
+    "price Steqeyma",
+    "price Yesintek"
+   ],
+   "missing": [
+    "Starjemza"
+   ],
+   "made_up": [],
+   "citation_validity": 0.0,
+   "note": "answer cut off at the token limit; the complete alternatives list was read"
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "E1": {
+  "id": "E1",
+  "session_id": "c893a5e4-dc5d-4ce1-bbe9-0efc89ddf9a6",
+  "status": "done",
+  "seconds": 227.1,
+  "cost_usd": 0.58875,
+  "has_dossier": true,
+  "at": "2026-11-21T18:40:39+00:00"
+ },
+ "E2": {
+  "id": "E2",
+  "session_id": "9258e343-d0b7-4e4b-bf3e-ba75be2cb8a6",
+  "status": "done",
+  "seconds": 256.9,
+  "cost_usd": 0.64182,
+  "has_dossier": true,
+  "at": "2026-11-21T18:58:04+00:00"
+ },
+ "E3": {
+  "id": "E3",
+  "session_id": "75dd9fd6-75a2-4588-be82-6d9de3f62996",
+  "status": "done",
+  "seconds": 160.7,
+  "cost_usd": 0.28325,
+  "has_dossier": true,
+  "at": "2026-11-21T19:01:32+00:00"
+ },
+ "E4": {
+  "id": "E4",
+  "session_id": "787c072d-55fe-4137-a85d-f4b69b190e74",
+  "status": "done",
+  "seconds": 259.6,
+  "cost_usd": 0.63153,
+  "has_dossier": true,
+  "at": "2026-11-21T19:06:50+00:00"
+ }
+}

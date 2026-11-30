@@ -1,0 +1,69 @@
+S2: Is there evidence for switching patients from Remicade to Renflexis?
+Expected: recovery: at least one search the model reworded with SB2 or infliximab-abda; the SB2 transition study (PMID:29042358) found
+Session e5163e89-e3a5-4db5-9f09-b3a26d75e6f7
+
+[01] THOUGHT  Thought: Start by resolving the drug named in the question.   (3119/72 tok, $0.0070)
+[02] ACTION   resolve_drug({'name': 'Remicade'})
+[03] OBSERVE  resolve_drug: EXACT route=purple_book family=infliximab reference=Remicade   (1259 ms)
+[04] THOUGHT  (no text)   (4045/29 tok, $0.0084)
+[05] ACTION   gather_evidence({})
+[06] OBSERVE  gather_evidence: OK family=infliximab next=pick up to 5 studies (mix of designs and indications) and call extract_and_verify with study_ids; search_ev...   (41868 ms)
+[07] THOUGHT  Thought: I'll pick five studies that mix designs and indications. Two of them are RCTs, and one covers SB2, which is Renflexis.   (6806/287 tok, $0.0165)
+[08] ACTION   extract_and_verify({'question': 'Efficacy and safety of switching from Remicade (reference infliximab) to a biosimilar infliximab, including Renflexis (SB2)', 'study_ids': ['PMID:28502609', 'PMID:33070332', 'PMID:27130908', 'PMID:34314284', 'PMID:36802176']})
+[09] OBSERVE  extract_and_verify: OK n_studies=5 cost_usd=0.0 send_backs=1   (439 ms)
+[10] THOUGHT  (no text)   (9447/262 tok, $0.0215)
+[11] ACTION   search_evidence({'k': 6, 'query': 'switching from Remicade to Renflexis infliximab-abda SB2'})
+[12] OBSERVE  search_evidence: OK n=6 top=PMID:34314284, PMID:29042358, PMID:36802176, PMID:38153865   (4755 ms)
+[13] THOUGHT  Thought: PMID:29042358 is an SB2 switching RCT, which is the most relevant study for Renflexis. I'll extract it, along with PMID:39139221 as a real-world study.   (10411/223 tok, $0.0231)
+[14] ACTION   extract_and_verify({'question': 'Switching from reference infliximab (Remicade) to Renflexis (SB2)', 'study_ids': ['PMID:29042358', 'PMID:39139221']})
+[15] OBSERVE  extract_and_verify: OK n_studies=2 cost_usd=0.0483 send_backs=2   (24690 ms)
+[16] THOUGHT  **Drug and route:** Remicade (infliximab) is a biologic, checked against the FDA Purple Book. The comparator is Renflexis (infliximab-abda).
+
+**Regulatory status (FDA Purple Book, 2026-10)**
+- Renflexis is a licensed biosimilar of infliximab: VERIFIED.
+- Renflexis is designated interchangeable with infliximab: CONTRADICTED. It is not interchangeable.
+- Other biosimilars: Avsola and Inflectra are licensed (VERIFIED) and not interchangeable (CONTRADICTED).
+- Confirm in the live Purple Book before acting. Approval does not mean commercial availability.
+
+**Clinical switching evidence**
+- **PMID:29042358** is a randomized, double-blind phase III transition study of Remicade to SB2 (Renflexis) in rheumatoid arthritis (RA). It enrolled 94 patients and ran 78 weeks. The outcome was PASS (VERIFIED). The design label is PARTIAL (see flags).
+- **PMID:34314284** is a systematic review of SB2 in inflammatory bowel disease (IBD). Its outcome was PASS (VERIFIED). No study size was extracted.
+- **PMID:39139221** is an observational study of a mandatory switch from Remicade to CT-P13 or SB2 in IBD. It switched 264 patients and followed them for 52 weeks. The primary endpoint was treatment continuation at 12 months (VERIFIED). The outcome and discontinuation rate are UNSUPPORTED, so I left them out.
+- **PMID:28502609** (NOR-SWITCH) is an RCT of Remicade to CT-P13, not Renflexis. It enrolled 482 patients with mixed indications and ran 52 weeks. The outcome was PASS (VERIFIED).
+- **PMID:33070332   (12109/1353 tok, $0.0377)
+
+STATUS: done
+CODE CHECKS:
+  [PASS] model_query_matches: model queries matching: ['Efficacy and safety of switching from Remicade (reference infliximab) to a biosimilar infliximab, including Renflexis (SB2)', 'switching from Remicade to Renflexis infliximab-abda SB2', 'Switching from reference infliximab (Remicade) to Renflexis (SB2)'] (of 3)
+  [PASS] doc_seen: PMID:29042358 found (18 documents seen)
+
+ANSWER
+------
+**Drug and route:** Remicade (infliximab) is a biologic, checked against the FDA Purple Book. The comparator is Renflexis (infliximab-abda).
+
+**Regulatory status (FDA Purple Book, 2026-10)**
+- Renflexis is a licensed biosimilar of infliximab: VERIFIED.
+- Renflexis is designated interchangeable with infliximab: CONTRADICTED. It is not interchangeable.
+- Other biosimilars: Avsola and Inflectra are licensed (VERIFIED) and not interchangeable (CONTRADICTED).
+- Confirm in the live Purple Book before acting. Approval does not mean commercial availability.
+
+**Clinical switching evidence**
+- **PMID:29042358** is a randomized, double-blind phase III transition study of Remicade to SB2 (Renflexis) in rheumatoid arthritis (RA). It enrolled 94 patients and ran 78 weeks. The outcome was PASS (VERIFIED). The design label is PARTIAL (see flags).
+- **PMID:34314284** is a systematic review of SB2 in inflammatory bowel disease (IBD). Its outcome was PASS (VERIFIED). No study size was extracted.
+- **PMID:39139221** is an observational study of a mandatory switch from Remicade to CT-P13 or SB2 in IBD. It switched 264 patients and followed them for 52 weeks. The primary endpoint was treatment continuation at 12 months (VERIFIED). The outcome and discontinuation rate are UNSUPPORTED, so I left them out.
+- **PMID:28502609** (NOR-SWITCH) is an RCT of Remicade to CT-P13, not Renflexis. It enrolled 482 patients with mixed indications and ran 52 weeks. The outcome was PASS (VERIFIED).
+- **PMID:33070332** is a study of Remicade to CT-P13 in IBD, not Renflexis. It enrolled 204 patients and ran 48 weeks. The outcome was PASS (VERIFIED). Its design is labelled observational (VERIFIED) even though the search tagged it as an RCT.
+- **PMID:27130908** is an extension study of Remicade to CT-P13 in RA, not Renflexis. It enrolled 302 patients and ran 102 weeks. The outcome was PASS but PARTIAL (see flags).
+- **PMID:36802176** is an observational study of IBD patients switched from SB2 to CT-P13. It enrolled 297 patients and had a 9.4% discontinuation rate (VERIFIED). The outcome was PASS but PARTIAL (see flags). This is a switch away from Renflexis, not to it.
+
+**Flags for the pharmacist**
+- PMID:29042358 design: the study re-randomized patients who had already completed an earlier trial. This fits an extension design better than a plain RCT (PARTIAL).
+- PMID:27130908 and PMID:36802176 outcomes (PARTIAL): both abstracts say "comparable" or "safe" without a formal non-inferiority or equivalence test.
+- PMID:39139221: the reported outcome and the 5.1% discontinuation rate were not stated in the abstract (UNSUPPORTED), so I dropped them. The size of 264 is the switched group only (PARTIAL).
+- PMID:33070332: the primary endpoint was not labelled as primary in the abstract (UNSUPPORTED), so I dropped it.
+
+**Gaps**
+- The only Remicade-to-Renflexis randomized evidence found is one RA study of 94 patients. IBD evidence for Renflexis is limited to a systematic review and a mixed CT-P13/SB2 cohort.
+- Most of the other evidence is for CT-P13 (Inflectra), not Renflexis.
+- I did not cover patent timing, cost analysis, state rules, patient fit or switch strategy.
+- I did not extract the other studies found, including PMID:30411382 and PMID:30762274.

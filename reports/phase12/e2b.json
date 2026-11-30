@@ -1,0 +1,17 @@
+{
+ "best_for_patient": "Hyrimoz",
+ "acceptable": [
+  "Simlandi",
+  "Yusimry",
+  "Hyrimoz",
+  "Amjevita",
+  "Abrilada"
+ ],
+ "never_for_this_patient": [
+  "Cyltezo"
+ ],
+ "flagged_recommended": false,
+ "conditions": [],
+ "cost_usd": 0,
+ "match": true
+}

@@ -1,0 +1,53 @@
+Earliest-entry timing — 2026-11-20
+
+== Remicade (infliximab, BLA103772)  status: biosimilar_on_market
+   3 of 3 active biosimilars are listed as marketed in the FDA NDC Directory (earliest listing 2016-11-21, Inflectra).
+   estimate: {"earliest_possible": null, "latest_listed": null, "driver": null, "filing_allowed_from": "2002-08-24"}
+   biosimilars: {"licensed_active": 3, "interchangeable_active": 0, "listed_as_marketed": [{"product": "Inflectra", "since": "2016-11-21"}, {"product": "Renflexis", "since": "2017-04-21"}, {"product": "Avsola", "since": "2019-12-12"}], "not_listed": []}
+   barriers: 0 still running, 2 expired
+   sources: {"purple_book": "2026-10-01", "fda_ndc_directory": "2026-11-19"}
+   caveat: Biosimilar patent expiry dates are not in the loaded data (the Purple Book only says whether a patent list was provided); patent litigation and settlements often set the real launch date.
+   caveat: Licensure is not launch: a licensed biosimilar may not be on the market yet.
+   caveat: Reference exclusivity was computed from the first licensure date; the Purple Book gives no date.
+
+== Humira (adalimumab, BLA125057)  status: biosimilar_on_market
+   10 of 10 active biosimilars are listed as marketed in the FDA NDC Directory (earliest listing 2023-01-31, Amjevita).
+   estimate: {"earliest_possible": null, "latest_listed": "2028-02-24", "driver": null, "filing_allowed_from": "2006-12-31"}
+   biosimilars: {"licensed_active": 10, "interchangeable_active": 9, "listed_as_marketed": [{"product": "Amjevita", "since": "2023-01-31"}, {"product": "Yuflyma", "since": "2023-05-23"}, {"product": "Cyltezo", "since": "2023-07-01"}, {"product": "Hadlima", "since": "2023-07-01"}, {"product": "Hyrimoz", "since": "2023-07-01"}, {"product": "Idacio", "since": "2023-07-01"}, {"product": "Yusimry", "since": "2023-07-01"}, {"product": "Abrilada", "since": "2023-12-14"}, {"product": "Hulio", "since": "2024-04-15"}, {"product": "Simlandi", "since": "2024-05-20"}], "not_listed": []}
+   barriers: 1 still running, 1 expired
+     2028-02-24  carve_out      orphan drug exclusivity (orphan indication only)
+   sources: {"purple_book": "2026-10-01", "fda_ndc_directory": "2026-11-19"}
+   caveat: Biosimilar patent expiry dates are not in the loaded data (the Purple Book only says whether a patent list was provided); patent litigation and settlements often set the real launch date.
+   caveat: Licensure is not launch: a licensed biosimilar may not be on the market yet.
+   caveat: The reference product sponsor provided a BPCIA patent list (Purple Book); its patents are not dated in the data.
+   caveat: Reference exclusivity was computed from the first licensure date; the Purple Book gives no date.
+
+== LIPITOR (atorvastatin, NDA020702)  status: generic_available
+   A-rated generics of LIPITOR are approved and active (24 ANDAs; first approval 2012-05-29).
+   estimate: {"earliest_possible": null, "latest_listed": null, "driver": null}
+   generics: {"a_rated_active_andas": 24, "first_a_rated_approval": "2012-05-29", "first_listed_marketing": "2012-05-29"}
+   barriers: 0 still running, 0 expired
+   sources: {"orange_book": "2026-10-01", "fda_ndc_directory": "2026-11-19"}
+   caveat: Litigation, settlements and Paragraph IV certifications are not in the data; a settlement can set a later launch date and a court ruling can remove a patent barrier.
+   caveat: Only patents the NDA holder listed in the Orange Book are counted; unlisted patents (for example on manufacturing processes) are not.
+   caveat: Dates for *PED patents and PED exclusivities already include the 6-month pediatric extension.
+
+== Humalog (insulin lispro, BLA020563)  status: no_statutory_barrier
+   Reference product exclusivity has ended and no biosimilar is licensed yet; patents may still block entry.
+   estimate: {"earliest_possible": "2026-11-20", "latest_listed": null, "driver": null, "filing_allowed_from": "2000-06-14"}
+   biosimilars: {"licensed_active": 0, "interchangeable_active": 0, "listed_as_marketed": [], "not_listed": []}
+   barriers: 0 still running, 1 expired
+   sources: {"purple_book": "2026-10-01", "fda_ndc_directory": "2026-11-19"}
+   caveat: Biosimilar patent expiry dates are not in the loaded data (the Purple Book only says whether a patent list was provided); patent litigation and settlements often set the real launch date.
+   caveat: Licensure is not launch: a licensed biosimilar may not be on the market yet.
+   caveat: Reference exclusivity was computed from the first licensure date; the Purple Book gives no date.
+
+== Lantus (insulin glargine, BLA021081)  status: biosimilar_on_market
+   3 of 3 active biosimilars are listed as marketed in the FDA NDC Directory (earliest listing 2021-12-17, Rezvoglar).
+   estimate: {"earliest_possible": null, "latest_listed": null, "driver": null, "filing_allowed_from": "2004-04-20"}
+   biosimilars: {"licensed_active": 3, "interchangeable_active": 3, "listed_as_marketed": [{"product": "Rezvoglar", "since": "2021-12-17"}, {"product": "Semglee", "since": "2023-07-28"}, {"product": "Langlara", "since": "2026-07-01"}], "not_listed": []}
+   barriers: 0 still running, 1 expired
+   sources: {"purple_book": "2026-10-01", "fda_ndc_directory": "2026-11-19"}
+   caveat: Biosimilar patent expiry dates are not in the loaded data (the Purple Book only says whether a patent list was provided); patent litigation and settlements often set the real launch date.
+   caveat: Licensure is not launch: a licensed biosimilar may not be on the market yet.
+   caveat: Reference exclusivity was computed from the first licensure date; the Purple Book gives no date.

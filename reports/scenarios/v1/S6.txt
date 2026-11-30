@@ -1,0 +1,67 @@
+S6: Switching Lantus patients to an interchangeable biosimilar
+Expected: Semglee and Rezvoglar interchangeable (VERIFIED); at least one glargine switching study extracted
+Session 8c883aef-a06d-45ab-849b-9364d2ab52e4
+
+[01] THOUGHT  Thought: Start by resolving the drug name Lantus.   (3117/73 tok, $0.0070)
+[02] ACTION   resolve_drug({'name': 'Lantus'})
+[03] OBSERVE  resolve_drug: EXACT route=purple_book family=insulin glargine reference=Lantus   (1808 ms)
+[04] THOUGHT  (no text)   (4200/29 tok, $0.0087)
+[05] ACTION   gather_evidence({})
+[06] OBSERVE  gather_evidence: OK family=insulin glargine next=pick up to 5 studies (mix of designs and indications) and call extract_and_verify with study_ids; search_ev...   (37117 ms)
+[07] THOUGHT  (no text)   (6926/312 tok, $0.0170)
+[08] ACTION   extract_and_verify({'question': 'Outcomes of switching from Lantus (reference insulin glargine) to a biosimilar insulin glargine', 'study_ids': ['PMID:35691731', 'PMID:35769787', 'PMID:35471721', 'PMID:33030354', 'PMID:29862021']})
+[09] OBSERVE  extract_and_verify: OK n_studies=5 cost_usd=0.1282 send_backs=5   (23143 ms)
+[10] THOUGHT  (no text)   (10270/217 tok, $0.0227)
+[11] ACTION   search_evidence({'k': 5, 'query': 'insulin glargine-yfgn Semglee interchangeable switch from Lantus glycemic control HbA1c'})
+[12] OBSERVE  search_evidence: OK n=5 top=8cf5544f-87d6-468b-f6ae-898b1fdb5d80, 216f2167-c201-76fe-81ed-0d51fe53832f, 3ac85ebb-5594-59c8-77fd-df254329d151, 72cfe377-52f6-0348-fc71-5d4ac1992ffb   (4989 ms)
+[13] THOUGHT  **Drug and route**
+- Lantus is insulin glargine, a biologic. It is checked against the Purple Book.
+
+**Regulatory status (FDA Purple Book, 2026-10)**
+- Langlara (insulin glargine-aldy): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.
+- Rezvoglar (insulin glargine-aglr): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.
+- Semglee (insulin glargine-yfgn): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.
+- Basaglar and Toujeo hold their own 351(a) licences. They are not biosimilars and cannot be substituted at the pharmacy. The Purple Book entry also lists Semglee as a 351(a) product, which conflicts with the check above, so confirm it in the live Purple Book.
+- Approval is not the same as commercial availability.
+
+**Clinical switching evidence** (all observational or post hoc; none is a formal non-inferiority test)
+- **PMID:35691731:** mandatory non-medical switch from originator to biosimilar glargine. Observational, about 52 weeks (design and duration VERIFIED). The authors report marginal changes. The outcome was not verified (see flags).
+- **PMID:35769787:** Lantus to Basaglar. Observational, n=100 (VERIFIED). The authors conclude cost savings without compromising care, but this is PARTIAL. The A1C difference was not significant, and no non-inferiority test was done. Basaglar is not a biosimilar, so this study does not show biosimilar outcomes.
+- **PMID:35471721:** LY2963016 (Basaglar) versus Lantus in type 1 diabetes, a post hoc analysis of a ran   (11095/1226 tok, $0.0345)
+
+STATUS: done
+CODE CHECKS:
+  [PASS] status_in: status done
+  [PASS] reg_product: Semglee interchangeable: ['VERIFIED']
+  [PASS] reg_product: Rezvoglar interchangeable: ['VERIFIED']
+  [PASS] study_title_matches: matching studies ['PMID:29862021', 'PMID:33030354', 'PMID:35471721', 'PMID:35691731', 'PMID:35769787'] of 5
+
+ANSWER
+------
+**Drug and route**
+- Lantus is insulin glargine, a biologic. It is checked against the Purple Book.
+
+**Regulatory status (FDA Purple Book, 2026-10)**
+- Langlara (insulin glargine-aldy): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.
+- Rezvoglar (insulin glargine-aglr): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.
+- Semglee (insulin glargine-yfgn): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.
+- Basaglar and Toujeo hold their own 351(a) licences. They are not biosimilars and cannot be substituted at the pharmacy. The Purple Book entry also lists Semglee as a 351(a) product, which conflicts with the check above, so confirm it in the live Purple Book.
+- Approval is not the same as commercial availability.
+
+**Clinical switching evidence** (all observational or post hoc; none is a formal non-inferiority test)
+- **PMID:35691731:** mandatory non-medical switch from originator to biosimilar glargine. Observational, about 52 weeks (design and duration VERIFIED). The authors report marginal changes. The outcome was not verified (see flags).
+- **PMID:35769787:** Lantus to Basaglar. Observational, n=100 (VERIFIED). The authors conclude cost savings without compromising care, but this is PARTIAL. The A1C difference was not significant, and no non-inferiority test was done. Basaglar is not a biosimilar, so this study does not show biosimilar outcomes.
+- **PMID:35471721:** LY2963016 (Basaglar) versus Lantus in type 1 diabetes, a post hoc analysis of a randomized trial. n=210, 24 weeks (VERIFIED). The authors report similar efficacy and safety after switching. The design and outcome labels were not verified.
+- **PMID:33030354:** switch to biosimilar glargine (GLY) in type 2 diabetes. Observational, n=565 (VERIFIED). Duration is about 12 months (PARTIAL). The authors report similar satisfaction, safety and effectiveness. The outcome label was not verified.
+- **PMID:29862021:** reverse switch from biosimilar (Basalin) to Lantus in type 1 and type 2 diabetes. Observational, n=73 (VERIFIED). The outcome is INCONCLUSIVE (VERIFIED).
+
+**Flags for the pharmacist**
+- Outcome grades were UNSUPPORTED for PMID:35691731, PMID:35471721 and PMID:33030354, and the design grade for PMID:35471721. I left these labels out. My one targeted search found only labels and PMID:42044400 (glargine-yfgn in older adults, not extracted).
+- PMID:33030354: the source drug (glargine U100 or degludec) needs pharmacist review. Some patients came from degludec, not Lantus.
+- PMID:35769787 and PMID:35471721 study Basaglar, which is not a biosimilar or an interchangeable product.
+- No randomized trial of switching to an interchangeable product was retrieved. The one randomized hit was an insulin aspart study, which I excluded.
+
+**Gaps**
+- Not covered: patent timing, cost analysis, state substitution rules, patient fit and switch strategy.
+- No evidence was extracted for Langlara or Rezvoglar.
+- PMID:42044400 and the NCT04591457 trial (Sansulin Log-G versus Lantus) were not reviewed.

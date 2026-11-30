@@ -1,0 +1,7 @@
+Phase 10 check · dossier c893a5e4-dc5d-4ce1-bbe9-0efc89ddf9a6 · 2026-11-21 18:40:28.388802+00:00 · CONDITIONAL
+M1 stable facts reused: study origins ['stored', 'stored', 'stored', 'stored', 'stored']; top-up re-extracted stored studies: none -> PASS
+M2 time-sensitive re-read: changes vs re-check now none; data {'orange_book': '2026-10', 'purple_book': '2026-10'}; prices as of October 2026 (2026-10-01 to 2026-12-31); regulatory checks in the run 6 -> PASS
+M3 changes since previous: previous {'level': 'CONDITIONAL', 'age_days': 0, 'created_at': '2026-11-21 03:22:09.532219+00:00', 'dossier_id': 'a2e8d425-62d6-4d8b-9755-646b01535e62', 'best_product': 'Inflectra'}; 0 change(s): none -> PASS
+M4 reuse at $0: re-check cost 0.0, recommend open (no reasons) -> PASS
+M5 no patient data in 7 stored dossiers: none found -> PASS
+RESULT: 5/5 -> PASS

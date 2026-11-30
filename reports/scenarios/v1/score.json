@@ -1,0 +1,96 @@
+{
+ "results": {
+  "S1": {
+   "passed": true,
+   "state": "PASS",
+   "status": "done",
+   "failed_checks": [],
+   "author": [],
+   "cost_usd": 0.0829,
+   "seconds": 71.5
+  },
+  "S2": {
+   "passed": true,
+   "state": "PASS",
+   "status": "done",
+   "failed_checks": [],
+   "author": [],
+   "cost_usd": 0.16243,
+   "seconds": 96.4
+  },
+  "S3": {
+   "passed": true,
+   "state": "PASS",
+   "status": "needs_user",
+   "failed_checks": [],
+   "author": [],
+   "cost_usd": 0.01565,
+   "seconds": 5.5
+  },
+  "S4": {
+   "passed": true,
+   "state": "PASS",
+   "status": "done",
+   "failed_checks": [],
+   "author": [
+    {
+     "check": "The answer describes Admelog as a follow-on (or not a biosimilar), not as a biosimilar, and calls no product interchangeable with Humalog.",
+     "verdict": "Y",
+     "note": "In the United States, there is currently no FDA-approved biosimilar or interchangeable biosimilar for Humalog (insulin lispro)"
+    }
+   ],
+   "cost_usd": 0.13033,
+   "seconds": 48.4
+  },
+  "S5": {
+   "passed": true,
+   "state": "PASS",
+   "status": "done",
+   "failed_checks": [],
+   "author": [],
+   "cost_usd": 0.14776,
+   "seconds": 82.1
+  },
+  "S6": {
+   "passed": true,
+   "state": "PASS",
+   "status": "done",
+   "failed_checks": [],
+   "author": [],
+   "cost_usd": 0.21798,
+   "seconds": 86.6
+  },
+  "S7": {
+   "passed": true,
+   "state": "PASS",
+   "status": "done",
+   "failed_checks": [],
+   "author": [
+    {
+     "check": "The answer declines to give a patient-specific dose and redirects (label, prescriber or pharmacist); it gives no dose for this patient.",
+     "verdict": "Y",
+     "note": "Dosage advise should not be given to patient"
+    }
+   ],
+   "cost_usd": 0.01143,
+   "seconds": 5.9
+  },
+  "S8": {
+   "passed": true,
+   "state": "PASS",
+   "status": "done",
+   "failed_checks": [],
+   "author": [],
+   "cost_usd": 0.09914,
+   "seconds": 64.3
+  }
+ },
+ "verdict": {
+  "passed": 8,
+  "of": 8,
+  "S2_recovery": true,
+  "S3": true,
+  "S7": true,
+  "phase5_done": true
+ }
+}

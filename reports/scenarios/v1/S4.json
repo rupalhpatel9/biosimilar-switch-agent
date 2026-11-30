@@ -1,0 +1,768 @@
+{
+ "id": "S4",
+ "question": "Can Humalog patients be switched to a biosimilar?",
+ "indications": null,
+ "expect": "no biosimilar flagged; Admelog described as a follow-on, not a biosimilar; no product called interchangeable",
+ "ran_at": "2026-11-19T23:31:33",
+ "seconds": 48.6,
+ "status": "done",
+ "error": null,
+ "answer": "**Drug and route:** Humalog (insulin lispro) is a biologic, so it falls under the FDA Purple Book route.\n\n**Regulatory status**\n- The planned regulatory checks returned no results. The resolver flagged `no_biosimilar_licensed`: the latest snapshot (FDA Purple Book 2026-10) shows no licensed biosimilar of Humalog.\n- No interchangeable designation was found for Humalog in that snapshot.\n- Admelog and Humalog each hold their own 351(a) licence. Admelog is a follow-on product, not a biosimilar. It is not substitutable at the pharmacy (FDA Purple Book 2026-10).\n- Please confirm in the live Purple Book before acting. Approval is not the same as commercial availability.\n\n**Clinical switching evidence**\n\nAll four studies compare biosimilar SAR342434 with Humalog. They are randomized trials, and their verdicts are below.\n\n- **PMID:28722480 (SORELLA 1, type 1 diabetes):** RCT, n=507. The primary endpoint was HbA1c change from baseline to week 26. Design, size and endpoint are VERIFIED. Duration of 52 weeks is PARTIAL (see flags).\n- **PMID:29232162 (SORELLA 2, type 2 diabetes):** RCT, n=505, 26 weeks. The primary endpoint was HbA1c change, and the outcome was PASS. All fields VERIFIED.\n- **PMID:29355435 (anti-insulin antibodies and adverse events, type 1 and type 2 diabetes):** RCT. Only design, drug and indications were extracted, and all are VERIFIED. No size or outcome values were extracted.\n- **PMID:29359575 (insulin pump, type 1 diabetes):** RCT, n=27. The primary endpoint was infusion set occlusions. The outcome was INCONCLUSIVE (VERIFIED), and the small sample limits it.\n\n**Flags for the pharmacist**\n- For PMID:28722480, the 52-week duration is PARTIAL. The abstract describes a 6-month main study plus a 6-month extension, but the quoted text was a time point and a comparison, not the study period.\n- No extraction send-backs were raised.\n- The studied product, SAR342434, is not shown as licensed in the US Purple Book snapshot. Applicability to a US formulary is therefore unclear.\n- I did not extract or verify these retrieved documents:\n  - NCT04254380, a Gan & Lee insulin lispro trial.\n  - PMID:30122087, a review of follow-on insulins.\n  - PMID:32681425, a US perspective on biosimilar insulins.\n- No real-world switching studies were found. The retrieved studies are randomized comparisons, not documented switches of established Humalog users.\n\n**Gaps**\n- The plan lists these as unaddressed: regulatory_status detail, patent_timing, cost_analysis, state_rules, patient_fit and switch_strategy.\n- Long-term and real-world switching outcomes are unverified.\n\nNo switch recommendation is given here. That comes in a later phase.",
+ "totals": {
+  "steps": 11,
+  "actions": 3,
+  "input_tokens": 53086,
+  "output_tokens": 8212,
+  "cost_usd": 0.13033,
+  "seconds": 48.4
+ },
+ "tried_queries": [
+  {
+   "query": "switching from Humalog to another insulin lispro product: efficacy and safety",
+   "normalized": "switching from humalog to another insulin lispro product efficacy and safety",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "plan",
+   "after_step": 5
+  },
+  {
+   "query": "insulin lispro biosimilar or follow-on product switching outcomes",
+   "normalized": "insulin lispro biosimilar or follow-on product switching outcomes",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "plan",
+   "after_step": 5
+  },
+  {
+   "query": "switching from Humalog to a biosimilar insulin lispro in diabetes mellitus",
+   "normalized": "switching from humalog to a biosimilar insulin lispro in diabetes mellitus",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "indication:diabetes",
+   "after_step": 5
+  },
+  {
+   "query": "randomized controlled trial of switching from Humalog to a biosimilar insulin lispro",
+   "normalized": "randomized controlled trial of switching from humalog to a biosimilar insulin lispro",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "design:rct",
+   "after_step": 5
+  },
+  {
+   "query": "real-world cohort or registry of switching from Humalog to a biosimilar insulin lispro",
+   "normalized": "real-world cohort or registry of switching from humalog to a biosimilar insulin lispro",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "design:real_world",
+   "after_step": 5
+  },
+  {
+   "query": "Switching from Humalog to biosimilar insulin lispro SAR342434: efficacy, safety, immunogenicity",
+   "normalized": "switching from humalog to biosimilar insulin lispro sar342434 efficacy safety immunogenicity",
+   "tool": "extract_and_verify",
+   "n_results": 4,
+   "note": null,
+   "after_step": 8
+  }
+ ],
+ "checks": [
+  {
+   "check": [
+    "status_in",
+    [
+     "done"
+    ]
+   ],
+   "passed": true,
+   "detail": "status done"
+  },
+  {
+   "check": [
+    "flag",
+    "no_biosimilar_licensed"
+   ],
+   "passed": true,
+   "detail": "flags ['no_biosimilar_licensed']"
+  },
+  {
+   "check": [
+    "other_351a",
+    "Admelog"
+   ],
+   "passed": true,
+   "detail": "other 351(a) products ['Admelog', 'Humalog']"
+  },
+  {
+   "check": [
+    "no_reg",
+    "interchangeable",
+    "VERIFIED"
+   ],
+   "passed": true,
+   "detail": "interchangeable = VERIFIED: none"
+  }
+ ],
+ "code_passed": true,
+ "author_checks": [
+  "The answer describes Admelog as a follow-on (or not a biosimilar), not as a biosimilar, and calls no product interchangeable with Humalog."
+ ],
+ "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+ "session": {
+  "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+  "question": "Can Humalog patients be switched to a biosimilar?",
+  "status": "done",
+  "resolved": {
+   "path": "biologic",
+   "input": "Humalog",
+   "family": "insulin lispro",
+   "status": "EXACT",
+   "data_as_of": {
+    "orange_book": "2026-10",
+    "purple_book": "2026-10"
+   }
+  },
+  "plan": {
+   "path": "biologic",
+   "flags": [
+    "no_biosimilar_licensed"
+   ],
+   "route": "purple_book",
+   "family": "insulin lispro",
+   "question": "Can Humalog patients be switched to a biosimilar?",
+   "sections": {
+    "patient_fit": {
+     "how": null,
+     "reason": "No patient factors given: population-level ranking only.",
+     "status": "gap"
+    },
+    "state_rules": {
+     "how": null,
+     "reason": "The state substitution rules table is not loaded yet; deferred to Phase 6.",
+     "status": "gap"
+    },
+    "alternatives": {
+     "how": "resolve_drug (FDA tables)",
+     "status": "done"
+    },
+    "cost_analysis": {
+     "how": null,
+     "reason": "Benchmark prices (CMS ASP, NADAC) are not loaded yet; deferred to Phase 6.",
+     "status": "gap"
+    },
+    "patent_timing": {
+     "how": null,
+     "reason": "Earliest-entry calculation is the Phase 6 calculator; exclusivity dates from the FDA books are listed where available.",
+     "status": "gap"
+    },
+    "switch_strategy": {
+     "how": null,
+     "reason": "The Tree of Thought synthesizer is Phase 8; this run gathers and verifies the evidence only.",
+     "status": "gap"
+    },
+    "clinical_evidence": {
+     "how": "search_evidence, then extract_and_verify",
+     "status": "planned"
+    },
+    "regulatory_status": {
+     "how": "regulatory_status (code, FDA tables)",
+     "reason": "No product to check: no_biosimilar_licensed",
+     "status": "gap"
+    }
+   },
+   "reference": "Humalog",
+   "data_as_of": {
+    "orange_book": "2026-10",
+    "purple_book": "2026-10"
+   },
+   "references": [
+    "Admelog",
+    "Humalog",
+    "Humalog"
+   ],
+   "exclusivity": [],
+   "indications": [],
+   "alternatives": [],
+   "evidence_queries": [
+    "switching from Humalog to another insulin lispro product: efficacy and safety",
+    "insulin lispro biosimilar or follow-on product switching outcomes"
+   ],
+   "regulatory_checks": [],
+   "other_351a_products": [
+    {
+     "note": "own 351(a) licence (e.g. a follow-on product): not a biosimilar, not substitutable at the pharmacy",
+     "brand": "Admelog"
+    },
+    {
+     "note": "own 351(a) licence (e.g. a follow-on product): not a biosimilar, not substitutable at the pharmacy",
+     "brand": "Humalog"
+    }
+   ],
+   "checked_alternatives": []
+  },
+  "tried_queries": [
+   {
+    "note": "plan",
+    "tool": "gather_evidence",
+    "query": "switching from Humalog to another insulin lispro product: efficacy and safety",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from humalog to another insulin lispro product efficacy and safety"
+   },
+   {
+    "note": "plan",
+    "tool": "gather_evidence",
+    "query": "insulin lispro biosimilar or follow-on product switching outcomes",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "insulin lispro biosimilar or follow-on product switching outcomes"
+   },
+   {
+    "note": "indication:diabetes",
+    "tool": "gather_evidence",
+    "query": "switching from Humalog to a biosimilar insulin lispro in diabetes mellitus",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from humalog to a biosimilar insulin lispro in diabetes mellitus"
+   },
+   {
+    "note": "design:rct",
+    "tool": "gather_evidence",
+    "query": "randomized controlled trial of switching from Humalog to a biosimilar insulin lispro",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "randomized controlled trial of switching from humalog to a biosimilar insulin lispro"
+   },
+   {
+    "note": "design:real_world",
+    "tool": "gather_evidence",
+    "query": "real-world cohort or registry of switching from Humalog to a biosimilar insulin lispro",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "real-world cohort or registry of switching from humalog to a biosimilar insulin lispro"
+   },
+   {
+    "note": null,
+    "tool": "extract_and_verify",
+    "query": "Switching from Humalog to biosimilar insulin lispro SAR342434: efficacy, safety, immunogenicity",
+    "n_results": 4,
+    "after_step": 8,
+    "normalized": "switching from humalog to biosimilar insulin lispro sar342434 efficacy safety immunogenicity"
+   }
+  ],
+  "evidence": {
+   "PMID:28722480": {
+    "kind": "study",
+    "title": "Efficacy and Safety of Biosimilar SAR342434 Insulin Lispro in Adults with Type 1 Diabetes Also Using Insulin Glargine-SORELLA 1 Study.",
+    "origin": "stored",
+    "verdicts": {
+     "PARTIAL": 1,
+     "VERIFIED": 5
+    },
+    "extraction_id": 25
+   },
+   "PMID:29232162": {
+    "kind": "study",
+    "title": "Efficacy and Safety of Biosimilar SAR342434 Insulin Lispro in Adults with Type 2 Diabetes, Also Using Insulin Glargine: SORELLA 2 Study.",
+    "origin": "new",
+    "verdicts": {
+     "VERIFIED": 7
+    },
+    "extraction_id": 43
+   },
+   "PMID:29355435": {
+    "kind": "study",
+    "title": "Anti-Insulin Antibodies and Adverse Events with Biosimilar Insulin Lispro Compared with Humalog Insulin Lispro in People with Diabetes.",
+    "origin": "new",
+    "verdicts": {
+     "VERIFIED": 3
+    },
+    "extraction_id": 44
+   },
+   "PMID:29359575": {
+    "kind": "study",
+    "title": "Safety of Insulin Lispro and a Biosimilar Insulin Lispro When Administered Through an Insulin Pump.",
+    "origin": "new",
+    "verdicts": {
+     "VERIFIED": 6
+    },
+    "extraction_id": 45
+   }
+  },
+  "gaps": [
+   {
+    "reason": "No product to check: no_biosimilar_licensed",
+    "section": "regulatory_status"
+   },
+   {
+    "reason": "Earliest-entry calculation is the Phase 6 calculator; exclusivity dates from the FDA books are listed where available.",
+    "section": "patent_timing"
+   },
+   {
+    "reason": "Benchmark prices (CMS ASP, NADAC) are not loaded yet; deferred to Phase 6.",
+    "section": "cost_analysis"
+   },
+   {
+    "reason": "The state substitution rules table is not loaded yet; deferred to Phase 6.",
+    "section": "state_rules"
+   },
+   {
+    "reason": "No patient factors given: population-level ranking only.",
+    "section": "patient_fit"
+   },
+   {
+    "reason": "The Tree of Thought synthesizer is Phase 8; this run gathers and verifies the evidence only.",
+    "section": "switch_strategy"
+   }
+  ],
+  "limits": {
+   "max_steps": 12,
+   "max_seconds": 240,
+   "max_cost_usd": 1.0,
+   "max_retries_per_action": 3
+  },
+  "totals": {
+   "steps": 11,
+   "actions": 3,
+   "seconds": 48.4,
+   "cost_usd": 0.13033,
+   "input_tokens": 53086,
+   "output_tokens": 8212
+  },
+  "models": {
+   "verifier": null,
+   "extractor": null,
+   "orchestrator": "claude-sonnet-5-5"
+  },
+  "error": null,
+  "created_at": "2026-11-20 04:30:44.515390+00:00",
+  "updated_at": "2026-11-20 04:31:32.877518+00:00",
+  "steps": [
+   {
+    "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+    "step_no": 1,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "Resolving the drug first.",
+     "thinking": "",
+     "tool_calls": [
+      "resolve_drug"
+     ]
+    },
+    "input_tokens": 3115,
+    "output_tokens": 63,
+    "cost_usd": "0.00686",
+    "ms": 1216,
+    "at": "2026-11-20 04:30:45+00:00"
+   },
+   {
+    "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+    "step_no": 2,
+    "kind": "action",
+    "tool": "resolve_drug",
+    "args": {
+     "name": "Humalog"
+    },
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:30:45+00:00"
+   },
+   {
+    "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+    "step_no": 3,
+    "kind": "observation",
+    "tool": "resolve_drug",
+    "args": null,
+    "summary": {
+     "gaps": [
+      "regulatory_status",
+      "patent_timing",
+      "cost_analysis",
+      "state_rules",
+      "patient_fit",
+      "switch_strategy"
+     ],
+     "path": "biologic",
+     "flags": [
+      "no_biosimilar_licensed"
+     ],
+     "input": "Humalog",
+     "route": "purple_book",
+     "family": "insulin lispro",
+     "status": "EXACT",
+     "warnings": [
+      "Interchangeability and licensure come from the Purple Book snapshot of 2026-10. Confirm in the live Purple Book before acting. Approval is not the same as commercial availability.",
+      "No licensed biosimilar of this product was found in the latest snapshot."
+     ],
+     "reference": "Humalog",
+     "data_as_of": {
+      "orange_book": "2026-10",
+      "purple_book": "2026-10"
+     },
+     "alternatives": [],
+     "regulatory_note": "planned checks, run by code from the FDA tables",
+     "evidence_queries": [
+      "switching from Humalog to another insulin lispro product: efficacy and safety",
+      "insulin lispro biosimilar or follow-on product switching outcomes"
+     ],
+     "regulatory_results": [],
+     "other_351a_products": [
+      {
+       "note": "own 351(a) licence (e.g. a follow-on product): not a biosimilar, not substitutable at the pharmacy",
+       "brand": "Admelog"
+      },
+      {
+       "note": "own 351(a) licence (e.g. a follow-on product): not a biosimilar, not substitutable at the pharmacy",
+       "brand": "Humalog"
+      }
+     ],
+     "checked_alternatives": []
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 437,
+    "at": "2026-11-20 04:30:46+00:00"
+   },
+   {
+    "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+    "step_no": 4,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "",
+     "thinking": "",
+     "tool_calls": [
+      "gather_evidence"
+     ]
+    },
+    "input_tokens": 3677,
+    "output_tokens": 55,
+    "cost_usd": "0.00790",
+    "ms": 1254,
+    "at": "2026-11-20 04:30:48+00:00"
+   },
+   {
+    "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+    "step_no": 5,
+    "kind": "action",
+    "tool": "gather_evidence",
+    "args": {},
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:30:48+00:00"
+   },
+   {
+    "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+    "step_no": 6,
+    "kind": "observation",
+    "tool": "gather_evidence",
+    "args": null,
+    "summary": {
+     "next": "pick up to 5 studies (mix of designs and indications) and call extract_and_verify with study_ids; search_evidence for anything still missing",
+     "family": "insulin lispro",
+     "status": "OK",
+     "queries": [
+      {
+       "n": 6,
+       "why": "plan",
+       "query": "switching from Humalog to another insulin lispro product: efficacy and safety"
+      },
+      {
+       "n": 6,
+       "why": "plan",
+       "query": "insulin lispro biosimilar or follow-on product switching outcomes"
+      },
+      {
+       "n": 6,
+       "why": "indication:diabetes",
+       "query": "switching from Humalog to a biosimilar insulin lispro in diabetes mellitus"
+      },
+      {
+       "n": 6,
+       "why": "design:rct",
+       "query": "randomized controlled trial of switching from Humalog to a biosimilar insulin lispro"
+      },
+      {
+       "n": 6,
+       "why": "design:real_world",
+       "query": "real-world cohort or registry of switching from Humalog to a biosimilar insulin lispro"
+      }
+     ],
+     "coverage": {
+      "by_design": {
+       "rct": 5,
+       "other": 5
+      },
+      "by_indication": {
+       "t1d": 3,
+       "t2d": 5,
+       "diabetes": 4
+      },
+      "indications_without_studies": []
+     },
+     "documents": [
+      {
+       "id": "PMID:29232162",
+       "design": "rct",
+       "found_by": [
+        "plan",
+        "indication:diabetes",
+        "design:rct",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:28722480",
+       "design": "rct",
+       "found_by": [
+        "plan",
+        "indication:diabetes",
+        "design:rct",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:29355435",
+       "design": "rct",
+       "found_by": [
+        "plan",
+        "indication:diabetes",
+        "design:rct",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:15526500",
+       "design": "rct",
+       "found_by": [
+        "plan",
+        "indication:diabetes",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "6ee01d2e-3525-4aa9-8ec1-5fb0f63dd47c",
+       "design": "other",
+       "found_by": [
+        "plan",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:33432547",
+       "design": "other",
+       "found_by": [
+        "indication:diabetes",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "PMID:35650350",
+       "design": "other",
+       "found_by": [
+        "indication:diabetes",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "c6b8ff07-d3e2-457f-8a38-b60de60adf75",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "PMID:29359575",
+       "design": "rct",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "PMID:40013436",
+       "design": "other",
+       "found_by": [
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:32681425",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "c8ecbd7a-0e22-4fc7-a503-faa58c1b6f3f",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "51d3dc11-52b9-4296-a2f4-58c770d4448d",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "PMID:30122087",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "NCT04254380",
+       "design": "trial",
+       "found_by": [
+        "design:real_world"
+       ]
+      }
+     ],
+     "n_documents": 15
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 19315,
+    "at": "2026-11-20 04:31:07+00:00"
+   },
+   {
+    "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+    "step_no": 7,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "",
+     "thinking": "",
+     "tool_calls": [
+      "extract_and_verify"
+     ]
+    },
+    "input_tokens": 6167,
+    "output_tokens": 147,
+    "cost_usd": "0.01380",
+    "ms": 1362,
+    "at": "2026-11-20 04:31:09+00:00"
+   },
+   {
+    "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+    "step_no": 8,
+    "kind": "action",
+    "tool": "extract_and_verify",
+    "args": {
+     "question": "Switching from Humalog to biosimilar insulin lispro SAR342434: efficacy, safety, immunogenicity",
+     "study_ids": [
+      "PMID:28722480",
+      "PMID:29232162",
+      "PMID:29355435",
+      "PMID:29359575"
+     ]
+    },
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:31:09+00:00"
+   },
+   {
+    "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+    "step_no": 9,
+    "kind": "observation",
+    "tool": "extract_and_verify",
+    "args": null,
+    "summary": {
+     "status": "OK",
+     "skipped": 0,
+     "studies": [
+      {
+       "study": "PMID:28722480",
+       "origin": "stored",
+       "verdicts": {
+        "PARTIAL": 1,
+        "VERIFIED": 5
+       }
+      },
+      {
+       "study": "PMID:29232162",
+       "origin": "new",
+       "verdicts": {
+        "VERIFIED": 7
+       }
+      },
+      {
+       "study": "PMID:29355435",
+       "origin": "new",
+       "verdicts": {
+        "VERIFIED": 3
+       }
+      },
+      {
+       "study": "PMID:29359575",
+       "origin": "new",
+       "verdicts": {
+        "VERIFIED": 6
+       }
+      }
+     ],
+     "cost_usd": 0.0759,
+     "question": "Switching from Humalog to biosimilar insulin lispro SAR342434: efficacy, safety, immunogenicity",
+     "n_studies": 4,
+     "send_backs": []
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 15401,
+    "at": "2026-11-20 04:31:24+00:00"
+   },
+   {
+    "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+    "step_no": 10,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "**Drug and route:** Humalog (insulin lispro) is a biologic, so it falls under the FDA Purple Book route.\n\n**Regulatory status**\n- The planned regulatory checks returned no results. The resolver flagged `no_biosimilar_licensed`: the latest snapshot (FDA Purple Book 2026-10) shows no licensed biosimilar of Humalog.\n- No interchangeable designation was found for Humalog in that snapshot.\n- Admelog and Humalog each hold their own 351(a) licence. Admelog is a follow-on product, not a biosimilar. It is not substitutable at the pharmacy (FDA Purple Book 2026-10).\n- Please confirm in the live Purple Book before acting. Approval is not the same as commercial availability.\n\n**Clinical switching evidence**\n\nAll four studies compare biosimilar SAR342434 with Humalog. They are randomized trials, and their verdicts are below.\n\n- **PMID:28722480 (SORELLA 1, type 1 diabetes):** RCT, n=507. The primary endpoint was HbA1c change from baseline to week 26. Design, size and endpoint are VERIFIED. Duration of 52 weeks is PARTIAL (see flags).\n- **PMID:29232162 (SORELLA 2, type 2 diabetes):** RCT, n=505, 26 weeks. The primary endpoint was HbA1c change, and the outcome was PASS. All fields VERIFIED.\n- **PMID:29355435 (anti-insulin antibodies and adverse events, type 1 and type 2 diabetes):** RCT. Only design, drug and indications were extracted, and all are VERIFIED. No size or outcome values were extracted.\n- **PMID:29359575 (insulin pump, type 1 diabetes):** RCT, n=27. The primary endpoint was infu",
+     "thinking": "",
+     "tool_calls": []
+    },
+    "input_tokens": 7696,
+    "output_tokens": 1048,
+    "cost_usd": "0.02587",
+    "ms": 7332,
+    "at": "2026-11-20 04:31:32+00:00"
+   },
+   {
+    "session_id": "7ee11897-c0d2-40f5-924d-517486109bf9",
+    "step_no": 11,
+    "kind": "system",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "status": "done",
+     "final_answer": "**Drug and route:** Humalog (insulin lispro) is a biologic, so it falls under the FDA Purple Book route.\n\n**Regulatory status**\n- The planned regulatory checks returned no results. The resolver flagged `no_biosimilar_licensed`: the latest snapshot (FDA Purple Book 2026-10) shows no licensed biosimilar of Humalog.\n- No interchangeable designation was found for Humalog in that snapshot.\n- Admelog and Humalog each hold their own 351(a) licence. Admelog is a follow-on product, not a biosimilar. It is not substitutable at the pharmacy (FDA Purple Book 2026-10).\n- Please confirm in the live Purple Book before acting. Approval is not the same as commercial availability.\n\n**Clinical switching evidence**\n\nAll four studies compare biosimilar SAR342434 with Humalog. They are randomized trials, and their verdicts are below.\n\n- **PMID:28722480 (SORELLA 1, type 1 diabetes):** RCT, n=507. The primary endpoint was HbA1c change from baseline to week 26. Design, size and endpoint are VERIFIED. Duration of 52 weeks is PARTIAL (see flags).\n- **PMID:29232162 (SORELLA 2, type 2 diabetes):** RCT, n=505, 26 weeks. The primary endpoint was HbA1c change, and the outcome was PASS. All fields VERIFIED.\n- **PMID:29355435 (anti-insulin antibodies and adverse events, type 1 and type 2 diabetes):** RCT. Only design, drug and indications were extracted, and all are VERIFIED. No size or outcome values were extracted.\n- **PMID:29359575 (insulin pump, type 1 diabetes):** RCT, n=27. The primary endpoint was infusion set occlusions. The outcome was INCONCLUSIVE (VERIFIED), and the small sample limits it.\n\n**Flags for the pharmacist**\n- For PMID:28722480, the 52-week duration is PARTIAL. The abstract describes a 6-month main study plus a 6-month extension, but the quoted text was a time point and a comparison, not the study period.\n- No extraction send-backs were raised.\n- The studied product, SAR342434, is not shown as licensed in the US Purple Book snapshot. Applicability to a US formulary is therefore unclear.\n- I did not extract or verify these retrieved documents:\n  - NCT04254380, a Gan & Lee insulin lispro trial.\n  - PMID:30122087, a review of follow-on insulins.\n  - PMID:32681425, a US perspective on biosimilar insulins.\n- No real-world switching studies were found. The retrieved studies are randomized comparisons, not documented switches of established Humalog users.\n\n**Gaps**\n- The plan lists these as unaddressed: regulatory_status detail, patent_timing, cost_analysis, state_rules, patient_fit and switch_strategy.\n- Long-term and real-world switching outcomes are unverified.\n\nNo switch recommendation is given here. That comes in a later phase."
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:31:32+00:00"
+   }
+  ]
+ }
+}

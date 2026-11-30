@@ -1,0 +1,40 @@
+# --- secrets: never commit ---
+.env
+.env.*
+!.env.example
+
+# --- Python environments and caches ---
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- editor / OS ---
+.DS_Store
+.claude/
+.vscode/
+.idea/
+
+# --- downloaded source data (public, large; see README "Data sources") ---
+data/
+OrangeBook/
+PurpleBook/
+
+# --- archives and media (the demo, slides and report are linked from the README) ---
+*.zip
+*.mp4
+*.mov
+*.pptx
+*.docx
+
+# --- local working folders and runtime state ---
+reports/_backup*/
+reports/_to_delete/
+reports/_p9parts/
+reports/_tmp*
+reports/ingest_jobs/
+reports/guardrail_log.jsonl
+reports/_debug*
+reports/*.log
+reports/verify_embeddings_2026-11-17.txt

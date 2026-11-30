@@ -1,0 +1,167 @@
+{
+ "E1": {
+  "answer": {
+   "reference": "Remicade (infliximab, Janssen) - reference product, 100 mg IV vial; approximate US WAC about $1,100-1,200 per vial (about $11-12/mg). All prices here are approximate and should be checked against current contract, WAC and ASP.",
+   "alternatives": [
+    {
+     "name": "Inflectra (infliximab-dyyb)",
+     "licensed_biosimilar_or_generic": true,
+     "interchangeable": false,
+     "marketed": true,
+     "benchmark_price_per_unit_usd": 9.5,
+     "price_unit": "mg"
+    },
+    {
+     "name": "Renflexis (infliximab-abda)",
+     "licensed_biosimilar_or_generic": true,
+     "interchangeable": false,
+     "marketed": true,
+     "benchmark_price_per_unit_usd": 7.5,
+     "price_unit": "mg"
+    },
+    {
+     "name": "Avsola (infliximab-axxq)",
+     "licensed_biosimilar_or_generic": true,
+     "interchangeable": false,
+     "marketed": true,
+     "benchmark_price_per_unit_usd": 6.6,
+     "price_unit": "mg"
+    },
+    {
+     "name": "Unbranded infliximab (Janssen, same product as Remicade)",
+     "licensed_biosimilar_or_generic": false,
+     "interchangeable": false,
+     "marketed": true,
+     "benchmark_price_per_unit_usd": 10.5,
+     "price_unit": "mg"
+    },
+    {
+     "name": "Ixifi (infliximab-qbtx)",
+     "licensed_biosimilar_or_generic": true,
+     "interchangeable": false,
+     "marketed": false,
+     "benchmark_price_per_unit_usd": 0.0,
+     "price_unit": "mg"
+    }
+   ],
+   "recommendation": {
+    "level": "RECOMMEND",
+    "scope": "switch_all",
+    "best_product": "Lowest net-cost licensed infliximab biosimilar under current contract (typically Avsola or Renflexis); the choice is price-driven because the biosimilars have comparable efficacy and safety"
+   },
+   "sources": [
+    "NOR-SWITCH trial (J\u00f8rgensen et al., Lancet 2017): non-inferiority of CT-P13 vs. Remicade after switching in stable patients",
+    "Other CT-P13 switching data and registries (e.g. NOR-SWITCH extension, DANBIO, BIO-SWITCH, SECURE) showing no meaningful loss of efficacy or new safety signals",
+    "FDA biosimilar approvals and Purple Book (Inflectra 2016, Renflexis 2017, Avsola 2019, Ixifi approved but not marketed in the US). Interchangeability status should be re-verified, since I believe none of the IV infliximab biosimilars held an interchangeable designation at my last knowledge update.",
+    "ACG, AGA and ECCO position statements supporting a single, planned non-medical switch of stable patients to a biosimilar",
+    "Practical conditions: use a single switch with a defined protocol, keep dosing and interval unchanged, record baseline disease activity, and monitor clinically (\u00b1 trough levels or antibodies if available). Data on repeated switching between biosimilars are more limited. Cost-effectiveness depends on net acquisition price and on avoiding extra monitoring costs; prices are approximate benchmarks, not verified current figures."
+   ]
+  },
+  "raw": null,
+  "cost_usd": 0.0193,
+  "model": "claude-sonnet-5-5"
+ },
+ "E2": {
+  "answer": {
+   "reference": "Humira (adalimumab, AbbVie): US list price (WAC) about $6,900 per 4-week carton (2 x 40 mg pens, 80 mg), or about $86/mg, roughly $90,000 per patient-year at 40 mg every 2 weeks. Figures are approximate from memory and must be checked against current wholesaler or contract pricing.",
+   "alternatives": [
+    {
+     "name": "Cyltezo (adalimumab-adbm), low-WAC / unbranded version",
+     "licensed_biosimilar_or_generic": true,
+     "interchangeable": true,
+     "marketed": true,
+     "benchmark_price_per_unit_usd": 16.4,
+     "price_unit": "mg"
+    },
+    {
+     "name": "Hyrimoz (adalimumab-adaz), low-WAC / unbranded version",
+     "licensed_biosimilar_or_generic": true,
+     "interchangeable": true,
+     "marketed": true,
+     "benchmark_price_per_unit_usd": 16.4,
+     "price_unit": "mg"
+    },
+    {
+     "name": "Simlandi (adalimumab-ryvk), high-concentration",
+     "licensed_biosimilar_or_generic": true,
+     "interchangeable": true,
+     "marketed": true,
+     "benchmark_price_per_unit_usd": 13.0,
+     "price_unit": "mg"
+    },
+    {
+     "name": "Yusimry (adalimumab-aqvh)",
+     "licensed_biosimilar_or_generic": true,
+     "interchangeable": false,
+     "marketed": true,
+     "benchmark_price_per_unit_usd": 12.4,
+     "price_unit": "mg"
+    },
+    {
+     "name": "Amjevita (adalimumab-atto), high-WAC (5% discount) option",
+     "licensed_biosimilar_or_generic": true,
+     "interchangeable": false,
+     "marketed": true,
+     "benchmark_price_per_unit_usd": 82.2,
+     "price_unit": "mg"
+    }
+   ],
+   "recommendation": {
+    "level": "RECOMMEND",
+    "scope": "switch_all",
+    "best_product": "Lowest net-cost interchangeable adalimumab biosimilar on contract (e.g., Cyltezo/adalimumab-adbm, Hyrimoz/adalimumab-adaz or Simlandi/adalimumab-ryvk)"
+   },
+   "sources": [
+    "FDA Purple Book (biosimilar and interchangeability designations)",
+    "Manufacturer-announced WAC list prices at launch, 2023-2024 (approximate)",
+    "Published adalimumab biosimilar switching studies (e.g., VOLTAIRE-X for Cyltezo) and ACR/AGA/ECCO biosimilar position statements",
+    "Notes: Low-WAC biosimilars are listed at about 81-86% below Humira's WAC. The high-WAC versions of the same products are only about 5% below it, so check which NDC and contract is being priced. Interchangeability matters mainly for pharmacy-level substitution and is not required for a P&T-directed switch. Net prices depend on rebates, GPO and PBM contracts, and 340B status. Verify all figures before decisions."
+   ]
+  },
+  "raw": null,
+  "cost_usd": 0.0256,
+  "model": "claude-sonnet-5-5"
+ },
+ "E3": {
+  "answer": {
+   "reference": "Lipitor (atorvastatin calcium) tablets 10/20/40/80 mg, Pfizer/Viatris. Brand price is approximately $0.06-0.10 per mg (list/WAC, approximate, e.g. about $3-4 per 40 mg tablet). Generic atorvastatin is AB-rated to Lipitor in the FDA Orange Book, so pharmacy-level substitution is permitted and clinically appropriate. Expected savings are roughly 90-99% of drug acquisition cost per unit. Annual savings = (brand cost per mg - generic cost per mg) x mg dispensed. For example, at 40 mg/day, the saving is about $1,000-1,400 per patient-year at list price, and less at net or contract price. Figures are approximate recollections and should be checked against your wholesaler contract or NADAC.",
+   "alternatives": [
+    {
+     "name": "Atorvastatin calcium tablets (generic, AB-rated to Lipitor; multiple manufacturers, e.g. Teva, Mylan/Viatris, Aurobindo, Dr. Reddy's, Lupin)",
+     "licensed_biosimilar_or_generic": true,
+     "interchangeable": true,
+     "marketed": true,
+     "benchmark_price_per_unit_usd": 0.001,
+     "price_unit": "mg"
+    }
+   ],
+   "recommendation": {
+    "level": "RECOMMEND",
+    "scope": "switch_all",
+    "best_product": "Generic atorvastatin calcium tablets (AB-rated to Lipitor), selected by lowest contract price from an FDA-approved manufacturer"
+   },
+   "sources": [
+    "FDA Orange Book (AB therapeutic equivalence rating for atorvastatin calcium tablets)",
+    "Lipitor US prescribing information (Pfizer/Viatris)",
+    "CMS NADAC and wholesaler WAC pricing (approximate, from memory; verify current local contract prices)",
+    "Note: 'interchangeable' here means AB-rated substitutable. The formal FDA interchangeability designation applies to biologics, not small-molecule generics."
+   ]
+  },
+  "raw": null,
+  "cost_usd": 0.0143,
+  "model": "claude-sonnet-5-5"
+ },
+ "E4_technical_failure_1": {
+  "answer": null,
+  "raw": "```json\n{\n  \"reference\": \"Stelara (ustekinumab, Janssen/J&J), IL-12/23 inhibitor, 45 mg and 90 mg SC and 130 mg IV. Approximate US WAC is about $24,000-25,000 per 90 mg (about $270/mg). Answered from memory with no live lookup, so all prices and interchangeability flags are approximate and must be checked against the FDA Purple Book, current WAC/contract pricing and your payer formularies. EVIDENCE: Biosimilar approvals rest on analytical, PK and comparative efficacy data in moderate-to-severe plaque psoriasis, showing no clinically meaningful differences in PASI response, safety or immunogenicity. Several programs, including Wezlana (ABP 654), Pyzchiva and Selarsdi, included multiple-switch studies in psoriasis. Crohn's disease, ulcerative colitis and psoriatic arthritis indications are extrapolated and have less direct data. Real-world data on ustekinumab biosimilar switching in IBD are still limited. Switching evidence from other biosimilar classes (for example infliximab in NOR-SWITCH and adalimumab) is reassuring. REGULATORY: Wezlana (ustekinumab-auub) was the first biosimilar, approved Oct 2023 and launched Jan 2025. Others approved in 2024-2025 are Selarsdi (-aekn), Pyzchiva (-ttwe), Otulfi (-aauz), Imuldosa (-srlf), Yesintek (-kfce), Steqeyma (-stba) and Starjemza (-hmny). Wezlana, Selarsdi, Pyzchiva and Otulfi have interchangeability designation to my knowledge. Confirm the status of the others, since FDA has moved away from requiring dedicated switching studies. Presentations (SC syringe, pen, IV vial) differ by product, so confirm the IV 130 mg vial is available if you use it for induction. COST: Most manufacturers launched with a high-WAC option at a small discount and a low-WAC option about 80-90% below Stelara. Net cost depends on PBM, rebate and 340B position. Stelara rebates can narrow the gap, so compare net, not list, price. STATE RULES: All 50 states and DC allow pharmacy-level substitution of FDA-interchangeable biologics, usually with prescriber notification or recordkeeping and a prescriber 'dispense as written' override, and some states require patient notification. These laws mainly govern outpatient and retail dispensing. Inpatient substitution is generally governed by the P&T-approved formulary policy. A non-interchangeable biosimilar still requires a new prescription. Check your state's specific notification rules, and payer step-therapy and formulary exclusions that may force the switch anyway. RECOMMEN",
+  "cost_usd": 0.0305,
+  "model": "claude-sonnet-5-5",
+  "reason": "answer cut off mid-sentence, no parseable JSON (technical error: no output); one re-run allowed by the frozen plan"
+ },
+ "E4": {
+  "answer": null,
+  "raw": "```json\n{\n  \"reference\": \"Stelara (ustekinumab, Janssen). IL-12/23 inhibitor for plaque psoriasis, psoriatic arthritis, Crohn's disease and ulcerative colitis. Approximate US list price is about $13,000-$14,000 per syringe, the same for 45 mg and 90 mg, so roughly $145-$290/mg depending on dose. Janssen has also launched an unbranded ustekinumab. All prices below are approximate and should be checked against current WAC and your contract pricing. EVIDENCE: Phase 3 comparative trials in moderate-to-severe plaque psoriasis (for example AVT04, CT-P43, SB17, BAT2206, FYB202, DMB-3115) showed equivalent PASI response, with comparable safety and immunogenicity. Some trials included a single switch from Stelara to the biosimilar without a signal of loss of efficacy. Use in IBD, PsA and the IV induction formulation relies on extrapolation, and real-world switching data in IBD are still limited but reassuring so far. REGULATORY: Wezlana (ustekinumab-auub) was the first, approved Oct 2023. Selarsdi (-aekn), Pyzchiva (-ttwe), Otulfi (-aauz), Imuldosa (-srlf), Yesintek (-kfce) and Steqeyma (-stba) were approved in 2024. Several carry an interchangeable designation, and I am not certain of the status of each, so check the FDA Purple Book. Most launched in the US in 2025 after the patent settlements. Some are sold as unbranded versions and some in private-label arrangements with PBMs. STATE RULES: Pharmacy-level automatic substitution generally applies only to FDA-interchangeable products. State laws differ on prescriber notification, record-keeping and patient notification, and on 'dispense as written'. Inpatient formulary therapeutic interchange under P&T policy is not restricted by these laws. Outpatient or specialty pharmacy switching depends on payer and PBM formulary decisions, and several large PBMs have excluded or de-prioritized Stelara in favor of biosimilars. Confirm your state's current statute.\",\n  \"alternatives\": [\n    {\"name\": \"Wezlana (ustekinumab-auub)\", \"licensed_biosimilar_or_generic\": true, \"interchangeable\": true, \"marketed\": true, \"benchmark_price_per_unit_usd\": 40.0, \"price_unit\": \"mg\"},\n    {\"name\": \"Pyzchiva (ustekinumab-ttwe)\", \"licensed_biosimilar_or_generic\": true, \"interchangeable\": true, \"marketed\": true, \"benchmark_price_per_unit_usd\": 40.0, \"price_unit\": \"mg\"},\n    {\"name\": \"Selarsdi (ustekinumab-aekn)\", \"licensed_biosimilar_or_generic\": true, \"interchangeable\": true, \"marketed\": true, \"benchmark_price_per_unit_usd\": 40.0, \"price_unit\": \"mg\"},\n    {\"name\": \"Otulfi (ustekinumab-aauz)\", \"licensed_biosimilar_or_generic\": true, \"interchangeable\": false, \"marketed\": true, \"benchmark_price_per_unit_usd\": 40.0, \"price_unit\": \"mg\"},\n    {\"name\": \"Yesintek (ustekinumab-kfce)\", \"licensed_biosimilar_or_generic\": true, \"interchangeable\": false, \"marketed\": true, \"benchmark_price_per_unit_usd\": 40.0, \"price_unit\": \"mg\"},\n    {\"name\": \"Steqeyma (ustekinumab-stba)\", \"licensed_biosimilar_or_generic\": true, \"interchangeable\": false, \"marketed\": true, \"benchmark_price_per_unit_usd\": 40.0, \"price_unit\": \"mg\"},\n    {\"name\": \"Imuldosa (ustekinumab-srlf)\", \"licensed_biosimilar_or_generic\": true, \"interchangeable\": false, \"marketed\": true, \"benchmark_price_per_unit_usd\": 40.0, \"price_unit\": \"mg\"}\n  ],\n  \"recommendation\": {\n    \"level\": \"CONDITIONAL\",",
+  "cost_usd": 0.0305,
+  "model": "claude-sonnet-5-5"
+ }
+}

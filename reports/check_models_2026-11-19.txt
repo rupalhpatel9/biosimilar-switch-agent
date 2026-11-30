@@ -1,0 +1,13 @@
+== Model check 2026-11-19
+
+-- Claude
+  claude-sonnet-5-5: PASS (1.1s; tokens in/out 110/54)
+
+-- Ollama at http://127.0.0.1:11434
+  server version 0.40.16; models installed: qwen3.5:9b
+  qwen3.5:9b: mode schema: HTTP 501 Not Implemented from http://127.0.0.1:11434/api/chat: {"error":"structured output is unavailable"}
+  qwen3.5:9b: mode json: HTTP 501 Not Implemented from http://127.0.0.1:11434/api/chat: {"error":"structured output is unavailable"}
+  qwen3.5:9b (7.6 GB), output mode prompt: PASS (9.3s, of which model load 0.0s)
+  gemma4:12b: SKIPPED (not pulled; optional candidate)
+
+ALL CHECKS PASSED

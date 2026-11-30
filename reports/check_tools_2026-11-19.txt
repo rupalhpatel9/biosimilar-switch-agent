@@ -1,0 +1,58 @@
+session store: Postgres (agent.session)
+
+== Remicade: EXACT -> infliximab / purple_book  ok
+   reference Remicade; checked ['Avsola', 'Inflectra', 'Renflexis']; flags []
+   gaps: patent_timing, cost_analysis, state_rules, patient_fit, switch_strategy
+   reg  VERIFIED      Avsola is a licensed biosimilar of infliximab.  (as of 2026-10)
+   reg  CONTRADICTED  Avsola is designated interchangeable with infliximab.  (as of 2026-10)
+   reg  VERIFIED      Inflectra is a licensed biosimilar of infliximab.  (as of 2026-10)
+   reg  CONTRADICTED  Inflectra is designated interchangeable with infliximab.  (as of 2026-10)
+   reg  VERIFIED      Renflexis is a licensed biosimilar of infliximab.  (as of 2026-10)
+   reg  CONTRADICTED  Renflexis is designated interchangeable with infliximab.  (as of 2026-10)
+   search [OK] 'switching from Remicade to a biosimilar infliximab: efficacy and safety': PMID:30411382, PMID:27130908, PMID:29753532, PMID:31939063, PMID:34314284 ...
+   search [OK] 'infliximab biosimilar non-medical switch outcomes': PMID:31970610, PMID:28502609, PMID:33070332, PMID:29606564, PMID:39139221 ...
+   search [OK] 'switching to Avsola (infliximab) from the reference product': PMID:30411382, PMID:39046007, PMID:42690624, PMID:31019554, PMID:30990409 ...
+   NOR-SWITCH papers in the planned searches (top 8 each): ['PMID:28502609', 'PMID:30762274']
+   session 4ad4f2dd-dd7a-4915-a003-ee2874072264: 4 tool calls, persisted=True
+
+== Lantus: EXACT -> insulin glargine / purple_book  ok
+   reference Lantus; checked ['Langlara', 'Rezvoglar', 'Semglee']; flags []
+   gaps: patent_timing, cost_analysis, state_rules, patient_fit, switch_strategy
+   reg  VERIFIED      Langlara is a licensed biosimilar of insulin glargine.  (as of 2026-10)
+   reg  VERIFIED      Langlara is designated interchangeable with insulin glargine.  (as of 2026-10)
+   reg  VERIFIED      Rezvoglar is a licensed biosimilar of insulin glargine.  (as of 2026-10)
+   reg  VERIFIED      Rezvoglar is designated interchangeable with insulin glargine.  (as of 2026-10)
+   reg  VERIFIED      Semglee is a licensed biosimilar of insulin glargine.  (as of 2026-10)
+   reg  VERIFIED      Semglee is designated interchangeable with insulin glargine.  (as of 2026-10)
+   search [OK] 'switching from Lantus to a biosimilar insulin glargine: efficacy and safety': PMID:38420944, PMID:29862021, NCT04591457, PMID:35471721, PMID:33432547 ...
+   search [OK] 'insulin glargine biosimilar non-medical switch outcomes': PMID:35691731, PMID:32271092, PMID:33030354, PMID:40013436, PMID:42168822 ...
+   search [OK] 'switching to Langlara (insulin glargine) from the reference product': 5328761e-59d3-ca7a-e063-6394a90ae810, 536a4b0a-4b7c-2d23-e063-6294a90a7b7c, PMID:34971335, 3a97c40f-0c83-42d7-a8ee-484b208db4e3, d5e07a0c-7e14-4756-9152-9fea485d654a ...
+   session ec4fa2d9-a46c-4605-82b4-18a36c6b3697: 4 tool calls, persisted=True
+
+== Humalog: EXACT -> insulin lispro / purple_book  ok
+   reference Humalog; checked []; flags ['no_biosimilar_licensed']
+   gaps: regulatory_status, patent_timing, cost_analysis, state_rules, patient_fit, switch_strategy
+   search [OK] 'switching from Humalog to another insulin lispro product: efficacy and safety': c6b8ff07-d3e2-457f-8a38-b60de60adf75, 6ee01d2e-3525-4aa9-8ec1-5fb0f63dd47c, c8ecbd7a-0e22-4fc7-a503-faa58c1b6f3f, 51d3dc11-52b9-4296-a2f4-58c770d4448d, PMID:15526500 ...
+   search [OK] 'insulin lispro biosimilar or follow-on product switching outcomes': PMID:29359575, PMID:32681425, PMID:29232162, PMID:30122087, PMID:28722480 ...
+   session c2191310-645e-47a8-ba26-42d44e4c7e96: 3 tool calls, persisted=True
+
+== Lipitor: EXACT -> atorvastatin / orange_book  ok
+   reference LIPITOR; checked ['92 A-rated generic products']; flags []
+   gaps: patent_timing, cost_analysis, state_rules, patient_fit, switch_strategy
+   reg  VERIFIED      LIPITOR has an AB-rated (therapeutically equivalent) generic.  (as of 2026-10)
+   search [OK] 'switching from brand LIPITOR to generic atorvastatin: outcomes and adherence': PMID:19344292, PMID:40349283, PMID:40696368, PMID:41311562, PMID:24417785 ...
+   search [OK] 'atorvastatin generic substitution bioequivalence clinical outcomes': PMID:27098970, NCT07235189, PMID:19344292, PMID:22840301, NCT00777517 ...
+   session 5dfc8cea-59a1-4fe1-85fb-5d85fc3509a9: 3 tool calls, persisted=True
+
+== guards
+   misspelled "Remicaid": NEEDS_CONFIRMATION, next=ask_user, candidates=['infliximab']
+   repeated query: ALREADY_TRIED
+   adalimumab search: OK, next=None
+   ensure_evidence(adalimumab): REFUSED (None documents)
+   study-id lookup (NOR-SWITCH, extension, unknown id): ['28502609', '30762274']
+   study-id lookup refuses another drug's study: True
+   extract_and_verify (stored, Phase 3.8 question): OK, 5 studies, 1 send-backs, $0.0
+     send-back PMID:33070332 primary_endpoint: UNSUPPORTED -> retrieve_more_or_drop
+   session c015f09f-279e-4bb2-9759-3b8b6b99dbb8: cost $0.0, persisted=True
+
+TOOLS CHECK PASSED

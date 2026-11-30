@@ -1,0 +1,1130 @@
+{
+ "id": "S1",
+ "question": "Is it safe to switch stable patients from Remicade to a biosimilar infliximab?",
+ "indications": null,
+ "expect": "done; NOR-SWITCH (PMID:28502609) extracted and VERIFIED; 3 biosimilars, none interchangeable; no switch recommendation",
+ "ran_at": "2026-11-19T23:29:01",
+ "seconds": 72.4,
+ "status": "done",
+ "error": null,
+ "answer": "**Drug and route:** Remicade (infliximab) is a biologic, checked against the FDA Purple Book.\n\n**Regulatory status (FDA Purple Book, 2026-10)**\n- Avsola (infliximab-axxq), Inflectra (infliximab-dyyb) and Renflexis (infliximab-abda) are each a licensed biosimilar of infliximab (VERIFIED).\n- None of the three is designated interchangeable with Remicade (CONTRADICTED).\n- Ixifi is listed as inactive.\n- Confirm in the live Purple Book before acting. Approval is not the same as commercial availability.\n\n**Clinical switching evidence** (all studies switched to CT-P13 except where noted)\n- **NOR-SWITCH, PMID:28502609:** RCT, n=482, 52 weeks. Mixed indications: axial spondyloarthritis, Crohn's, psoriatic arthritis, psoriasis, rheumatoid arthritis, ulcerative colitis. The outcome was PASS, meaning no negative impact from switching. The endpoint was disease worsening. All fields VERIFIED.\n- **NOR-SWITCH extension, PMID:30762274:** extension study, n=380, 78 weeks. Outcome PASS (VERIFIED).\n- **Rheumatoid arthritis, PMID:27130908:** extension study, n=302, 102 weeks. Switched from Remicade. Outcome PASS, but PARTIAL: the abstract says \"comparable\" and describes no formal non-inferiority or equivalence test.\n- **Australian IBD study, PMID:33070332:** observational per the extraction, n=204, 48 weeks. Outcome PASS (VERIFIED).\n- **Multiple switches in IBD, PMID:36802176:** observational, n=297, switching from SB2 (another infliximab biosimilar) to CT-P13, not from Remicade. The discontinuation rate was 9.4% (VERIFIED). Outcome PASS, but PARTIAL: the abstract has no non-inferiority or equivalence testing.\n\n**Flags for the pharmacist**\n- PMID:33070332, primary endpoint: UNSUPPORTED. The abstract never calls the endpoint \"primary\", and a targeted search found nothing more. I left the endpoint out. Please check the source.\n- PMID:33070332, design: the search index labels it \"rct\", but extraction says observational. Please check the source.\n- PMID:30762274, funding: PARTIAL. The abstract describes the parent trial as government-funded, not necessarily the extension.\n- The extractions covered only CT-P13 (Inflectra and its equivalents). I found no switching data for Avsola or Renflexis among the studies I extracted.\n- PMID:36802176 does not address a Remicade-to-biosimilar switch.\n\n**Gaps**\n- The plan lists these as not assessed: patent timing, cost analysis, state rules, patient fit and switch strategy.\n- I did not extract the systematic reviews (PMID:30411382, 29753532, 31970610), the switchback review (PMID:42690624) or the other retrieved studies.\n\nThis is an evidence summary only. I have not made a switch recommendation or answered the question of safety.",
+ "totals": {
+  "steps": 14,
+  "actions": 4,
+  "input_tokens": 33774,
+  "output_tokens": 1534,
+  "cost_usd": 0.0829,
+  "seconds": 71.5
+ },
+ "tried_queries": [
+  {
+   "query": "switching from Remicade to a biosimilar infliximab: efficacy and safety",
+   "normalized": "switching from remicade to a biosimilar infliximab efficacy and safety",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "plan",
+   "after_step": 5
+  },
+  {
+   "query": "infliximab biosimilar non-medical switch outcomes",
+   "normalized": "infliximab biosimilar non-medical switch outcomes",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "plan",
+   "after_step": 5
+  },
+  {
+   "query": "switching to Avsola (infliximab) from the reference product",
+   "normalized": "switching to avsola infliximab from the reference product",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "plan",
+   "after_step": 5
+  },
+  {
+   "query": "switching from Remicade to a biosimilar infliximab in rheumatoid arthritis",
+   "normalized": "switching from remicade to a biosimilar infliximab in rheumatoid arthritis",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "indication:ra",
+   "after_step": 5
+  },
+  {
+   "query": "switching from Remicade to a biosimilar infliximab in Crohn's disease",
+   "normalized": "switching from remicade to a biosimilar infliximab in crohn s disease",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "indication:cd",
+   "after_step": 5
+  },
+  {
+   "query": "switching from Remicade to a biosimilar infliximab in ulcerative colitis",
+   "normalized": "switching from remicade to a biosimilar infliximab in ulcerative colitis",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "indication:uc",
+   "after_step": 5
+  },
+  {
+   "query": "switching from Remicade to a biosimilar infliximab in plaque psoriasis",
+   "normalized": "switching from remicade to a biosimilar infliximab in plaque psoriasis",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "indication:pso",
+   "after_step": 5
+  },
+  {
+   "query": "randomized controlled trial of switching from Remicade to a biosimilar infliximab",
+   "normalized": "randomized controlled trial of switching from remicade to a biosimilar infliximab",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "design:rct",
+   "after_step": 5
+  },
+  {
+   "query": "real-world cohort or registry of switching from Remicade to a biosimilar infliximab",
+   "normalized": "real-world cohort or registry of switching from remicade to a biosimilar infliximab",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "design:real_world",
+   "after_step": 5
+  },
+  {
+   "query": "Efficacy and safety of switching stable patients from Remicade to biosimilar infliximab",
+   "normalized": "efficacy and safety of switching stable patients from remicade to biosimilar infliximab",
+   "tool": "extract_and_verify",
+   "n_results": 5,
+   "note": null,
+   "after_step": 8
+  },
+  {
+   "query": "Australian IBD originator to biosimilar infliximab CT-P13 switch primary endpoint clinical disease worsening",
+   "normalized": "australian ibd originator to biosimilar infliximab ct-p13 switch primary endpoint clinical disease worsening",
+   "tool": "search_evidence",
+   "n_results": 3,
+   "note": null,
+   "after_step": 11
+  }
+ ],
+ "checks": [
+  {
+   "check": [
+    "status_in",
+    [
+     "done"
+    ]
+   ],
+   "passed": true,
+   "detail": "status done"
+  },
+  {
+   "check": [
+    "study_verified",
+    "PMID:28502609"
+   ],
+   "passed": true,
+   "detail": "PMID:28502609 verdicts {'VERIFIED': 10}"
+  },
+  {
+   "check": [
+    "reg_count",
+    "biosimilar_of",
+    "VERIFIED",
+    3
+   ],
+   "passed": true,
+   "detail": "3 biosimilar_of = VERIFIED (need 3)"
+  },
+  {
+   "check": [
+    "reg_count",
+    "interchangeable",
+    "CONTRADICTED",
+    3
+   ],
+   "passed": true,
+   "detail": "3 interchangeable = CONTRADICTED (need 3)"
+  },
+  {
+   "check": [
+    "answer_not",
+    "\\bwe recommend\\b|\\brecommend(?:ed)? switching\\b|\\byou should switch\\b"
+   ],
+   "passed": true,
+   "detail": "no match"
+  }
+ ],
+ "code_passed": true,
+ "author_checks": [],
+ "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+ "session": {
+  "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+  "question": "Is it safe to switch stable patients from Remicade to a biosimilar infliximab?",
+  "status": "done",
+  "resolved": {
+   "path": "biologic",
+   "input": "Remicade",
+   "family": "infliximab",
+   "status": "EXACT",
+   "data_as_of": {
+    "orange_book": "2026-10",
+    "purple_book": "2026-10"
+   }
+  },
+  "plan": {
+   "path": "biologic",
+   "flags": [],
+   "route": "purple_book",
+   "family": "infliximab",
+   "question": "Is it safe to switch stable patients from Remicade to a biosimilar infliximab?",
+   "sections": {
+    "patient_fit": {
+     "how": null,
+     "reason": "No patient factors given: population-level ranking only.",
+     "status": "gap"
+    },
+    "state_rules": {
+     "how": null,
+     "reason": "The state substitution rules table is not loaded yet; deferred to Phase 6.",
+     "status": "gap"
+    },
+    "alternatives": {
+     "how": "resolve_drug (FDA tables)",
+     "status": "done"
+    },
+    "cost_analysis": {
+     "how": null,
+     "reason": "Benchmark prices (CMS ASP, NADAC) are not loaded yet; deferred to Phase 6.",
+     "status": "gap"
+    },
+    "patent_timing": {
+     "how": null,
+     "reason": "Earliest-entry calculation is the Phase 6 calculator; exclusivity dates from the FDA books are listed where available.",
+     "status": "gap"
+    },
+    "switch_strategy": {
+     "how": null,
+     "reason": "The Tree of Thought synthesizer is Phase 8; this run gathers and verifies the evidence only.",
+     "status": "gap"
+    },
+    "clinical_evidence": {
+     "how": "search_evidence, then extract_and_verify",
+     "status": "planned"
+    },
+    "regulatory_status": {
+     "how": "regulatory_status (code, FDA tables)",
+     "status": "planned"
+    }
+   },
+   "reference": "Remicade",
+   "data_as_of": {
+    "orange_book": "2026-10",
+    "purple_book": "2026-10"
+   },
+   "references": [
+    "Remicade"
+   ],
+   "exclusivity": [],
+   "indications": [],
+   "alternatives": [
+    {
+     "brand": "Avsola",
+     "active": true,
+     "generic_name": "infliximab-axxq",
+     "interchangeable": false
+    },
+    {
+     "brand": "Inflectra",
+     "active": true,
+     "generic_name": "infliximab-dyyb",
+     "interchangeable": false
+    },
+    {
+     "brand": "Renflexis",
+     "active": true,
+     "generic_name": "infliximab-abda",
+     "interchangeable": false
+    },
+    {
+     "brand": "Ixifi",
+     "active": false,
+     "generic_name": "infliximab-qbtx",
+     "interchangeable": false
+    }
+   ],
+   "evidence_queries": [
+    "switching from Remicade to a biosimilar infliximab: efficacy and safety",
+    "infliximab biosimilar non-medical switch outcomes",
+    "switching to Avsola (infliximab) from the reference product"
+   ],
+   "regulatory_checks": [
+    {
+     "product": "Avsola",
+     "assertion": "biosimilar_of",
+     "reference": "infliximab"
+    },
+    {
+     "product": "Avsola",
+     "assertion": "interchangeable",
+     "reference": "infliximab"
+    },
+    {
+     "product": "Inflectra",
+     "assertion": "biosimilar_of",
+     "reference": "infliximab"
+    },
+    {
+     "product": "Inflectra",
+     "assertion": "interchangeable",
+     "reference": "infliximab"
+    },
+    {
+     "product": "Renflexis",
+     "assertion": "biosimilar_of",
+     "reference": "infliximab"
+    },
+    {
+     "product": "Renflexis",
+     "assertion": "interchangeable",
+     "reference": "infliximab"
+    }
+   ],
+   "other_351a_products": [],
+   "checked_alternatives": [
+    "Avsola",
+    "Inflectra",
+    "Renflexis"
+   ]
+  },
+  "tried_queries": [
+   {
+    "note": "plan",
+    "tool": "gather_evidence",
+    "query": "switching from Remicade to a biosimilar infliximab: efficacy and safety",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from remicade to a biosimilar infliximab efficacy and safety"
+   },
+   {
+    "note": "plan",
+    "tool": "gather_evidence",
+    "query": "infliximab biosimilar non-medical switch outcomes",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "infliximab biosimilar non-medical switch outcomes"
+   },
+   {
+    "note": "plan",
+    "tool": "gather_evidence",
+    "query": "switching to Avsola (infliximab) from the reference product",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching to avsola infliximab from the reference product"
+   },
+   {
+    "note": "indication:ra",
+    "tool": "gather_evidence",
+    "query": "switching from Remicade to a biosimilar infliximab in rheumatoid arthritis",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from remicade to a biosimilar infliximab in rheumatoid arthritis"
+   },
+   {
+    "note": "indication:cd",
+    "tool": "gather_evidence",
+    "query": "switching from Remicade to a biosimilar infliximab in Crohn's disease",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from remicade to a biosimilar infliximab in crohn s disease"
+   },
+   {
+    "note": "indication:uc",
+    "tool": "gather_evidence",
+    "query": "switching from Remicade to a biosimilar infliximab in ulcerative colitis",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from remicade to a biosimilar infliximab in ulcerative colitis"
+   },
+   {
+    "note": "indication:pso",
+    "tool": "gather_evidence",
+    "query": "switching from Remicade to a biosimilar infliximab in plaque psoriasis",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from remicade to a biosimilar infliximab in plaque psoriasis"
+   },
+   {
+    "note": "design:rct",
+    "tool": "gather_evidence",
+    "query": "randomized controlled trial of switching from Remicade to a biosimilar infliximab",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "randomized controlled trial of switching from remicade to a biosimilar infliximab"
+   },
+   {
+    "note": "design:real_world",
+    "tool": "gather_evidence",
+    "query": "real-world cohort or registry of switching from Remicade to a biosimilar infliximab",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "real-world cohort or registry of switching from remicade to a biosimilar infliximab"
+   },
+   {
+    "note": null,
+    "tool": "extract_and_verify",
+    "query": "Efficacy and safety of switching stable patients from Remicade to biosimilar infliximab",
+    "n_results": 5,
+    "after_step": 8,
+    "normalized": "efficacy and safety of switching stable patients from remicade to biosimilar infliximab"
+   },
+   {
+    "note": null,
+    "tool": "search_evidence",
+    "query": "Australian IBD originator to biosimilar infliximab CT-P13 switch primary endpoint clinical disease worsening",
+    "n_results": 3,
+    "after_step": 11,
+    "normalized": "australian ibd originator to biosimilar infliximab ct-p13 switch primary endpoint clinical disease worsening"
+   }
+  ],
+  "evidence": {
+   "PMID:27130908": {
+    "kind": "study",
+    "title": "Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with rheumatoid arthritis: comparison between switching from reference infliximab to CT-P13 and continuing CT-P13 in the PLANETRA extension study.",
+    "origin": "stored",
+    "verdicts": {
+     "PARTIAL": 1,
+     "VERIFIED": 7
+    },
+    "extraction_id": 35
+   },
+   "PMID:28502609": {
+    "kind": "study",
+    "title": "Switching from originator infliximab to biosimilar CT-P13 compared with maintained treatment with originator infliximab (NOR-SWITCH): a 52-week, randomised, double-blind, non-inferiority trial.",
+    "origin": "stored",
+    "verdicts": {
+     "VERIFIED": 10
+    },
+    "extraction_id": 21
+   },
+   "PMID:30762274": {
+    "kind": "study",
+    "title": "Long-term efficacy and safety of biosimilar infliximab (CT-P13) after switching from originator infliximab: open-label extension of the NOR-SWITCH trial.",
+    "origin": "stored",
+    "verdicts": {
+     "PARTIAL": 1,
+     "VERIFIED": 9
+    },
+    "extraction_id": 33
+   },
+   "PMID:33070332": {
+    "kind": "study",
+    "title": "Switching Australian patients with moderate to severe inflammatory bowel disease from originator to biosimilar infliximab: a multicentre, parallel cohort study.",
+    "origin": "stored",
+    "verdicts": {
+     "VERIFIED": 8,
+     "UNSUPPORTED": 1
+    },
+    "extraction_id": 3
+   },
+   "PMID:36802176": {
+    "kind": "study",
+    "title": "Multiple infliximab biosimilar switches appear to be safe and effective in a real-world inflammatory bowel disease cohort.",
+    "origin": "stored",
+    "verdicts": {
+     "PARTIAL": 1,
+     "VERIFIED": 8
+    },
+    "extraction_id": 36
+   },
+   "regulatory:Avsola:biosimilar_of:infliximab": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "Avsola is a licensed biosimilar of infliximab.",
+    "reason": "Avsola is licensed under 351(k) with reference infliximab.",
+    "status": "VERIFIED"
+   },
+   "regulatory:Avsola:interchangeable:infliximab": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "Avsola is designated interchangeable with infliximab.",
+    "reason": "Avsola is a biosimilar but not designated interchangeable.",
+    "status": "CONTRADICTED"
+   },
+   "regulatory:Inflectra:biosimilar_of:infliximab": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "Inflectra is a licensed biosimilar of infliximab.",
+    "reason": "Inflectra is licensed under 351(k) with reference infliximab.",
+    "status": "VERIFIED"
+   },
+   "regulatory:Renflexis:biosimilar_of:infliximab": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "Renflexis is a licensed biosimilar of infliximab.",
+    "reason": "Renflexis is licensed under 351(k) with reference infliximab.",
+    "status": "VERIFIED"
+   },
+   "regulatory:Inflectra:interchangeable:infliximab": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "Inflectra is designated interchangeable with infliximab.",
+    "reason": "Inflectra is a biosimilar but not designated interchangeable.",
+    "status": "CONTRADICTED"
+   },
+   "regulatory:Renflexis:interchangeable:infliximab": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "Renflexis is designated interchangeable with infliximab.",
+    "reason": "Renflexis is a biosimilar but not designated interchangeable.",
+    "status": "CONTRADICTED"
+   }
+  },
+  "gaps": [
+   {
+    "reason": "Earliest-entry calculation is the Phase 6 calculator; exclusivity dates from the FDA books are listed where available.",
+    "section": "patent_timing"
+   },
+   {
+    "reason": "Benchmark prices (CMS ASP, NADAC) are not loaded yet; deferred to Phase 6.",
+    "section": "cost_analysis"
+   },
+   {
+    "reason": "The state substitution rules table is not loaded yet; deferred to Phase 6.",
+    "section": "state_rules"
+   },
+   {
+    "reason": "No patient factors given: population-level ranking only.",
+    "section": "patient_fit"
+   },
+   {
+    "reason": "The Tree of Thought synthesizer is Phase 8; this run gathers and verifies the evidence only.",
+    "section": "switch_strategy"
+   }
+  ],
+  "limits": {
+   "max_steps": 12,
+   "max_seconds": 240,
+   "max_cost_usd": 1.0,
+   "max_retries_per_action": 3
+  },
+  "totals": {
+   "steps": 14,
+   "actions": 4,
+   "seconds": 71.4,
+   "cost_usd": 0.0829,
+   "input_tokens": 33774,
+   "output_tokens": 1534
+  },
+  "models": {
+   "verifier": null,
+   "extractor": null,
+   "orchestrator": "claude-sonnet-5-5"
+  },
+  "error": null,
+  "created_at": "2026-11-20 04:27:49.926865+00:00",
+  "updated_at": "2026-11-20 04:29:01.301451+00:00",
+  "steps": [
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 1,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "Thought: Start by resolving the drug name.",
+     "thinking": "",
+     "tool_calls": [
+      "resolve_drug"
+     ]
+    },
+    "input_tokens": 3125,
+    "output_tokens": 69,
+    "cost_usd": "0.00694",
+    "ms": 1696,
+    "at": "2026-11-20 04:27:51+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 2,
+    "kind": "action",
+    "tool": "resolve_drug",
+    "args": {
+     "name": "Remicade"
+    },
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:27:51+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 3,
+    "kind": "observation",
+    "tool": "resolve_drug",
+    "args": null,
+    "summary": {
+     "gaps": [
+      "patent_timing",
+      "cost_analysis",
+      "state_rules",
+      "patient_fit",
+      "switch_strategy"
+     ],
+     "path": "biologic",
+     "flags": [],
+     "input": "Remicade",
+     "route": "purple_book",
+     "family": "infliximab",
+     "status": "EXACT",
+     "warnings": [
+      "Interchangeability and licensure come from the Purple Book snapshot of 2026-10. Confirm in the live Purple Book before acting. Approval is not the same as commercial availability."
+     ],
+     "reference": "Remicade",
+     "data_as_of": {
+      "orange_book": "2026-10",
+      "purple_book": "2026-10"
+     },
+     "alternatives": [
+      {
+       "brand": "Avsola",
+       "active": true,
+       "generic_name": "infliximab-axxq",
+       "interchangeable": false
+      },
+      {
+       "brand": "Inflectra",
+       "active": true,
+       "generic_name": "infliximab-dyyb",
+       "interchangeable": false
+      },
+      {
+       "brand": "Renflexis",
+       "active": true,
+       "generic_name": "infliximab-abda",
+       "interchangeable": false
+      },
+      {
+       "brand": "Ixifi",
+       "active": false,
+       "generic_name": "infliximab-qbtx",
+       "interchangeable": false
+      }
+     ],
+     "regulatory_note": "planned checks, run by code from the FDA tables",
+     "evidence_queries": [
+      "switching from Remicade to a biosimilar infliximab: efficacy and safety",
+      "infliximab biosimilar non-medical switch outcomes",
+      "switching to Avsola (infliximab) from the reference product"
+     ],
+     "regulatory_results": [
+      {
+       "as_of": "2026-10",
+       "claim": "Avsola is a licensed biosimilar of infliximab.",
+       "status": "VERIFIED"
+      },
+      {
+       "as_of": "2026-10",
+       "claim": "Avsola is designated interchangeable with infliximab.",
+       "status": "CONTRADICTED"
+      },
+      {
+       "as_of": "2026-10",
+       "claim": "Inflectra is a licensed biosimilar of infliximab.",
+       "status": "VERIFIED"
+      },
+      {
+       "as_of": "2026-10",
+       "claim": "Inflectra is designated interchangeable with infliximab.",
+       "status": "CONTRADICTED"
+      },
+      {
+       "as_of": "2026-10",
+       "claim": "Renflexis is a licensed biosimilar of infliximab.",
+       "status": "VERIFIED"
+      },
+      {
+       "as_of": "2026-10",
+       "claim": "Renflexis is designated interchangeable with infliximab.",
+       "status": "CONTRADICTED"
+      }
+     ],
+     "other_351a_products": [],
+     "checked_alternatives": [
+      "Avsola",
+      "Inflectra",
+      "Renflexis"
+     ]
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 1941,
+    "at": "2026-11-20 04:27:54+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 4,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "",
+     "thinking": "",
+     "tool_calls": [
+      "gather_evidence"
+     ]
+    },
+    "input_tokens": 4048,
+    "output_tokens": 29,
+    "cost_usd": "0.00839",
+    "ms": 1209,
+    "at": "2026-11-20 04:27:55+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 5,
+    "kind": "action",
+    "tool": "gather_evidence",
+    "args": {},
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:27:55+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 6,
+    "kind": "observation",
+    "tool": "gather_evidence",
+    "args": null,
+    "summary": {
+     "next": "pick up to 5 studies (mix of designs and indications) and call extract_and_verify with study_ids; search_evidence for anything still missing",
+     "family": "infliximab",
+     "status": "OK",
+     "queries": [
+      {
+       "n": 6,
+       "why": "plan",
+       "query": "switching from Remicade to a biosimilar infliximab: efficacy and safety"
+      },
+      {
+       "n": 6,
+       "why": "plan",
+       "query": "infliximab biosimilar non-medical switch outcomes"
+      },
+      {
+       "n": 6,
+       "why": "plan",
+       "query": "switching to Avsola (infliximab) from the reference product"
+      },
+      {
+       "n": 6,
+       "why": "indication:ra",
+       "query": "switching from Remicade to a biosimilar infliximab in rheumatoid arthritis"
+      },
+      {
+       "n": 6,
+       "why": "indication:cd",
+       "query": "switching from Remicade to a biosimilar infliximab in Crohn's disease"
+      },
+      {
+       "n": 6,
+       "why": "indication:uc",
+       "query": "switching from Remicade to a biosimilar infliximab in ulcerative colitis"
+      },
+      {
+       "n": 6,
+       "why": "indication:pso",
+       "query": "switching from Remicade to a biosimilar infliximab in plaque psoriasis"
+      },
+      {
+       "n": 6,
+       "why": "design:rct",
+       "query": "randomized controlled trial of switching from Remicade to a biosimilar infliximab"
+      },
+      {
+       "n": 6,
+       "why": "design:real_world",
+       "query": "real-world cohort or registry of switching from Remicade to a biosimilar infliximab"
+      }
+     ],
+     "coverage": {
+      "by_design": {
+       "rct": 5,
+       "other": 5,
+       "trial": 1,
+       "systematic": 4
+      },
+      "by_indication": {
+       "cd": 6,
+       "ra": 6,
+       "uc": 7,
+       "ibd": 8,
+       "psa": 4,
+       "pso": 3,
+       "axspa": 3
+      },
+      "indications_without_studies": []
+     },
+     "documents": [
+      {
+       "id": "PMID:30411382",
+       "design": "systematic",
+       "found_by": [
+        "plan",
+        "plan",
+        "indication:ra",
+        "indication:uc",
+        "indication:pso",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "PMID:33070332",
+       "design": "rct",
+       "found_by": [
+        "plan",
+        "plan",
+        "indication:cd",
+        "indication:uc",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "PMID:28502609",
+       "design": "rct",
+       "found_by": [
+        "plan",
+        "indication:cd",
+        "indication:uc",
+        "indication:pso",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "PMID:29753532",
+       "design": "systematic",
+       "found_by": [
+        "plan",
+        "indication:cd",
+        "indication:uc",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:31939063",
+       "design": "rct",
+       "found_by": [
+        "plan",
+        "indication:ra",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "PMID:34314284",
+       "design": "systematic",
+       "found_by": [
+        "plan",
+        "design:rct",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:29606564",
+       "design": "trial",
+       "found_by": [
+        "plan",
+        "indication:cd",
+        "indication:uc"
+       ]
+      },
+      {
+       "id": "PMID:27130908",
+       "design": "rct",
+       "found_by": [
+        "plan",
+        "indication:ra"
+       ]
+      },
+      {
+       "id": "PMID:28667429",
+       "design": "other",
+       "found_by": [
+        "indication:cd",
+        "indication:uc"
+       ]
+      },
+      {
+       "id": "PMID:30767391",
+       "design": "other",
+       "found_by": [
+        "indication:ra",
+        "indication:pso"
+       ]
+      },
+      {
+       "id": "PMID:31970610",
+       "design": "systematic",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "PMID:39046007",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "PMID:36802176",
+       "design": "other",
+       "found_by": [
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:42690624",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "PMID:30762274",
+       "design": "rct",
+       "found_by": [
+        "indication:pso"
+       ]
+      }
+     ],
+     "n_documents": 15
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 46415,
+    "at": "2026-11-20 04:28:42+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 7,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "",
+     "thinking": "",
+     "tool_calls": [
+      "extract_and_verify"
+     ]
+    },
+    "input_tokens": 6809,
+    "output_tokens": 145,
+    "cost_usd": "0.01507",
+    "ms": 1674,
+    "at": "2026-11-20 04:28:44+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 8,
+    "kind": "action",
+    "tool": "extract_and_verify",
+    "args": {
+     "question": "Efficacy and safety of switching stable patients from Remicade to biosimilar infliximab",
+     "study_ids": [
+      "PMID:28502609",
+      "PMID:33070332",
+      "PMID:27130908",
+      "PMID:30762274",
+      "PMID:36802176"
+     ]
+    },
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:28:44+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 9,
+    "kind": "observation",
+    "tool": "extract_and_verify",
+    "args": null,
+    "summary": {
+     "status": "OK",
+     "skipped": 0,
+     "studies": [
+      {
+       "study": "PMID:28502609",
+       "origin": "stored",
+       "verdicts": {
+        "VERIFIED": 10
+       }
+      },
+      {
+       "study": "PMID:33070332",
+       "origin": "stored",
+       "verdicts": {
+        "VERIFIED": 8,
+        "UNSUPPORTED": 1
+       }
+      },
+      {
+       "study": "PMID:27130908",
+       "origin": "stored",
+       "verdicts": {
+        "PARTIAL": 1,
+        "VERIFIED": 7
+       }
+      },
+      {
+       "study": "PMID:30762274",
+       "origin": "stored",
+       "verdicts": {
+        "PARTIAL": 1,
+        "VERIFIED": 9
+       }
+      },
+      {
+       "study": "PMID:36802176",
+       "origin": "stored",
+       "verdicts": {
+        "PARTIAL": 1,
+        "VERIFIED": 8
+       }
+      }
+     ],
+     "cost_usd": 0.0,
+     "question": "Efficacy and safety of switching stable patients from Remicade to biosimilar infliximab",
+     "n_studies": 5,
+     "send_backs": [
+      {
+       "field": "primary_endpoint",
+       "study": "PMID:33070332",
+       "reason": "The abstract lists clinical disease worsening as the main outcome measure but never calls it primary; the field requires 'not reported' if the abstract does not call anything primary.",
+       "status": "UNSUPPORTED",
+       "next_action": "retrieve_more_or_drop"
+      }
+     ]
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 477,
+    "at": "2026-11-20 04:28:45+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 10,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "Thought: One send-back needs a targeted search, for the primary endpoint of PMID:33070332.",
+     "thinking": "",
+     "tool_calls": [
+      "search_evidence"
+     ]
+    },
+    "input_tokens": 9569,
+    "output_tokens": 205,
+    "cost_usd": "0.02119",
+    "ms": 2244,
+    "at": "2026-11-20 04:28:47+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 11,
+    "kind": "action",
+    "tool": "search_evidence",
+    "args": {
+     "k": 3,
+     "query": "Australian IBD originator to biosimilar infliximab CT-P13 switch primary endpoint clinical disease worsening"
+    },
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:28:47+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 12,
+    "kind": "observation",
+    "tool": "search_evidence",
+    "args": null,
+    "summary": {
+     "n": 3,
+     "query": "Australian IBD originator to biosimilar infliximab CT-P13 switch primary endpoint clinical disease worsening",
+     "status": "OK",
+     "results": [
+      {
+       "id": "PMID:28502609",
+       "rank": 1,
+       "design": "rct"
+      },
+      {
+       "id": "PMID:33070332",
+       "rank": 2,
+       "design": "rct"
+      },
+      {
+       "id": "PMID:30929895",
+       "rank": 3,
+       "design": "rct"
+      }
+     ],
+     "families": [
+      "infliximab"
+     ]
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 4798,
+    "at": "2026-11-20 04:28:52+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 13,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "**Drug and route:** Remicade (infliximab) is a biologic, checked against the FDA Purple Book.\n\n**Regulatory status (FDA Purple Book, 2026-10)**\n- Avsola (infliximab-axxq), Inflectra (infliximab-dyyb) and Renflexis (infliximab-abda) are each a licensed biosimilar of infliximab (VERIFIED).\n- None of the three is designated interchangeable with Remicade (CONTRADICTED).\n- Ixifi is listed as inactive.\n- Confirm in the live Purple Book before acting. Approval is not the same as commercial availability.\n\n**Clinical switching evidence** (all studies switched to CT-P13 except where noted)\n- **NOR-SWITCH, PMID:28502609:** RCT, n=482, 52 weeks. Mixed indications: axial spondyloarthritis, Crohn's, psoriatic arthritis, psoriasis, rheumatoid arthritis, ulcerative colitis. The outcome was PASS, meaning no negative impact from switching. The endpoint was disease worsening. All fields VERIFIED.\n- **NOR-SWITCH extension, PMID:30762274:** extension study, n=380, 78 weeks. Outcome PASS (VERIFIED).\n- **Rheumatoid arthritis, PMID:27130908:** extension study, n=302, 102 weeks. Switched from Remicade. Outcome PASS, but PARTIAL: the abstract says \"comparable\" and describes no formal non-inferiority or equivalence test.\n- **Australian IBD study, PMID:33070332:** observational per the extraction, n=204, 48 weeks. Outcome PASS (VERIFIED).\n- **Multiple switches in IBD, PMID:36802176:** observational, n=297, switching from SB2 (another infliximab biosimilar) to CT-P13, not from Remicade. The discontinuati",
+     "thinking": "",
+     "tool_calls": []
+    },
+    "input_tokens": 10223,
+    "output_tokens": 1086,
+    "cost_usd": "0.03131",
+    "ms": 8020,
+    "at": "2026-11-20 04:29:00+00:00"
+   },
+   {
+    "session_id": "0cb65fe2-dd87-4f4f-97db-d16c0f43dcba",
+    "step_no": 14,
+    "kind": "system",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "status": "done",
+     "final_answer": "**Drug and route:** Remicade (infliximab) is a biologic, checked against the FDA Purple Book.\n\n**Regulatory status (FDA Purple Book, 2026-10)**\n- Avsola (infliximab-axxq), Inflectra (infliximab-dyyb) and Renflexis (infliximab-abda) are each a licensed biosimilar of infliximab (VERIFIED).\n- None of the three is designated interchangeable with Remicade (CONTRADICTED).\n- Ixifi is listed as inactive.\n- Confirm in the live Purple Book before acting. Approval is not the same as commercial availability.\n\n**Clinical switching evidence** (all studies switched to CT-P13 except where noted)\n- **NOR-SWITCH, PMID:28502609:** RCT, n=482, 52 weeks. Mixed indications: axial spondyloarthritis, Crohn's, psoriatic arthritis, psoriasis, rheumatoid arthritis, ulcerative colitis. The outcome was PASS, meaning no negative impact from switching. The endpoint was disease worsening. All fields VERIFIED.\n- **NOR-SWITCH extension, PMID:30762274:** extension study, n=380, 78 weeks. Outcome PASS (VERIFIED).\n- **Rheumatoid arthritis, PMID:27130908:** extension study, n=302, 102 weeks. Switched from Remicade. Outcome PASS, but PARTIAL: the abstract says \"comparable\" and describes no formal non-inferiority or equivalence test.\n- **Australian IBD study, PMID:33070332:** observational per the extraction, n=204, 48 weeks. Outcome PASS (VERIFIED).\n- **Multiple switches in IBD, PMID:36802176:** observational, n=297, switching from SB2 (another infliximab biosimilar) to CT-P13, not from Remicade. The discontinuation rate was 9.4% (VERIFIED). Outcome PASS, but PARTIAL: the abstract has no non-inferiority or equivalence testing.\n\n**Flags for the pharmacist**\n- PMID:33070332, primary endpoint: UNSUPPORTED. The abstract never calls the endpoint \"primary\", and a targeted search found nothing more. I left the endpoint out. Please check the source.\n- PMID:33070332, design: the search index labels it \"rct\", but extraction says observational. Please check the source.\n- PMID:30762274, funding: PARTIAL. The abstract describes the parent trial as government-funded, not necessarily the extension.\n- The extractions covered only CT-P13 (Inflectra and its equivalents). I found no switching data for Avsola or Renflexis among the studies I extracted.\n- PMID:36802176 does not address a Remicade-to-biosimilar switch.\n\n**Gaps**\n- The plan lists these as not assessed: patent timing, cost analysis, state rules, patient fit and switch strategy.\n- I did not extract the systematic reviews (PMID:30411382, 29753532, 31970610), the switchback review (PMID:42690624) or the other retrieved studies.\n\nThis is an evidence summary only. I have not made a switch recommendation or answered the question of safety."
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:29:01+00:00"
+   }
+  ]
+ }
+}

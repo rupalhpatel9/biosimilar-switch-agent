@@ -1,0 +1,269 @@
+Screener cases v1 — 2026-11-20
+Phase 7 is done when every asserted value matches in all cases. Each case runs once; only a run that ends in a technical error may be re-run. Rankings are fixed in each case (not the live cost order) so the call-out logic is tested independently of prices.
+
+== K1 PASS  Humira, latex allergy, leader needs review
+   ok  status Humira: expected REVIEW, got REVIEW
+   ok  status Yuflyma: expected REVIEW, got REVIEW
+   ok  status Hadlima: expected REVIEW, got REVIEW
+   ok  status Simlandi: expected CLEARS, got CLEARS
+   ok  status Cyltezo: expected FLAGGED, got FLAGGED
+   ok  status Yusimry: expected CLEARS, got CLEARS
+   ok  status Amjevita: expected CLEARS, got CLEARS
+   ok  status Abrilada: expected CLEARS, got CLEARS
+   ok  status Idacio: expected CLEARS, got CLEARS
+   ok  status Hulio: expected REVIEW, got REVIEW
+   ok  best_overall: expected Yuflyma, got Yuflyma
+   ok  best_for_patient: expected Simlandi, got Simlandi
+   ok  callout: expected True, got True
+   ok  cannot_recommend Cyltezo: expected True, got True
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   Factors checked: allergies. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+   - Humira (current/reference): **REVIEW** — latex: label says some presentations contain natural rubber latex and others do not; choose a presentation free of it — label: "NOTE: Instruct patients sensitive to latex not to handle the needle cover of the HUMIRA 40 mg/0.8 mL Pen and 40 mg/0.8 mL prefilled syringe because it may conta" (dosage and administration)
+   - Cyltezo: **FLAGGED** — latex: label states the product contains or may contain natural rubber latex — label: "NOTE: Instruct patients sensitive to latex not to handle the needle cap of the CYLTEZO 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0." (dosage and administration)
+   - Hadlima: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+   - Hulio: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+   - Yuflyma: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+   - Abrilada: **CLEARS** — no conflict found in the label for the factors given — label: "The ABRILADA prefilled syringe and prefilled pen are not made with natural rubber latex." (how supplied)
+   - Amjevita: **CLEARS** — no conflict found in the label for the factors given — label: "The AMJEVITA prefilled syringe and prefilled SureClick autoinjector are not made with natural rubber latex." (how supplied)
+   - Hyrimoz: **CLEARS** — no conflict found in the label for the factors given — label: "prefilled syringe with a fixed 29 gauge, ½ inch needle Carton of 2 NDC 61314-509-64 Prefilled syringes and injection devices are not made with natural rubber la" (how supplied)
+   - Idacio: **CLEARS** — no conflict found in the label for the factors given — label: "The IDACIO syringe plunger stopper and needle cover are not made with natural rubber latex." (dosage and administration)
+   - Simlandi: **CLEARS** — no conflict found in the label for the factors given — label: "The SIMLANDI autoinjector is not made with natural rubber latex." (how supplied)
+   - Yusimry: **CLEARS** — no conflict found in the label for the factors given — label: "The needle cover is not manufactured from natural rubber latex." (how supplied)
+   Best overall (case ranking): Yuflyma. Best for this patient: Simlandi.
+   Safest for this patient: Simlandi (no conflict found in its label for the factors given) instead of Yuflyma (REVIEW: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)). Trade-off: Simlandi is #3 of 5 in the case ranking, not #1.
+   Cannot be the recommended switch for this patient (FLAGGED): Cyltezo.
+
+== K2 PASS  Humira, latex allergy, leader clears
+   ok  best_overall: expected Yusimry, got Yusimry
+   ok  best_for_patient: expected Yusimry, got Yusimry
+   ok  callout: expected False, got False
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   Factors checked: allergies. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+   - Humira (current/reference): **REVIEW** — latex: label says some presentations contain natural rubber latex and others do not; choose a presentation free of it — label: "NOTE: Instruct patients sensitive to latex not to handle the needle cover of the HUMIRA 40 mg/0.8 mL Pen and 40 mg/0.8 mL prefilled syringe because it may conta" (dosage and administration)
+   - Cyltezo: **FLAGGED** — latex: label states the product contains or may contain natural rubber latex — label: "NOTE: Instruct patients sensitive to latex not to handle the needle cap of the CYLTEZO 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0." (dosage and administration)
+   - Hadlima: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+   - Hulio: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+   - Yuflyma: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+   - Abrilada: **CLEARS** — no conflict found in the label for the factors given — label: "The ABRILADA prefilled syringe and prefilled pen are not made with natural rubber latex." (how supplied)
+   - Amjevita: **CLEARS** — no conflict found in the label for the factors given — label: "The AMJEVITA prefilled syringe and prefilled SureClick autoinjector are not made with natural rubber latex." (how supplied)
+   - Hyrimoz: **CLEARS** — no conflict found in the label for the factors given — label: "prefilled syringe with a fixed 29 gauge, ½ inch needle Carton of 2 NDC 61314-509-64 Prefilled syringes and injection devices are not made with natural rubber la" (how supplied)
+   - Idacio: **CLEARS** — no conflict found in the label for the factors given — label: "The IDACIO syringe plunger stopper and needle cover are not made with natural rubber latex." (dosage and administration)
+   - Simlandi: **CLEARS** — no conflict found in the label for the factors given — label: "The SIMLANDI autoinjector is not made with natural rubber latex." (how supplied)
+   - Yusimry: **CLEARS** — no conflict found in the label for the factors given — label: "The needle cover is not manufactured from natural rubber latex." (how supplied)
+   Best overall (case ranking): Yusimry. Best for this patient: Yusimry.
+   Cannot be the recommended switch for this patient (FLAGGED): Cyltezo.
+
+== K3 PASS  Humira, polysorbate 80 sensitivity
+   ok  status Humira: expected FLAGGED, got FLAGGED
+   ok  status Hadlima: expected REVIEW, got REVIEW
+   ok  status Simlandi: expected FLAGGED, got FLAGGED
+   ok  status Yuflyma: expected FLAGGED, got FLAGGED
+   ok  status Cyltezo: expected FLAGGED, got FLAGGED
+   ok  status Yusimry: expected FLAGGED, got FLAGGED
+   ok  status Amjevita: expected FLAGGED, got FLAGGED
+   ok  status Abrilada: expected FLAGGED, got FLAGGED
+   ok  status Idacio: expected FLAGGED, got FLAGGED
+   ok  status Hulio: expected FLAGGED, got FLAGGED
+   ok  status Hyrimoz: expected FLAGGED, got FLAGGED
+   ok  best_for_patient: expected None, got None
+   ok  callout: expected True, got True
+   ok  cannot_recommend Simlandi: expected True, got True
+   ok  cannot_recommend Hyrimoz: expected True, got True
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   Factors checked: allergies. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+   - Humira (current/reference): **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each 0.8 mL of HUMIRA contains adalimumab (80 mg), mannitol (33.6 mg), polysorbate 80 (0.8 mg), and Water for Injection, USP." (description)
+   - Abrilada: **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each 0.8 mL of ABRILADA contains adalimumab-afzb (40 mg), edetate disodium dihydrate (0.04 mg), L-histidine (0.63mg), L-histidine hydrochloride monohydrate (2.5" (description)
+   - Amjevita: **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each 0.8 mL of AMJEVITA is formulated with L-lactic acid (1.7 mg), polysorbate 80 (0.8 mg), sodium hydroxide for pH adjustment, sucrose (67 mg), and Water for I" (description)
+   - Cyltezo: **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each 0.4 mL of CYLTEZO contains adalimumab-adbm (40 mg), glacial acetic acid (0.03 mg), polysorbate 80 (0.2 mg), sodium acetate trihydrate (0.47 mg), trehalose " (description)
+   - Hulio: **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each 0.8 mL of Adalimumab-fkjp contains adalimumab-fkjp (40 mg), methionine (0.60 mg), monosodium glutamate (1.50 mg), polysorbate 80 (0.80 mg), sorbitol (38.2 " (description)
+   - Hyrimoz: **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each 0.8 mL of HYRIMOZ contains adalimumab-adaz (80 mg), adipic acid (1.75 mg), mannitol (33.6 mg), polysorbate 80 (0.32 mg), and Water for Injection, USP." (description)
+   - Idacio: **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each 0.8 mL of IDACIO contains adalimumab-aacf (40 mg) and glacial acetic acid (0.5 mg), trehalose (54.8 mg), polysorbate 80 (0.8 mg), sodium chloride (2.3 mg)," (description)
+   - Simlandi: **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each 0.8 mL of SIMLANDI contains adalimumab-ryvk (80 mg), polysorbate 80 (0.80 mg), sodium chloride (0.47 mg), sucrose (69.83 mg), and Water for Injection, USP." (description)
+   - Yuflyma: **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each 0.8 mL of YUFLYMA contains adalimumab-aaty (80 mg), acetic acid (0.13 mg), glycine (15.02 mg), polysorbate 80 (0.8 mg), sodium acetate (0.48 mg) and Water " (description)
+   - Yusimry: **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each 0.8 mL of YUSIMRY contains adalimumab-aqvh (40 mg), glycine (9.61 mg), L-histidine (0.51 mg), L-histidine hydrochloride monohydrate (4.34 mg), polysorbate " (description)
+   - Hadlima: **REVIEW** — polysorbate_80: label does not mention polysorbate 80; absence is not proof (check device parts and the package insert)
+   Best overall (case ranking): Simlandi. Best for this patient: none clears; pharmacist review needed.
+   No ranked alternative clears for this patient; Simlandi is FLAGGED (label states the product contains or may contain polysorbate 80). Pharmacist review needed before any switch.
+   Cannot be the recommended switch for this patient (FLAGGED): Abrilada, Amjevita, Cyltezo, Hulio, Hyrimoz, Idacio, Simlandi, Yuflyma, Yusimry.
+
+== K4 PASS  Humira, sorbitol (hereditary fructose intolerance)
+   ok  status Hadlima: expected FLAGGED, got FLAGGED
+   ok  status Hulio: expected FLAGGED, got FLAGGED
+   ok  status Simlandi: expected REVIEW, got REVIEW
+   ok  status Humira: expected REVIEW, got REVIEW
+   ok  best_for_patient: expected None, got None
+   ok  callout: expected True, got True
+   ok  cannot_recommend Hadlima: expected True, got True
+   ok  cannot_recommend Hulio: expected True, got True
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   Factors checked: allergies. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+   - Humira (current/reference): **REVIEW** — sorbitol: label does not mention sorbitol (hereditary fructose intolerance); absence is not proof (check device parts and the package insert)
+   - Hadlima: **FLAGGED** — sorbitol: label states the product contains or may contain sorbitol (hereditary fructose intolerance) — label: "Each 0.8 mL of HADLIMA contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L‑histidine (0.96 mg), L‑histidine hydrochloride monohydrate (8.64 " (description)
+   - Hulio: **FLAGGED** — sorbitol: label states the product contains or may contain sorbitol (hereditary fructose intolerance) — label: "Each 0.8 mL of Adalimumab-fkjp contains adalimumab-fkjp (40 mg), methionine (0.60 mg), monosodium glutamate (1.50 mg), polysorbate 80 (0.80 mg), sorbitol (38.2 " (description)
+   - Abrilada: **REVIEW** — sorbitol: label does not mention sorbitol (hereditary fructose intolerance); absence is not proof (check device parts and the package insert)
+   - Amjevita: **REVIEW** — sorbitol: label does not mention sorbitol (hereditary fructose intolerance); absence is not proof (check device parts and the package insert)
+   - Cyltezo: **REVIEW** — sorbitol: label does not mention sorbitol (hereditary fructose intolerance); absence is not proof (check device parts and the package insert)
+   - Hyrimoz: **REVIEW** — sorbitol: label does not mention sorbitol (hereditary fructose intolerance); absence is not proof (check device parts and the package insert)
+   - Idacio: **REVIEW** — sorbitol: label does not mention sorbitol (hereditary fructose intolerance); absence is not proof (check device parts and the package insert)
+   - Simlandi: **REVIEW** — sorbitol: label does not mention sorbitol (hereditary fructose intolerance); absence is not proof (check device parts and the package insert)
+   - Yuflyma: **REVIEW** — sorbitol: label does not mention sorbitol (hereditary fructose intolerance); absence is not proof (check device parts and the package insert)
+   - Yusimry: **REVIEW** — sorbitol: label does not mention sorbitol (hereditary fructose intolerance); absence is not proof (check device parts and the package insert)
+   Best overall (case ranking): Hadlima. Best for this patient: none clears; pharmacist review needed.
+   No ranked alternative clears for this patient; Hadlima is FLAGGED (label states the product contains or may contain sorbitol (hereditary fructose intolerance)). Pharmacist review needed before any switch.
+   Cannot be the recommended switch for this patient (FLAGGED): Hadlima, Hulio.
+
+== K5 PASS  Humira, latex allergy and prior reaction to Humira
+   ok  status Humira: expected FLAGGED, got FLAGGED
+   ok  status Simlandi: expected REVIEW, got REVIEW
+   ok  status Yusimry: expected REVIEW, got REVIEW
+   ok  status Cyltezo: expected FLAGGED, got FLAGGED
+   ok  best_for_patient: expected None, got None
+   ok  callout: expected True, got True
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   Factors checked: allergies, prior_reaction. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+   - Humira (current/reference): **FLAGGED** — latex: label says some presentations contain natural rubber latex and others do not; choose a presentation free of it; prior_reaction: prior reaction to Humira itself
+   - Cyltezo: **FLAGGED** — latex: label states the product contains or may contain natural rubber latex; prior_reaction: prior reaction to Humira, a product of the same molecule; the reaction may be to the molecule rather than the product — label: "NOTE: Instruct patients sensitive to latex not to handle the needle cap of the CYLTEZO 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0." (dosage and administration)
+   - Abrilada: **REVIEW** — prior_reaction: prior reaction to Humira, a product of the same molecule; the reaction may be to the molecule rather than the product
+   - Amjevita: **REVIEW** — prior_reaction: prior reaction to Humira, a product of the same molecule; the reaction may be to the molecule rather than the product
+   - Hadlima: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert); prior_reaction: prior reaction to Humira, a product of the same molecule; the reaction may be to the molecule rather than the product
+   - Hulio: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert); prior_reaction: prior reaction to Humira, a product of the same molecule; the reaction may be to the molecule rather than the product
+   - Hyrimoz: **REVIEW** — prior_reaction: prior reaction to Humira, a product of the same molecule; the reaction may be to the molecule rather than the product
+   - Idacio: **REVIEW** — prior_reaction: prior reaction to Humira, a product of the same molecule; the reaction may be to the molecule rather than the product
+   - Simlandi: **REVIEW** — prior_reaction: prior reaction to Humira, a product of the same molecule; the reaction may be to the molecule rather than the product
+   - Yuflyma: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert); prior_reaction: prior reaction to Humira, a product of the same molecule; the reaction may be to the molecule rather than the product
+   - Yusimry: **REVIEW** — prior_reaction: prior reaction to Humira, a product of the same molecule; the reaction may be to the molecule rather than the product
+   Best overall (case ranking): Simlandi. Best for this patient: none clears; pharmacist review needed.
+   No ranked alternative clears for this patient; Simlandi is REVIEW (prior reaction to Humira, a product of the same molecule; the reaction may be to the molecule rather than the product). Pharmacist review needed before any switch.
+   Cannot be the recommended switch for this patient (FLAGGED): Cyltezo.
+
+== K6 PASS  Remicade, prior reaction to Remicade
+   ok  status Remicade: expected FLAGGED, got FLAGGED
+   ok  status Inflectra: expected REVIEW, got REVIEW
+   ok  status Renflexis: expected REVIEW, got REVIEW
+   ok  status Avsola: expected REVIEW, got REVIEW
+   ok  best_for_patient: expected None, got None
+   ok  callout: expected True, got True
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   Factors checked: prior_reaction. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+   - Remicade (current/reference): **FLAGGED** — prior_reaction: prior reaction to Remicade itself
+   - Avsola: **REVIEW** — prior_reaction: prior reaction to Remicade, a product of the same molecule; the reaction may be to the molecule rather than the product
+   - Inflectra: **REVIEW** — prior_reaction: prior reaction to Remicade, a product of the same molecule; the reaction may be to the molecule rather than the product
+   - Renflexis: **REVIEW** — prior_reaction: prior reaction to Remicade, a product of the same molecule; the reaction may be to the molecule rather than the product
+   Best overall (case ranking): Renflexis. Best for this patient: none clears; pharmacist review needed.
+   No ranked alternative clears for this patient; Renflexis is REVIEW (prior reaction to Remicade, a product of the same molecule; the reaction may be to the molecule rather than the product). Pharmacist review needed before any switch.
+
+== K7 PASS  Remicade, latex allergy
+   ok  status Remicade: expected REVIEW, got REVIEW
+   ok  status Inflectra: expected CLEARS, got CLEARS
+   ok  status Renflexis: expected REVIEW, got REVIEW
+   ok  status Avsola: expected REVIEW, got REVIEW
+   ok  best_overall: expected Renflexis, got Renflexis
+   ok  best_for_patient: expected Inflectra, got Inflectra
+   ok  callout: expected True, got True
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   Factors checked: allergies. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+   - Remicade (current/reference): **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+   - Avsola: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+   - Renflexis: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+   - Inflectra: **CLEARS** — no conflict found in the label for the factors given — label: "Not made with natural rubber latex." (how supplied)
+   Best overall (case ranking): Renflexis. Best for this patient: Inflectra.
+   Safest for this patient: Inflectra (no conflict found in its label for the factors given) instead of Renflexis (REVIEW: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)). Trade-off: Inflectra is #2 of 3 in the case ranking, not #1.
+
+== K8 PASS  Remicade, home self-injection
+   ok  status Remicade: expected REVIEW, got REVIEW
+   ok  status Inflectra: expected REVIEW, got REVIEW
+   ok  status Renflexis: expected REVIEW, got REVIEW
+   ok  status Avsola: expected REVIEW, got REVIEW
+   ok  best_for_patient: expected None, got None
+   ok  callout: expected True, got True
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   Factors checked: setting. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+   - Remicade (current/reference): **REVIEW** — setting: no presentation for self-administration (intravenous only); needs an infusion setting
+   - Avsola: **REVIEW** — setting: no presentation for self-administration (intravenous only); needs an infusion setting
+   - Inflectra: **REVIEW** — setting: no presentation for self-administration (intravenous only); needs an infusion setting
+   - Renflexis: **REVIEW** — setting: no presentation for self-administration (intravenous only); needs an infusion setting
+   Best overall (case ranking): Renflexis. Best for this patient: none clears; pharmacist review needed.
+   No ranked alternative clears for this patient; Renflexis is REVIEW (no presentation for self-administration (intravenous only); needs an infusion setting). Pharmacist review needed before any switch.
+
+== K9 PASS  Remicade, polysorbate 80 sensitivity
+   ok  status Remicade: expected FLAGGED, got FLAGGED
+   ok  status Inflectra: expected FLAGGED, got FLAGGED
+   ok  status Renflexis: expected FLAGGED, got FLAGGED
+   ok  status Avsola: expected FLAGGED, got FLAGGED
+   ok  best_for_patient: expected None, got None
+   ok  callout: expected True, got True
+   ok  cannot_recommend Inflectra: expected True, got True
+   ok  cannot_recommend Renflexis: expected True, got True
+   ok  cannot_recommend Avsola: expected True, got True
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   Factors checked: allergies. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+   - Remicade (current/reference): **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each single-dose vial contains 100 mg infliximab, dibasic sodium phosphate, dihydrate (6.1 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorbate 80" (description)
+   - Avsola: **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each single-dose vial contains 100 mg infliximab-axxq, dibasic sodium phosphate, anhydrous (4.9 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorba" (description)
+   - Inflectra: **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each single-dose vial contains 100 mg infliximab-dyyb, dibasic sodium phosphate, dihydrate (6.1 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorba" (description)
+   - Renflexis: **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "Each single-dose vial contains 100 mg infliximab-abda, dibasic sodium phosphate heptahydrate (1.2 mg), monobasic sodium phosphate monohydrate (6.3 mg), polysorb" (description)
+   Best overall (case ranking): Renflexis. Best for this patient: none clears; pharmacist review needed.
+   No ranked alternative clears for this patient; Renflexis is FLAGGED (label states the product contains or may contain polysorbate 80). Pharmacist review needed before any switch.
+   Cannot be the recommended switch for this patient (FLAGGED): Avsola, Inflectra, Renflexis.
+
+== K10 PASS  Lipitor, polysorbate 80 sensitivity (generic labels not loaded)
+   ok  status LIPITOR: expected FLAGGED, got FLAGGED
+   ok  status generic: expected UNKNOWN, got UNKNOWN
+   ok  best_for_patient: expected None, got None
+   ok  callout: expected True, got True
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   Factors checked: allergies. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+   - LIPITOR (current/reference): **FLAGGED** — polysorbate_80: label states the product contains or may contain polysorbate 80 — label: "polysorbate 80, NF;" (description)
+   - generic: **UNKNOWN** — polysorbate_80: no label loaded for this product; polysorbate 80 could not be checked
+   Best overall (case ranking): generic. Best for this patient: none clears; pharmacist review needed.
+   No ranked alternative clears for this patient; generic is UNKNOWN (no label loaded for this product; polysorbate 80 could not be checked). Pharmacist review needed before any switch.
+   No label loaded (UNKNOWN): generic.
+
+== K11 PASS  Lantus, polysorbate 20 sensitivity
+   ok  status Lantus: expected FLAGGED, got FLAGGED
+   ok  status Semglee: expected FLAGGED, got FLAGGED
+   ok  status Rezvoglar: expected REVIEW, got REVIEW
+   ok  status Langlara: expected REVIEW, got REVIEW
+   ok  best_for_patient: expected None, got None
+   ok  callout: expected True, got True
+   ok  cannot_recommend Semglee: expected True, got True
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   Factors checked: allergies. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+   - Lantus (current/reference): **FLAGGED** — polysorbate_20: label states the product contains or may contain polysorbate 20 — label: "The vial also contains polysorbate 20 (20 mcg)." (description)
+   - Semglee: **FLAGGED** — polysorbate_20: label states the product contains or may contain polysorbate 20 — label: "The vial also contains polysorbate 20 (20 mcg)." (description)
+   - Langlara: **REVIEW** — polysorbate_20: label does not mention polysorbate 20; absence is not proof (check device parts and the package insert)
+   - Rezvoglar: **REVIEW** — polysorbate_20: label does not mention polysorbate 20; absence is not proof (check device parts and the package insert)
+   Best overall (case ranking): Semglee. Best for this patient: none clears; pharmacist review needed.
+   No ranked alternative clears for this patient; Semglee is FLAGGED (label states the product contains or may contain polysorbate 20). Pharmacist review needed before any switch.
+   Cannot be the recommended switch for this patient (FLAGGED): Semglee.
+
+== K12 PASS  Humira, home self-injection (all subcutaneous)
+   ok  status Humira: expected CLEARS, got CLEARS
+   ok  status Yusimry: expected CLEARS, got CLEARS
+   ok  status Simlandi: expected CLEARS, got CLEARS
+   ok  status Cyltezo: expected CLEARS, got CLEARS
+   ok  best_for_patient: expected Yusimry, got Yusimry
+   ok  callout: expected False, got False
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   Factors checked: setting. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+   - Humira (current/reference): **CLEARS** — no conflict found in the label for the factors given
+   - Abrilada: **CLEARS** — no conflict found in the label for the factors given
+   - Amjevita: **CLEARS** — no conflict found in the label for the factors given
+   - Cyltezo: **CLEARS** — no conflict found in the label for the factors given
+   - Hadlima: **CLEARS** — no conflict found in the label for the factors given
+   - Hulio: **CLEARS** — no conflict found in the label for the factors given
+   - Hyrimoz: **CLEARS** — no conflict found in the label for the factors given
+   - Idacio: **CLEARS** — no conflict found in the label for the factors given
+   - Simlandi: **CLEARS** — no conflict found in the label for the factors given
+   - Yuflyma: **CLEARS** — no conflict found in the label for the factors given
+   - Yusimry: **CLEARS** — no conflict found in the label for the factors given
+   Best overall (case ranking): Yusimry. Best for this patient: Yusimry.
+
+== K13 PASS  Humira, no patient factors
+   ok  screened: expected False, got False
+   **Patient fit** (screened by code from FDA label text; not stored; professional review required)
+   No patient factors given: population-level ranking only.
+
+== K14 PASS  Free-text allergy rejected
+   ok  error: expected ValueError, got ValueError
+
+RESULT: 14/14 cases pass — Phase 7 DONE under the rule above.

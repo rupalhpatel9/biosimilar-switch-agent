@@ -1,0 +1,20 @@
+== FIXED (must match)
+  ok   CONTRADICTED  R1   Remicade is designated interchangeable.                    rows 1   as of 2026-10  Remicade is not a biosimilar, so it cannot be designated interchangeable.
+  ok   CONTRADICTED  R2   Remicade is a licensed biosimilar of Humira.               rows 1   as of 2026-10  Remicade is a reference (351(a)) product, not a biosimilar, not of Humira.
+  ok   NOT_FOUND     R3   Nosuchmab is designated interchangeable.                   rows 0   as of 2026-10  "Nosuchmab" is not in the loaded Purple Book.
+  ok   CONTRADICTED  R4   Inflectra is a licensed biosimilar of Humira.              rows 1   as of 2026-10  Inflectra is a biosimilar of infliximab, not of Humira.
+
+== LOOKUP (current status from the loaded FDA data)
+       VERIFIED      R5   Inflectra is a licensed biosimilar of Remicade.            rows 1   as of 2026-10  Inflectra is licensed under 351(k) with reference infliximab.
+       VERIFIED      R6   Renflexis is a licensed biosimilar of Remicade.            rows 1   as of 2026-10  Renflexis is licensed under 351(k) with reference infliximab.
+       VERIFIED      R7   Avsola is a licensed biosimilar of Remicade.               rows 1   as of 2026-10  Avsola is licensed under 351(k) with reference infliximab.
+       CONTRADICTED  R8   Inflectra is designated interchangeable with Remicade.     rows 1   as of 2026-10  Inflectra is a biosimilar but not designated interchangeable.
+       CONTRADICTED  R9   Renflexis is designated interchangeable with Remicade.     rows 1   as of 2026-10  Renflexis is a biosimilar but not designated interchangeable.
+       CONTRADICTED  R10  Avsola is designated interchangeable with Remicade.        rows 1   as of 2026-10  Avsola is a biosimilar but not designated interchangeable.
+       PARTIAL       R11  Ixifi is currently licensed (not revoked) by FDA.          rows 1   as of 2026-10  Licensed, but every listed presentation is discontinued.
+       CONTRADICTED  R12  Lantus is designated interchangeable.                      rows 4   as of 2026-10  Lantus is not a biosimilar, so it cannot be designated interchangeable.
+       VERIFIED      R13  Semglee is designated interchangeable with Lantus.         rows 2   as of 2026-10  All 2 listed presentation(s) are 351(k) Interchangeable.
+       CONTRADICTED  R14  Admelog is a licensed biosimilar of Humalog.               rows 3   as of 2026-10  Admelog is a reference (351(a)) product, not a biosimilar, not of Humalog.
+       VERIFIED      R15  Lipitor has an AB-rated (therapeutically equivalent) generic. rows 92  as of 2026-10  92 A-rated prescription generic(s) of ATORVASTATIN CALCIUM are listed.
+
+REGULATORY CHECK PASSED

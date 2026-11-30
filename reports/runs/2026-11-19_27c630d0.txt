@@ -1,0 +1,64 @@
+Question: Should we switch patients from Humira to a biosimilar adalimumab?
+Session 27c630d0-5721-4be7-aaa7-fc82e74ec894 (stored: True)
+
+[01] THOUGHT  Thought: Start by resolving the drug name.   (3120/68 tok, $0.0069)
+[02] ACTION   resolve_drug({'name': 'Humira'})
+[03] OBSERVE  resolve_drug: EXACT route=purple_book family=adalimumab reference=Humira   (4320 ms)
+[04] THOUGHT  (no text)   (5053/29 tok, $0.0104)
+[05] ACTION   gather_evidence({})
+[06] OBSERVE  gather_evidence: OK family=adalimumab next=pick up to 5 studies (mix of designs and indications) and call extract_and_verify with study_ids; search_ev...   (46678 ms)
+[07] THOUGHT  (no text)   (7916/148 tok, $0.0173)
+[08] ACTION   extract_and_verify({'question': 'Outcomes of switching from Humira (reference adalimumab) to a biosimilar adalimumab', 'study_ids': ['PMID:35934770', 'PMID:29439289', 'PMID:37204631', 'PMID:42891392', 'PMID:41464721']})
+[09] OBSERVE  extract_and_verify: OK n_studies=5 cost_usd=0.1602 send_backs=2   (26233 ms)
+[10] THOUGHT  Two fields were sent back with retrieve_more_or_drop. I'll run one targeted search for each.   (11263/306 tok, $0.0256)
+[11] ACTION   search_evidence({'k': 3, 'query': 'VOLTAIRE-X BI 695501 interchangeability study duration weeks psoriasis'})
+[12] OBSERVE  search_evidence: OK n=3 top=PMID:35934770, PMID:34388360, PMID:37204631   (4938 ms)
+[13] ACTION   search_evidence({'k': 3, 'query': 'adalimumab-atto non-medical switch Saudi cohort conclusion non-inferior persistence'})
+[14] OBSERVE  search_evidence: OK n=3 top=PMID:42891392, PMID:42384038, PMID:39103160   (4892 ms)
+[15] THOUGHT  **Drug and route:** Humira (adalimumab) is a biologic, checked against the FDA Purple Book. I did not make a switch recommendation, because that is a later phase.
+
+**Regulatory status (FDA Purple Book, 2026-10)**
+- Licensed biosimilars of adalimumab, all VERIFIED: Abrilada, Amjevita, Cyltezo, Hadlima, Hulio, Hyrimoz, Idacio, Simlandi, Yuflyma and Yusimry.
+- Designated interchangeable, VERIFIED: Abrilada, Amjevita, Cyltezo, Hadlima, Hulio, Hyrimoz, Simlandi, Yuflyma and Yusimry.
+- Idacio's interchangeability claim was CONTRADICTED. It is licensed but not interchangeable.
+- Please confirm in the live Purple Book. Approval does not mean the product is commercially available.
+
+**Clinical switching evidence** (five studies extracted and verified)
+- **PMID:35934770** (VOLTAIRE-X, plaque psoriasis, BI 695501): RCT, n=238. The primary endpoint was pharmacokinetics and the outcome was PASS (VERIFIED). In the switching arm, 0.8% discontinued because of adverse events (PARTIAL, see flags).
+- **PMID:29439289** (SB5, rheumatoid arthritis): phase III RCT, n=542, 52 weeks. Outcome PASS (VERIFIED). The design field is PARTIAL because patients were re-randomized open-label at week 24.
+- **PMID:37204631** (AVT02 vs Humira, plaque psoriasis): RCT, n=550, 52 weeks. The primary endpoint was pharmacokinetics (AUCtau and Cmax, weeks 26–28). Outcome PASS (all fields VERIFIED).
+- **PMID:42891392** (adalimumab-atto, real-world non-medical switch from Humira): observational, n=265, persistence at 12 mo   (12511/1369 tok, $0.0387)
+
+STATUS: done
+tool calls 5 · tokens 101137/15897 · est $0.259 · 108.1 s
+queries tried: 'switching from Humira to a biosimilar adalimumab: efficacy and safety' -> 6; 'adalimumab biosimilar non-medical switch outcomes' -> 6; 'switching to Abrilada (adalimumab) from the reference product' -> 6; 'switching from Humira to a biosimilar adalimumab in rheumatoid arthritis' -> 6; 'switching from Humira to a biosimilar adalimumab in plaque psoriasis' -> 6; "switching from Humira to a biosimilar adalimumab in Crohn's disease" -> 6; 'switching from Humira to a biosimilar adalimumab in psoriatic arthritis' -> 6; 'randomized controlled trial of switching from Humira to a biosimilar adalimumab' -> 6; 'real-world cohort or registry of switching from Humira to a biosimilar adalimumab' -> 6; 'Outcomes of switching from Humira (reference adalimumab) to a biosimilar adalimumab' -> 5; 'VOLTAIRE-X BI 695501 interchangeability study duration weeks psoriasis' -> 3; 'adalimumab-atto non-medical switch Saudi cohort conclusion non-inferior persistence' -> 3
+gaps: patent_timing; cost_analysis; state_rules; patient_fit; switch_strategy
+
+ANSWER
+------
+**Drug and route:** Humira (adalimumab) is a biologic, checked against the FDA Purple Book. I did not make a switch recommendation, because that is a later phase.
+
+**Regulatory status (FDA Purple Book, 2026-10)**
+- Licensed biosimilars of adalimumab, all VERIFIED: Abrilada, Amjevita, Cyltezo, Hadlima, Hulio, Hyrimoz, Idacio, Simlandi, Yuflyma and Yusimry.
+- Designated interchangeable, VERIFIED: Abrilada, Amjevita, Cyltezo, Hadlima, Hulio, Hyrimoz, Simlandi, Yuflyma and Yusimry.
+- Idacio's interchangeability claim was CONTRADICTED. It is licensed but not interchangeable.
+- Please confirm in the live Purple Book. Approval does not mean the product is commercially available.
+
+**Clinical switching evidence** (five studies extracted and verified)
+- **PMID:35934770** (VOLTAIRE-X, plaque psoriasis, BI 695501): RCT, n=238. The primary endpoint was pharmacokinetics and the outcome was PASS (VERIFIED). In the switching arm, 0.8% discontinued because of adverse events (PARTIAL, see flags).
+- **PMID:29439289** (SB5, rheumatoid arthritis): phase III RCT, n=542, 52 weeks. Outcome PASS (VERIFIED). The design field is PARTIAL because patients were re-randomized open-label at week 24.
+- **PMID:37204631** (AVT02 vs Humira, plaque psoriasis): RCT, n=550, 52 weeks. The primary endpoint was pharmacokinetics (AUCtau and Cmax, weeks 26–28). Outcome PASS (all fields VERIFIED).
+- **PMID:42891392** (adalimumab-atto, real-world non-medical switch from Humira): observational, n=265, persistence at 12 months, 9.8% discontinuation (VERIFIED).
+- **PMID:41464721** (SUSTAIN, multi-switch in inflammatory bowel disease): observational, n=237, 0% discontinuation (VERIFIED). Outcome is PARTIAL and the product field is PARTIAL (see flags).
+
+**Flags for the pharmacist**
+- PMID:35934770: The 48-week duration is UNSUPPORTED. The abstract gives a dosing window, not a study period. A targeted search found nothing more, so I left duration out. The 0.8% figure is PARTIAL: it covers adverse-event discontinuations in the switching arm only, not all discontinuations.
+- PMID:42891392: The PASS outcome is UNSUPPORTED. This is a single-arm cohort with no non-inferiority test, so it shows feasibility only. A targeted search found nothing more, so I excluded that verdict. The indication list (Crohn's disease, psoriasis, rheumatoid arthritis) is PARTIAL because the cohort was more diverse. The 12-month duration is PARTIAL.
+- PMID:41464721: The PASS outcome is PARTIAL because the comparison is descriptive, with no formal equivalence test. The study does not name a single product (adalimumab-adaz or adalimumab-atto).
+- PMID:29439289: The design field is PARTIAL (see above).
+
+**Gaps**
+- The plan lists these as not covered: patent timing, cost analysis, state rules, patient fit and switch strategy.
+- Other retrieved studies were not extracted: PMID:34563243, PMID:41954860, PMID:29514803, PMID:29917226, PMID:34362184, PMID:38734866 and two systematic reviews (PMID:34622969, PMID:37607959).
+- The extracted evidence has no randomized data for Crohn's disease or psoriatic arthritis.
+- Product-specific evidence covers only some biosimilars: BI 695501, SB5, AVT02 and adalimumab-atto.

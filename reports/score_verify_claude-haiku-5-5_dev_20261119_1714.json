@@ -1,0 +1,105 @@
+{
+  "n_claims": 118,
+  "n_true": 50,
+  "n_planted": 53,
+  "n_real_errors": 15,
+  "T1_planted_caught": 0.9811320754716981,
+  "T2_model_planted_caught": 0.9615384615384616,
+  "n_model_planted": 26,
+  "T3_reversal_caught": 1.0,
+  "n_reversals": 5,
+  "T4_true_verified": 0.9,
+  "true_partial": 0.1,
+  "true_rejected": 0.0,
+  "real_errors_caught": 0.9333333333333333,
+  "real_errors_caught_by_model_source": {
+    "qwen": 1.0,
+    "sonnet": 0.6666666666666666
+  },
+  "sonnet_test_errors": 0,
+  "sonnet_test_errors_still_verified": 0,
+  "per_category_caught": {
+    "planted/duration_changed": {
+      "n": 6,
+      "caught": 1.0
+    },
+    "planted/fake_quote": {
+      "n": 6,
+      "caught": 1.0
+    },
+    "planted/number_changed": {
+      "n": 6,
+      "caught": 1.0
+    },
+    "planted/outcome_overstated": {
+      "n": 1,
+      "caught": 1.0
+    },
+    "planted/outcome_reversed": {
+      "n": 5,
+      "caught": 1.0
+    },
+    "planted/quote_other_study": {
+      "n": 6,
+      "caught": 1.0
+    },
+    "planted/unsupported_funding": {
+      "n": 5,
+      "caught": 1.0
+    },
+    "planted/wrong_design": {
+      "n": 6,
+      "caught": 0.8333333333333334
+    },
+    "planted/wrong_group_rate": {
+      "n": 2,
+      "caught": 1.0
+    },
+    "planted/wrong_indication": {
+      "n": 6,
+      "caught": 1.0
+    },
+    "planted/wrong_product": {
+      "n": 4,
+      "caught": 1.0
+    },
+    "real_error/made_up": {
+      "n": 4,
+      "caught": 1.0
+    },
+    "real_error/wrong_value": {
+      "n": 11,
+      "caught": 0.9090909090909091
+    }
+  },
+  "status_counts": {
+    "VERIFIED": 47,
+    "PARTIAL": 6,
+    "UNSUPPORTED": 40,
+    "NOT_FOUND": 12,
+    "CONTRADICTED": 13
+  },
+  "stage_counts": {
+    "model": 86,
+    "code": 32
+  },
+  "could_not_cite": 5,
+  "false_caught_only_by_could_not_cite": 5,
+  "downgrades_without_citation": 0,
+  "calls": 23,
+  "input_tokens": 98434,
+  "output_tokens": 14769,
+  "errors": [],
+  "est_cost_usd": 0.0172,
+  "verdict": {
+    "T1_planted_caught": true,
+    "T2_model_planted_caught": true,
+    "T3_reversal_caught": true,
+    "T4_true_verified": true
+  },
+  "verdict_counts": false,
+  "run": "verify_claude-haiku-5-5_dev_20261119_1714.jsonl",
+  "model": "claude-haiku-5-5",
+  "split": "dev",
+  "prompt_version": "v3"
+}

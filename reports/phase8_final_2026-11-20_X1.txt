@@ -1,0 +1,31 @@
+Phase 8.9 final check — 2026-11-20 — expected strategies v1 (approved by the author 2026-11-20, before any Phase 8 code o…)
+
+== X1 Is it safe and cost-effective to switch stable patients from Remicade to an infliximab biosimilar?
+   session a2e8d425-62d6-4d8b-9755-646b01535e62  status done  225 s  $0.5583 (synthesizer $0.45878, tree 67.3 s, engine langgraph)
+   CHECKS F1=Y  F2=Y  F4=Y  F5=Y  F6=Y  F7=Y
+      F1: 83 cited; writer_failed none
+      F2: 11 amounts; not from the calculator: none
+      F4: 7 pruned, all with reasons: True
+      F5: level CONDITIONAL
+      F6: stored session checked; leaks none
+      F7: 225 s
+   STRATEGY PARTIAL
+      level: Y — CONDITIONAL (expected CONDITIONAL)
+      scope: N — new_starts (expected switch_all)
+      product: Y — Inflectra (acceptable ['Inflectra', 'Renflexis'])
+      must_not: Y — best Inflectra
+   selected: Start new patients on the alternative; current patients opt in, phased → Inflectra (prescriber-led switch) → New starts first, then opt-in by indication
+   conditions: {'timing': 'Start all new patients on Inflectra once the committee approves, and open opt-in for current patients at their next scheduled infusion after a prescriber review.', 'phasing': 'Open opt-in first for spondyloarthritis, then IBD and rheumatoid arthritis, with each wave reviewed before the next opens.', 'exclusions': ['Patients with a prior failed switch or unstable disease', 'Indications with little or no switching evidence in the evidence set'], 'monitoring': 'Track disease activity and retention on Inflectra at about one year, as the key studies did, plus adverse events.', 'switch_back': 'Prescriber returns the patient to Remicade if disease worsens or Inflectra is not tolerated, with the reason recorded; no switch-back rate was applied in the cost inputs.'}
+   AUTHOR CHECK (mark Y/N): must-have conditions present in the dossier?
+      [ ] prescriber order or formulary decision required (not interchangeable; state substitution rules do not apply)
+      [ ] exclude or individually review patients with unstable disease or a prior failed biosimilar switch
+      [ ] a monitoring period and a switch-back pathway
+      [ ] confirm contract/acquisition price: Part B payment limits are benchmarks
+
+Total cost $0.5583. Dossiers: reports/phase8_final_2026-11-20/
+
+AUTHOR CHECK (2026-11-21): [Y] prescriber order or formulary decision required · [Y] exclude or review unstable
+disease / prior failed switch · [Y] monitoring period and switch-back pathway · [N] confirm contract/acquisition price
+(Part B limits are benchmarks).
+FINAL VERDICT X1 (expected file's rule): MISMATCH — scope differs (new starts with opt-in vs switch-all) and one
+must-have condition marked absent by the author. Level, product and must-nots match.

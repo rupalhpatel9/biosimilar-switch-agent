@@ -1,0 +1,31 @@
+{
+  "_note": "Expected answers written BEFORE the first run. 'heldout' cases are not to be used when tuning the resolver. Keys: status, family, path, role (input_role), alternatives_include (lowercase brand names), min_alternatives, max_interchangeable, min_interchangeable, top_candidate_family, min_candidates, min_generics_active.",
+  "cases": [
+    {"input": "Remicade",             "expect": {"status": "EXACT", "family": "infliximab", "path": "biologic", "role": "reference",
+                                                 "alternatives_include": ["inflectra", "renflexis", "avsola"], "max_interchangeable": 0}},
+    {"input": "infliximab",           "expect": {"status": "EXACT", "family": "infliximab", "path": "biologic", "role": "molecule", "min_alternatives": 3}},
+    {"input": "Inflectra",            "expect": {"status": "EXACT", "family": "infliximab", "path": "biologic", "role": "alternative"}},
+    {"input": "infliximab-abda",      "expect": {"status": "EXACT", "family": "infliximab", "path": "biologic"}},
+    {"input": "infliximab-dyyb",      "expect": {"status": "NEEDS_CONFIRMATION", "min_candidates": 2}},
+    {"input": "Remicade 100 mg vial", "expect": {"status": "EXACT", "family": "infliximab", "path": "biologic"}},
+    {"input": "Humira",               "expect": {"status": "EXACT", "family": "adalimumab", "path": "biologic", "role": "reference",
+                                                 "min_alternatives": 6, "min_interchangeable": 3}},
+    {"input": "adalimumab",           "expect": {"status": "EXACT", "family": "adalimumab", "path": "biologic", "role": "molecule"}},
+    {"input": "Hadlima",              "expect": {"status": "EXACT", "family": "adalimumab", "path": "biologic", "role": "alternative"}},
+    {"input": "Lipitor",              "expect": {"status": "EXACT", "family": "atorvastatin", "path": "small_molecule", "role": "reference", "min_generics_active": 5}},
+    {"input": "LIPITOR®",             "expect": {"status": "EXACT", "family": "atorvastatin", "path": "small_molecule"}},
+    {"input": "atorvastatin",         "expect": {"status": "EXACT", "family": "atorvastatin", "path": "small_molecule", "role": "molecule"}},
+    {"input": "atorvastatin calcium", "expect": {"status": "EXACT", "family": "atorvastatin", "path": "small_molecule"}},
+    {"input": "remicaid",             "expect": {"status": "NEEDS_CONFIRMATION", "top_candidate_family": "infliximab"}},
+    {"input": "humera",               "expect": {"status": "NEEDS_CONFIRMATION", "top_candidate_family": "adalimumab"}},
+    {"input": "insulin",              "expect": {"status": "NEEDS_CONFIRMATION", "min_candidates": 2}},
+    {"input": "xyzzyq",               "expect": {"status": "NOT_FOUND"}},
+    {"input": "",                     "expect": {"status": "EMPTY"}},
+
+    {"input": "Enbrel",     "heldout": true, "expect": {"status": "EXACT", "family": "etanercept", "path": "biologic", "role": "reference", "min_alternatives": 1}},
+    {"input": "Neupogen",   "heldout": true, "expect": {"status": "EXACT", "family": "filgrastim", "path": "biologic", "role": "reference", "min_alternatives": 2}},
+    {"input": "Stelara",    "heldout": true, "expect": {"status": "EXACT", "family": "ustekinumab", "path": "biologic", "role": "reference", "min_alternatives": 3}},
+    {"input": "metformin",  "heldout": true, "expect": {"status": "EXACT", "family": "metformin", "path": "small_molecule", "role": "molecule", "min_generics_active": 5}},
+    {"input": "Zocor",      "heldout": true, "expect": {"status": "EXACT", "family": "simvastatin", "path": "small_molecule", "role": "reference"}}
+  ]
+}

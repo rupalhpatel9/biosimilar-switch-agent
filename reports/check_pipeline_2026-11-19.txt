@@ -1,0 +1,82 @@
+
+== Is it safe to switch stable patients from Remicade to a biosimilar infliximab?
+  run 1: 5 studies · 5 stored · 0 new · 0 over limit · 22.3 s · tokens 0/0 · est $0.000 · claude-sonnet-5-5
+     verifier: 5 new · 0 stored · claude-haiku-5-5 v3.1 · est $0.005
+     #1  PMID:29753532  stored      7 fields reported, 0 failed  Switching from an originator anti-TNF to a biosimilar in pat
+         verified: PARTIAL 1, VERIFIED 6
+     #2  PMID:31939063  stored      8 fields reported, 0 failed  Long-term Efficacy, Safety, and Immunogenicity of the Inflix
+         verified: PARTIAL 1, VERIFIED 7
+     #3  PMID:33070332  stored      9 fields reported, 0 failed  Switching Australian patients with moderate to severe inflam
+         verified: UNSUPPORTED 1, VERIFIED 8
+     #4  PMID:34314284  stored      6 fields reported, 0 failed  A Systematic Review on Infliximab Biosimilar SB2: From Pre-C
+         verified: VERIFIED 6
+     #5  PMID:30411382  stored      1 fields reported, 0 failed  Systematic review: efficacy and safety of switching patients
+         verified: VERIFIED 1
+  run 2: 5 studies · 5 stored · 0 new · 0 over limit · 5.0 s · tokens 0/0 · est $0.000 · claude-sonnet-5-5
+     verifier: 0 new · 5 stored · claude-haiku-5-5 v3.1 · est $0.000
+     #1  PMID:29753532  stored      7 fields reported, 0 failed  Switching from an originator anti-TNF to a biosimilar in pat
+         verified: PARTIAL 1, VERIFIED 6
+     #2  PMID:31939063  stored      8 fields reported, 0 failed  Long-term Efficacy, Safety, and Immunogenicity of the Inflix
+         verified: PARTIAL 1, VERIFIED 7
+     #3  PMID:33070332  stored      9 fields reported, 0 failed  Switching Australian patients with moderate to severe inflam
+         verified: UNSUPPORTED 1, VERIFIED 8
+     #4  PMID:34314284  stored      6 fields reported, 0 failed  A Systematic Review on Infliximab Biosimilar SB2: From Pre-C
+         verified: VERIFIED 6
+     #5  PMID:30411382  stored      1 fields reported, 0 failed  Systematic review: efficacy and safety of switching patients
+         verified: VERIFIED 1
+
+== Long-term outcomes after switching from reference infliximab to CT-P13 in inflammatory bowel disease
+  run 1: 5 studies · 5 stored · 0 new · 0 over limit · 14.8 s · tokens 0/0 · est $0.000 · claude-sonnet-5-5
+     verifier: 5 new · 0 stored · claude-haiku-5-5 v3.1 · est $0.005
+     #1  PMID:31970610  stored      6 fields reported, 0 failed  Systematic Review: Non-medical Switching of Infliximab to CT
+         verified: VERIFIED 6
+     #2  PMID:32935741  stored      7 fields reported, 0 failed  DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO
+         verified: VERIFIED 7
+     #3  PMID:39533176  stored      5 fields reported, 0 failed  The efficacy of CT-P13, a biosimilar of infliximab, in infla
+         verified: VERIFIED 5
+     #4  PMID:29390113  stored      9 fields reported, 0 failed  Long-term Outcomes After Switching to CT-P13 in Pediatric-On
+         verified: VERIFIED 9
+     #5  PMID:29606564  stored     10 fields reported, 0 failed  Serum concentrations after switching from originator inflixi
+         verified: PARTIAL 2, UNSUPPORTED 1, VERIFIED 7
+  run 2: 5 studies · 5 stored · 0 new · 0 over limit · 5.2 s · tokens 0/0 · est $0.000 · claude-sonnet-5-5
+     verifier: 0 new · 5 stored · claude-haiku-5-5 v3.1 · est $0.000
+     #1  PMID:31970610  stored      6 fields reported, 0 failed  Systematic Review: Non-medical Switching of Infliximab to CT
+         verified: VERIFIED 6
+     #2  PMID:32935741  stored      7 fields reported, 0 failed  DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO
+         verified: VERIFIED 7
+     #3  PMID:39533176  stored      5 fields reported, 0 failed  The efficacy of CT-P13, a biosimilar of infliximab, in infla
+         verified: VERIFIED 5
+     #4  PMID:29390113  stored      9 fields reported, 0 failed  Long-term Outcomes After Switching to CT-P13 in Pediatric-On
+         verified: VERIFIED 9
+     #5  PMID:29606564  stored     10 fields reported, 0 failed  Serum concentrations after switching from originator inflixi
+         verified: PARTIAL 2, UNSUPPORTED 1, VERIFIED 7
+
+== Switching from Remicade to SB2 in rheumatoid arthritis
+  run 1: 5 studies · 5 stored · 0 new · 0 over limit · 13.0 s · tokens 0/0 · est $0.000 · claude-sonnet-5-5
+     verifier: 4 new · 1 stored · claude-haiku-5-5 v3.1 · est $0.004
+     #1  PMID:29042358  stored      8 fields reported, 0 failed  Safety, immunogenicity and efficacy after switching from ref
+         verified: PARTIAL 1, VERIFIED 7
+     #2  PMID:34314284  stored      6 fields reported, 0 failed  A Systematic Review on Infliximab Biosimilar SB2: From Pre-C
+         verified: VERIFIED 6
+     #4  PMID:33495387  stored      9 fields reported, 0 failed  Multidisciplinary team intervention to reduce the nocebo eff
+         verified: PARTIAL 1, UNSUPPORTED 1, VERIFIED 7
+     #5  PMID:31019554  stored      6 fields reported, 0 failed  Switching from infliximab to biosimilar in inflammatory bowe
+         verified: UNSUPPORTED 1, VERIFIED 5
+     #6  PMID:30767391  stored     10 fields reported, 0 failed  Efficacious transition from reference infliximab to biosimil
+         verified: CONTRADICTED 1, UNSUPPORTED 1, VERIFIED 8
+     ranked but not extracted: clinicaltrials NCT01936181
+  run 2: 5 studies · 5 stored · 0 new · 0 over limit · 5.9 s · tokens 0/0 · est $0.000 · claude-sonnet-5-5
+     verifier: 0 new · 5 stored · claude-haiku-5-5 v3.1 · est $0.000
+     #1  PMID:29042358  stored      8 fields reported, 0 failed  Safety, immunogenicity and efficacy after switching from ref
+         verified: PARTIAL 1, VERIFIED 7
+     #2  PMID:34314284  stored      6 fields reported, 0 failed  A Systematic Review on Infliximab Biosimilar SB2: From Pre-C
+         verified: VERIFIED 6
+     #4  PMID:33495387  stored      9 fields reported, 0 failed  Multidisciplinary team intervention to reduce the nocebo eff
+         verified: PARTIAL 1, UNSUPPORTED 1, VERIFIED 7
+     #5  PMID:31019554  stored      6 fields reported, 0 failed  Switching from infliximab to biosimilar in inflammatory bowe
+         verified: UNSUPPORTED 1, VERIFIED 5
+     #6  PMID:30767391  stored     10 fields reported, 0 failed  Efficacious transition from reference infliximab to biosimil
+         verified: CONTRADICTED 1, UNSUPPORTED 1, VERIFIED 8
+     ranked but not extracted: clinicaltrials NCT01936181
+
+PIPELINE CHECK PASSED

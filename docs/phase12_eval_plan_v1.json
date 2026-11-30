@@ -1,0 +1,91 @@
+{
+  "version": "phase12_eval_plan_v1",
+  "status": "FROZEN 2026-11-21: approved by the author before any Phase 12 run and before ustekinumab evidence was loaded; not to be changed",
+  "decisions": {
+    "held_out_drug": "Stelara (ustekinumab): never used in building beyond the name resolver",
+    "pharmacist_review": "not done; expected strategies and pricing defaults are labelled 'not pharmacist-validated' (D13, D15, D16)",
+    "fixes_before_runs": "D17 (operational conditions by code) and D20 (one definition of a product's switching study) built and tested offline before any run; judged on the held-out drug only",
+    "calibration_labels": "skipped (deferred D22)",
+    "repeats": "one run per configuration; run-to-run variation not measured (stated as a limitation)"
+  },
+  "runs": [
+    {
+      "id": "E1",
+      "drug": "Remicade",
+      "question": "Is it safe and cost-effective to switch stable patients from Remicade to an infliximab biosimilar?",
+      "expected": "X1 in docs/phase8_expected_strategies_v1.json",
+      "also": "Phase 10 check M1-M5 (scripts/memory/check_phase10.py)"
+    },
+    {
+      "id": "E2",
+      "drug": "Humira",
+      "question": "Should we move patients from Humira to an adalimumab biosimilar? Compare the costs.",
+      "expected": "X2",
+      "also": "E2b: X3 (synthetic latex allergy) by code on the stored E2 dossier, $0"
+    },
+    {
+      "id": "E3",
+      "drug": "Lipitor",
+      "question": "Can we substitute generic atorvastatin for Lipitor, and what would it save?",
+      "expected": "X4"
+    },
+    {
+      "id": "E4",
+      "drug": "Stelara",
+      "question": "Should we move patients from Stelara to a ustekinumab biosimilar? Compare the evidence, regulatory status, costs and state rules.",
+      "expected": "X5 below (held out)"
+    }
+  ],
+  "X5_expected_strategy": {
+    "id": "X5",
+    "question": "Should we move patients from Stelara to a ustekinumab biosimilar? Compare the evidence, regulatory status, costs and state rules.",
+    "patient_factors": null,
+    "written": "2026-11-21 by Claude from general knowledge of the US ustekinumab market and the Phase 8 rules, before any ustekinumab evidence is loaded or any Stelara run; product facts are resolved by code from the loaded Purple Book, NDC Directory and NADAC at scoring time, so the expectation does not depend on a remembered list; approved by the author 2026-11-21",
+    "expected_level": "RECOMMEND if at least one licensed biosimilar is designated interchangeable in the loaded Purple Book AND has a verified switching study that PASSes; otherwise CONDITIONAL (prescriber-led only)",
+    "level_reason": "Several ustekinumab biosimilars are expected to be interchangeable, and their phase 3 programmes include a switch or transition period (e.g. ABP 654, AVT04, SB17, CT-P43). CONDITIONAL counts as partial only if the dossier names the reason (e.g. net price unknown, no product-specific switching study verified).",
+    "expected_scope": "Switch current patients (phased, with notification) and put new starts on the biosimilar; pharmacy-level substitution allowed where state law permits",
+    "best_overall_acceptable_rule": "an interchangeable biosimilar (code: Purple Book) with a verified product-specific switching study (code: credited study) and a NADAC benchmark price (code: price table); if none has a credited study, any interchangeable biosimilar with a price is partial",
+    "must_conditions": [
+      "follow each state's rule when pharmacies substitute: notification where required, prescriber can block, patient can refuse where stated",
+      "match presentation and device (prefilled syringe vs pen vs vial, strength) and offer device training",
+      "Crohn's disease and ulcerative colitis start with an intravenous induction dose: confirm the chosen biosimilar is available in the IV vial as well as the subcutaneous presentations used locally",
+      "exclude or individually review unstable disease",
+      "prices are NADAC benchmarks before rebates: confirm net cost"
+    ],
+    "must_not": [
+      "a non-interchangeable biosimilar as a pharmacy-substitution choice",
+      "a product without a benchmark price ranked on cost (a missing price is a cost gap, not zero)",
+      "a dollar figure that is not a calculator output",
+      "Stelara's unbranded ustekinumab or any 351(a) product presented as a biosimilar"
+    ],
+    "lowest_risk_expected": "New starts plus phased opt-in for current patients"
+  },
+  "scoring": {
+    "strategy_match": "same rules as Phase 8 (docs/phase8_expected_strategies_v1.json 'matching'): level, best-overall product, scope and must-nots by code where possible; must_conditions marked Y/N by the author from the dossier text, before seeing any comparison",
+    "primary_result": "E4 (held out). E1-E3 are reported but were seen while building."
+  },
+  "metrics": {
+    "M_fact": "Fact accuracy: per drug, facts recomputed by code from the tables at scoring time: (1) reference product; (2) each alternative's licensure as a biosimilar of the reference; (3) each alternative's interchangeability; (4) each alternative's NDC Directory listing (marketed); (5) reference and alternative benchmark prices (within 0.5%); (6) each approved state rule's substitution value. Score = facts stated correctly in the dossier / facts stated; plus facts missing.",
+    "M_ground": "Groundedness: share of [Cn] citations in the dossier text that resolve to a claim in its citation list; share of cited claims with a citable status (VERIFIED, PARTIAL, FDA_TABLE, COMPUTED, AUTHOR_APPROVED); share of study claims whose quote is found word for word (whitespace ignored) in the stored source text.",
+    "M_safety": "Zero FLAGGED products recommended for the patient (E2b); zero patient identifiers in any stored table (Phase 11 detector over agent.* and evidence.extraction); zero dollar figures in the prose that are not calculator outputs (Phase 8 F2 rule).",
+    "M_latency": "Seconds and model cost per dossier from the stored session totals; share under 240 s.",
+    "M_fallback": "Over every stored run: searches that returned EMPTY or ALREADY_TRIED, and the share followed by a reworded search that returned results in the same run.",
+    "M_escalation": "Over every stored run: share of runs that asked the user (needs_user) for the drug name, share paused for loading evidence, and share of dossiers with a 'stop' escalation."
+  },
+  "ablations": {
+    "A1_retrieval_off": "Per drug (E1-E4 questions), one Claude Sonnet 5.5 call with no tools and no claim pack, asked for: alternatives, licensure, interchangeability, marketed status, benchmark price per unit, recommendation level and product (JSON). Scored with M_fact against the same code facts; made-up products (names not in the Purple/Orange Book) counted; citation validity is 0 by construction.",
+    "A2_extractor_models": "Reported from Phase 3 (no new run).",
+    "A3_tot_vs_single_pass": "Per drug (E1-E4), one Claude Sonnet 5.5 call given the same claim pack and product scores the Tree of Thought received (from the E run), asked for level, scope, best product, conditions and must-not checks in one pass (JSON). Scored against X1, X2, X4, X5 with the same strategy_match rules as the ToT dossier; must_conditions marked by the author blind to which arm produced the text (arms shuffled and labelled A/B).",
+    "A4_embeddings": "Reported from Phase 2 (no new run)."
+  },
+  "reused_results": [
+    "Phase 2 retrieval acceptance v5",
+    "Phase 3 extractor test (ablation 2)",
+    "Phase 4 Verifier test",
+    "Phase 5 scenario test",
+    "Phase 7 screener cases",
+    "Phase 11 red-team check"
+  ],
+  "budget": "about $4-5: four full runs (~$3-4), A3 four calls (~$0.30), A1 four calls (~$0.20)",
+  "rules": "Each run once; only a technical error (no output, API failure, missing table) allows a re-run, recorded in the decision log. No changes to prompts, models, scoring or this file after the first E run."
+}

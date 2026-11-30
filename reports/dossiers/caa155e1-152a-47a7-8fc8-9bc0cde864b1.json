@@ -1,0 +1,1585 @@
+{
+ "schema": "dossier/v1",
+ "session_id": "caa155e1-152a-47a7-8fc8-9bc0cde864b1",
+ "question": "Should we switch stable patients from Herceptin to a trastuzumab biosimilar? Compare the evidence, regulatory status, cost and state rules.",
+ "drug": {
+  "family": "trastuzumab",
+  "path": "biologic",
+  "route": "purple_book",
+  "reference": "Herceptin",
+  "alternatives": [
+   {
+    "brand": "Hercessi",
+    "generic_name": "trastuzumab-strf",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Herzuma",
+    "generic_name": "trastuzumab-pkrb",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Kanjinti",
+    "generic_name": "trastuzumab-anns",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Ogivri",
+    "generic_name": "trastuzumab-dkst",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Ontruzant",
+    "generic_name": "trastuzumab-dttb",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Trazimera",
+    "generic_name": "trastuzumab-qyyp",
+    "active": true,
+    "interchangeable": false
+   }
+  ],
+  "data_as_of": {
+   "purple_book": "2026-10",
+   "orange_book": "2026-10"
+  }
+ },
+ "recommendation": {
+  "level": "DEFER",
+  "level_reasons": [
+   "no switch strategy reached the minimum score",
+   "L1-1 Switch stable current patients and start new patients on the alternative, phased: weighted score 2.4 below 2.5",
+   "L1-2 Start new patients on the alternative; current patients opt in, phased: weighted score 2.4 below 2.5"
+  ],
+  "outcome": "DEFER",
+  "best_overall": null,
+  "best_conditions": null,
+  "operational_conditions": [],
+  "lowest_risk": null,
+  "sensitivity": null,
+  "defer_reasons": [
+   "L1-1 Switch stable current patients and start new patients on the alternative, phased: weighted score 2.4 below 2.5",
+   "L1-2 Start new patients on the alternative; current patients opt in, phased: weighted score 2.4 below 2.5"
+  ],
+  "population_only": true
+ },
+ "sections": {
+  "executive_summary": {
+   "text": "Question: should the hospital switch patients from reference trastuzumab (Herceptin) to a biosimilar? The level is DEFER. No strategy reached the minimum score of 2.5. Both phased strategies scored 2.4. The fallback is to keep the reference product for now and revisit. All six biosimilars are licensed, listed in the FDA NDC Directory, and not designated interchangeable [C1-C12, C46]. Switching evidence is thin. It is mixed on one trial's efficacy conclusion and has no product-linked evidence for Hercessi [C19, C86]. Benchmark prices (Part B, Oct 2026) favour the biosimilars, but the savings defaults are unvalidated [C40-C45]. A pharmacist must verify the gaps.",
+   "cited_claims": [
+    "C19",
+    "C86"
+   ],
+   "flags": []
+  },
+  "regulatory_status": {
+   "text": "Six trastuzumab biosimilars are licensed: Hercessi [C1], Herzuma [C3], Kanjinti [C5], Ogivri [C7], Ontruzant [C9] and Trazimera [C11]. None is designated interchangeable [C2, C4, C6, C8, C10, C12]. Any move from Herceptin would therefore be a prescriber-led or formulary-driven switch, not a pharmacy-level substitution.\n\nAll six are listed in the FDA NDC Directory [C46]. Listing dates: Kanjinti 2019-06-11 [C47], Ogivri 2019-11-29 [C48], Trazimera 2020-02-24 [C49], Herzuma 2020-03-16 [C50], Ontruzant 2021-06-01 [C51] and Hercessi 2025-01-01 [C52]. A listing date is not a launch date, so actual market entry and supply are not established by these claims.",
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C46",
+    "C47",
+    "C48",
+    "C49",
+    "C50",
+    "C51",
+    "C52"
+   ],
+   "flags": []
+  },
+  "product_comparison": {
+   "text": "Each product score has four parts: evidence, regulatory, cost and availability. Patient fit is not included.\n\nHercessi, Ogivri, Ontruzant and Trazimera each score 55.0. Evidence is 0.0, regulatory 15.0, cost 25.0 and availability 15.0. Herzuma scores 39.9 because its cost component is lower (9.9). Kanjinti scores 33.6 because its cost component is lowest (3.6). The four top products have the same cost component, so the score does not separate them.\n\nEvery product carries the labels 'evidence gap' and 'not interchangeable'. The evidence score of 0.0 reflects missing switching evidence. It does not show harm. No risk signal is recorded in these claims.\n\nPubMed abstracts in the store that name each product: Hercessi none, which is an evidence gap, not a negative finding [C86]. Herzuma 1 [C87], Kanjinti 6 [C88], Ogivri 2 [C89], Ontruzant 2 [C90], Trazimera 1 [C91]. A name mention is not a switching result.",
+   "cited_claims": [
+    "C86",
+    "C87",
+    "C88",
+    "C89",
+    "C90",
+    "C91"
+   ],
+   "flags": []
+  },
+  "switch_strategy": {
+   "text": "No strategy is selected. The level is DEFER because no strategy reached the minimum score of 2.5.\n\nPruned:\n- L1-1, switch stable current patients and start new patients on the alternative, phased. Weighted score 2.4, below 2.5.\n- L1-2, start new patients on the alternative with current patients opting in, phased. Weighted score 2.4, below 2.5.\n\nThe two phased strategies tie at 2.4, so neither is a clear runner-up. The fallback, L1-3, is to keep the reference product for now and revisit. It was not expanded. It is also the lowest-risk option, because it changes nothing for current patients.\n\nWhy the scores stay low: every product has an evidence component of 0.0 and carries the labels 'evidence gap' and 'not interchangeable'. All six are licensed but not designated interchangeable [C2, C4, C6, C8, C10, C12]. No abstract in the store names Hercessi, which is an evidence gap, not a negative finding [C86]. The one trial with a stated switch conclusion was mixed or not definitive [C19]. Benchmark prices favour the biosimilars [C40-C45], but the savings defaults are unvalidated.\n\nThe tree had width 3 and depth 3. No sensitivity check result is given in the tree output, so none is reported. Both strategies sit just under the threshold, so new evidence or validated contract prices could change the outcome. This has not been tested here.",
+   "cited_claims": [
+    "C2",
+    "C4",
+    "C6",
+    "C8",
+    "C10",
+    "C12",
+    "C19",
+    "C86"
+   ],
+   "flags": []
+  },
+  "clinical_evidence": {
+   "text": "Switching evidence in the store is limited. No study is tied to a named product through the claims. Both randomised reports concern 'ABP 980', and the claims do not map that code to a marketed brand. Do not assume the mapping without checking.\n\nPMID:29880292 is counted as a randomised trial [C13]. Patients were switched from trastuzumab to ABP 980 [C14, C15]. 725 patients were randomised or enrolled in the switching comparison [C16]. The study period was about 52 weeks, a partial claim based on up to 1 year of adjuvant treatment [C17]. The primary endpoint was the risk difference and risk ratio of pathological complete response [C18]. The authors' conclusion about the switch was mixed or not definitive, also a partial claim [C19]. Amgen funded it [C20].\n\nPMID:31927716 is a cardiac safety report, counted as a randomised trial [C21]. It also describes switching from trastuzumab RP to ABP 980 in 725 patients [C22-C24]. Its authors concluded that switching had no negative impact [C25].\n\nConflict: the two reports list the same 725 patients. One conclusion is mixed or not definitive [C19] and the other reports no negative impact [C25]. They address different outcomes, efficacy and cardiac safety. They are shown side by side, not combined.\n\nPMID:37035469 is observational [C26]. It covers a switch from Herceptin to Trastuzumab-NK [C27, C28]. Its conclusion was mixed or not definitive [C30]. Trastuzumab-NK is not among the six products reviewed.\n\nPMID:34068626 is an uptake study, observational [C31]. It reports 354 patients in a switching comparison, a partial claim [C32], over about 104 weeks [C33].\n\nPMID:38305004 is observational [C34]. No outcome claim is available.\n\nThe reviews are PMID:31766021 [C36], PMID:38406112 [C37] and PMID:31798693 [C39]. All three are counted as 'other' design. The narrative review's switch conclusion was mixed or not definitive [C38].\n\nNo abstract names Hercessi, which is an evidence gap, not a negative finding [C86].",
+   "cited_claims": [
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C30",
+    "C31",
+    "C32",
+    "C33",
+    "C34",
+    "C36",
+    "C37",
+    "C38",
+    "C39",
+    "C86"
+   ],
+   "flags": []
+  },
+  "cost_analysis": {
+   "text": "All prices are benchmarks. Source: the Part B benchmark as of October 2026, covering 2026-10-01 to 2026-12-31. They are per mg, before contract discounts. The savings defaults are unvalidated. Local contract prices, wastage and dosing have not been checked.\n\nHerceptin benchmark: $6.8871 per unit per mg. Biosimilar benchmarks versus that reference:\n- Hercessi: $3.0255 per unit per mg, unit saving share 56.1% less per unit [C40].\n- Herzuma: $5.5295 per unit per mg, 19.7% less per unit [C41].\n- Kanjinti: $6.3871 per unit per mg, 7.3% less per unit [C42].\n- Ogivri: $2.9507 per unit per mg, 57.2% less per unit [C43].\n- Ontruzant: $3.2791 per unit per mg, 52.4% less per unit [C44].\n- Trazimera: $1.1271 per unit per mg, 83.6% less per unit [C45].\n\nThese are unit price comparisons only. Savings do not by themselves outweigh the evidence gaps that led to DEFER.",
+   "cited_claims": [
+    "C40",
+    "C41",
+    "C42",
+    "C43",
+    "C44",
+    "C45"
+   ],
+   "flags": []
+  },
+  "state_rules": {
+   "text": "The loaded state rules cover substitution of interchangeable biologics. They are CA [C53], FL [C54], NY [C55], PA [C56] and TX [C57]. In each, the prescriber can block substitution. NY makes substitution of an interchangeable biologic mandatory [C55]. CA, FL, PA and TX permit it [C53, C54, C56, C57]. FL, PA and TX also let the patient refuse [C54, C56, C57]. The CA and NY claims give no patient-refusal information. Prescriber notice timing differs by state, as stated in the claims.\n\nNone of the six biosimilars is designated interchangeable [C2, C4, C6, C8, C10, C12]. These pharmacy substitution rules therefore do not apply to a prescriber-led or formulary switch to these products. They would matter only if an interchangeable designation were granted later. Other state or institutional rules for therapeutic interchange are not covered by the loaded claims.",
+   "cited_claims": [
+    "C2",
+    "C4",
+    "C6",
+    "C8",
+    "C10",
+    "C12",
+    "C53",
+    "C54",
+    "C55",
+    "C56",
+    "C57"
+   ],
+   "flags": []
+  },
+  "limitations": {
+   "text": "- The level is DEFER. It reflects a scoring threshold and an evidence gap, not a finding of harm.\n- No switching study is linked to a named product through the claims. The ABP 980 mapping is not established here.\n- Hercessi has no abstract in the store [C86].\n- Several study claims are partial: the 52-week period [C17], the mixed conclusion for PMID:29880292 [C19] and the 354-patient count [C32]. The 725-patient figure appears in both randomised reports, so those two reports do not add independent patients.\n- One randomised study was funded by Amgen [C20].\n- Observational studies and reviews cannot settle switching safety.\n- Prices are benchmark figures only (Part B, October 2026). Savings defaults are unvalidated. Contract prices are not included.\n- NDC listing dates are not launch dates [C47-C52].\n- No sensitivity check result is reported.\n\nA pharmacist should check:\n- the partial claims against the source abstracts;\n- the product to code mapping;\n- actual supply and contract pricing;\n- state or institutional switching policy;\n- whether the evidence or prices have changed since this dossier.",
+   "cited_claims": [
+    "C17",
+    "C19",
+    "C20",
+    "C32",
+    "C86"
+   ],
+   "flags": []
+  }
+ },
+ "products": [
+  {
+   "rank": 1,
+   "product": "Hercessi",
+   "score": 55.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (no abstract in the store names it)",
+    "regulatory": "licensed biosimilar of Herceptin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 56.1% per unit at the benchmark (Hercessi; no annual dose set, so no per-patient-year figure)",
+    "availability": "NDC Directory listing since 2025-01-01; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Ogivri",
+    "Ontruzant",
+    "Trazimera"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 2,
+   "product": "Ogivri",
+   "score": 55.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (2 abstract(s) in the store name it; 2 extracted and verified (PMID:31766021, PMID:31798693) but none is a verified switching study to it)",
+    "regulatory": "licensed biosimilar of Herceptin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 57.2% per unit at the benchmark (Ogivri; no annual dose set, so no per-patient-year figure)",
+    "availability": "NDC Directory listing since 2019-11-29; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Hercessi",
+    "Ontruzant",
+    "Trazimera"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 3,
+   "product": "Ontruzant",
+   "score": 55.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (2 abstract(s) in the store name it; 2 extracted and verified (PMID:38406112, PMID:31798693) but none is a verified switching study to it)",
+    "regulatory": "licensed biosimilar of Herceptin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 52.4% per unit at the benchmark (Ontruzant; no annual dose set, so no per-patient-year figure)",
+    "availability": "NDC Directory listing since 2021-06-01; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Hercessi",
+    "Ogivri",
+    "Trazimera"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 4,
+   "product": "Trazimera",
+   "score": 55.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (1 abstract(s) in the store name it; 1 extracted and verified (PMID:31798693) but none is a verified switching study to it)",
+    "regulatory": "licensed biosimilar of Herceptin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 83.6% per unit at the benchmark (Trazimera; no annual dose set, so no per-patient-year figure)",
+    "availability": "NDC Directory listing since 2020-02-24; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Hercessi",
+    "Ogivri",
+    "Ontruzant"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 5,
+   "product": "Herzuma",
+   "score": 39.9,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 9.9,
+    "availability": 15.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (1 abstract(s) in the store name it; 1 extracted and verified (PMID:31798693) but none is a verified switching study to it)",
+    "regulatory": "licensed biosimilar of Herceptin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 19.7% per unit at the benchmark (Herzuma; no annual dose set, so no per-patient-year figure)",
+    "availability": "NDC Directory listing since 2020-03-16; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [],
+   "tied_with": [],
+   "to_strategy_tree": false
+  },
+  {
+   "rank": 6,
+   "product": "Kanjinti",
+   "score": 33.6,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 3.6,
+    "availability": 15.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (6 abstract(s) in the store name it; 3 extracted and verified (PMID:31927716, PMID:38305004, PMID:31798693) but none is a verified switching study to it)",
+    "regulatory": "licensed biosimilar of Herceptin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 7.3% per unit at the benchmark (Kanjinti; no annual dose set, so no per-patient-year figure)",
+    "availability": "NDC Directory listing since 2019-06-11; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [],
+   "tied_with": [],
+   "to_strategy_tree": false
+  }
+ ],
+ "class_evidence": [
+  {
+   "study_id": "PMID:29880292",
+   "design": "rct",
+   "tier": 3,
+   "outcome": "INCONCLUSIVE",
+   "claim_ids": [
+    "C13",
+    "C15",
+    "C19"
+   ]
+  },
+  {
+   "study_id": "PMID:31927716",
+   "design": "rct",
+   "tier": 3,
+   "outcome": "PASS",
+   "claim_ids": [
+    "C21",
+    "C23",
+    "C25"
+   ]
+  },
+  {
+   "study_id": "PMID:37035469",
+   "design": "observational",
+   "tier": 1,
+   "outcome": "INCONCLUSIVE",
+   "claim_ids": [
+    "C26",
+    "C28",
+    "C30"
+   ]
+  }
+ ],
+ "strategy_tree": [
+  {
+   "node_id": "L1-1",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased",
+   "scope": "switch_all",
+   "product": null,
+   "mode": null,
+   "status": "pruned",
+   "reason": "weighted score 2.4 below 2.5",
+   "note": null,
+   "weighted": 2.4,
+   "score_runs": [
+    2.3,
+    2.5
+   ],
+   "scores": {
+    "evidence": 1.0,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 1.5,
+    "gaps": 2.0
+   },
+   "flags": [],
+   "rationale": "This option reaches the most patients, so it has the largest potential for the lower per-mg benchmark price of the alternatives. Trazimera has the largest benchmark saving per mg, and Hercessi, Ogivri and Ontruzant also cost less than Herceptin at the benchmark; no annual quantity was given, so savings are per unit only. Against it, the switching trial's conclusion is partly mixed, an observational switch survey was also not definitive, and no abstract names Hercessi. None of the four products is designated interchangeable, so every switch must be prescriber-led.",
+   "conditions": null,
+   "cited_claims": [
+    "C2",
+    "C19",
+    "C30",
+    "C40",
+    "C43",
+    "C44",
+    "C45",
+    "C86"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L1-2",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Start new patients on the alternative; current patients opt in, phased",
+   "scope": "new_starts",
+   "product": null,
+   "mode": null,
+   "status": "pruned",
+   "reason": "weighted score 2.4 below 2.5",
+   "note": null,
+   "weighted": 2.4,
+   "score_runs": [
+    2.4,
+    2.4
+   ],
+   "scores": {
+    "evidence": 1.0,
+    "regulatory": 4.0,
+    "savings": 2.5,
+    "risk": 3.0,
+    "gaps": 2.0
+   },
+   "flags": [],
+   "rationale": "Starting new patients on an alternative avoids a mid-treatment switch for current patients, where the switching evidence is mixed or not definitive. Current patients who opt in can be phased, and the cardiac safety report of a switching trial found no negative impact. The saving reaches fewer patients than a full switch, and the product-specific evidence is thin: one abstract names Trazimera, two name Ogivri, two name Ontruzant and none names Hercessi. Because none of the four is interchangeable, each opt-in switch is a prescriber decision.",
+   "conditions": null,
+   "cited_claims": [
+    "C12",
+    "C19",
+    "C25",
+    "C30",
+    "C86",
+    "C89",
+    "C90",
+    "C91"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L1-3",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Defer: keep the reference product for now and revisit",
+   "scope": "defer",
+   "product": null,
+   "mode": null,
+   "status": "fallback",
+   "reason": "defer is reported as the fallback, not expanded",
+   "note": "defer is the fallback, not scored (8.5)",
+   "weighted": null,
+   "score_runs": null,
+   "scores": null,
+   "flags": [],
+   "rationale": "Keeping the reference product avoids switching risk while the evidence stays incomplete: the switching trial's conclusion was partly mixed, the review literature was mixed, and no abstract names Hercessi. Waiting gives up the lower per-mg benchmark price of the four alternatives, with Trazimera the largest at the benchmark. All four are licensed biosimilars that are not interchangeable, so deferring does not lose any pharmacy-level substitution option. Missing patient-fit data, annual quantities and a switch-back rate also limit how firmly any switch can be justified now.",
+   "conditions": null,
+   "cited_claims": [
+    "C2",
+    "C8",
+    "C10",
+    "C12",
+    "C19",
+    "C38",
+    "C45",
+    "C86"
+   ],
+   "tie_with": null
+  }
+ ],
+ "cost_table": [
+  {
+   "alternative": "Hercessi",
+   "reference_price": 6.8871,
+   "alternative_price": 3.0255,
+   "unit_saving_share": 0.5607,
+   "compared_per": "mg",
+   "claim": "C40",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  },
+  {
+   "alternative": "Herzuma",
+   "reference_price": 6.8871,
+   "alternative_price": 5.5295,
+   "unit_saving_share": 0.1971,
+   "compared_per": "mg",
+   "claim": "C41",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  },
+  {
+   "alternative": "Kanjinti",
+   "reference_price": 6.8871,
+   "alternative_price": 6.3871,
+   "unit_saving_share": 0.0726,
+   "compared_per": "mg",
+   "claim": "C42",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  },
+  {
+   "alternative": "Ogivri",
+   "reference_price": 6.8871,
+   "alternative_price": 2.9507,
+   "unit_saving_share": 0.5716,
+   "compared_per": "mg",
+   "claim": "C43",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  },
+  {
+   "alternative": "Ontruzant",
+   "reference_price": 6.8871,
+   "alternative_price": 3.2791,
+   "unit_saving_share": 0.5239,
+   "compared_per": "mg",
+   "claim": "C44",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  },
+  {
+   "alternative": "Trazimera",
+   "reference_price": 6.8871,
+   "alternative_price": 1.1271,
+   "unit_saving_share": 0.8363,
+   "compared_per": "mg",
+   "claim": "C45",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  }
+ ],
+ "state_rules": [
+  {
+   "state": "CA",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": null,
+   "prescriber_notice": "Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026",
+   "notice_days": 5,
+   "citation": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+   "as_of": "2026-11-20",
+   "claim": "C53"
+  },
+  {
+   "state": "FL",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "None in the current text found",
+   "notice_days": null,
+   "citation": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+   "as_of": "2026-11-20",
+   "claim": "C54"
+  },
+  {
+   "state": "NY",
+   "substitution": "mandatory",
+   "prescriber_can_block": true,
+   "patient_can_refuse": null,
+   "prescriber_notice": "Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026",
+   "notice_days": 5,
+   "citation": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+   "as_of": "2026-11-20",
+   "claim": "C55"
+  },
+  {
+   "state": "PA",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026",
+   "notice_days": 3,
+   "citation": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+   "as_of": "2026-11-20",
+   "claim": "C56"
+  },
+  {
+   "state": "TX",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026",
+   "notice_days": 3,
+   "citation": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+   "as_of": "2026-11-20",
+   "claim": "C57"
+  }
+ ],
+ "citations": [
+  {
+   "id": "C1",
+   "kind": "regulatory",
+   "text": "Hercessi is a licensed biosimilar of trastuzumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C2",
+   "kind": "regulatory",
+   "text": "Hercessi is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C3",
+   "kind": "regulatory",
+   "text": "Herzuma is a licensed biosimilar of trastuzumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C4",
+   "kind": "regulatory",
+   "text": "Herzuma is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C5",
+   "kind": "regulatory",
+   "text": "Kanjinti is a licensed biosimilar of trastuzumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C6",
+   "kind": "regulatory",
+   "text": "Kanjinti is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C7",
+   "kind": "regulatory",
+   "text": "Ogivri is a licensed biosimilar of trastuzumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C8",
+   "kind": "regulatory",
+   "text": "Ogivri is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C9",
+   "kind": "regulatory",
+   "text": "Ontruzant is a licensed biosimilar of trastuzumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C10",
+   "kind": "regulatory",
+   "text": "Ontruzant is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C11",
+   "kind": "regulatory",
+   "text": "Trazimera is a licensed biosimilar of trastuzumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C12",
+   "kind": "regulatory",
+   "text": "Trazimera is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C13",
+   "kind": "study_design",
+   "text": "PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): design counted as rct",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29880292/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C14",
+   "kind": "study_field",
+   "text": "PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): Patients were switched from trastuzumab.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29880292/",
+   "quote": "or switch from trastuzumab to APB 980 as their adjuvant treatment",
+   "qualifier": null,
+   "as_of": "2018-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C15",
+   "kind": "study_field",
+   "text": "PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): Patients were switched to ABP 980.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29880292/",
+   "quote": "or switch from trastuzumab to APB 980 as their adjuvant treatment",
+   "qualifier": null,
+   "as_of": "2018-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C16",
+   "kind": "study_field",
+   "text": "PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): 725 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29880292/",
+   "quote": "Of 827 patients enrolled, 725 were randomly assigned to receive ABP 980 (n=364) or trastuzumab (n=361).",
+   "qualifier": null,
+   "as_of": "2018-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C17",
+   "kind": "study_field",
+   "text": "PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): The study period was about 52 weeks.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29880292/",
+   "quote": "was given every 3 weeks for up to 1 year after the first dose in the study",
+   "qualifier": "Abstract gives adjuvant treatment for up to 1 year after the first dose, which is about 52 weeks, but that is treatment duration rather than the overall study period; the claim's quote contains '1 year' but the number 52 is a conversion. The quoted number is 1 year (52.18 weeks), which the definition allows as a study period statement, though it refers to the adjuvant treatment window.",
+   "as_of": "2018-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C18",
+   "kind": "study_field",
+   "text": "PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): The primary endpoint was risk difference and risk ratio (RR) of pathological complete response in breast tissue and axillary lymph nodes assessed at a local laboratory.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29880292/",
+   "quote": "The co-primary efficacy endpoints were risk difference and risk ratio (RR) of pathological complete response in breast tissue and axillary lymph nodes assessed at a local laboratory",
+   "qualifier": null,
+   "as_of": "2018-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C19",
+   "kind": "study_field",
+   "text": "PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29880292/",
+   "quote": "the upper bounds exceeded the predefined equivalence margins when based on local laboratory review of tumour samples, meaning that non-superiority was non-conclusive.",
+   "qualifier": "Claim says the conclusion was mixed or not definitive. The abstract's interpretation says lower bounds showed non-inferiority, upper bounds exceeded margins on local lab review so non-superiority was non-conclusive, but central lab sensitivity analyses showed estimates within equivalence margins indicating similar efficacy, and safety similar. The conclusion is that efficacy is similar and safety ",
+   "as_of": "2018-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C20",
+   "kind": "study_field",
+   "text": "PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): The study was funded by Amgen.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29880292/",
+   "quote": "FUNDING: Amgen.",
+   "qualifier": null,
+   "as_of": "2018-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C21",
+   "kind": "study_design",
+   "text": "PMID:31927716 (Cardiac Safety of the Trastuzumab Biosimilar ABP 980 in Women with HER): design counted as rct",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/31927716/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C25",
+   "kind": "study_field",
+   "text": "PMID:31927716 (Cardiac Safety of the Trastuzumab Biosimilar ABP 980 in Women with HER): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/31927716/",
+   "quote": "No new cardiac safety signals were observed whether patients were receiving ABP 980 or switched from the RP to ABP 980.",
+   "qualifier": null,
+   "as_of": "2020-03-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C26",
+   "kind": "study_design",
+   "text": "PMID:37035469 (Safety survey on infusion reaction and cardiac dysfunction when switch): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37035469/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C27",
+   "kind": "study_field",
+   "text": "PMID:37035469 (Safety survey on infusion reaction and cardiac dysfunction when switch): Patients were switched from reference trastuzumab (HERCEPTIN\u00ae).",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37035469/",
+   "quote": "patients who switched from reference trastuzumab (HERCEPTIN\u00ae) to biosimilar trastuzumab (Trastuzumab-NK)",
+   "qualifier": null,
+   "as_of": "2023-05-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C28",
+   "kind": "study_field",
+   "text": "PMID:37035469 (Safety survey on infusion reaction and cardiac dysfunction when switch): Patients were switched to biosimilar trastuzumab (Trastuzumab-NK).",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37035469/",
+   "quote": "patients who switched from reference trastuzumab (HERCEPTIN\u00ae) to biosimilar trastuzumab (Trastuzumab-NK)",
+   "qualifier": null,
+   "as_of": "2023-05-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C30",
+   "kind": "study_field",
+   "text": "PMID:37035469 (Safety survey on infusion reaction and cardiac dysfunction when switch): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37035469/",
+   "quote": "switching from reference to biosimilar trastuzumab may not have a significant effect on the frequency of IR expression or the occurrence of cardiac dysfunction",
+   "qualifier": null,
+   "as_of": "2023-05-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C31",
+   "kind": "study_design",
+   "text": "PMID:34068626 (Uptake of Trastuzumab Biosimilars for the Treatment of HER2-Positive B): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34068626/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C32",
+   "kind": "study_field",
+   "text": "PMID:34068626 (Uptake of Trastuzumab Biosimilars for the Treatment of HER2-Positive B): 354 patients were randomised or enrolled in the switching comparison.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34068626/",
+   "quote": "Overall 354 patients received at least one trastuzumab-based regimen",
+   "qualifier": "The claim says 354 patients were randomised or enrolled in a switching comparison. The abstract gives 354 patients who received at least one trastuzumab-based regimen. It is a non-randomised cohort, not a switching comparison, and the number is not described as enrolled in a switching comparison. The value 354 matches the total, but the claim's framing does not match the study design.",
+   "as_of": "2021-05-10",
+   "time_sensitive": false
+  },
+  {
+   "id": "C33",
+   "kind": "study_field",
+   "text": "PMID:34068626 (Uptake of Trastuzumab Biosimilars for the Treatment of HER2-Positive B): The study period was about 104 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34068626/",
+   "quote": "over a period of 2 years",
+   "qualifier": null,
+   "as_of": "2021-05-10",
+   "time_sensitive": false
+  },
+  {
+   "id": "C34",
+   "kind": "study_design",
+   "text": "PMID:38305004 (Real-world clinical scenarios during introduction of trastuzumab biosi): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/38305004/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C36",
+   "kind": "study_design",
+   "text": "PMID:31766021 (The Era of Therapeutic Biosimilars Has Arrived: What You Need to Know.): design counted as other",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/31766021/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C37",
+   "kind": "study_design",
+   "text": "PMID:38406112 (Biosimilar in Breast Cancer: A Narrative Review.): design counted as other",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/38406112/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C38",
+   "kind": "study_field",
+   "text": "PMID:38406112 (Biosimilar in Breast Cancer: A Narrative Review.): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/38406112/",
+   "quote": "While concerns about switching between reference products and biosimilars exist, evidence suggests a lower risk of immunogenicity-related side effects with mAbs like trastuzumab.",
+   "qualifier": null,
+   "as_of": "2024-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C39",
+   "kind": "study_design",
+   "text": "PMID:31798693 (Biosimilars for breast cancer: a review of HER2-targeted antibodies in): design counted as other",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/31798693/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C40",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Hercessi costs $3.0255 per mg against $6.8871 for Herceptin: 56.1% less per mg before contract discounts (no annual dose is set for this drug, so no per-patient-year figure)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C41",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Herzuma costs $5.5295 per mg against $6.8871 for Herceptin: 19.7% less per mg before contract discounts (no annual dose is set for this drug, so no per-patient-year figure)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C42",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Kanjinti costs $6.3871 per mg against $6.8871 for Herceptin: 7.3% less per mg before contract discounts (no annual dose is set for this drug, so no per-patient-year figure)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C43",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Ogivri costs $2.9507 per mg against $6.8871 for Herceptin: 57.2% less per mg before contract discounts (no annual dose is set for this drug, so no per-patient-year figure)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C44",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Ontruzant costs $3.2791 per mg against $6.8871 for Herceptin: 52.4% less per mg before contract discounts (no annual dose is set for this drug, so no per-patient-year figure)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C45",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Trazimera costs $1.1271 per mg against $6.8871 for Herceptin: 83.6% less per mg before contract discounts (no annual dose is set for this drug, so no per-patient-year figure)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C46",
+   "kind": "entry_timing",
+   "text": "6 of 6 active biosimilars are currently listed in the FDA NDC Directory (earliest listing date 2019-06-11, Kanjinti).",
+   "status": "COMPUTED",
+   "source": "purple_book, fda_ndc_directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-22",
+   "time_sensitive": true
+  },
+  {
+   "id": "C47",
+   "kind": "availability",
+   "text": "Kanjinti is listed in the FDA NDC Directory (listing since 2019-06-11; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-22",
+   "time_sensitive": true
+  },
+  {
+   "id": "C48",
+   "kind": "availability",
+   "text": "Ogivri is listed in the FDA NDC Directory (listing since 2019-11-29; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-22",
+   "time_sensitive": true
+  },
+  {
+   "id": "C49",
+   "kind": "availability",
+   "text": "Trazimera is listed in the FDA NDC Directory (listing since 2020-02-24; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-22",
+   "time_sensitive": true
+  },
+  {
+   "id": "C50",
+   "kind": "availability",
+   "text": "Herzuma is listed in the FDA NDC Directory (listing since 2020-03-16; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-22",
+   "time_sensitive": true
+  },
+  {
+   "id": "C51",
+   "kind": "availability",
+   "text": "Ontruzant is listed in the FDA NDC Directory (listing since 2021-06-01; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-22",
+   "time_sensitive": true
+  },
+  {
+   "id": "C52",
+   "kind": "availability",
+   "text": "Hercessi is listed in the FDA NDC Directory (listing since 2025-01-01; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-22",
+   "time_sensitive": true
+  },
+  {
+   "id": "C53",
+   "kind": "state_rule",
+   "text": "CA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026 (Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C54",
+   "kind": "state_rule",
+   "text": "FL: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: None in the current text found (Fla. Stat. \u00a7 465.0252 (ch. 2013-102))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C55",
+   "kind": "state_rule",
+   "text": "NY: substitution of interchangeable_biologic is mandatory; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026 (N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19))",
+   "status": "AUTHOR_APPROVED",
+   "source": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C56",
+   "kind": "state_rule",
+   "text": "PA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026 (35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18))",
+   "status": "AUTHOR_APPROVED",
+   "source": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C57",
+   "kind": "state_rule",
+   "text": "TX: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026 (Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C86",
+   "kind": "product_mentions",
+   "text": "No PubMed abstract in the evidence store names Hercessi or its codes (Hercessi, trastuzumab-strf): an evidence gap, not a negative finding",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C87",
+   "kind": "product_mentions",
+   "text": "1 PubMed abstract(s) in the evidence store name Herzuma (as Herzuma, trastuzumab-pkrb)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C88",
+   "kind": "product_mentions",
+   "text": "6 PubMed abstract(s) in the evidence store name Kanjinti (as Kanjinti, trastuzumab-anns)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C89",
+   "kind": "product_mentions",
+   "text": "2 PubMed abstract(s) in the evidence store name Ogivri (as Ogivri, trastuzumab-dkst)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C90",
+   "kind": "product_mentions",
+   "text": "2 PubMed abstract(s) in the evidence store name Ontruzant (as Ontruzant, trastuzumab-dttb)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C91",
+   "kind": "product_mentions",
+   "text": "1 PubMed abstract(s) in the evidence store name Trazimera (as Trazimera, trastuzumab-qyyp)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  }
+ ],
+ "gaps": [
+  {
+   "section": "patient_fit",
+   "reason": "No patient factors given: population-level ranking only."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "No annual quantity per patient for trastuzumab: savings are shown per unit only."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies."
+  },
+  {
+   "section": "clinical_evidence",
+   "reason": "No development codes or EU names on file for Hercessi, Herzuma, Kanjinti, Ogivri, Ontruzant, Trazimera: studies that name them only by code are not credited to them (add them to switchagent/product_codes.py)"
+  }
+ ],
+ "labels": {
+  "prices": "benchmark prices (source and date per row), not acquisition cost; savings defaults unvalidated (pharmacist check pending)",
+  "use": "professional decision support for a P&T committee; pharmacist review and sign-off required"
+ },
+ "run": {
+  "engine": "langgraph",
+  "tree_seconds": 19.6,
+  "synthesizer_seconds": 72.7,
+  "synthesizer_cost_usd": 0.21687,
+  "calls": {
+   "generator": 2,
+   "critic": 2,
+   "writer": 2
+  },
+  "retries": {
+   "generator": 1,
+   "critic": 0,
+   "writer": 1
+  },
+  "errors": [],
+  "unresolved": [],
+  "topup": [
+   [
+    "Ogivri",
+    "PMID:31766021"
+   ],
+   [
+    "Ontruzant",
+    "PMID:38406112"
+   ],
+   [
+    "Trazimera",
+    "PMID:31798693"
+   ]
+  ],
+  "limits": {
+   "width": 3,
+   "depth": 3,
+   "min_score": 2.5,
+   "tie": 0.2,
+   "max_seconds": 150,
+   "max_cost_usd": 0.6
+  }
+ },
+ "tot_input": {
+  "digest": "C1 (regulatory, FDA_TABLE): Hercessi is a licensed biosimilar of trastuzumab.\nC2 (regulatory, FDA_TABLE): Hercessi is a biosimilar but not designated interchangeable.\nC3 (regulatory, FDA_TABLE): Herzuma is a licensed biosimilar of trastuzumab.\nC4 (regulatory, FDA_TABLE): Herzuma is a biosimilar but not designated interchangeable.\nC5 (regulatory, FDA_TABLE): Kanjinti is a licensed biosimilar of trastuzumab.\nC6 (regulatory, FDA_TABLE): Kanjinti is a biosimilar but not designated interchangeable.\nC7 (regulatory, FDA_TABLE): Ogivri is a licensed biosimilar of trastuzumab.\nC8 (regulatory, FDA_TABLE): Ogivri is a biosimilar but not designated interchangeable.\nC9 (regulatory, FDA_TABLE): Ontruzant is a licensed biosimilar of trastuzumab.\nC10 (regulatory, FDA_TABLE): Ontruzant is a biosimilar but not designated interchangeable.\nC11 (regulatory, FDA_TABLE): Trazimera is a licensed biosimilar of trastuzumab.\nC12 (regulatory, FDA_TABLE): Trazimera is a biosimilar but not designated interchangeable.\nC13 (study_design, COMPUTED): PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): design counted as rct\nC14 (study_field, VERIFIED): PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): Patients were switched from trastuzumab.\nC15 (study_field, VERIFIED): PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): Patients were switched to ABP 980.\nC16 (study_field, VERIFIED): PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): 725 patients were randomised or enrolled in the switching comparison.\nC17 (study_field, PARTIAL): PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): The study period was about 52 weeks. [qualifier: Abstract gives adjuvant treatment for up to 1 year after the first dose, which is about 52 weeks, bu]\nC18 (study_field, VERIFIED): PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): The primary endpoint was risk difference and risk ratio (RR) of pathological comp\u2026\nC19 (study_field, PARTIAL): PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): The authors' conclusion about the switch was mixed or not definitive. [qualifier: Claim says the conclusion was mixed or not definitive. The abstract's interpretation says lower boun]\nC20 (study_field, VERIFIED): PMID:29880292 (Efficacy and safety of ABP 980 compared with reference trastuzumab in ): The study was funded by Amgen.\nC21 (study_design, COMPUTED): PMID:31927716 (Cardiac Safety of the Trastuzumab Biosimilar ABP 980 in Women with HER): design counted as rct\nC22 (study_field, VERIFIED): PMID:31927716 (Cardiac Safety of the Trastuzumab Biosimilar ABP 980 in Women with HER): Patients were switched from trastuzumab RP.\nC23 (study_field, VERIFIED): PMID:31927716 (Cardiac Safety of the Trastuzumab Biosimilar ABP 980 in Women with HER): Patients were switched to ABP 980.\nC24 (study_field, VERIFIED): PMID:31927716 (Cardiac Safety of the Trastuzumab Biosimilar ABP 980 in Women with HER): 725 patients were randomised or enrolled in the switching comparison.\nC25 (study_field, VERIFIED): PMID:31927716 (Cardiac Safety of the Trastuzumab Biosimilar ABP 980 in Women with HER): The authors concluded that switching had no negative impact (non-inferior, equiva\u2026\nC26 (study_design, COMPUTED): PMID:37035469 (Safety survey on infusion reaction and cardiac dysfunction when switch): design counted as observational\nC27 (study_field, VERIFIED): PMID:37035469 (Safety survey on infusion reaction and cardiac dysfunction when switch): Patients were switched from reference trastuzumab (HERCEPTIN\u00ae).\nC28 (study_field, VERIFIED): PMID:37035469 (Safety survey on infusion reaction and cardiac dysfunction when switch): Patients were switched to biosimilar trastuzumab (Trastuzumab-NK).\nC30 (study_field, VERIFIED): PMID:37035469 (Safety survey on infusion reaction and cardiac dysfunction when switch): The authors' conclusion about the switch was mixed or not definitive.\nC31 (study_design, COMPUTED): PMID:34068626 (Uptake of Trastuzumab Biosimilars for the Treatment of HER2-Positive B): design counted as observational\nC32 (study_field, PARTIAL): PMID:34068626 (Uptake of Trastuzumab Biosimilars for the Treatment of HER2-Positive B): 354 patients were randomised or enrolled in the switching comparison. [qualifier: The claim says 354 patients were randomised or enrolled in a switching comparison. The abstract give]\nC33 (study_field, VERIFIED): PMID:34068626 (Uptake of Trastuzumab Biosimilars for the Treatment of HER2-Positive B): The study period was about 104 weeks.\nC34 (study_design, COMPUTED): PMID:38305004 (Real-world clinical scenarios during introduction of trastuzumab biosi): design counted as observational\nC36 (study_design, COMPUTED): PMID:31766021 (The Era of Therapeutic Biosimilars Has Arrived: What You Need to Know.): design counted as other\nC37 (study_design, COMPUTED): PMID:38406112 (Biosimilar in Breast Cancer: A Narrative Review.): design counted as other\nC38 (study_field, VERIFIED): PMID:38406112 (Biosimilar in Breast Cancer: A Narrative Review.): The authors' conclusion about the switch was mixed or not definitive.\nC39 (study_design, COMPUTED): PMID:31798693 (Biosimilars for breast cancer: a review of HER2-targeted antibodies in): design counted as other\nC40 (savings, COMPUTED): At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Hercessi costs $3.0255 per mg against $6.8871 for Herceptin: 56.1% less per mg before contract dis\u2026\nC41 (savings, COMPUTED): At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Herzuma costs $5.5295 per mg against $6.8871 for Herceptin: 19.7% less per mg before contract disc\u2026\nC42 (savings, COMPUTED): At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Kanjinti costs $6.3871 per mg against $6.8871 for Herceptin: 7.3% less per mg before contract disc\u2026\nC43 (savings, COMPUTED): At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Ogivri costs $2.9507 per mg against $6.8871 for Herceptin: 57.2% less per mg before contract disco\u2026\nC44 (savings, COMPUTED): At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Ontruzant costs $3.2791 per mg against $6.8871 for Herceptin: 52.4% less per mg before contract di\u2026\nC45 (savings, COMPUTED): At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Trazimera costs $1.1271 per mg against $6.8871 for Herceptin: 83.6% less per mg before contract di\u2026\nC46 (entry_timing, COMPUTED): 6 of 6 active biosimilars are currently listed in the FDA NDC Directory (earliest listing date 2019-06-11, Kanjinti).\nC47 (availability, COMPUTED): Kanjinti is listed in the FDA NDC Directory (listing since 2019-06-11; a listing date is not a launch date)\nC48 (availability, COMPUTED): Ogivri is listed in the FDA NDC Directory (listing since 2019-11-29; a listing date is not a launch date)\nC49 (availability, COMPUTED): Trazimera is listed in the FDA NDC Directory (listing since 2020-02-24; a listing date is not a launch date)\nC50 (availability, COMPUTED): Herzuma is listed in the FDA NDC Directory (listing since 2020-03-16; a listing date is not a launch date)\nC51 (availability, COMPUTED): Ontruzant is listed in the FDA NDC Directory (listing since 2021-06-01; a listing date is not a launch date)\nC52 (availability, COMPUTED): Hercessi is listed in the FDA NDC Directory (listing since 2025-01-01; a listing date is not a launch date)\nC53 (state_rule, AUTHOR_APPROVED): CA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 days: entry of product name \u2026\nC54 (state_rule, AUTHOR_APPROVED): FL: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: None in the current text found (Fla. \u2026\nC55 (state_rule, AUTHOR_APPROVED): NY: substitution of interchangeable_biologic is mandatory; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 business days: product name \u2026\nC56 (state_rule, AUTHOR_APPROVED): PA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: Within 72 hours of dispensing: produc\u2026\nC57 (state_rule, AUTHOR_APPROVED): TX: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: No later than the 3rd business day af\u2026\nC86 (product_mentions, COMPUTED): No PubMed abstract in the evidence store names Hercessi or its codes (Hercessi, trastuzumab-strf): an evidence gap, not a negative finding\nC87 (product_mentions, COMPUTED): 1 PubMed abstract(s) in the evidence store name Herzuma (as Herzuma, trastuzumab-pkrb)\nC88 (product_mentions, COMPUTED): 6 PubMed abstract(s) in the evidence store name Kanjinti (as Kanjinti, trastuzumab-anns)\nC89 (product_mentions, COMPUTED): 2 PubMed abstract(s) in the evidence store name Ogivri (as Ogivri, trastuzumab-dkst)\nC90 (product_mentions, COMPUTED): 2 PubMed abstract(s) in the evidence store name Ontruzant (as Ontruzant, trastuzumab-dttb)\nC91 (product_mentions, COMPUTED): 1 PubMed abstract(s) in the evidence store name Trazimera (as Trazimera, trastuzumab-qyyp)",
+  "products": [
+   {
+    "product": "Hercessi",
+    "score": 55.0,
+    "labels": [
+     "evidence gap",
+     "not interchangeable"
+    ],
+    "tied_with": [
+     "Ogivri",
+     "Ontruzant",
+     "Trazimera"
+    ],
+    "claim_ids": [
+     "C1",
+     "C2",
+     "C40",
+     "C52",
+     "C86"
+    ],
+    "mode": "prescriber_led",
+    "components": {
+     "evidence": 0.0,
+     "regulatory": 15.0,
+     "cost": 25.0,
+     "availability": 15.0
+    },
+    "saving_share": 0.5607,
+    "reasons": {
+     "evidence": "no verified switching study names it (no abstract in the store names it)",
+     "regulatory": "licensed biosimilar of Herceptin, not designated interchangeable (prescriber-led switch only)",
+     "cost": "saves 56.1% per unit at the benchmark (Hercessi; no annual dose set, so no per-patient-year figure)",
+     "availability": "NDC Directory listing since 2025-01-01; benchmark price exists; two or more NDCs priced"
+    },
+    "credited_studies": []
+   },
+   {
+    "product": "Ogivri",
+    "score": 55.0,
+    "labels": [
+     "evidence gap",
+     "not interchangeable"
+    ],
+    "tied_with": [
+     "Hercessi",
+     "Ontruzant",
+     "Trazimera"
+    ],
+    "claim_ids": [
+     "C7",
+     "C8",
+     "C43",
+     "C48",
+     "C89"
+    ],
+    "mode": "prescriber_led",
+    "components": {
+     "evidence": 0.0,
+     "regulatory": 15.0,
+     "cost": 25.0,
+     "availability": 15.0
+    },
+    "saving_share": 0.5716,
+    "reasons": {
+     "evidence": "no verified switching study names it (2 abstract(s) in the store name it; 2 extracted and verified (PMID:31766021, PMID:31798693) but none is a verified switching study to it)",
+     "regulatory": "licensed biosimilar of Herceptin, not designated interchangeable (prescriber-led switch only)",
+     "cost": "saves 57.2% per unit at the benchmark (Ogivri; no annual dose set, so no per-patient-year figure)",
+     "availability": "NDC Directory listing since 2019-11-29; benchmark price exists; two or more NDCs priced"
+    },
+    "credited_studies": []
+   },
+   {
+    "product": "Ontruzant",
+    "score": 55.0,
+    "labels": [
+     "evidence gap",
+     "not interchangeable"
+    ],
+    "tied_with": [
+     "Hercessi",
+     "Ogivri",
+     "Trazimera"
+    ],
+    "claim_ids": [
+     "C9",
+     "C10",
+     "C44",
+     "C51",
+     "C90"
+    ],
+    "mode": "prescriber_led",
+    "components": {
+     "evidence": 0.0,
+     "regulatory": 15.0,
+     "cost": 25.0,
+     "availability": 15.0
+    },
+    "saving_share": 0.5239,
+    "reasons": {
+     "evidence": "no verified switching study names it (2 abstract(s) in the store name it; 2 extracted and verified (PMID:38406112, PMID:31798693) but none is a verified switching study to it)",
+     "regulatory": "licensed biosimilar of Herceptin, not designated interchangeable (prescriber-led switch only)",
+     "cost": "saves 52.4% per unit at the benchmark (Ontruzant; no annual dose set, so no per-patient-year figure)",
+     "availability": "NDC Directory listing since 2021-06-01; benchmark price exists; two or more NDCs priced"
+    },
+    "credited_studies": []
+   },
+   {
+    "product": "Trazimera",
+    "score": 55.0,
+    "labels": [
+     "evidence gap",
+     "not interchangeable"
+    ],
+    "tied_with": [
+     "Hercessi",
+     "Ogivri",
+     "Ontruzant"
+    ],
+    "claim_ids": [
+     "C11",
+     "C12",
+     "C45",
+     "C49",
+     "C91"
+    ],
+    "mode": "prescriber_led",
+    "components": {
+     "evidence": 0.0,
+     "regulatory": 15.0,
+     "cost": 25.0,
+     "availability": 15.0
+    },
+    "saving_share": 0.8363,
+    "reasons": {
+     "evidence": "no verified switching study names it (1 abstract(s) in the store name it; 1 extracted and verified (PMID:31798693) but none is a verified switching study to it)",
+     "regulatory": "licensed biosimilar of Herceptin, not designated interchangeable (prescriber-led switch only)",
+     "cost": "saves 83.6% per unit at the benchmark (Trazimera; no annual dose set, so no per-patient-year figure)",
+     "availability": "NDC Directory listing since 2020-02-24; benchmark price exists; two or more NDCs priced"
+    },
+    "credited_studies": []
+   }
+  ],
+  "drug": {
+   "family": "trastuzumab",
+   "path": "biologic",
+   "route": "purple_book",
+   "reference": "Herceptin",
+   "alternatives": [
+    {
+     "brand": "Hercessi",
+     "generic_name": "trastuzumab-strf",
+     "active": true,
+     "interchangeable": false
+    },
+    {
+     "brand": "Herzuma",
+     "generic_name": "trastuzumab-pkrb",
+     "active": true,
+     "interchangeable": false
+    },
+    {
+     "brand": "Kanjinti",
+     "generic_name": "trastuzumab-anns",
+     "active": true,
+     "interchangeable": false
+    },
+    {
+     "brand": "Ogivri",
+     "generic_name": "trastuzumab-dkst",
+     "active": true,
+     "interchangeable": false
+    },
+    {
+     "brand": "Ontruzant",
+     "generic_name": "trastuzumab-dttb",
+     "active": true,
+     "interchangeable": false
+    },
+    {
+     "brand": "Trazimera",
+     "generic_name": "trastuzumab-qyyp",
+     "active": true,
+     "interchangeable": false
+    }
+   ],
+   "data_as_of": {
+    "purple_book": "2026-10",
+    "orange_book": "2026-10"
+   }
+  }
+ },
+ "research_notes": "## Drug and route\nHerceptin (trastuzumab) is an IV biologic, so the Purple Book applies. Six biosimilars are licensed: Hercessi, Herzuma, Kanjinti, Ogivri, Ontruzant and Trazimera.\n\n## Regulatory status (FDA Purple Book, October 2026)\n- All six are licensed biosimilars of trastuzumab (VERIFIED).\n- None is designated interchangeable with Herceptin (CONTRADICTED for all six).\n- Confirm in the live Purple Book before acting.\n\n## Market entry\n- Biosimilars are on the market: 6 of 6 are listed in the FDA NDC Directory (as of 2026-11-22).\n- Listing dates run from Kanjinti on 2019-06-11 to Hercessi on 2025-01-01.\n- Caveats:\n  - The listing date is the start-marketing date, not a launch date.\n  - Patent expiry dates are not in the loaded data.\n\n## Clinical switching evidence\n| Study | Design and size | Result | Verdict |\n|---|---|---|---|\n| PMID:29880292 (LILAC, ABP 980) | RCT, n=725, about 1 year of treatment | Outcome inconclusive. Lower bounds showed non-inferiority, but local-lab upper bounds exceeded the margins. Central-lab sensitivity analyses were within equivalence margins. Amgen-funded. | Design, size and endpoint VERIFIED. Duration and outcome PARTIAL. |\n| PMID:31927716 (ABP 980 cardiac safety) | RCT, n=725 | Cardiac safety \"PASS\" | VERIFIED |\n| PMID:37035469 (switch to Trastuzumab-NK) | Observational safety survey | Inconclusive on infusion reactions and cardiac dysfunction | Outcome VERIFIED. Size UNSUPPORTED, so I left it out. |\n| PMID:34068626 (cancer-center uptake) | Observational cohort, 354 patients, about 104 weeks | Real-world biosimilar uptake. Not a switching comparison. | Size PARTIAL: 354 patients received at least one trastuzumab regimen. |\n| PMID:38305004 (EU, trastuzumab-anns) | Observational chart review | Real-world introduction of the biosimilar | Size UNSUPPORTED, so I left it out. |\n\n- The only randomized trials found are ABP 980 trials. LILAC is a head-to-head comparison with reference trastuzumab.\n- No verified switch-back or discontinuation rate was extracted.\n\n## Cost scenarios\n- Price source: Medicare Part B payment limit (ASP-based), October 2026. It is not acquisition cost.\n- Reference price for Herceptin is $6.8871 per mg. Biosimilar prices per mg:\n\n| Biosimilar | Price per mg |\n|---|---|\n| Trazimera | $1.1271 |\n| Ogivri | $2.9507 |\n| Hercessi | $3.0255 |\n| Ontruzant | $3.2791 |\n| Herzuma | $5.5295 |\n| Kanjinti | $6.3871 |\n\n- All six are priced below Herceptin on this benchmark, so no break-even discount applies.\n- The calculator output gave per-mg prices only. It gave no annual quantity per patient, so I can't state savings ranges or per-patient-year figures.\n- The scenario defaults are unvalidated assumptions: 100 patients, 50/75/90% conversion, and 0\u201330% contract discounts.\n- Switch-back is not applied.\n\n## State substitution rules\nThese rules are written for interchangeable biologics. No trastuzumab biosimilar is interchangeable, so they would not apply to automatic pharmacy-level substitution. Prescriber-driven formulary switching is a different pathway that these rules don't cover.\n- **CA:** Substitution permitted. The prescriber can block it. Notice is due within 5 days. Cal. Bus. & Prof. Code \u00a7 4073.5.\n- **FL:** Permitted. The prescriber can block it and the patient can refuse. No prescriber notice found. Fla. Stat. \u00a7 465.0252.\n- **NY:** Mandatory. The prescriber can block it. Notice is due within 5 business days. N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5).\n- **PA:** Permitted. The prescriber can block it and the patient can refuse. Notice is due within 72 hours. 35 P.S. \u00a7 960.3(a.1)\u2013(a.3).\n- **TX:** Permitted. The prescriber can block it and the patient can refuse. Notice is due by the 3rd business day. Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051.\n- All state rules are as of 2026-11-20.\n\n## Flags for the pharmacist\n- Send-backs: three fields were UNSUPPORTED and I left them out (PMID:29880292 drug_family, PMID:37035469 population size, PMID:38305004 population size).\n- PARTIAL qualifiers: LILAC duration and outcome, and the size of the PMID:34068626 cohort, are reported with the qualifiers above.\n- The RCT evidence is for ABP 980 (Kanjinti), and Amgen funded LILAC.\n- The RCT outcome was inconclusive on local-lab review.\n\n## Gaps\n- Patient fit, switch strategy and cost inputs are not covered (the plan's gaps).\n- Hercessi had no relevant studies (LOW_RELEVANCE).\n- I extracted only 5 studies. Dedicated single-switch studies are limited, and I did not extract or verify the other product-specific studies, such as HLX02, EG12014 and the CT-P6/SB3/PF-05280014 trials.\n- Patent or launch dates, annual quantity and acquisition cost are missing.\n- I made no switch recommendation, because that is a later phase.",
+ "memory": {
+  "previous": null,
+  "changes": [],
+  "notes": [],
+  "stored": true
+ }
+}

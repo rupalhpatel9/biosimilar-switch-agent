@@ -1,0 +1,37 @@
+Phase 8.5 beam check — 2026-11-20 — remicade (phase8_claimpack_remicade_2026-11-20.json)
+engine langgraph; outcome SELECTED; depth 3; stop none; 66.0 s; $0.27339 (generator 6 calls/1 retries $0.26447; critic 6 calls/0 retries $0.00892)
+errors: none; unresolved: none
+limits: {'width': 3, 'depth': 3, 'min_score': 2.5, 'tie': 0.2, 'max_seconds': 150, 'max_cost_usd': 0.6}
+
+SELECTED L3-2.1.1: Start new patients on the alternative; current patients opt in, phased → Inflectra (prescriber-led switch) → Opt-in phased by indication evidence  weighted 3.346 runs [3.346, 3.346]
+   conditions: {'timing': 'Open rheumatology and spondyloarthritis opt-in first, then IBD opt-in after the first review confirms retention is acceptable.', 'phasing': 'Run separate cohorts by indication, with IBD staged after the rheumatology cohorts and each cohort reviewed before the next opens.', 'exclusions': ['Patients with a prior failed switch', 'Patients with active flare or recent dose escalation', 'Indications with little or no switching evidence in the cited claims, including paediatric patients unless a specialist agrees'], 'monitoring': 'Review disease-specific activity scores and treatment retention per indication, and compare IBD retention with the mixed discontinuation findings.', 'switch_back': 'Each indication cohort has a defined prescriber-led route back to the reference product, triggered by disease worsening or an adverse event judged related to the switch.'}
+   tied with: ['L3-2.2.1']
+
+node        status    weighted  runs             flags / reason / decision
+L1-1        kept         2.982  [2.982, 2.982]     | Switch stable current patients and start new patients on the alternative, phased
+L1-2        kept          3.24  [3.24, 3.24]       | Start new patients on the alternative; current patients opt in, phased
+L1-3        fallback      None                    defer is reported as the fallback, not expanded | Defer: keep the reference product for now and revisit
+L2-2.1      kept         3.396  [3.146, 3.646]     | ts on the alternative; current patients opt in, phased → Inflectra (prescriber-led switch)
+L2-2.2      kept          3.19  [2.94, 3.44]      within 0.2 of L2-1.1; lower risk ranks first | ts on the alternative; current patients opt in, phased → Renflexis (prescriber-led switch)
+L2-2.3      pruned         1.4  [1.3, 1.5]        weighted score 1.4 below 2.5 | ients on the alternative; current patients opt in, phased → Avsola (prescriber-led switch)
+L2-1.1      pruned       3.044  [2.794, 3.294]    outside the beam (rank 4 of 4) | ents and start new patients on the alternative, phased → Inflectra (prescriber-led switch)
+L2-1.2      kept         3.032  [2.682, 3.382]    within 0.2 of L2-1.1; lower risk ranks first | ents and start new patients on the alternative, phased → Renflexis (prescriber-led switch)
+L2-1.3      pruned         1.2  [1.1, 1.3]        weighted score 1.2 below 2.5 | atients and start new patients on the alternative, phased → Avsola (prescriber-led switch)
+L3-2.1.1    selected     3.346  [3.346, 3.346]     |  opt in, phased → Inflectra (prescriber-led switch) → Opt-in phased by indication evidence
+L3-2.1.2    kept         2.946  [3.046, 2.846]    tie at the beam edge: kept | ased → Inflectra (prescriber-led switch) → Opt-in with drug-level and retention monitoring
+L3-2.2.1    kept          3.29  [3.14, 3.44]      tied with the selected node: both go to the committee | nflexis (prescriber-led switch) → Phased by indication, rheumatoid arthritis and IBD first
+L3-2.2.2    pruned        2.89  [2.84, 2.94]      outside the beam (rank 5 of 7) | → Renflexis (prescriber-led switch) → Opt-in with team counselling to limit nocebo effects
+L3-1.2.1    kept         3.132  [2.882, 3.382]     |  alternative, phased → Renflexis (prescriber-led switch) → Phased by indication, IBD first
+L3-1.2.2    pruned       2.632  [2.582, 2.682]    outside the beam (rank 7 of 7) | hased → Renflexis (prescriber-led switch) → New starts first, then stable current patients
+L3-1.2.3    pruned       2.732  [2.582, 2.882]    outside the beam (rank 6 of 7) | ive, phased → Renflexis (prescriber-led switch) → Structured switch with nocebo mitigation
+
+run log:
+   {'agent': 'Thought generator', 'level': 1, 'from': 'Beam controller', 'to': 'Critic', 'nodes': 3, 'seconds': 16.2}
+   {'agent': 'Critic', 'level': 1, 'from': 'Thought generator', 'to': 'Beam controller', 'scored': 2, 'seconds': 3.0}
+   {'agent': 'Beam controller', 'level': 1, 'kept': ['L1-2', 'L1-1'], 'pruned': []}
+   {'agent': 'Thought generator', 'level': 2, 'from': 'Beam controller', 'to': 'Critic', 'nodes': 6, 'seconds': 12.6}
+   {'agent': 'Critic', 'level': 2, 'from': 'Thought generator', 'to': 'Beam controller', 'scored': 6, 'seconds': 5.3}
+   {'agent': 'Beam controller', 'level': 2, 'kept': ['L2-2.1', 'L2-2.2', 'L2-1.2'], 'pruned': ['L2-2.3', 'L2-1.1', 'L2-1.3']}
+   {'agent': 'Thought generator', 'level': 3, 'from': 'Beam controller', 'to': 'Critic', 'nodes': 7, 'seconds': 21.3}
+   {'agent': 'Critic', 'level': 3, 'from': 'Thought generator', 'to': 'Beam controller', 'scored': 7, 'seconds': 7.3}
+   {'agent': 'Beam controller', 'level': 3, 'kept': ['L3-2.1.1', 'L3-2.2.1', 'L3-1.2.1', 'L3-2.1.2'], 'pruned': ['L3-2.2.2', 'L3-1.2.2', 'L3-1.2.3']}

@@ -1,0 +1,69 @@
+Question: Is it safe to switch stable patients from Remicade to a biosimilar infliximab?
+Session 60802ab2-db9f-4503-afea-f253e7fb862f (stored: True)
+
+[01] THOUGHT  Thought: Start by resolving the drug name.   (2576/69 tok, $0.0058)
+[02] ACTION   resolve_drug({'name': 'Remicade'})
+[03] OBSERVE  resolve_drug: EXACT route=purple_book family=infliximab reference=Remicade   (641 ms)
+[04] THOUGHT  (no text)   (3369/823 tok, $0.0150)
+[05] ACTION   regulatory_status({'product': 'Avsola', 'assertion': 'biosimilar_of', 'reference': 'infliximab'})
+[06] OBSERVE  regulatory_status: VERIFIED claim=Avsola is a licensed biosimilar of infliximab. reason=Avsola is licensed under 351(k) with reference infliximab.   (176 ms)
+[07] ACTION   regulatory_status({'product': 'Avsola', 'assertion': 'interchangeable', 'reference': 'infliximab'})
+[08] OBSERVE  regulatory_status: CONTRADICTED claim=Avsola is designated interchangeable with infliximab. reason=Avsola is a biosimilar but not designated interchangeable.   (176 ms)
+[09] ACTION   regulatory_status({'product': 'Inflectra', 'assertion': 'biosimilar_of', 'reference': 'infliximab'})
+[10] OBSERVE  regulatory_status: VERIFIED claim=Inflectra is a licensed biosimilar of infliximab. reason=Inflectra is licensed under 351(k) with reference infliximab.   (235 ms)
+[11] ACTION   regulatory_status({'product': 'Inflectra', 'assertion': 'interchangeable', 'reference': 'infliximab'})
+[12] OBSERVE  regulatory_status: CONTRADICTED claim=Inflectra is designated interchangeable with infliximab. reason=Inflectra is a biosimilar but not designated interchangeable.   (179 ms)
+[13] ACTION   regulatory_status({'product': 'Renflexis', 'assertion': 'biosimilar_of', 'reference': 'infliximab'})
+[14] OBSERVE  regulatory_status: VERIFIED claim=Renflexis is a licensed biosimilar of infliximab. reason=Renflexis is licensed under 351(k) with reference infliximab.   (177 ms)
+[15] ACTION   regulatory_status({'product': 'Renflexis', 'assertion': 'interchangeable', 'reference': 'infliximab'})
+[16] OBSERVE  regulatory_status: CONTRADICTED claim=Renflexis is designated interchangeable with infliximab. reason=Renflexis is a biosimilar but not designated interchangeable.   (345 ms)
+[17] ACTION   search_evidence({'k': 8, 'query': 'switching from Remicade to a biosimilar infliximab: efficacy and safety'})
+[18] OBSERVE  search_evidence: OK n=8 top=PMID:30411382, PMID:27130908, PMID:29753532, PMID:31939063   (9953 ms)
+[19] ACTION   search_evidence({'k': 8, 'query': 'infliximab biosimilar non-medical switch outcomes'})
+[20] OBSERVE  search_evidence: OK n=8 top=PMID:31970610, PMID:28502609, PMID:33070332, PMID:29606564   (4629 ms)
+[21] ACTION   search_evidence({'k': 8, 'query': 'switching to Avsola (infliximab) from the reference product'})
+[22] OBSERVE  search_evidence: OK n=8 top=PMID:30411382, PMID:39046007, PMID:42690624, PMID:31019554   (4780 ms)
+[23] THOUGHT  (no text)   (7864/120 tok, $0.0169)
+[24] ACTION   extract_and_verify({'question': 'Efficacy and safety outcomes of switching stable patients from originator infliximab (Remicade) to biosimilar infliximab: study design, sample size, duration, disease worsening, adverse events, immunogenicity'})
+[25] OBSERVE  extract_and_verify: OK n_studies=5 cost_usd=0.0411 send_backs=2   (23841 ms)
+[26] THOUGHT  Thought: One send-back allows a targeted search (drug family of PMID:41247367), so I'll run it.   (10354/222 tok, $0.0229)
+[27] ACTION   search_evidence({'k': 3, 'query': 'Biosimilar switching in IBD meta-analysis 10,812 patients infliximab versus adalimumab'})
+[28] OBSERVE  search_evidence: OK n=3 top=PMID:41247367, PMID:38979696, PMID:38314175   (4778 ms)
+[29] THOUGHT  final answer after the step limit   (9273/1897 tok, $0.0375)
+
+STATUS: stopped_steps
+tool calls 12 · tokens 45689/6728 · est $0.139 · 78.3 s
+queries tried: 'switching from Remicade to a biosimilar infliximab: efficacy and safety' -> 8; 'infliximab biosimilar non-medical switch outcomes' -> 8; 'switching to Avsola (infliximab) from the reference product' -> 8; 'Efficacy and safety outcomes of switching stable patients from originator infliximab (Remicade) to biosimilar infliximab: study design, sample size, duration, disease worsening, adverse events, immunogenicity' -> 5; 'Biosimilar switching in IBD meta-analysis 10,812 patients infliximab versus adalimumab' -> 3
+gaps: patent_timing; cost_analysis; state_rules; patient_fit; switch_strategy
+
+ANSWER
+------
+**Drug and route**
+Remicade (infliximab), a biologic, checked through the FDA Purple Book route.
+
+**Regulatory status (FDA Purple Book 2026-10)**
+- Avsola (infliximab-axxq): licensed biosimilar of infliximab, VERIFIED. Interchangeable designation: CONTRADICTED (biosimilar, not designated interchangeable).
+- Inflectra (infliximab-dyyb): licensed biosimilar, VERIFIED. Interchangeable: CONTRADICTED (not designated).
+- Renflexis (infliximab-abda): licensed biosimilar, VERIFIED. Interchangeable: CONTRADICTED (not designated).
+- Ixifi (infliximab-qbtx) is listed as inactive, and I did not run a check on it.
+- This is a snapshot, so confirm in the live Purple Book. Approval is not the same as commercial availability.
+
+**Clinical switching evidence**
+- **NOR-SWITCH (PMID:28502609):** RCT, n=482, 52 weeks, switch from originator to CT-P13. The primary endpoint was disease worsening. Outcome PASS, VERIFIED. Indications covered axSpA, CD, PsA, PsO, RA and UC.
+- **NOR-SWITCH extension (PMID:30762274):** open-label extension, n=380, 78 weeks, originator to CT-P13. Outcome PASS, VERIFIED. Funding "government-funded" is PARTIAL.
+- **Systematic review (PMID:29753532):** IBD, n=1326, Remicade to CT-P13. Outcome PASS is PARTIAL.
+- **Systematic review and meta-analysis (PMID:41247367):** IBD (CD and UC), n=10,812, originators to biosimilars. Discontinuation rate 13%, VERIFIED. Outcome PASS is PARTIAL.
+- **Systematic review (PMID:38979696):** IBD, originator infliximab to biosimilar. Design is VERIFIED. I have left its outcome out (see flags).
+
+**Flags for the pharmacist**
+- **PMID:38979696:** the extracted outcome ("INCONCLUSIVE") was CONTRADICTED. The tool's note says the conclusion reports most studies found clinical equivalence with no unexpected serious AEs, and that data on multiple switches are limited. The note was truncated, so please review the source directly.
+- **PMID:41247367:** the drug family "infliximab and adalimumab" is UNSUPPORTED. A targeted search did not resolve it. Do not assume its pooled results apply to infliximab alone.
+- **PARTIAL outcomes (PMID:41247367, PMID:29753532):** the qualifiers were not detailed. Treat the PASS results as qualified until the pharmacist checks the sources.
+- **Funding for PMID:30762274:** only "government-funded" is confirmed.
+
+**Gaps**
+- Plan gaps: patent timing, cost analysis, state rules, patient fit, switch strategy.
+- I found no Avsola-specific switching study. The search for it returned general infliximab switching literature.
+- Items retrieved by title only and not verified: nocebo effect (PMID:29368188), multiple switches (PMID:39046007), switchback (PMID:42690624), and real-world or mandatory switch cohorts (PMID:39139221, PMID:38153865).
+- Safety of multiple or repeated switches is not verified.
+- No switch recommendation is made here, as that belongs to a later phase.

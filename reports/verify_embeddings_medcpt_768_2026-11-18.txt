@@ -1,0 +1,46 @@
+== Installation  (2026-11-18)
+python 3.15.2 | OpenSSL 4.1.0 23 Oct 2026 | macOS-27.2.1-arm64-arm-64bit-Mach-O
+  sentence-transformers  6.3.0
+  transformers           5.23.0
+  torch                  2.15.0
+  psycopg                3.3.9
+  numpy                  2.5.5
+  huggingface-hub        2.4.0
+  model cache  NeuML--pubmedbert-base-embeddings    present, 878 MB
+  model cache  ncbi--MedCPT-Article-Encoder         present, 878 MB
+  model cache  ncbi--MedCPT-Query-Encoder           present, 878 MB
+  model cache  ncbi--MedCPT-Cross-Encoder           present, 1754 MB
+checking table for: medcpt_768 (ncbi/MedCPT-Article-Encoder + ncbi/MedCPT-Query-Encoder), distance inner_product, active model: medcpt_768
+
+== Database
+pgvector extension      0.8.2
+migration 004 applied   True
+registry: pubmedbert_768     NeuML/pubmedbert-base-embeddings     dims=768 active=False created=2026-11-18 01:27
+registry: medcpt_768         ncbi/MedCPT-Article-Encoder + ncbi/MedCPT-Query-Encoder dims=768 active=True created=2026-11-18 03:51
+embedding tables        ['chunk_embedding_medcpt_768', 'chunk_embedding_pubmedbert_768']
+columns                 {'chunk_id': 'bigint', 'part': 'smallint', 'embedding': 'vector(768)', 'embedded_at': 'timestamp with time zone'}
+primary key             PRIMARY KEY (chunk_id, part)
+index                   chunk_embedding_medcpt_768_pkey: btree (chunk_id, part)
+index                   chunk_embedding_medcpt_768_hnsw: hnsw (embedding vector_cosine_ops)
+
+== Coverage
+chunks in evidence.chunk 2199 | chunks embedded 2199 | missing 0
+windows (rows)           3481 | most windows in one chunk 5
+embedded_at              first 2026-11-18 03:51:46.050541+00:00 | last 2026-11-18 16:11:26.824041+00:00
+   rows embedded on 2026-11-18: 3481
+   clinicaltrials  chunks   484  windows   703
+   label           chunks   775  windows  1336
+   pubmed          chunks   940  windows  1442
+chunks with a gap in part numbers   0
+
+== Vector sanity
+dims 768..768 (expect 768) | L2 norm 8.2720..9.5695 (raw vectors, any norm; expect no zeros)
+identical vectors shared by >1 window   190
+NOR-SWITCH (PMID 28502609) chunks/windows   [(661, 2)]
+re-embed check: stored vs fresh vector cosine similarity 1.000000 (expect ~1.000000)
+
+== Corpus families (wrong-drug test is only meaningful with more than one)
+   biologic:infliximab  452 documents
+   biologic:insulin glargine  325 documents
+   small_molecule:atorvastatin  278 documents
+   biologic:insulin lispro  72 documents

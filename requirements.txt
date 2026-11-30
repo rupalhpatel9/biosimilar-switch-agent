@@ -1,0 +1,15 @@
+# Data layer (Phases 1-2)
+psycopg[binary]>=3.1
+certifi
+sentence-transformers
+# Extractor (Phase 3): schemas + the Claude backend. Ollama is called over HTTP with the standard library.
+pydantic>=2
+anthropic
+# Orchestrator (Phase 5): LangChain control flow, Claude through LangChain, LangGraph for the ReAct loop
+langchain>=1.5
+langchain-core>=1.8
+langchain-anthropic>=1.7
+langgraph>=1.2
+# Tests (pytest for the Phase 6 tests; the rest also run with unittest)
+pytest
+mcp>=1.0,<3                      # Phase 10.4 read-only memory server (switchagent/memory/mcp_server.py)

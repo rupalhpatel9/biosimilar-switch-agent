@@ -1,0 +1,193 @@
+{
+  "run": "extract_claude-haiku-5-5_dev_20261118_2302.jsonl",
+  "model": "anthropic:claude-haiku-5-5",
+  "split": "dev",
+  "gold_reviewed": true,
+  "micro": {
+    "precision": 0.9591836734693877,
+    "recall": 0.94,
+    "f1": 0.9494949494949495
+  },
+  "quote_validity": 1.0,
+  "made_up_rate": 0.0,
+  "targets": {
+    "micro_f1": 0.8,
+    "quote_validity": 0.95,
+    "made_up_rate": 0.05
+  },
+  "verdict": {
+    "micro_f1": true,
+    "quote_validity": true,
+    "made_up_rate": true
+  },
+  "per_field": {
+    "drug_family": {
+      "tp": 6,
+      "p_rep": 6,
+      "g_rep": 6,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 6,
+      "n": 6
+    },
+    "switch_from": {
+      "tp": 3,
+      "p_rep": 4,
+      "g_rep": 4,
+      "g_nr": 2,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 1,
+      "nr_ok": 2,
+      "q_ok": 4,
+      "n": 6
+    },
+    "switch_to": {
+      "tp": 4,
+      "p_rep": 4,
+      "g_rep": 4,
+      "g_nr": 2,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 2,
+      "q_ok": 4,
+      "n": 6
+    },
+    "indications": {
+      "tp": 6,
+      "p_rep": 6,
+      "g_rep": 6,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 6,
+      "n": 6
+    },
+    "design": {
+      "tp": 6,
+      "p_rep": 6,
+      "g_rep": 6,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 6,
+      "n": 6
+    },
+    "population_size": {
+      "tp": 6,
+      "p_rep": 6,
+      "g_rep": 6,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 6,
+      "n": 6
+    },
+    "duration_weeks": {
+      "tp": 5,
+      "p_rep": 6,
+      "g_rep": 6,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 1,
+      "nr_ok": 0,
+      "q_ok": 6,
+      "n": 6
+    },
+    "primary_endpoint": {
+      "tp": 3,
+      "p_rep": 3,
+      "g_rep": 3,
+      "g_nr": 3,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 3,
+      "q_ok": 3,
+      "n": 6
+    },
+    "outcome": {
+      "tp": 6,
+      "p_rep": 6,
+      "g_rep": 6,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 6,
+      "n": 6
+    },
+    "discontinuation_rate": {
+      "tp": 1,
+      "p_rep": 1,
+      "g_rep": 2,
+      "g_nr": 4,
+      "made_up": 0,
+      "missed": 1,
+      "wrong": 0,
+      "nr_ok": 4,
+      "q_ok": 1,
+      "n": 6
+    },
+    "funding_source": {
+      "tp": 1,
+      "p_rep": 1,
+      "g_rep": 1,
+      "g_nr": 5,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 5,
+      "q_ok": 1,
+      "n": 6
+    }
+  },
+  "indication_keys": {
+    "tp": 15,
+    "p": 15,
+    "g": 15
+  },
+  "status_counts": {
+    "retried_ok": 32,
+    "ok": 17,
+    "not_reported": 17
+  },
+  "mean_seconds": 3.64,
+  "input_tokens": 41887,
+  "output_tokens": 5765,
+  "mismatches": [
+    {
+      "study_id": "PMID:28502609",
+      "field": "discontinuation_rate",
+      "gold": 3.0,
+      "model": "not reported",
+      "why": "missed (not_reported)"
+    },
+    {
+      "study_id": "PMID:29368188",
+      "field": "duration_weeks",
+      "gold": 52.2,
+      "model": 39.0,
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:35471721",
+      "field": "switch_from",
+      "gold": "Lantus insulin glargine (IGlar)",
+      "model": "IGlar",
+      "why": "wrong value"
+    }
+  ]
+}

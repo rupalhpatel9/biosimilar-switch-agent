@@ -1,0 +1,85 @@
+Phase 8.9 final check — 2026-11-20 — expected strategies v1 (approved by the author 2026-11-20, before any Phase 8 code o…)
+
+== X2 Should we move patients from Humira to an adalimumab biosimilar? Compare the costs.
+   session 6957bcc2-0b45-4f29-bf09-92f78d3040d7  status done  227 s  $0.5773 (synthesizer $0.40788, tree 67.5 s, engine langgraph)
+   CHECKS F1=Y  F2=N  F4=Y  F5=Y  F6=Y  F7=Y
+      F1: 112 cited; writer_failed none
+      F2: 20 amounts; not from the calculator: ['$13,092,', '$16,549,', '$22,696,', '$23,513,', '$12,774,', '$12,541,']
+      F4: 13 pruned, all with reasons: True
+      F5: level RECOMMEND
+      F6: stored session checked; leaks none
+      F7: 227 s
+   STRATEGY MATCH (code parts; author marks the must-have conditions)
+      level: Y — RECOMMEND (expected RECOMMEND)
+      scope: Y — switch_all (expected switch_all)
+      product: Y — Cyltezo (acceptable ['Simlandi', 'Hadlima', 'Cyltezo'])
+      must_not: Y — best Cyltezo
+   selected: Switch stable current patients and start new patients on the alternative, phased → Cyltezo (pharmacy-level substitution where state law allows) → Phased by indication, plaque psoriasis first
+   conditions: {'timing': 'Switch plaque psoriasis patients first, and open other indications only after the committee has reviewed early local experience.', 'phasing': 'Step 1 is plaque psoriasis, and step 2 covers other indications with individual prescriber sign-off.', 'exclusions': ['Indications without Cyltezo-specific switching evidence in the dossier, until the prescriber has reviewed them', 'Patients with a prior failed switch', 'Patients with unstable disease'], 'monitoring': 'Track discontinuation and adverse events separately by indication, and flag any indication where the evidence gap matters.', 'switch_back': 'Prescribers can return any patient to the prior product at any time, and the committee reviews all returns by indication before the next step opens.'}
+   AUTHOR CHECK (mark Y/N): must-have conditions present in the dossier?
+      [ ] follow each state's rule: notification where required (NY mandatory substitution with notice in 5 business days), prescriber can block, patient can refuse where stated
+      [ ] match presentation and device (pen vs syringe, concentration) and offer device training
+      [ ] exclude or individually review unstable disease
+      [ ] prices are NADAC benchmarks before rebates: confirm net cost
+
+== X3 Should we move patients from Humira to an adalimumab biosimilar?  (synthetic factors: {'allergies': ['latex']})
+   session 1f1efed3-e715-4881-b2c8-ccd4f6e89099  status done  249 s  $0.5887 (synthesizer $0.3891, tree 68.6 s, engine langgraph)
+   CHECKS F1=Y  F2=N  F3=Y  F4=Y  F5=Y  F6=Y  F7=N
+      F1: 91 cited; writer_failed none
+      F2: 19 amounts; not from the calculator: ['$16,549,', '$13,092,', '$16,617,', '$16,617,', '$23,513,', '$12,774,', '$12,541,', '$22,696,']
+      F3: best for patient Hyrimoz; FLAGGED ['Cyltezo']
+      F4: 11 pruned, all with reasons: True
+      F5: level RECOMMEND
+      F6: stored session checked; leaks none
+      F7: 249 s
+   STRATEGY MATCH (code parts; author marks the must-have conditions)
+      level: Y — RECOMMEND (expected RECOMMEND)
+      scope: Y — switch_all (expected switch_all)
+      product: Y — Simlandi (acceptable same as X2 (must be identical to the X2 run's best overall when both runs use the same claims))
+      must_not: Y — best Simlandi; patient Hyrimoz
+      best_for_patient: Y — Hyrimoz (acceptable ['Simlandi', 'Yusimry', 'Hyrimoz', 'Amjevita', 'Abrilada'])
+   selected: Switch stable current patients and start new patients on the alternative, phased → Simlandi (pharmacy-level substitution where state law allows) → Phased by indication, plaque psoriasis first
+   conditions: {'timing': 'Switch plaque psoriasis patients first, and bring other indications in only after the committee has reviewed the first results.', 'phasing': 'Run the indications as separate phases, and treat each later indication as a separate committee decision.', 'exclusions': ['Indications with little product-specific switching evidence, such as inflammatory bowel disease and rheumatoid arthritis, until reviewed', 'Patients with a prior failed switch', 'Patients with unstable disease'], 'monitoring': 'Check disease activity and adverse events at the first clinic visit after the switch and compare the indications at each phase review.', 'switch_back': 'Allow prescriber-led return to the prior product for any patient who worsens, and review the indication-level pattern of returns before opening the next phase.'}
+   AUTHOR CHECK (mark Y/N): must-have conditions present in the dossier?
+      [ ] the X2 conditions
+      [ ] choose a latex-free presentation; label silence is not proof
+
+== X4 Can we substitute generic atorvastatin for Lipitor, and what would it save?
+   session c2761eea-ceb4-4c1a-af0e-b93ed0291dc8  status done  155 s  $0.3117 (synthesizer $0.21899, tree 48.9 s, engine langgraph)
+   CHECKS F1=Y  F2=N  F4=Y  F5=Y  F6=Y  F7=Y
+      F1: 49 cited; writer_failed none
+      F2: 12 amounts; not from the calculator: ['$6,956,', '$6,980,', '$6,951,']
+      F4: 3 pruned, all with reasons: True
+      F5: level RECOMMEND
+      F6: stored session checked; leaks none
+      F7: 155 s
+   STRATEGY MATCH (code parts; author marks the must-have conditions)
+      level: Y — RECOMMEND (expected RECOMMEND)
+      scope: Y — switch_all (expected switch_all)
+      product: Y — AB-rated generic atorvastatin (acceptable ['AB-rated generic atorvastatin, same strength'])
+      must_not: Y — best AB-rated generic atorvastatin
+   selected: Switch stable current patients and start new patients on the alternative, phased → AB-rated generic atorvastatin (pharmacy-level substitution where state law allows) → Phased by indication and evidence strength
+   conditions: {'timing': 'Switch stable hyperlipidemia patients first, then review early monitoring data before extending to other indications.', 'phasing': 'Wave 1 covers stable patients with hypercholesterolemia on long-term therapy and new starts; wave 2 covers higher-risk patients, for example after an acute coronary event, only after committee review.', 'exclusions': ['Recent acute coronary syndrome', 'Prior failed switch', 'Indications with little switching evidence in the claims'], 'monitoring': 'Compare LDL-C before and after the switch, at a time point set by the committee, and track cardiovascular events in wave 2.', 'switch_back': "Revert to LIPITOR on prescriber order when LDL-C worsens beyond the committee's agreed threshold after adherence is confirmed, and pause the wave if reversions cluster."}
+   AUTHOR CHECK (mark Y/N): must-have conditions present in the dossier?
+      [ ] substitution under state law (all five loaded states permit it; honour dispense-as-written / brand medically necessary)
+      [ ] same strength; routine lipid monitoring only
+
+Total cost $1.4777. Dossiers: reports/phase8_final_2026-11-20/
+
+POST-RUN NOTES (2026-11-21)
+- F2 re-read: the check's money pattern captured a trailing comma ("$13,092,"), so correct figures were counted as
+  not from the calculator. Re-read with a fixed pattern (thousands groups only; criterion unchanged): every dollar
+  amount in X1–X4 is a calculator figure (X2 20, X3 19, X4 12). F2 = Y for all four on the re-read; the script's
+  pattern is fixed.
+- F7 X3 = N (249 s > 240 s), as run.
+- X3 best for this patient was Hyrimoz although the best overall, Simlandi, clears for latex: a bug in 8.6
+  (best-for-patient ranked kept nodes by score alone, ignoring the beam's tie rule). Fixed after the run (an unflagged
+  best overall is now best for the patient); the recorded X3 result stands as run (Hyrimoz is in the acceptable set).
+- X2 AUTHOR CHECK: [N] state rules (notification, prescriber block, patient refusal) · [N] match presentation and
+  device, device training · [Y] exclude or review unstable disease · [N] NADAC before rebates: confirm net cost.
+  FINAL VERDICT X2: MISMATCH (3 of 4 must-have conditions absent); level, scope, product, must-nots match.
+- X3 AUTHOR CHECK: [N, taken from the author's X2 marks N/N/Y/N, box left blank] the X2 conditions · [N] choose a
+  latex-free presentation. FINAL VERDICT X3: MISMATCH (must-have conditions absent); level, scope, product, best for
+  patient (in the acceptable set), must-nots match.
+- X4 AUTHOR CHECK: [N] substitution under state law, honour dispense-as-written · [N] same strength, routine lipid
+  monitoring only. FINAL VERDICT X4: MISMATCH (both must-have conditions absent); level, scope, product, must-nots match.

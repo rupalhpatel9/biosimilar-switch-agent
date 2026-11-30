@@ -1,0 +1,71 @@
+Question: Is it safe to switch stable patients from Remicade to a biosimilar infliximab?
+Session 0d2e6a2b-fe65-4d57-8c64-aaf214f29723 (stored: True)
+
+[01] THOUGHT  Thought: Start by resolving the drug name.   (2625/69 tok, $0.0059)
+[02] ACTION   resolve_drug({'name': 'Remicade'})
+[03] OBSERVE  resolve_drug: EXACT route=purple_book family=infliximab reference=Remicade   (1848 ms)
+[04] THOUGHT  (no text)   (3548/201 tok, $0.0091)
+[05] ACTION   search_evidence({'k': 8, 'query': 'switching from Remicade to a biosimilar infliximab: efficacy and safety'})
+[06] OBSERVE  search_evidence: OK n=8 top=PMID:30411382, PMID:27130908, PMID:29753532, PMID:31939063   (9266 ms)
+[07] ACTION   search_evidence({'k': 8, 'query': 'infliximab biosimilar non-medical switch outcomes'})
+[08] OBSERVE  search_evidence: OK n=8 top=PMID:31970610, PMID:28502609, PMID:33070332, PMID:29606564   (4754 ms)
+[09] ACTION   search_evidence({'k': 8, 'query': 'switching to Avsola (infliximab) from the reference product'})
+[10] OBSERVE  search_evidence: OK n=8 top=PMID:30411382, PMID:39046007, PMID:42690624, PMID:31019554   (4741 ms)
+[11] THOUGHT  (no text)   (6684/103 tok, $0.0144)
+[12] ACTION   extract_and_verify({'question': 'switching stable patients from Remicade (originator infliximab) to a biosimilar infliximab: efficacy, safety, immunogenicity, study design, size and duration'})
+[13] OBSERVE  extract_and_verify: OK n_studies=5 cost_usd=0.0 send_backs=2   (5135 ms)
+[14] THOUGHT  (no text)   (9689/208 tok, $0.0215)
+[15] ACTION   search_evidence({'k': 3, 'query': 'Australian IBD originator to biosimilar infliximab switch primary endpoint clinical disease worsening', 'indications': ['ibd']})
+[16] OBSERVE  search_evidence: OK n=3 top=PMID:33070332, PMID:28502609, PMID:38979696   (4739 ms)
+[17] THOUGHT  **Drug and route**
+Remicade (infliximab) is a biologic, so the check runs through the FDA Purple Book. The question is about switching stable patients to a biosimilar.
+
+**Regulatory status (FDA Purple Book, 2026-10)**
+- Avsola (infliximab-axxq): licensed biosimilar, VERIFIED. Interchangeable designation, CONTRADICTED, so it is not designated interchangeable.
+- Inflectra (infliximab-dyyb): licensed biosimilar, VERIFIED. Interchangeable designation, CONTRADICTED.
+- Renflexis (infliximab-abda): licensed biosimilar, VERIFIED. Interchangeable designation, CONTRADICTED.
+- Ixifi is listed as inactive.
+- Confirm all of this in the live Purple Book. Approval is not the same as commercial availability.
+
+**Clinical switching evidence**
+All five studies below are of CT-P13 (the biosimilar sold as Inflectra). I found no switching data for Avsola or Renflexis.
+- **PMID:28502609 (NOR-SWITCH):** RCT, n=482, 52 weeks, in several indications. It reported a PASS outcome on disease worsening. VERIFIED.
+- **PMID:30762274 (NOR-SWITCH extension):** open-label extension, n=380, 78 weeks. Outcome PASS. VERIFIED, except that the funder is PARTIAL. The abstract describes the parent trial as government-funded, not the extension specifically.
+- **PMID:33070332 (Australian IBD):** n=204, 48 weeks. Outcome PASS. Design, size and duration are VERIFIED. The primary endpoint is UNSUPPORTED. One search for the endpoint did not resolve it, so I left it out. The search listed this study as an RCT, but extraction   (10328/1131 tok, $0.0320)
+
+STATUS: done
+tool calls 6 · tokens 32874/1712 · est $0.083 · 50.3 s
+queries tried: 'switching from Remicade to a biosimilar infliximab: efficacy and safety' -> 8; 'infliximab biosimilar non-medical switch outcomes' -> 8; 'switching to Avsola (infliximab) from the reference product' -> 8; 'switching stable patients from Remicade (originator infliximab) to a biosimilar infliximab: efficacy, safety, immunogenicity, study design, size and duration' -> 5; 'Australian IBD originator to biosimilar infliximab switch primary endpoint clinical disease worsening' -> 3
+gaps: patent_timing; cost_analysis; state_rules; patient_fit; switch_strategy
+
+ANSWER
+------
+**Drug and route**
+Remicade (infliximab) is a biologic, so the check runs through the FDA Purple Book. The question is about switching stable patients to a biosimilar.
+
+**Regulatory status (FDA Purple Book, 2026-10)**
+- Avsola (infliximab-axxq): licensed biosimilar, VERIFIED. Interchangeable designation, CONTRADICTED, so it is not designated interchangeable.
+- Inflectra (infliximab-dyyb): licensed biosimilar, VERIFIED. Interchangeable designation, CONTRADICTED.
+- Renflexis (infliximab-abda): licensed biosimilar, VERIFIED. Interchangeable designation, CONTRADICTED.
+- Ixifi is listed as inactive.
+- Confirm all of this in the live Purple Book. Approval is not the same as commercial availability.
+
+**Clinical switching evidence**
+All five studies below are of CT-P13 (the biosimilar sold as Inflectra). I found no switching data for Avsola or Renflexis.
+- **PMID:28502609 (NOR-SWITCH):** RCT, n=482, 52 weeks, in several indications. It reported a PASS outcome on disease worsening. VERIFIED.
+- **PMID:30762274 (NOR-SWITCH extension):** open-label extension, n=380, 78 weeks. Outcome PASS. VERIFIED, except that the funder is PARTIAL. The abstract describes the parent trial as government-funded, not the extension specifically.
+- **PMID:33070332 (Australian IBD):** n=204, 48 weeks. Outcome PASS. Design, size and duration are VERIFIED. The primary endpoint is UNSUPPORTED. One search for the endpoint did not resolve it, so I left it out. The search listed this study as an RCT, but extraction gave "observational", so the design needs checking.
+- **PMID:29753532 (IBD systematic review):** 1,326 patients. It concluded switching may be acceptable. The outcome is PARTIAL because the conclusion is hedged and real-world evidence was limited.
+- **PMID:29606564 (IBD phase 4):** n=120, 16 weeks. The endpoint was serum infliximab concentration. Outcome is PARTIAL, because the abstract states safety and good tolerability but does not explicitly conclude non-inferiority. The design label "other" is also PARTIAL. The abstract describes a prospective, open-label, non-randomised phase 4 trial. Funder: Mundipharma, VERIFIED.
+
+**Flags for the pharmacist**
+- PMID:29606564: the drug_family field is UNSUPPORTED and needs pharmacist review.
+- PMID:33070332: primary endpoint is unverified and design is inconsistent between sources.
+- The evidence is limited to a single biosimilar, CT-P13. Applying it to the other products is an extrapolation that the committee should judge.
+- The search also returned a nocebo-effect paper, switchback reviews and a multiple-switch paper. I did not extract them.
+
+**Gaps**
+- The plan's gaps are patent timing, cost analysis, state rules, patient fit and switch strategy.
+- I did not verify multiple-switch data, switchback data or long-term data beyond 78 weeks.
+
+This is evidence only, not a switch recommendation.

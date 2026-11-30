@@ -1,0 +1,190 @@
+Phase 8.3 generator check — 2026-11-20 — remicade (pack phase8_claimpack_remicade_2026-11-20.json)
+model claude-sonnet-5-5; calls 5, retries 1, tokens 1978 in (+43227 read from cache) / 9043 out, $0.17519
+errors: none
+unresolved problems: none
+
+L1-1       Switch stable current patients and start new patients on the alternative, phased
+           rationale: Randomised and extension data for switching originator infliximab to CT-P13 found no negative impact, in spondyloarthritis (NOR-SWITCH and its extension) and in rheumatoid arthritis, and a large IBD review reached a similar conclusion (C92, C99, C108, C131, C85). Evidence for Renflexis (SB2) is a smaller randomised study in rheumatoid arthritis, and Avsola has only 2 abstracts in the store, so the evidence is thinner for those products (C116, C202, C200). Against this, several syntheses and registry or pediatric studies reached mixed conclusions, some observational series reported discontinuation after switching, and none of the three biosimilars is interchangeable, so every switch must be prescriber-led (C14, C150, C170, C69, C36, C2, C4, C6). Inflectra and Renflexis have a benchmark saving while Avsola costs more at the benchmark (C172, C173, C171).
+           cites C4 Inflectra is a biosimilar but not designated interchangeable.
+           cites C14 PMID:31970610 (Systematic Review: Non-medical Switching of Infliximab to CT-P13 in In): Th
+           cites C36 PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): 28
+           cites C99 PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): Th
+           cites C108 PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): Th
+           cites C116 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): Th
+           cites C150 PMID:32935741 (DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMI): Th
+           cites C171 At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Avsola costs $7,891
+
+L1-2       Start new patients on the alternative; current patients opt in, phased
+           rationale: Starting new patients on a biosimilar avoids a non-medical switch in people who are already stable, which matters because switch evidence is mixed in some pediatric, registry and systematic-review sources (C9, C14, C69, C150, C170). It still captures the benchmark saving for Inflectra and Renflexis, which are both listed in the NDC Directory, but the saving builds only slowly as current patients stay on Remicade, and Avsola costs more at the benchmark (C172, C173, C174, C171). The cost is a smaller saving and two parallel products to manage; opt-in switching of current patients relies on the same observational and randomised switch data, with a large IBD review reporting comparable outcomes and discontinuation seen in the observational series (C85, C86, C99, C201).
+           cites C14 PMID:31970610 (Systematic Review: Non-medical Switching of Infliximab to CT-P13 in In): Th
+           cites C85 PMID:41247367 (Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 1): Th
+           cites C99 PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): Th
+           cites C150 PMID:32935741 (DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMI): Th
+           cites C170 PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): Th
+           cites C171 At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Avsola costs $7,891
+           cites C172 At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Inflectra costs $6,
+           cites C173 At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Renflexis costs $5,
+
+L1-3       Defer: keep the reference product for now and revisit
+           rationale: Deferring avoids any non-medical switch while the mixed conclusions are resolved, including those from pediatric studies, systematic reviews and a registry (C9, C14, C69, C150, C170). It gives up the benchmark savings that Inflectra and Renflexis would deliver and leaves out the randomised and large-cohort data showing no negative impact from switching to CT-P13 (C172, C173, C99, C108, C85). Because no biosimilar is interchangeable, nothing forces a change at pharmacy level, and all three are already listed in the NDC Directory, so waiting carries no availability barrier but also no learning from local use (C2, C4, C6, C174).
+           cites C4 Inflectra is a biosimilar but not designated interchangeable.
+           cites C14 PMID:31970610 (Systematic Review: Non-medical Switching of Infliximab to CT-P13 in In): Th
+           cites C85 PMID:41247367 (Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 1): Th
+           cites C99 PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): Th
+           cites C150 PMID:32935741 (DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMI): Th
+           cites C172 At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Inflectra costs $6,
+           cites C173 At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Renflexis costs $5,
+           cites C174 3 of 3 active biosimilars are currently listed in the FDA NDC Directory (earliest listing 
+
+L2-1.1     Switch stable current patients and start new patients on the alternative, phased → Inflectra (prescriber-led switch)
+           rationale: Inflectra (CT-P13) has the deepest switching evidence of the three: the randomised NOR-SWITCH trial in 482 patients and its extension concluded switching had no negative impact, and many observational and systematic studies add to it. Several of those studies are mixed or not definitive, and a real-life spondyloarthritis cohort reported a notable discontinuation rate, so stable-patient switching still needs monitoring. It is a licensed biosimilar but not interchangeable, so the switch is prescriber-led, and it gives a smaller benchmark saving than Renflexis.
+           cites C4 Inflectra is a biosimilar but not designated interchangeable.
+           cites C14 PMID:31970610 (Systematic Review: Non-medical Switching of Infliximab to CT-P13 in In): Th
+           cites C36 PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): 28
+           cites C92 PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): de
+           cites C96 PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): 48
+           cites C99 PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): Th
+           cites C108 PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): Th
+           cites C172 At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Inflectra costs $6,
+
+L2-1.2     Switch stable current patients and start new patients on the alternative, phased → Renflexis (prescriber-led switch)
+           rationale: Renflexis (SB2) has a smaller switching evidence base: a randomised rheumatoid arthritis trial of 94 patients found no negative impact from switching, and 16 abstracts name the product. The switching studies in the claims are small or concern moves from SB2 to CT-P13, so evidence for stable IBD patients moving to Renflexis is thinner than for Inflectra. It is licensed but not interchangeable, so the switch is prescriber-led, and it gives the larger benchmark saving versus Remicade.
+           cites C6 Renflexis is a biosimilar but not designated interchangeable.
+           cites C55 PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): Pa
+           cites C56 PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): Pa
+           cites C110 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): de
+           cites C114 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): 94
+           cites C116 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): Th
+           cites C173 At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Renflexis costs $5,
+           cites C202 16 PubMed abstract(s) in the evidence store name Renflexis (as Renflexis, SB2, Flixabi, in
+
+L2-1.3     Switch stable current patients and start new patients on the alternative, phased → Avsola (prescriber-led switch)
+           rationale: Avsola is a licensed, non-interchangeable biosimilar and has been in the NDC Directory since 2019, but only 2 abstracts in the evidence store name it. The claims show no switching study for it, so switching stable patients would rest on class-level evidence that the claims do not tie to this product. It also costs more than Remicade at the benchmark, and the prescriber-led mode means no pharmacy substitution.
+           cites C1 Avsola is a licensed biosimilar of infliximab.
+           cites C2 Avsola is a biosimilar but not designated interchangeable.
+           cites C171 At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Avsola costs $7,891
+           cites C177 Avsola is listed in the FDA NDC Directory (listing since 2019-12-12; a listing date is not
+           cites C200 2 PubMed abstract(s) in the evidence store name Avsola (as Avsola, ABP 710, infliximab-axx
+
+L2-2.1     Start new patients on the alternative; current patients opt in, phased → Inflectra (prescriber-led switch)
+           rationale: Inflectra has the largest body of evidence (74 abstracts), including the randomised NOR-SWITCH trial and an extension that found no negative impact from switching, which supports offering the move to current patients who opt in. Some studies, including paediatric and registry data, are mixed or not definitive, so opt-in patients in those groups merit caution. It is not interchangeable, so both new starts and opt-in switches are prescriber-led, and its benchmark saving is smaller than Renflexis.
+           cites C4 Inflectra is a biosimilar but not designated interchangeable.
+           cites C69 PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): Th
+           cites C92 PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): de
+           cites C99 PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): Th
+           cites C108 PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): Th
+           cites C170 PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): Th
+           cites C172 At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Inflectra costs $6,
+           cites C201 74 PubMed abstract(s) in the evidence store name Inflectra (as Inflectra, CT-P13, Remsima,
+
+L2-2.2     Start new patients on the alternative; current patients opt in, phased → Renflexis (prescriber-led switch)
+           rationale: Renflexis offers a larger benchmark saving than Inflectra and has a randomised rheumatoid arthritis switching trial with no negative impact found. A small observational study of a multidisciplinary intervention to reduce nocebo effects when switching to SB2 is relevant to an opt-in approach, but it is small and its design is observational. It is licensed, not interchangeable, and prescriber-led, with fewer product-specific abstracts than Inflectra.
+           cites C6 Renflexis is a biosimilar but not designated interchangeable.
+           cites C110 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): de
+           cites C116 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): Th
+           cites C151 PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): de
+           cites C155 PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): 45
+           cites C173 At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Renflexis costs $5,
+           cites C202 16 PubMed abstract(s) in the evidence store name Renflexis (as Renflexis, SB2, Flixabi, in
+
+L2-2.3     Start new patients on the alternative; current patients opt in, phased → Avsola (prescriber-led switch)
+           rationale: Avsola would be the new-start and opt-in choice with the least product-specific evidence: only 2 abstracts name it and the claims contain no switching study for it. It costs more than Remicade at the benchmark, so this scope would add cost without a clear evidence advantage. It is licensed but not interchangeable, so any opt-in move is prescriber-led.
+           cites C2 Avsola is a biosimilar but not designated interchangeable.
+           cites C171 At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Avsola costs $7,891
+           cites C177 Avsola is listed in the FDA NDC Directory (listing since 2019-12-12; a listing date is not
+           cites C200 2 PubMed abstract(s) in the evidence store name Avsola (as Avsola, ABP 710, infliximab-axx
+
+L3-1.1.1   Switch stable current patients and start new patients on the alternative, phased → Inflectra (prescriber-led switch) → Phased by indication: IBD and spondyloarthritis cohorts first
+           rationale: Inflectra (CT-P13) has randomised and extension evidence in spondyloarthritis and observational and controlled data in IBD, mostly with no negative impact on the switch. Dossier-level evidence is stronger here than in smaller or mixed-conclusion groups, but the switch is prescriber-led because Inflectra is not designated interchangeable.
+           timing: Start with stable IBD and spondyloarthritis clinics once the committee approves, with new starts on Inflectra from the same date.
+           phasing: Wave 1 covers spondyloarthritis and IBD clinics; wave 2 adds other indications only after wave 1 retention is reviewed by the committee.
+           exclusions: ['Patients with a prior failed switch or recent loss of response', 'Unstable or active disease at the planned switch date', 'Indications where the claims here give little evidence']
+           monitoring: Prescriber reviews disease activity, adverse events and any drug-level or antibody result at the first infusions after the switch and tracks retention on Inflectra by cohort.
+           switch_back: The prescriber decides on return to Remicade for loss of response or intolerance, and no pharmacy-level substitution is used in either direction.
+           cites C4 Inflectra is a biosimilar but not designated interchangeable.
+           cites C43 PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade® to Biosimil): Th
+           cites C92 PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): de
+           cites C99 PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): Th
+           cites C108 PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): Th
+           cites C124 PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): Th
+           cites C175 Inflectra is listed in the FDA NDC Directory (listing since 2016-11-21; a listing date is 
+           cites C201 74 PubMed abstract(s) in the evidence store name Inflectra (as Inflectra, CT-P13, Remsima,
+
+L3-1.1.2   Switch stable current patients and start new patients on the alternative, phased → Inflectra (prescriber-led switch) → Stable patients in waves with a nocebo-aware communication step
+           rationale: Observational switch cohorts on CT-P13 report discontinuation after switching, so waves let the committee watch retention before widening. The claims do not address new starts directly, so the new-start arm rests on regulatory status and the availability listing rather than on switching data.
+           timing: Schedule each wave at a regular infusion visit with stable disease and review retention before releasing the next wave.
+           phasing: Small first wave of stable patients, then wider waves; new patients are started on Inflectra by prescriber choice with the same monitoring.
+           exclusions: ['Patients with a prior failed biologic switch', 'Patients with unstable disease or a recent dose change', 'Patients who decline after a documented prescriber discussion']
+           monitoring: Record retention on Inflectra and reasons for stopping, separating subjective complaints from objective loss of response.
+           switch_back: Agreed return pathway to Remicade, prescriber-initiated, with the reason logged so the committee can see the switch-back rate.
+           cites C2 Avsola is a biosimilar but not designated interchangeable.
+           cites C4 Inflectra is a biosimilar but not designated interchangeable.
+           cites C34 PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): Th
+           cites C36 PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): 28
+           cites C44 PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade® to Biosimil): 18
+           cites C157 PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): Th
+           cites C175 Inflectra is listed in the FDA NDC Directory (listing since 2016-11-21; a listing date is 
+           cites C201 74 PubMed abstract(s) in the evidence store name Inflectra (as Inflectra, CT-P13, Remsima,
+
+L3-1.1.3   Switch stable current patients and start new patients on the alternative, phased → Inflectra (prescriber-led switch) → Deferred groups: pediatric and mixed-evidence cohorts held back
+           rationale: Pediatric, registry and systematic-review sources on CT-P13 give mixed or not definitive conclusions on the switch. Holding these groups back, with Inflectra used for the better-supported adult cohorts, is cautious but leaves part of the population on Remicade.
+           timing: Switch the adult cohorts first and revisit the held-back groups at a set committee review date.
+           phasing: Held-back groups join only after the committee reviews local retention and any new evidence.
+           exclusions: ['Pediatric-onset patients until reviewed', 'Patients with a prior failed switch', 'Patients with unstable disease']
+           monitoring: Track retention and adverse events on Inflectra for the switched cohorts and note small-sample limits for any pediatric data.
+           switch_back: Prescriber-led return to Remicade on loss of response or intolerance, with no pharmacy substitution.
+           cites C4 Inflectra is a biosimilar but not designated interchangeable.
+           cites C14 PMID:31970610 (Systematic Review: Non-medical Switching of Infliximab to CT-P13 in In): Th
+           cites C66 PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): 38
+           cites C69 PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): Th
+           cites C150 PMID:32935741 (DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMI): Th
+           cites C170 PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): Th
+           cites C201 74 PubMed abstract(s) in the evidence store name Inflectra (as Inflectra, CT-P13, Remsima,
+
+L3-1.2.1   Switch stable current patients and start new patients on the alternative, phased → Renflexis (prescriber-led switch) → Phased by indication, IBD first
+           rationale: The Renflexis (SB2) evidence in this set is mostly in inflammatory bowel disease: a systematic review concluding no negative impact, and a mandatory-switch cohort that included SB2 as one of two targets. That cohort is observational and did not report SB2 alone, so the evidence is indirect. Rheumatology indications follow later.
+           timing: Start with stable IBD patients and new IBD starts, and open other indications only after the first review point.
+           phasing: Phase 1 is new starts and stable IBD patients; phase 2 adds rheumatoid arthritis, using the randomised SB2 trial as the evidence base.
+           exclusions: ['Prior failed switch between infliximab products', 'Unstable or recently flared disease', 'Paediatric patients and indications with no Renflexis-specific evidence in the claims']
+           monitoring: Review treatment retention and disease activity at each phase gate, and record any discontinuation with its reason.
+           switch_back: The prescriber decides on return to Remicade for loss of response or an adverse event, and no pharmacy-level substitution applies because Renflexis is not interchangeable.
+           cites C5 Renflexis is a licensed biosimilar of infliximab.
+           cites C58 PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): 29
+           cites C72 PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): Pa
+           cites C73 PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): Th
+           cites C161 PMID:34314284 (A Systematic Review on Infliximab Biosimilar SB2: From Pre-Clinical Da): Pa
+           cites C162 PMID:34314284 (A Systematic Review on Infliximab Biosimilar SB2: From Pre-Clinical Da): Th
+           cites C163 PMID:34314284 (A Systematic Review on Infliximab Biosimilar SB2: From Pre-Clinical Da): Th
+           cites C202 16 PubMed abstract(s) in the evidence store name Renflexis (as Renflexis, SB2, Flixabi, in
+
+L3-1.2.2   Switch stable current patients and start new patients on the alternative, phased → Renflexis (prescriber-led switch) → New starts first, then stable patients in waves
+           rationale: New starts avoid a switch event, and stable patients move in waves so early problems can stop later waves. The only randomised SB2 evidence is a small rheumatoid arthritis trial with a long follow-up that concluded no negative impact. The wider support is a systematic review and observational data, so the evidence for stable patients outside rheumatoid arthritis is weaker.
+           timing: Put new starts on Renflexis from the effective date, and schedule stable patients in waves after a review of the first wave.
+           phasing: Move stable patients in small waves at their next scheduled infusion, and pause further waves if the review finds a signal.
+           exclusions: ['Prior failed switch', 'Patients in unstable disease or in a dose-escalation phase', 'Any indication or population not covered by the cited SB2 evidence']
+           monitoring: Track retention and disease worsening per wave, and run the first review before the second wave starts.
+           switch_back: The prescriber orders any return to Remicade, with the reason recorded; no switch-back rate from verified studies is available, so the committee should set its own trigger.
+           cites C110 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): de
+           cites C111 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): Pa
+           cites C112 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): Pa
+           cites C113 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): Th
+           cites C114 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): 94
+           cites C115 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): Th
+           cites C116 PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): Th
+           cites C163 PMID:34314284 (A Systematic Review on Infliximab Biosimilar SB2: From Pre-Clinical Da): Th
+
+L3-1.2.3   Switch stable current patients and start new patients on the alternative, phased → Renflexis (prescriber-led switch) → Nocebo-mitigated, team-led switch
+           rationale: A multidisciplinary switch programme to SB2 targeted nocebo effects and used SB2 retention as its endpoint. It was small, observational and mixed rheumatoid arthritis with spondyloarthritis, so it supports the process but not strong effectiveness conclusions. It fits a prescriber-led switch, where counselling comes before the change.
+           timing: Counsel patients before the first Renflexis infusion and switch at the next scheduled dose after counselling.
+           phasing: Move stable patients through a team clinic in small groups, and put new starts through the same counselling pathway.
+           exclusions: ['Prior failed switch', 'Patients who decline after counselling', 'Unstable disease or active flare']
+           monitoring: Track retention at the end of the early follow-up window and review patient-reported symptoms and reasons for any stop.
+           switch_back: The prescriber may return the patient to Remicade if symptoms are judged clinical rather than nocebo, and the reason is logged for the committee.
+           cites C6 Renflexis is a biosimilar but not designated interchangeable.
+           cites C151 PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): de
+           cites C153 PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): Pa
+           cites C154 PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): Th
+           cites C155 PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): 45
+           cites C156 PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): Th
+           cites C157 PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): Th
+

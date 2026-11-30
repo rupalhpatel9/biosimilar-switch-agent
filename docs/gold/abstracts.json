@@ -1,0 +1,312 @@
+[
+  {
+    "doc_id": 299,
+    "study_id": "PMID:28502609",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+    "title": "Switching from originator infliximab to biosimilar CT-P13 compared with maintained treatment with originator infliximab (NOR-SWITCH): a 52-week, randomised, double-blind, non-inferiority trial.",
+    "journal": "Lancet (London, England)",
+    "year": 2017,
+    "publication_types": [
+      "Clinical Trial, Phase IV",
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "families": [
+      "infliximab"
+    ],
+    "selected_as": "infliximab, by PMID",
+    "chunk_id": 661,
+    "chunk_text": "BACKGROUND: TNF inhibitors have improved treatment of Crohn's disease, ulcerative colitis, spondyloarthritis, rheumatoid arthritis, psoriatic arthritis, and chronic plaque psoriasis, but are expensive therapies. The aim of NOR-SWITCH was to examine switching from originator infliximab to the less expensive biosimilar CT-P13 regarding efficacy, safety, and immunogenicity.\nMETHODS: The study is a randomised, non-inferiority, double-blind, phase 4 trial with 52 weeks of follow-up. Adult patients on stable treatment with infliximab originator treated in a hospital setting for at least 6 months were eligible for participation. Patients with informed consent were randomised in a 1:1 ratio to either continued infliximab originator or to switch to CT-P13 treatment, with unchanged dosing regimen. Data were collected at infusion visits in 40 Norwegian study centres. Patients, assessors, and patient care providers were masked to treatment allocation. The primary endpoint was disease worsening during 52-week follow-up. 394 patients in the primary per-protocol set were needed to show a non-inferiority margin of 15%, assuming 30% disease worsening in each group. This trial is registered with ClinicalTrials.gov, number NCT02148640.\nFINDINGS: Between Oct 24, 2014, and July 8, 2015, 482 patients were enrolled and randomised (241 to infliximab originator, 241 to CT-P13 group; one patient was excluded from the full analysis and safety set for CT-P13) and 408 were included in the per-protocol set (202 in the infliximab originator group and 206 in the CT-P13 group). 155 (32%) patients in the full analysis set had Crohn's disease, 93 (19%) had ulcerative colitis, 91 (19%) had spondyloarthritis, 77 (16%) had rheumatoid arthritis, 30 (6%) had psoriatic arthritis, and 35 (7%) had chronic plaque psoriasis. Disease worsening occurred in 53 (26%) patients in the infliximab originator group and 61 (30%) patients in the CT-P13 group (per-protocol set; adjusted treatment difference -4\u00b74%, 95% CI -12\u00b77 to 3\u00b79). The frequency of adverse events was similar between groups (for serious adverse events, 24 [10%] for infliximab originator vs 21 [9%] for CT-P13; for overall adverse events, 168 [70%] vs 164 [68%]; and for adverse events leading to discontinuation, nine [4%] vs eight [3%], respectively).\nINTERPRETATION: The NOR-SWITCH trial showed that switching from infliximab originator to CT-P13 was not inferior to continued treatment with infliximab originator according to a prespecified non-inferiority margin of 15%. The study was not powered to show non-inferiority in individual diseases.\nFUNDING: Norwegian Ministry of Health and Care Services."
+  },
+  {
+    "doc_id": 301,
+    "study_id": "PMID:30762274",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+    "title": "Long-term efficacy and safety of biosimilar infliximab (CT-P13) after switching from originator infliximab: open-label extension of the NOR-SWITCH trial.",
+    "journal": "Journal of internal medicine",
+    "year": 2019,
+    "publication_types": [
+      "Comparative Study",
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Research Support, Non-U.S. Gov't",
+      "Equivalence Trial"
+    ],
+    "families": [
+      "infliximab"
+    ],
+    "selected_as": "infliximab, by PMID",
+    "chunk_id": 663,
+    "chunk_text": "BACKGROUND AND OBJECTIVES: The 52-week, randomized, double-blind, noninferiority, government-funded NOR-SWITCH trial demonstrated that switching from infliximab originator to less expensive biosimilar CT-P13 was not inferior to continued treatment with infliximab originator. The NOR-SWITCH extension trial aimed to assess efficacy, safety and immunogenicity in patients on CT-P13 throughout the 78-week study period (maintenance group) versus patients switched to CT-P13 at week 52 (switch group). The primary outcome was disease worsening during follow-up based on disease-specific composite measures.\nMETHODS: Patients were recruited from 24 Norwegian hospitals, 380 of 438 patients who completed the main study: 197 in the maintenance group and 183 in the switch group. In the full analysis set, 127 (33%) had Crohn's disease, 80 (21%) ulcerative colitis, 67 (18%) spondyloarthritis, 55 (15%) rheumatoid arthritis, 20 (5%) psoriatic arthritis and 31 (8%) chronic plaque psoriasis.\nRESULTS: Baseline characteristics were similar in the two groups at the time of switching (week 52). Disease worsening occurred in 32 (16.8%) patients in the maintenance group vs. 20 (11.6%) in the switch group (per-protocol set). Adjusted risk difference was 5.9% (95% CI -1.1 to 12.9). Frequency of adverse events, anti-drug antibodies, changes in generic disease variables and disease-specific composite measures were comparable between arms. The study was inadequately powered to detect noninferiority within individual diseases.\nCONCLUSION: The NOR-SWITCH extension showed no difference in safety and efficacy between patients who maintained CT-P13 and patients who switched from originator infliximab to CT-P13, supporting that switching from originator infliximab to CT-P13 is safe and efficacious."
+  },
+  {
+    "doc_id": 294,
+    "study_id": "PMID:32965617",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32965617/",
+    "title": "Efficacy and Safety of CT-P13 in Inflammatory Bowel Disease after Switching from Originator Infliximab: Exploratory Analyses from the NOR-SWITCH Main and Extension Trials.",
+    "journal": "BioDrugs : clinical immunotherapeutics, biopharmaceuticals and gene therapy",
+    "year": 2020,
+    "publication_types": [
+      "Journal Article",
+      "Multicenter Study",
+      "Randomized Controlled Trial",
+      "Equivalence Trial"
+    ],
+    "families": [
+      "infliximab"
+    ],
+    "selected_as": "infliximab, by PMID",
+    "chunk_id": 656,
+    "chunk_text": "BACKGROUND: The NOR-SWITCH main and extension trials demonstrated that switching from originator to biosimilar infliximab (CT-P13) is efficacious and safe across six diseases. However, a subgroup analysis of Crohn's disease (CD) in the main trial displayed a close to significant difference favouring originator infliximab, and more scientific data have therefore been requested.\nOBJECTIVE: The aim was to assess treatment efficacy, safety, and immunogenicity in an explorative subgroup analysis in CD and ulcerative colitis (UC) in the NOR-SWITCH trials.\nPATIENTS AND METHODS: The 52-week, randomised, non-inferiority, double-blind, multicentre, phase 4 NOR-SWITCH study was followed by a 26-week open extension trial where all patients received treatment with CT-P13. Treatment efficacy, safety, and immunogenicity in CD and UC were assessed throughout the 78-week study period.\nRESULTS: The main and extension trials included 155 and 93 patients with CD and 93 and 80 patients with UC, respectively. Demographic and baseline characteristics were comparable in both treatment arms within patient groups. There were no differences in the main and extension trials regarding changes in activity indices, C-reactive protein, faecal calprotectin, patient's and physician's global assessment of disease activity and patient-reported outcome measures in CD and UC. Moreover, comparable results were also demonstrated for trough serum levels, presence of anti-drug antibodies, and reported adverse events.\nCONCLUSION: Efficacy, safety, and immunogenicity of both the originator and biosimilar infliximab were comparable in CD and UC in the NOR-SWITCH main and extension trials. These explorative subgroup analyses confirm that there are no significant concerns related to switching from originator infliximab to CT-P13 in CD and UC.\nTRIAL REGISTRATION: ClinicalTrials.gov, number NCT02148640."
+  },
+  {
+    "doc_id": 313,
+    "study_id": "PMID:27117698",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27117698/",
+    "title": "Efficacy and safety of switching from reference infliximab to CT-P13 compared with maintenance of CT-P13 in ankylosing spondylitis: 102-week data from the PLANETAS extension study.",
+    "journal": "Annals of the rheumatic diseases",
+    "year": 2017,
+    "publication_types": [
+      "Journal Article",
+      "Multicenter Study",
+      "Randomized Controlled Trial"
+    ],
+    "families": [
+      "infliximab"
+    ],
+    "selected_as": "infliximab, by PMID",
+    "chunk_id": 675,
+    "chunk_text": "OBJECTIVES: To investigate the efficacy and safety of switching from infliximab reference product (RP) to its biosimilar or maintaining biosimilar treatment in patients with ankylosing spondylitis (AS).\nMETHODS: This open-label extension study recruited patients with AS who completed a 54-week, randomised controlled study comparing CT-P13 with RP (PLANETAS). CT-P13 (5 mg/kg) was administered intravenously every 8 weeks from week 62 to week 102. Efficacy end points included the proportion of patients achieving Assessment of SpondyloArthritis international Society (ASAS)20. Antidrug antibodies (ADAs) were measured using an electrochemiluminescent method. Data were analysed for patients treated with CT-P13 in the main PLANETAS study and the extension (maintenance group) and those who were switched to CT-P13 during the extension study (switch group).\nRESULTS: Overall, 174 (82.9%) of 210 patients who completed the first 54 weeks of PLANETAS and agreed to participate in the extension were enrolled. Among these, 88 were maintained on CT-P13 and 86 were switched to CT-P13 from RP. In these maintenance and switch groups, respectively, ASAS20 response rates at week 102 were 80.7% and 76.9%. ASAS40 and ASAS partial remission were also similar between groups. ADA positivity rates were comparable (week 102: 23.3% vs 27.4%). Adverse events led to treatment discontinuation during the extension study in 3 (3.3%) and 4 (4.8%) patients, respectively.\nCONCLUSIONS: This is the first study to show that switching from RP to its biosimilar CT-P13 is possible without negative effects on safety or efficacy in patients with AS. In the maintenance group, CT-P13 was effective and well tolerated over 2 years of treatment.\nTRIAL REGISTRATION NUMBER: NCT01571206; Results."
+  },
+  {
+    "doc_id": 309,
+    "study_id": "PMID:27130908",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+    "title": "Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with rheumatoid arthritis: comparison between switching from reference infliximab to CT-P13 and continuing CT-P13 in the PLANETRA extension study.",
+    "journal": "Annals of the rheumatic diseases",
+    "year": 2017,
+    "publication_types": [
+      "Comparative Study",
+      "Journal Article",
+      "Multicenter Study",
+      "Randomized Controlled Trial"
+    ],
+    "families": [
+      "infliximab"
+    ],
+    "selected_as": "infliximab, by PMID",
+    "chunk_id": 671,
+    "chunk_text": "OBJECTIVES: To assess the efficacy and safety of switching from the infliximab reference product (RP; Remicade) to its biosimilar CT-P13 (Remsima, Inflectra) or continuing CT-P13 in patients with rheumatoid arthritis (RA) for an additional six infusions.\nMETHODS: This open-label extension study recruited patients with RA who had completed the 54-week, randomised, parallel-group study comparing CT-P13 with RP (PLANETRA; NCT01217086). CT-P13 (3 mg/kg) was administered intravenously every 8 weeks from weeks 62 to 102. All patients received concomitant methotrexate. Endpoints included American College of Rheumatology 20% (ACR20) response, ACR50, ACR70, immunogenicity and safety. Data were analysed for patients who received CT-P13 for 102 weeks (maintenance group) and for those who received RP for 54 weeks and then switched to CT-P13 (switch group).\nRESULTS: Overall, 302 of 455 patients who completed the PLANETRA study enrolled into the extension. Of these, 158 had received CT-P13 (maintenance group) and 144 RP (switch group). Response rates at week 102 for maintenance versus switch groups, respectively, were 71.7% vs 71.8% for ACR20, 48.0% vs 51.4% for ACR50 and 24.3% vs 26.1% for ACR70. The proportion of patients with antidrug antibodies was comparable between groups (week 102: 40.3% vs 44.8%, respectively). Treatment-emergent adverse events occurred in similar proportions of patients in the two groups during the extension study (53.5% and 53.8%, respectively).\nCONCLUSIONS: Comparable efficacy and tolerability were observed in patients who switched from RP to its biosimilar CT-P13 for an additional year and in those who had long-term CT-P13 treatment for 2 years.\nTRIAL REGISTRATION NUMBER: NCT01571219; Results."
+  },
+  {
+    "doc_id": 303,
+    "study_id": "PMID:29042358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29042358/",
+    "title": "Safety, immunogenicity and efficacy after switching from reference infliximab to biosimilar SB2 compared with continuing reference infliximab and SB2 in patients with rheumatoid arthritis: results of a randomised, double-blind, phase III transition study.",
+    "journal": "Annals of the rheumatic diseases",
+    "year": 2018,
+    "publication_types": [
+      "Clinical Trial, Phase III",
+      "Journal Article",
+      "Multicenter Study",
+      "Randomized Controlled Trial",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "families": [
+      "infliximab"
+    ],
+    "selected_as": "infliximab, by PMID",
+    "chunk_id": 665,
+    "chunk_text": "OBJECTIVES: Efficacy, safety and immunogenicity results from the phase III study of SB2, a biosimilar of reference infliximab (INF), were previously reported through 54 weeks. This transition period compared results in patients with rheumatoid arthritis (RA) who switched from INF to SB2 with those in patients who maintained treatment with INF or SB2.\nMETHODS: Patients with moderate to severe RA despite methotrexate treatment were randomised (1:1) to receive SB2 or INF at weeks 0, 2 and 6 and every 8 weeks thereafter until week 46. At week 54, patients previously receiving INF were rerandomised (1:1) to switch to SB2 (INF/SB2 (n=94)) or to continue on INF (INF/INF (n=101)) up to week 70. Patients previously receiving SB2 continued on SB2 (SB2/SB2 (n=201)) up to week 70. Efficacy, safety and immunogenicity were assessed up to week 78.\nRESULTS: Efficacy was sustained and comparable across treatment groups. American College of Rheumatology (ACR) 20 responses between weeks 54 and 78 ranged from 63.5% to 72.3% with INF/SB2, 66.3%%-69.4% with INF/INF and 65.6%-68.3% with SB2/SB2. Treatment-emergent adverse events during this time occurred in 36.2%, 35.6% and 40.3%, respectively, and infusion-related reactions in 3.2%, 2.0% and 3.5%. Among patients who were negative for antidrug antibodies (ADA) up to week 54, newly developed ADAs were reported in 14.6%, 14.9% and 14.1% of the INF/SB2, INF/INF and SB2/SB2 groups, respectively.\nCONCLUSIONS: The efficacy, safety and immunogenicity profiles remained comparable among the INF/SB2, INF/INF and SB2/SB2 groups up to week 78, with no treatment-emergent issues or clinically relevant immunogenicity after switching from INF to SB2.\nTRIAL REGISTRATION NUMBER: NCT01936181; EudraCT number: 2012-005733-37."
+  },
+  {
+    "doc_id": 1102,
+    "study_id": "PMID:28473425",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28473425/",
+    "title": "A nationwide non-medical switch from originator infliximab to biosimilar CT-P13 in 802 patients with inflammatory arthritis: 1-year clinical outcomes from the DANBIO registry.",
+    "journal": "Annals of the rheumatic diseases",
+    "year": 2017,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "families": [
+      "infliximab"
+    ],
+    "selected_as": "infliximab, by PMID",
+    "chunk_id": 2199,
+    "chunk_text": "OBJECTIVES: According to guidelines, a nationwide non-medical switch from originator (INX, Remicade) to biosimilar infliximab (Remsima, CT-P13) was conducted in Danish patients with rheumatoid arthritis (RA), psoriatic arthritis (PsA) and axial spondyloarthritis (AxSpA). We investigated disease activity before/after switching and retention rates in the DANBIO registry.\nMETHODS: Disease activities 3 months before and after switch and changes over time were calculated. Flare was defined as change in 28 Joint Disease Activity Score (\u2206DAS28) \u22651.2 (RA/PsA) or Ankylosing Spondylitis Disease Activity Score (\u2206ASDAS) \u22651.3 (AxSpA). Crude and adjusted retention rates were compared with a historic cohort of INX-treated patients.\nRESULTS: Eight hundred and two patients switched (403 RA/120 PsA/279 AxSpA; 51% women, age (median (IQR): 55 (44-66)) years). Follow-up was 413 (339-442) days. Prior INX treatment duration was 6.8 (4.3-9.5) years. Disease activities were similar 3 months before/after switch. Crude 1-year CT-P13 retention rate (84.1 (95% CI 81.3 to 86.5)) was similar to the historic IFX cohort (86.2 (95% CI 84.0 to 88.0), p=0.22). The adjusted absolute retention rates were 83.4 (95% CI 80.8 to 86.2) and 86.8% (95% CI 84.8 to 88.8), respectively (p=0.03). In total 132 patients withdrew (lack of effect: 71/132=54%, adverse events: 37/132=28%). Patients with previous INX treatment duration >5 years had longer CT-P13 retention.\nCONCLUSION: In 802 arthritis patients treated with INX for median >6 years, a nationwide non-medical switch to CT-P13 had no negative impact on disease activity. Adjusted 1-year CT-P13 retention rate was slightly lower than for INX in a historic cohort."
+  },
+  {
+    "doc_id": 304,
+    "study_id": "PMID:33070332",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+    "title": "Switching Australian patients with moderate to severe inflammatory bowel disease from originator to biosimilar infliximab: a multicentre, parallel cohort study.",
+    "journal": "The Medical journal of Australia",
+    "year": 2021,
+    "publication_types": [
+      "Equivalence Trial",
+      "Journal Article",
+      "Multicenter Study"
+    ],
+    "families": [
+      "infliximab"
+    ],
+    "selected_as": "infliximab, by PMID",
+    "chunk_id": 666,
+    "chunk_text": "OBJECTIVE: To examine whether non-medical switching of patients with inflammatory bowel disease (IBD) from originator infliximab to a biosimilar (CT-P13, Inflectra) is safe and clinically non-inferior to continued treatment with originator infliximab.\nDESIGN: Prospective, open label, multicentre, parallel cohort, non-inferiority study in seven Australian hospitals over 48 weeks, May 2017 - October 2019.\nPARTICIPANTS: Adults (18 years or older) with IBD receiving maintenance originator infliximab (Remicade) who had been in steroid-free clinical remission for at least 12 weeks.\nINTERVENTION: Managed program for switching patients in four hospitals from originator to biosimilar infliximab (CT-P13); patients in three other hospitals continued to receive originator infliximab (control).\nMAIN OUTCOME MEASURES: Clinical disease worsening requiring infliximab dose escalation or change in therapy.\nRESULTS: The switch group included 204 patients, the control group 141 patients with IBD. Ten patients in the control group (7%) and 16 patients switched to CT-P13 (8%) experienced clinical deterioration; the adjusted risk difference (control v switch group) was -1.1 percentage points (95% CI, -6.1 to 8.2 percentage points), within our pre-specified non-inferiority margin of 15 percentage points. Serious adverse events leading to infliximab discontinuation were infrequent in both the switch (six, 3%) and control (six, 4%) groups.\nCONCLUSION: Switching patients with IBD from originator to biosimilar infliximab is safe and non-inferior to continuing treatment with originator infliximab. Moreover, the introduction of biosimilar infliximab, by increasing market competition, has resulted in substantial cost savings for the Pharmaceutical Benefits Scheme."
+  },
+  {
+    "doc_id": 180,
+    "study_id": "PMID:39139221",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+    "title": "Outcomes of a mandatory non-medical switch of infliximab to a biosimilar for inflammatory bowel disease in British Columbia, Canada.",
+    "journal": "Journal of the Canadian Association of Gastroenterology",
+    "year": 2024,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "families": [
+      "infliximab"
+    ],
+    "selected_as": "infliximab, by PMID",
+    "chunk_id": 542,
+    "chunk_text": "BACKGROUND: Despite infliximab biosimilars becoming widely used in inflammatory bowel disease (IBD) patients, real-world non-medical switching is sparse. A biosimilar non-medical switch was launched in British Columbia in 2019, the first Canadian province to do so, from Remicade to an approved biosimilar (CT-P13 or SB2).\nAIMS: This study aims to obtain real-world evidence evaluating the clinical outcomes of non-medical switching from Remicade to the infliximab biosimilars.\nMETHODS: This is a retrospective observational study of stable IBD patients from the IBD Centre of BC who underwent the non-medical infliximab switch. The primary outcome is treatment continuation at 12 \u00b1 2 months post-switch. Secondary outcomes include frequency of loss of response, adverse events, and immunogenicity within the first 12 months post-switch. A control group of patients maintained on the originator served as a comparison.\nRESULTS: Patients in the biosimilar switch group (n = 264) and originator group (n = 99), show similar demographics and disease characteristics. There was no difference in infliximab continuation between the biosimilar group (94.9%) and the originator group (90.1%) (P = 0.18). Reasons for discontinuation of infliximab included loss of response (4.04% vs 4.91%), immunogenicity (1.01% vs 0.75%), or adverse effect (1.01% vs 2.3%) in the infliximab originator vs biosimilar switch group, respectively. Similarly, no differences in safety or efficacy were observed between patients switched to CT-P13 or SB2.\nCONCLUSIONS: Non-medical biosimilar switch of infliximab demonstrates similar clinical outcomes compared to originator molecule continuation for therapy of IBD. These data support the safety and efficacy of non-medical infliximab switching in IBD patients."
+  },
+  {
+    "doc_id": 159,
+    "study_id": "PMID:29368188",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29368188/",
+    "title": "The nocebo effect challenges the non-medical infliximab switch in practice.",
+    "journal": "European journal of clinical pharmacology",
+    "year": 2018,
+    "publication_types": [
+      "Journal Article",
+      "Observational Study"
+    ],
+    "families": [
+      "infliximab"
+    ],
+    "selected_as": "infliximab, by PMID",
+    "chunk_id": 521,
+    "chunk_text": "BACKGROUND: In clinical practice, non-medical switching of biological medication may provoke nocebo effects due to unexplained deterioration of therapeutic benefits. Indication extrapolation, idiosyncratic reactions, and interchangeability remain challenged in clinical practice after biosimilar approval by the European Medicines Agency. The principle of \"first do no harm\" may be challenged in a patient when switching from originator to biosimilar biological.\nAIM: To describe the 1-year results of a pragmatic study on infliximab biosimilar implementation in immune-mediated inflammatory disease patients on the basis of shared decision-making under effectiveness and safety monitoring.\nMETHODS: Inflammatory bowel disease and rheumatology patients on infliximab originator were converted to infliximab biosimilar after providing informed consent. Nocebo response patients were monitored after switch back to originator. Linear mixed models were used to analyze continuous endpoints on effectiveness and laboratory outcomes to determine significance (P \u2264 0.05) of change over time after switching.\nRESULTS: After inviting 146 patients, a group of 125 patients enrolled in the project over time, respectively, 73 Crohn's disease, 28 ulcerative colitis, nine rheumatoid arthritis, ten psoriatic arthritis, and five ankylosing spondylitis patients. No statistically significant changes in effectiveness and safety were observed in any of the indications after a median of 4 infusions in 9 months of study. An overall nocebo response of 12.8% was found among the patients during a minimal observation period of 6 months after the transition to biosimilar infliximab. The overall nocebo response rate did not differ between the studied indications.\nCONCLUSIONS: In inflammatory bowel disease and rheumatological patients, similar effectiveness and safety were demonstrated on the transition into infliximab biosimilar. In our series, patient empowerment and registration of treatment outcomes delineated biosimilar transition, an approach that hypothetically could reduce nocebo response rates which are relevant to account for regarding biosimilar implementation."
+  },
+  {
+    "doc_id": 150,
+    "study_id": "PMID:28667429",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+    "title": "Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimilar CT-P13 in Inflammatory Bowel Disease.",
+    "journal": "Digestive diseases and sciences",
+    "year": 2017,
+    "publication_types": [
+      "Journal Article",
+      "Observational Study"
+    ],
+    "families": [
+      "infliximab"
+    ],
+    "selected_as": "infliximab, by PMID",
+    "chunk_id": 512,
+    "chunk_text": "BACKGROUND: Limited data are available on long-term clinical outcomes regarding the switch from Remicade\u00ae to the infliximab biosimilar CT-P13 in inflammatory bowel disease (IBD) patients.\nAIMS: To investigate long-term efficacy, safety, pharmacokinetic profile, and immunogenicity.\nMETHODS: We performed a single-center prospective observational cohort study following an elective switch from Remicade\u00ae to CT-P13 in IBD patients.\nRESULTS: Eighty-three patients were included (57 Crohn's disease, 24 ulcerative colitis, and 2 IBD unclassified), and 68 patients completed one-year follow-up. Disease activity (Harvey-Bradshaw Index and Simple Clinical Colitis Activity Index) as well as inflammatory markers (CRP, fecal calprotectin) did not change significantly during the 1-year follow-up. In total, 7 out of 83 patients (8%) demonstrated detectable antidrug antibodies during follow-up, and 5 out of 7 antidrug antibody titers were already detectable at baseline prior to switching. Six patients (7%) discontinued CT-P13 due to adverse events.\nCONCLUSIONS: Following a switch from Remicade\u00ae to CT-P13, 82% of IBD patients continued treatment through 1 year. Disease activity scores and inflammatory markers remained unchanged during follow-up, and no CT-P13-related serious adverse events occurred. These 1-year data suggest that switching to CT-P13 in Remicade\u00ae-treated IBD patients is safe and feasible."
+  },
+  {
+    "doc_id": 133,
+    "study_id": "PMID:30411382",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30411382/",
+    "title": "Systematic review: efficacy and safety of switching patients between reference and biosimilar infliximab.",
+    "journal": "Alimentary pharmacology & therapeutics",
+    "year": 2019,
+    "publication_types": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't",
+      "Systematic Review"
+    ],
+    "families": [
+      "infliximab"
+    ],
+    "selected_as": "infliximab, by PMID",
+    "chunk_id": 495,
+    "chunk_text": "BACKGROUND: Biosimilar versions of widely prescribed drugs, including the tumour-necrosis factor antagonist infliximab, are becoming increasingly available. As biosimilars are not identical copies of reference products, evidence may be required to demonstrate that switching between a reference biologic and biosimilars is safe and efficacious. To establish interchangeability, US Food and Drug Administration guidance states that studies must demonstrate that biosimilars remain equivalent or non-inferior to a reference product after multiple switches between products.\nAIMS: To investigate the evidence evaluating the safety and efficacy of switching between reference and biosimilar infliximab in patients with inflammatory disorders, including Crohn's disease, ulcerative colitis, rheumatoid arthritis, ankylosing spondylitis, psoriatic arthritis, and plaque psoriasis.\nMETHODS: Published studies presenting data on switching between reference and biosimilar infliximab were identified by searching the MEDLINE database. Congress abstracts were identified by searching the EMBASE database and manually searching abstracts from relevant congresses.\nRESULTS: A total of 113 journal articles and 149 abstracts were found. Of these, 70 were considered relevant and included in this analysis. Most of the publications were uncontrolled, observational studies. Data from six randomised, controlled trials were identified. In general, the evidence revealed no clinically important efficacy or safety signals associated with switching.\nCONCLUSIONS: While available data have not identified significant risks associated with a single switch between reference and biosimilar infliximab, the studies available currently report on only single switches and were mostly observational studies lacking control arms. Additional data are needed to explore potential switching risks in various populations and scenarios."
+  },
+  {
+    "doc_id": 824,
+    "study_id": "PMID:31691472",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31691472/",
+    "title": "Efficacy and safety of MYL-1501D versus insulin glargine in people with type 1 diabetes mellitus: Results of the INSTRIDE 3 phase 3 switch study.",
+    "journal": "Diabetes, obesity & metabolism",
+    "year": 2020,
+    "publication_types": [
+      "Clinical Trial, Phase III",
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "families": [
+      "insulin glargine"
+    ],
+    "selected_as": "glargine biosimilar switching RCT (INSTRIDE 3)",
+    "chunk_id": 1510,
+    "chunk_text": "AIMS: To assess the efficacy, insulin dose, safety and immunogenicity when people with type 1 diabetes mellitus switched between MYL-1501D and reference insulin glargine (Lantus\u00ae; Sanofi-Aventis US LLC, Bridgewater, New Jersey).\nMATERIALS AND METHODS: Eligible participants from INSTRIDE 1 who completed 52 weeks of reference insulin glargine treatment were randomized 1:1 to the reference sequence (n = 63; reference insulin glargine for 36 weeks) or to the treatment-switching sequence (n = 64; MYL-1501D [weeks 0-12], reference insulin glargine [weeks 12-24] and MYL-1501D [weeks 24-36]). Change in glycated haemoglobin (HbA1c) from baseline to week 36 was the primary efficacy endpoint used to demonstrate equivalence between the two treatment sequences. Secondary endpoints included: change in fasting plasma glucose (FPG), self-monitored blood glucose (SMBG) and insulin dose; immunogenicity; and adverse events, including hypoglycaemia.\nRESULTS: Mean changes in HbA1c (least squares [LS] mean [SE]) from baseline to week 36 were -0.05 (0.032) and -0.06 (0.034) for the treatment-switching and reference sequences, respectively (LS mean difference 0.01 [95% CI -0.085 to 0.101]). Treatment sequences were comparable in terms of secondary endpoints, including FPG, SMBG and insulin dose, and the safety and immunogenicity profiles of the two sequences were similar.\nCONCLUSIONS: Switching participants between MYL-1501D and reference insulin glargine demonstrated equivalent efficacy and similar safety and immunogenicity, showing that people taking reference insulin glargine can safely switch to MYL-1501D."
+  },
+  {
+    "doc_id": 1033,
+    "study_id": "PMID:35471721",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35471721/",
+    "title": "Efficacy and Safety of LY2963016 Insulin Glargine in Chinese Patients with Type 1 Diabetes Previously Treated with Insulin Glargine (Lantus\u00ae): a Post Hoc Analysis of a Randomized, Open-Label, Phase 3 Trial.",
+    "journal": "Diabetes therapy : research, treatment and education of diabetes and related disorders",
+    "year": 2022,
+    "publication_types": [
+      "Journal Article"
+    ],
+    "families": [
+      "insulin glargine"
+    ],
+    "selected_as": "glargine biosimilar switch, post hoc (ABES)",
+    "chunk_id": 1719,
+    "chunk_text": "INTRODUCTION: LY2963016 insulin glargine (LY IGlar), a biosimilar of Lantus\u00ae insulin glargine (IGlar), demonstrated comparable efficacy and safety versus the reference product in Chinese patients with type 1 diabetes mellitus (T1DM) in the randomized, phase III ABES trial. This post hoc analysis aimed to provide the first evidence for switching from IGlar to LY IGlar in Chinese patients with T1DM.\nMETHODS: This analysis included 210/272 patients with T1DM (77.2%) from the ABES trial who were receiving IGlar at screening. We compared antihyperglycemic efficacy, safety, and immunogenicity in patients randomized to LY IGlar (n = 104) versus those who continued to receive IGlar (n = 106).\nRESULTS: There was no significant difference between groups in least-squares mean (LSMean) change in HbA1c from baseline to 24 weeks (LY IGlar - 0.10%, IGlar - 0.08%; LSMean difference [95% confidence interval] - 0.02% [- 0.24, 0.19]). At 24 weeks (last observation carried forward), a similar proportion of patients in each group achieved glycated hemoglobin less than 7.0% (LY IGlar 26.5%, IGlar 32.1%; P = 0.447) and 6.5% or less (LY IGlar 16.7%, IGlar 20.8%; P = 0.482). There were no significant differences between groups in LSMean of self-monitored blood glucose values, or total or basal insulin dose at 24 weeks. Patients in the LY IGlar and IGlar groups had a similar incidence of total hypoglycemia (blood glucose level 70 mg/dL or less, 91.4% vs. 92.5%) and treatment-emergent adverse events (AEs; 75.0% vs. 67.0%), and a low and similar incidence of serious AEs, injection site AEs, and allergic AEs. Similar proportions of patients in the LY IGlar and IGlar groups had treatment-emergent antibody responses (LY IGlar 27.2%, IGlar 28.3%) and detectable insulin antibodies (LY IGlar 52.4%, IGlar 53.8%).\nCONCLUSION: In Chinese patients with T1DM previously treated with IGlar, switching to LY IGlar for 24 weeks resulted in similar efficacy and safety outcomes as remaining on IGlar therapy.\nCLINICAL TRIAL REGISTRATION: NCT03338023."
+  },
+  {
+    "doc_id": 739,
+    "study_id": "PMID:28722480",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28722480/",
+    "title": "Efficacy and Safety of Biosimilar SAR342434 Insulin Lispro in Adults with Type 1 Diabetes Also Using Insulin Glargine-SORELLA 1 Study.",
+    "journal": "Diabetes technology & therapeutics",
+    "year": 2017,
+    "publication_types": [
+      "Clinical Trial, Phase III",
+      "Comparative Study",
+      "Journal Article",
+      "Multicenter Study",
+      "Randomized Controlled Trial",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "families": [
+      "insulin glargine",
+      "insulin lispro"
+    ],
+    "selected_as": "lispro follow-on (SAR342434 / Admelog)",
+    "chunk_id": 1229,
+    "chunk_text": "BACKGROUND: SAR342434 is a biosimilar follow-on of insulin lispro-Humalog\u00ae. This study aimed to show similar efficacy, safety, and immunogenicity of SAR342434 (SAR-Lis) versus insulin lispro-Humalog (Ly-Lis) in adult patients with type 1 diabetes (T1DM) treated with multiple daily injections while using basal insulin glargine (Lantus\u00ae; GLA-100).\nMATERIALS AND METHODS: SORELLA-1 was a randomized, open-label phase 3 study (NCT02273180). Patients completing the 6-month main study continued on SAR-Lis or Ly-Lis, as randomized, for a 6-month safety extension. Assessments included change in HbA1c, fasting plasma glucose (FPG), seven-point self-monitored plasma glucose (SMPG) profiles, hypoglycemic events, treatment-emergent adverse events (TEAEs), and anti-insulin antibodies (AIAs).\nRESULTS: Five hundred seven patients were randomized (SAR-Lis n = 253; Ly-Lis n = 254). Least square (LS) mean (SEM) change in glycosylated hemoglobin (HbA1c) (baseline to week 26; primary endpoint) was similar in both treatment groups (SAR-Lis: -0.42% [0.051]; Ly-Lis: -0.47% [0.050]). Noninferiority at prespecified 0.3% noninferiority margin and inverse noninferiority were demonstrated (LS mean difference of SAR-Lis vs. Ly-Lis: 0.06% [95% confidence interval: -0.084 to 0.197]). At week 52 (end of extension period) versus week 26, a small HbA1c increase was observed in both groups. FPG and seven-point SMPG profile changes, including postprandial glucose excursions, were similar between groups. At week 52, similar changes in mean daily mealtime and basal insulin doses were observed. Hypoglycemia, TEAEs, and AIAs (incidence, prevalence) did not differ between groups.\nCONCLUSIONS: Results from this controlled study in patients with T1DM also using GLA-100 support similar efficacy and long-term safety (including immunogenicity) of SAR-Lis and Ly-Lis."
+  },
+  {
+    "doc_id": 452,
+    "study_id": "PMID:21095484",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21095484/",
+    "title": "Efficacy and tolerability of a generic and a branded formulation of atorvastatin 20 mg/d in hypercholesterolemic Korean adults at high risk for cardiovascular disease: a multicenter, prospective, randomized, double-blind, double-dummy clinical trial.",
+    "journal": "Clinical therapeutics",
+    "year": 2010,
+    "publication_types": [
+      "Comparative Study",
+      "Journal Article",
+      "Multicenter Study",
+      "Randomized Controlled Trial",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "families": [
+      "atorvastatin"
+    ],
+    "selected_as": "atorvastatin generic",
+    "chunk_id": 814,
+    "chunk_text": "BACKGROUND: The reduction in plasma LDL-C concentrations with 3-hydroxy-3-methylglutaryl coenzyme A reductase inhibitor (statin) therapy has been reported to reduce cardiovascular risk and mortality in individuals with or without preexisting coronary artery disease and elevated LDL-C concentrations. Atorvastatin is a statin used for lowering LDL-C concentrations. A generic formulation of atorvastatin is being developed in Korea. This study was undertaken for the purposes of marketing the generic formulation.\nOBJECTIVE: This study was designed to compare the efficacy and tolerability of a generic formulation of atorvastatin 20 mg/d versus a branded formulation at the same dosage in hypercholesterolemic Korean adults at high risk for cardiovascular events.\nMETHODS: This 8-week, multicenter, randomized, double-blind, double-dummy study was conducted at 10 clinical centers in Korea between September 2008 and May 2009. Male and female patients aged 20 to 85 years at high risk for cardiovascular events (defined as an elevated LDL-C concentration [\u2265100 mg/dL]) were enrolled. Eligible patients were randomly assigned to receive generic or branded atorvastatin 20 mg once daily for 8 weeks. The primary end point was the percentage change from baseline to 8 weeks in LDL-C concentration. Secondary end points were the percentage changes from baseline in total cholesterol (TC), triglycerides (TG), HDL-C, apolipoprotein (apo) A1 and B, and high-sensitivity C-reactive protein concentrations; small, dense LDL (sdLDL) fraction; and tolerability. Tolerability was assessed using physical examination, laboratory testing, and by recording adverse events (AEs) at each visit. An additional secondary end point was the proportion of patients who achieved an LDL-C goal of <100 mg/dL.\nRESULTS: A total of 244 patients were randomized to treatment, and 33 patients were withdrawn from the study (9 patients did not receive the study medication, 11 patients due to AEs, and 13 patients due to withdrawal of consent). A total of 211 patients completed the study (50.7% male; 100% Asian; mean [SD] age, 61.7 [9.2] years) (106 patients in the group that received Accepted for publication October 5, 2010. the generic formulation and 105 patients in the group that received the branded formulation). LDL-C concentrations were reduced from the baseline by 44% and 46% after 8 weeks of treatment with the generic and branded formulations, respectively (P = NS). The percentage changes from baseline to study end in HDL-C, TC, TG, apo A1, apo B, and hsCRP concentrations and sdLDL fraction the proportions of patients who achieved the LDL-C goal between the 2 groups did not reach statistical significance. The most commonly reported events were hepatobiliary laboratory abnormality (1.7%), general somatic discomfort (1.7%), and epigastric pain (0.8%) in the group that received the generic formulation, and myalgia (1.7%), epigastric pain (0.9%), and elevation of creatinine phosphokinase (0.9%) in the group that received the branded formulation. No serious AEs were reported in either group.\nCONCLUSIONS: After 8 weeks of treatment, the differences in the LDL-C-lowering effects between the generic and branded formulations of atorvastatin 20 mg/d did not reach statistical significance in these Korean patients at high risk for cardiovascular events. Both formulations were generally well tolerated."
+  }
+]

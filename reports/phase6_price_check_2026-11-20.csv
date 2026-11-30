@@ -1,0 +1,5 @@
+hcpcs,short_desc,billing_unit,stored_payment_limit,cms_file_value,code_match,quarter,cms_file,author_check
+J1745,Infliximab not biosimil 10mg,10 MG,29.856,29.856,Y,Oct-26,section 508 version of October 2026 Medicare Part B Payment Limit File 091626.csv,Y
+Q5103,"Injection, inflectra",10 MG,28.456,28.456,Y,Oct-26,section 508 version of October 2026 Medicare Part B Payment Limit File 091626.csv,Y
+Q5104,"Injection, renflexis",10 MG,25.649,25.649,Y,Oct-26,section 508 version of October 2026 Medicare Part B Payment Limit File 091626.csv,Y
+Q5121,"Inj. avsola, 10 mg",10 MG,34.686,34.686,Y,Oct-26,section 508 version of October 2026 Medicare Part B Payment Limit File 091626.csv,Y

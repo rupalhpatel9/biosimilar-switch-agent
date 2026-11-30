@@ -1,0 +1,207 @@
+{
+  "run": "extract_claude-sonnet-5-5_test_20261118_2252.jsonl",
+  "model": "anthropic:claude-sonnet-5-5",
+  "split": "test",
+  "gold_reviewed": true,
+  "micro": {
+    "precision": 0.9759036144578314,
+    "recall": 0.9529411764705882,
+    "f1": 0.9642857142857143
+  },
+  "quote_validity": 1.0,
+  "made_up_rate": 0.04,
+  "targets": {
+    "micro_f1": 0.8,
+    "quote_validity": 0.95,
+    "made_up_rate": 0.05
+  },
+  "verdict": {
+    "micro_f1": true,
+    "quote_validity": true,
+    "made_up_rate": true
+  },
+  "per_field": {
+    "drug_family": {
+      "tp": 10,
+      "p_rep": 10,
+      "g_rep": 10,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 10,
+      "n": 10
+    },
+    "switch_from": {
+      "tp": 10,
+      "p_rep": 10,
+      "g_rep": 10,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 10,
+      "n": 10
+    },
+    "switch_to": {
+      "tp": 10,
+      "p_rep": 10,
+      "g_rep": 10,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 10,
+      "n": 10
+    },
+    "indications": {
+      "tp": 10,
+      "p_rep": 10,
+      "g_rep": 10,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 10,
+      "n": 10
+    },
+    "design": {
+      "tp": 9,
+      "p_rep": 10,
+      "g_rep": 10,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 1,
+      "nr_ok": 0,
+      "q_ok": 10,
+      "n": 10
+    },
+    "population_size": {
+      "tp": 8,
+      "p_rep": 8,
+      "g_rep": 8,
+      "g_nr": 2,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 2,
+      "q_ok": 8,
+      "n": 10
+    },
+    "duration_weeks": {
+      "tp": 8,
+      "p_rep": 8,
+      "g_rep": 9,
+      "g_nr": 1,
+      "made_up": 0,
+      "missed": 1,
+      "wrong": 0,
+      "nr_ok": 1,
+      "q_ok": 8,
+      "n": 10
+    },
+    "primary_endpoint": {
+      "tp": 4,
+      "p_rep": 4,
+      "g_rep": 4,
+      "g_nr": 6,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 6,
+      "q_ok": 4,
+      "n": 10
+    },
+    "outcome": {
+      "tp": 10,
+      "p_rep": 10,
+      "g_rep": 10,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 10,
+      "n": 10
+    },
+    "discontinuation_rate": {
+      "tp": 2,
+      "p_rep": 2,
+      "g_rep": 4,
+      "g_nr": 6,
+      "made_up": 0,
+      "missed": 2,
+      "wrong": 0,
+      "nr_ok": 6,
+      "q_ok": 2,
+      "n": 10
+    },
+    "funding_source": {
+      "tp": 0,
+      "p_rep": 1,
+      "g_rep": 0,
+      "g_nr": 10,
+      "made_up": 1,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 9,
+      "q_ok": 1,
+      "n": 10
+    }
+  },
+  "indication_keys": {
+    "tp": 24,
+    "p": 24,
+    "g": 24
+  },
+  "status_counts": {
+    "ok": 20,
+    "not_reported": 27,
+    "retried_ok": 63
+  },
+  "mean_seconds": 7.523999999999999,
+  "input_tokens": 64277,
+  "output_tokens": 12824,
+  "mismatches": [
+    {
+      "study_id": "PMID:30762274",
+      "field": "funding_source",
+      "gold": "not reported",
+      "model": "government-funded",
+      "why": "made up (gold: not reported)"
+    },
+    {
+      "study_id": "PMID:32965617",
+      "field": "design",
+      "gold": "other",
+      "model": "RCT",
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:28473425",
+      "field": "duration_weeks",
+      "gold": 59.0,
+      "model": "not reported",
+      "why": "missed (not_reported)"
+    },
+    {
+      "study_id": "PMID:28473425",
+      "field": "discontinuation_rate",
+      "gold": 15.9,
+      "model": "not reported",
+      "why": "missed (not_reported)"
+    },
+    {
+      "study_id": "PMID:33070332",
+      "field": "discontinuation_rate",
+      "gold": 3.0,
+      "model": "not reported",
+      "why": "missed (not_reported)"
+    }
+  ]
+}

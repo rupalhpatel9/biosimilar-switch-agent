@@ -1,0 +1,871 @@
+{
+ "schema": "dossier/v1",
+ "session_id": "c9872431-6129-4a20-942f-2b3e944affd8",
+ "question": "Should we switch stable patients from Avastin to a bevacizumab biosimilar? Compare the evidence, regulatory status, cost and state rules.",
+ "drug": {
+  "family": "bevacizumab",
+  "path": "biologic",
+  "route": "purple_book",
+  "reference": "Avastin",
+  "alternatives": [
+   {
+    "brand": "Alymsys",
+    "generic_name": "bevacizumab-maly",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Avzivi",
+    "generic_name": "bevacizumab-tnjn",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Jobevne",
+    "generic_name": "bevacizumab-nwgd",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Mvasi",
+    "generic_name": "bevacizumab-awwb",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Vegzelma",
+    "generic_name": "bevacizumab-adcd",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Zirabev",
+    "generic_name": "bevacizumab-bvzr",
+    "active": true,
+    "interchangeable": false
+   }
+  ],
+  "data_as_of": {
+   "purple_book": "2026-10",
+   "orange_book": "2026-10"
+  }
+ },
+ "recommendation": {
+  "level": "DEFER",
+  "level_reasons": [
+   "no switch strategy reached the minimum score",
+   "L1-1 Switch stable current patients and start new patients on the alternative, phased: weighted score 1.0 below 2.5",
+   "L1-2 Start new patients on the alternative; current patients opt in, phased: weighted score 1.5 below 2.5"
+  ],
+  "outcome": "DEFER",
+  "best_overall": null,
+  "best_conditions": null,
+  "lowest_risk": null,
+  "sensitivity": null,
+  "defer_reasons": [
+   "L1-1 Switch stable current patients and start new patients on the alternative, phased: weighted score 1.0 below 2.5",
+   "L1-2 Start new patients on the alternative; current patients opt in, phased: weighted score 1.5 below 2.5"
+  ],
+  "population_only": true
+ },
+ "sections": {
+  "executive_summary": {
+   "text": "Question: should the hospital move patients from reference bevacizumab to a biosimilar? Recommendation level: DEFER. No strategy reached the minimum weighted score of 2.5. The two switch strategies scored 1.0 and 1.5. The reason is missing inputs: no switching studies and no price or savings claims are on file. All six biosimilars are licensed, and none is designated interchangeable [C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12]. Best overall strategy: keep the reference product for now and revisit. Main limits: evidence gap, cost gap, and an NDC listing claim for only five of six products [C13].",
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13"
+   ],
+   "flags": []
+  },
+  "regulatory_status": {
+   "text": "Six bevacizumab biosimilars are licensed: Alymsys [C1], Avzivi [C3], Jobevne [C5], Mvasi [C7], Vegzelma [C9] and Zirabev [C11]. Each is a biosimilar that is not designated interchangeable [C2, C4, C6, C8, C10, C12]. Any switch would therefore be a prescriber-led or protocol-led change, not pharmacy-level substitution. Five of six active biosimilars are listed in the FDA NDC Directory. The earliest listing is Mvasi, since 2018-06-01 [C13, C14]. The other listings are Zirabev, 2020-01-13 [C15]; Alymsys, 2022-04-15 [C16]; Vegzelma, 2023-04-03 [C17]; and Jobevne, 2025-04-10 [C18]. A listing date is not a launch date. No NDC listing claim exists for Avzivi, and the code scores it with an availability gap. That is a gap in the data we hold. It does not show the product is unavailable.",
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18"
+   ],
+   "flags": []
+  },
+  "product_comparison": {
+   "text": "Five products score the same: Alymsys, Jobevne, Mvasi, Vegzelma and Zirabev. Each scores 22.0 of 100. Avzivi scores 15.0. The score has four parts. Evidence is 0 for every product because no switching-study claims are loaded. Regulatory is 15 for every product: each is licensed and not designated interchangeable [C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12]. Cost is 0 for every product because no price or savings claim is loaded. Availability is 7 for the five NDC-listed products [C14, C15, C16, C17, C18] and 0 for Avzivi, which has no listing claim [C13]. Patient fit is not part of the score. The ties mean the data cannot separate the five products. The zeros are evidence gaps, not risk signals. No claim reports a safety, efficacy or immunogenicity problem with any product. Avzivi's lower score reflects only the missing listing claim.",
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18"
+   ],
+   "flags": []
+  },
+  "switch_strategy": {
+   "text": "No strategy was selected. The level is DEFER. Two strategies were pruned because their weighted scores fell below the 2.5 minimum. L1-1 would switch stable current patients and start new patients on the alternative, phased. It scored 1.0. L1-2 would start new patients on the alternative, with current patients opting in, phased. It scored 1.5. L1-2 scored higher, so it is the runner-up. It is not a tie. L1-3, defer, is reported as the fallback and was not expanded. Deferring is also the lowest-risk option, because it keeps the reference product. Any switch would be prescriber-led or protocol-led, since no product is designated interchangeable [C2, C4, C6, C8, C10, C12]. The tree had width 3 and depth 3. No sensitivity check result is reported in the tree output, so none can be described. The pruning reflects missing evidence and cost inputs. It is not a finding that a switch is harmful. Revisit when switching-study claims and validated prices are available.",
+   "cited_claims": [
+    "C2",
+    "C4",
+    "C6",
+    "C8",
+    "C10",
+    "C12"
+   ],
+   "flags": []
+  },
+  "clinical_evidence": {
+   "text": "No clinical switching-study claims are loaded for any product. We cannot describe the design, outcome or qualifiers of any study, and we cannot show a conflict between studies. The evidence score is 0 for all six products, and the code labels each as an evidence gap. This is a gap in this dossier's inputs. It is not evidence that switching is unsafe or ineffective, and it is not evidence that switching is equivalent. The committee should not read the licensure claims [C1, C3, C5, C7, C9, C11] as switching data. Licensure as a biosimilar is a regulatory status. It does not replace a study of patients who change from the reference product. The lack of an interchangeable designation [C2, C4, C6, C8, C10, C12] is likewise a regulatory fact, not a clinical finding.",
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12"
+   ],
+   "flags": []
+  },
+  "cost_analysis": {
+   "text": "Cost is not established. No savings claim and no benchmark price claim is loaded, so no reference price, alternative price or per-patient-year saving can be filled in. The cost score is 0 for all products, labelled as a cost gap. The claims on file cover licensure, interchangeability, NDC listing and state rules only [C1, C13, C19]. Any price shown in a later version must be labelled a benchmark with its source and date. The default savings assumptions are unvalidated. The hospital's actual contract prices, rebates and administration costs are not part of this dossier. No break-even discount is available. The absence of a cost figure is not evidence of no saving.",
+   "cited_claims": [
+    "C1",
+    "C13",
+    "C19"
+   ],
+   "flags": []
+  },
+  "state_rules": {
+   "text": "Loaded rules cover five states. CA permits substitution of an interchangeable biologic, and the prescriber can block it [C19]. FL permits it; the prescriber can block it and the patient can refuse [C20]. NY makes it mandatory, and the prescriber can block it [C21]. PA permits it; the prescriber can block it and the patient can refuse [C22]. TX permits it; the prescriber can block it and the patient can refuse [C23]. All of these rules concern interchangeable biologics. None of the six bevacizumab biosimilars is designated interchangeable [C2, C4, C6, C8, C10, C12]. These pharmacy-substitution rules therefore do not apply to them. A prescriber-led or protocol-led switch falls outside them. The prescriber-notice details in the claims are truncated, so their full text is not established here. The hospital's own state is not identified, and rules for other states are not loaded.",
+   "cited_claims": [
+    "C2",
+    "C4",
+    "C6",
+    "C8",
+    "C10",
+    "C12",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23"
+   ],
+   "flags": []
+  },
+  "limitations": {
+   "text": "Gaps: there are no switching-study claims, no price or savings claims, and no sensitivity result in the output. The five tied products cannot be ranked on this data. Avzivi has no NDC listing claim, so its availability is unverified. NDC listing dates are not launch dates, and listing does not show stock or supply [C14-C18]. State-rule claims are truncated, and their notice details are only partly shown [C19-C23]. Savings defaults are unvalidated, and any future prices are benchmarks only. A pharmacist must check the current FDA interchangeability status. They must check each product's labelled indications against the hospital's use. They must check NDC and wholesaler availability, contract prices, formulary status, and the rules of the hospital's state. They must also check any payer requirements before acting on this dossier.",
+   "cited_claims": [],
+   "flags": []
+  }
+ },
+ "products": [
+  {
+   "rank": 1,
+   "product": "Alymsys",
+   "score": 22.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 0.0,
+    "availability": 7.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable",
+    "cost gap"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it",
+    "regulatory": "licensed biosimilar of Avastin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "no benchmark price",
+    "availability": "NDC Directory listing since 2022-04-15"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Jobevne",
+    "Mvasi",
+    "Vegzelma",
+    "Zirabev"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 2,
+   "product": "Jobevne",
+   "score": 22.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 0.0,
+    "availability": 7.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable",
+    "cost gap"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it",
+    "regulatory": "licensed biosimilar of Avastin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "no benchmark price",
+    "availability": "NDC Directory listing since 2025-04-10"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Alymsys",
+    "Mvasi",
+    "Vegzelma",
+    "Zirabev"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 3,
+   "product": "Mvasi",
+   "score": 22.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 0.0,
+    "availability": 7.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable",
+    "cost gap"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it",
+    "regulatory": "licensed biosimilar of Avastin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "no benchmark price",
+    "availability": "NDC Directory listing since 2018-06-01"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Alymsys",
+    "Jobevne",
+    "Vegzelma",
+    "Zirabev"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 4,
+   "product": "Vegzelma",
+   "score": 22.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 0.0,
+    "availability": 7.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable",
+    "cost gap"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it",
+    "regulatory": "licensed biosimilar of Avastin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "no benchmark price",
+    "availability": "NDC Directory listing since 2023-04-03"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Alymsys",
+    "Jobevne",
+    "Mvasi",
+    "Zirabev"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 5,
+   "product": "Zirabev",
+   "score": 22.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 0.0,
+    "availability": 7.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable",
+    "cost gap"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it",
+    "regulatory": "licensed biosimilar of Avastin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "no benchmark price",
+    "availability": "NDC Directory listing since 2020-01-13"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Alymsys",
+    "Jobevne",
+    "Mvasi",
+    "Vegzelma"
+   ],
+   "to_strategy_tree": false
+  },
+  {
+   "rank": 6,
+   "product": "Avzivi",
+   "score": 15.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 0.0,
+    "availability": 0.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable",
+    "cost gap",
+    "availability gap"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it",
+    "regulatory": "licensed biosimilar of Avastin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "no benchmark price",
+    "availability": "no listing or price found"
+   },
+   "credited_studies": [],
+   "tied_with": [],
+   "to_strategy_tree": false
+  }
+ ],
+ "class_evidence": [],
+ "strategy_tree": [
+  {
+   "node_id": "L1-1",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased",
+   "scope": "switch_all",
+   "product": null,
+   "mode": null,
+   "status": "pruned",
+   "reason": "weighted score 1.0 below 2.5",
+   "note": null,
+   "weighted": 1.0,
+   "score_runs": [
+    1.0,
+    1.0
+   ],
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 3.0,
+    "savings": 0.0,
+    "risk": 2.0,
+    "gaps": 0.0
+   },
+   "flags": [],
+   "rationale": "Moving stable current patients and new starts together gives the widest reach, and 5 of 6 active biosimilars are in the NDC Directory, with Mvasi listed longest. Against it, none of the candidate biosimilars is designated interchangeable, so every switch needs a prescriber decision and no pharmacy-level substitution is available. The run also records an evidence gap and a cost gap for all four candidates, and no switch-back rate was applied. A listing date is not a launch date, so supply still needs checking.",
+   "conditions": null,
+   "cited_claims": [
+    "C2",
+    "C8",
+    "C10",
+    "C13",
+    "C14",
+    "C18"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L1-2",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Start new patients on the alternative; current patients opt in, phased",
+   "scope": "new_starts",
+   "product": null,
+   "mode": null,
+   "status": "pruned",
+   "reason": "weighted score 1.5 below 2.5",
+   "note": null,
+   "weighted": 1.5,
+   "score_runs": [
+    1.6,
+    1.4
+   ],
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 4.0,
+    "savings": 0.0,
+    "risk": 3.5,
+    "gaps": 0.0
+   },
+   "flags": [],
+   "rationale": "Starting only new patients on a biosimilar avoids changing anyone already stable, and the licensed, listed products (Mvasi, Zirabev, Alymsys, Vegzelma, Jobevne) make this workable. It reaches fewer patients, so the benchmark saving is likely to be smaller than with switch_all. That is a qualitative point, because no annual quantity per patient was supplied. None of the candidates is interchangeable, so the prescriber chooses the product at the start of therapy. The four candidates are tied on score and carry evidence and cost gaps.",
+   "conditions": null,
+   "cited_claims": [
+    "C2",
+    "C8",
+    "C13",
+    "C14",
+    "C16",
+    "C17",
+    "C18"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L1-3",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Defer: keep the reference product for now and revisit",
+   "scope": "defer",
+   "product": null,
+   "mode": null,
+   "status": "fallback",
+   "reason": "defer is reported as the fallback, not expanded",
+   "note": "defer is the fallback, not scored (8.5)",
+   "weighted": null,
+   "score_runs": null,
+   "scores": null,
+   "flags": [],
+   "rationale": "Keeping the reference product avoids switching risk while evidence is incomplete. The run notes that clinical evidence for bevacizumab was still loading, patient fit was not assessed, and no switch-back rate was available. The cost is that the biosimilar saving is not realised. Biosimilars are already licensed and listed, and Mvasi has been listed since 2018. Deferring also leaves open a revisit once the evidence and a possible interchangeable designation are clearer.",
+   "conditions": null,
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C7",
+    "C13",
+    "C14"
+   ],
+   "tie_with": null
+  }
+ ],
+ "cost_table": [],
+ "state_rules": [
+  {
+   "state": "CA",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": null,
+   "prescriber_notice": "Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026",
+   "notice_days": 5,
+   "citation": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+   "as_of": "2026-11-20",
+   "claim": "C19"
+  },
+  {
+   "state": "FL",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "None in the current text found",
+   "notice_days": null,
+   "citation": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+   "as_of": "2026-11-20",
+   "claim": "C20"
+  },
+  {
+   "state": "NY",
+   "substitution": "mandatory",
+   "prescriber_can_block": true,
+   "patient_can_refuse": null,
+   "prescriber_notice": "Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026",
+   "notice_days": 5,
+   "citation": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+   "as_of": "2026-11-20",
+   "claim": "C21"
+  },
+  {
+   "state": "PA",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026",
+   "notice_days": 3,
+   "citation": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+   "as_of": "2026-11-20",
+   "claim": "C22"
+  },
+  {
+   "state": "TX",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026",
+   "notice_days": 3,
+   "citation": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+   "as_of": "2026-11-20",
+   "claim": "C23"
+  }
+ ],
+ "citations": [
+  {
+   "id": "C1",
+   "kind": "regulatory",
+   "text": "Alymsys is a licensed biosimilar of bevacizumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C2",
+   "kind": "regulatory",
+   "text": "Alymsys is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C3",
+   "kind": "regulatory",
+   "text": "Avzivi is a licensed biosimilar of bevacizumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C4",
+   "kind": "regulatory",
+   "text": "Avzivi is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C5",
+   "kind": "regulatory",
+   "text": "Jobevne is a licensed biosimilar of bevacizumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C6",
+   "kind": "regulatory",
+   "text": "Jobevne is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C7",
+   "kind": "regulatory",
+   "text": "Mvasi is a licensed biosimilar of bevacizumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C8",
+   "kind": "regulatory",
+   "text": "Mvasi is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C9",
+   "kind": "regulatory",
+   "text": "Vegzelma is a licensed biosimilar of bevacizumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C10",
+   "kind": "regulatory",
+   "text": "Vegzelma is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C11",
+   "kind": "regulatory",
+   "text": "Zirabev is a licensed biosimilar of bevacizumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C12",
+   "kind": "regulatory",
+   "text": "Zirabev is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C13",
+   "kind": "entry_timing",
+   "text": "5 of 6 active biosimilars are currently listed in the FDA NDC Directory (earliest listing date 2018-06-01, Mvasi).",
+   "status": "COMPUTED",
+   "source": "purple_book, fda_ndc_directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C14",
+   "kind": "availability",
+   "text": "Mvasi is listed in the FDA NDC Directory (listing since 2018-06-01; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C15",
+   "kind": "availability",
+   "text": "Zirabev is listed in the FDA NDC Directory (listing since 2020-01-13; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C16",
+   "kind": "availability",
+   "text": "Alymsys is listed in the FDA NDC Directory (listing since 2022-04-15; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C17",
+   "kind": "availability",
+   "text": "Vegzelma is listed in the FDA NDC Directory (listing since 2023-04-03; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C18",
+   "kind": "availability",
+   "text": "Jobevne is listed in the FDA NDC Directory (listing since 2025-04-10; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C19",
+   "kind": "state_rule",
+   "text": "CA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026 (Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C20",
+   "kind": "state_rule",
+   "text": "FL: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: None in the current text found (Fla. Stat. \u00a7 465.0252 (ch. 2013-102))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C21",
+   "kind": "state_rule",
+   "text": "NY: substitution of interchangeable_biologic is mandatory; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026 (N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19))",
+   "status": "AUTHOR_APPROVED",
+   "source": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C22",
+   "kind": "state_rule",
+   "text": "PA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026 (35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18))",
+   "status": "AUTHOR_APPROVED",
+   "source": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C23",
+   "kind": "state_rule",
+   "text": "TX: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026 (Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  }
+ ],
+ "gaps": [
+  {
+   "section": "patient_fit",
+   "reason": "No patient factors given: population-level ranking only."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "No annual quantity per patient for bevacizumab: savings are shown per unit only."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "No part_b benchmark price for Avzivi."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies."
+  },
+  {
+   "section": "clinical_evidence",
+   "reason": "Evidence for bevacizumab is loading in the background (PubMed, trials, labels, embeddings: several minutes)."
+  }
+ ],
+ "labels": {
+  "prices": "benchmark prices (source and date per row), not acquisition cost; savings defaults unvalidated (pharmacist check pending)",
+  "use": "professional decision support for a P&T committee; pharmacist review and sign-off required"
+ },
+ "run": {
+  "engine": "langgraph",
+  "tree_seconds": 13.1,
+  "synthesizer_seconds": 44.3,
+  "synthesizer_cost_usd": 0.08686,
+  "calls": {
+   "generator": 2,
+   "critic": 2,
+   "writer": 2
+  },
+  "retries": {
+   "generator": 1,
+   "critic": 0,
+   "writer": 1
+  },
+  "errors": [],
+  "unresolved": [],
+  "topup": [],
+  "limits": {
+   "width": 3,
+   "depth": 3,
+   "min_score": 2.5,
+   "tie": 0.2,
+   "max_seconds": 150,
+   "max_cost_usd": 0.6
+  }
+ },
+ "research_notes": "**Drug and route:** Avastin (bevacizumab) is an IV biologic. Regulatory data come from the Purple Book route.\n\n**Regulatory status (FDA Purple Book, Oct 2026)**\n- Alymsys, Avzivi, Jobevne, Mvasi, Vegzelma and Zirabev are each VERIFIED as licensed biosimilars of bevacizumab.\n- The claim that each is interchangeable was CONTRADICTED for all six. None is designated interchangeable.\n\n**Market entry (Purple Book 2026-10; NDC Directory 2026-11-19)**\n- Biosimilars are on the market. Five of the six are listed in the NDC Directory:\n  - Mvasi, 2018-06-01\n  - Zirabev, 2020-01-13\n  - Alymsys, 2022-04-15\n  - Vegzelma, 2023-04-03\n  - Jobevne, 2025-04-10\n- Avzivi is not listed.\n- One barrier is still running: orphan drug exclusivity, which covers the orphan indication only and ends 2027-05-29.\n- Caveats:\n  - Patent expiry dates are not in the data.\n  - Licensure is not the same as launch.\n  - A listing date is the start-marketing date, not necessarily the launch date.\n\n**Clinical switching evidence**\n- None is available. The bevacizumab evidence store was not loaded, so I could not run any searches or verify any studies.\n- I have started a background load, which takes several minutes. Please re-run the question once it finishes.\n\n**Cost scenarios**\n- The source is Medicare Part B payment limits, which are ASP-based and are not acquisition cost. They are dated October 2026 and are shown per mg.\n- Avastin's reference price is $7.5492 per mg. The alternatives' prices per mg are:\n\n| Alternative | Price per mg | Compared with Avastin |\n|---|---|---|\n| Vegzelma | $2.1139 | Lower |\n| Zirabev | $2.5939 | Lower |\n| Mvasi | $2.8294 | Lower |\n| Alymsys | $7.9982 | Higher |\n| Jobevne | $8.2139 | Higher |\n\n- Alymsys and Jobevne cost more than Avastin at list. A discount is needed for them to break even, but the calculator output gives no break-even figure.\n- The scenario grid assumes 100 patients, 50/75/90% conversion and 0\u201330% contract discounts. These defaults are unvalidated assumptions.\n- The calculator output gave no savings ranges, only the per-mg prices.\n- Avzivi has no Part B benchmark price.\n- No switch-back rate has been applied.\n\n**State substitution rules** (these apply to interchangeable biologics, and none of these products is interchangeable)\n- **CA:** Substitution is permitted, and the prescriber can block it. The prescriber must be notified within 5 days. Cal. Bus. & Prof. Code \u00a7 4073.5.\n- **FL:** Substitution is permitted. The prescriber can block it and the patient can refuse. No prescriber notice was found in the current text. Fla. Stat. \u00a7 465.0252.\n- **NY:** Substitution is mandatory, and the prescriber can block it. The prescriber must be notified within 5 business days. N.Y. Educ. Law \u00a7 6816-a.\n- **PA:** Substitution is permitted. The prescriber can block it and the patient can refuse. The prescriber must be notified within 72 hours. 35 P.S. \u00a7 960.3.\n- **TX:** Substitution is permitted. The prescriber can block it and the patient can refuse. The prescriber must be notified by the 3rd business day. Tex. Occ. Code \u00a7\u00a7 562.008\u2013.009.\n- All five rows are as of 2026-11-20.\n\n**Flags for the pharmacist**\n- No biosimilar is interchangeable, so these state pharmacy-level substitution rules would not apply to an Avastin switch. A switch would need a prescriber order or a P&T-approved therapeutic interchange protocol. Please confirm that with your legal or compliance team.\n- Please confirm licensure in the live Purple Book before acting.\n\n**Gaps**\n- There is no clinical switching evidence yet, because the evidence load is pending.\n- The plan lists patient fit and switch strategy as gaps, and there is no annual quantity per patient.\n- Cost inputs are missing: the annual quantity per patient, Avzivi's price, and switch-back rates.\n- I am not giving a switch recommendation. That is a later phase."
+}

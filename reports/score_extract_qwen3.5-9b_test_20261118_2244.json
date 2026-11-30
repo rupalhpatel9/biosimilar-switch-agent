@@ -1,0 +1,291 @@
+{
+  "run": "extract_qwen3.5-9b_test_20261118_2244.jsonl",
+  "model": "ollama:qwen3.5:9b",
+  "split": "test",
+  "gold_reviewed": true,
+  "micro": {
+    "precision": 0.8987341772151899,
+    "recall": 0.8352941176470589,
+    "f1": 0.8658536585365854
+  },
+  "quote_validity": 1.0,
+  "made_up_rate": 0.08,
+  "targets": {
+    "micro_f1": 0.8,
+    "quote_validity": 0.95,
+    "made_up_rate": 0.05
+  },
+  "verdict": {
+    "micro_f1": true,
+    "quote_validity": true,
+    "made_up_rate": false
+  },
+  "per_field": {
+    "drug_family": {
+      "tp": 9,
+      "p_rep": 10,
+      "g_rep": 10,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 1,
+      "nr_ok": 0,
+      "q_ok": 10,
+      "n": 10
+    },
+    "switch_from": {
+      "tp": 9,
+      "p_rep": 10,
+      "g_rep": 10,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 1,
+      "nr_ok": 0,
+      "q_ok": 10,
+      "n": 10
+    },
+    "switch_to": {
+      "tp": 10,
+      "p_rep": 10,
+      "g_rep": 10,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 10,
+      "n": 10
+    },
+    "indications": {
+      "tp": 9,
+      "p_rep": 10,
+      "g_rep": 10,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 1,
+      "nr_ok": 0,
+      "q_ok": 10,
+      "n": 10
+    },
+    "design": {
+      "tp": 6,
+      "p_rep": 7,
+      "g_rep": 10,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 3,
+      "wrong": 1,
+      "nr_ok": 0,
+      "q_ok": 7,
+      "n": 10
+    },
+    "population_size": {
+      "tp": 6,
+      "p_rep": 7,
+      "g_rep": 8,
+      "g_nr": 2,
+      "made_up": 1,
+      "missed": 2,
+      "wrong": 0,
+      "nr_ok": 1,
+      "q_ok": 7,
+      "n": 10
+    },
+    "duration_weeks": {
+      "tp": 8,
+      "p_rep": 8,
+      "g_rep": 9,
+      "g_nr": 1,
+      "made_up": 0,
+      "missed": 1,
+      "wrong": 0,
+      "nr_ok": 1,
+      "q_ok": 8,
+      "n": 10
+    },
+    "primary_endpoint": {
+      "tp": 4,
+      "p_rep": 4,
+      "g_rep": 4,
+      "g_nr": 6,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 6,
+      "q_ok": 4,
+      "n": 10
+    },
+    "outcome": {
+      "tp": 9,
+      "p_rep": 10,
+      "g_rep": 10,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 1,
+      "nr_ok": 0,
+      "q_ok": 10,
+      "n": 10
+    },
+    "discontinuation_rate": {
+      "tp": 1,
+      "p_rep": 2,
+      "g_rep": 4,
+      "g_nr": 6,
+      "made_up": 0,
+      "missed": 2,
+      "wrong": 1,
+      "nr_ok": 6,
+      "q_ok": 2,
+      "n": 10
+    },
+    "funding_source": {
+      "tp": 0,
+      "p_rep": 1,
+      "g_rep": 0,
+      "g_nr": 10,
+      "made_up": 1,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 9,
+      "q_ok": 1,
+      "n": 10
+    }
+  },
+  "indication_keys": {
+    "tp": 24,
+    "p": 26,
+    "g": 24
+  },
+  "status_counts": {
+    "retried_ok": 7,
+    "ok": 72,
+    "not_reported": 27,
+    "failed_validation": 4
+  },
+  "mean_seconds": 24.547,
+  "input_tokens": 49201,
+  "output_tokens": 5665,
+  "mismatches": [
+    {
+      "study_id": "PMID:30762274",
+      "field": "funding_source",
+      "gold": "not reported",
+      "model": "government-funded",
+      "why": "made up (gold: not reported)"
+    },
+    {
+      "study_id": "PMID:32965617",
+      "field": "design",
+      "gold": "other",
+      "model": "RCT",
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:32965617",
+      "field": "population_size",
+      "gold": "not reported",
+      "model": 155,
+      "why": "made up (gold: not reported)"
+    },
+    {
+      "study_id": "PMID:27130908",
+      "field": "switch_from",
+      "gold": "infliximab reference product (Remicade)",
+      "model": "Remicade",
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:27130908",
+      "field": "duration_weeks",
+      "gold": 102.0,
+      "model": "not reported",
+      "why": "missed (not_reported)"
+    },
+    {
+      "study_id": "PMID:29042358",
+      "field": "population_size",
+      "gold": 94,
+      "model": "not reported",
+      "why": "missed (not_reported)"
+    },
+    {
+      "study_id": "PMID:28473425",
+      "field": "design",
+      "gold": "registry",
+      "model": "not reported",
+      "why": "missed (failed_validation)"
+    },
+    {
+      "study_id": "PMID:28473425",
+      "field": "outcome",
+      "gold": "INCONCLUSIVE",
+      "model": "PASS",
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:28473425",
+      "field": "discontinuation_rate",
+      "gold": 15.9,
+      "model": "not reported",
+      "why": "missed (not_reported)"
+    },
+    {
+      "study_id": "PMID:33070332",
+      "field": "indications",
+      "gold": [
+        "ibd"
+      ],
+      "model": [
+        "cd",
+        "ibd",
+        "uc"
+      ],
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:39139221",
+      "field": "discontinuation_rate",
+      "gold": 5.1,
+      "model": "not reported",
+      "why": "missed (not_reported)"
+    },
+    {
+      "study_id": "PMID:28667429",
+      "field": "discontinuation_rate",
+      "gold": 18.0,
+      "model": 7.0,
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:30411382",
+      "field": "design",
+      "gold": "systematic_review",
+      "model": "not reported",
+      "why": "missed (failed_validation)"
+    },
+    {
+      "study_id": "PMID:31691472",
+      "field": "drug_family",
+      "gold": "insulin glargine",
+      "model": "myl-1501d",
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:31691472",
+      "field": "design",
+      "gold": "RCT",
+      "model": "not reported",
+      "why": "missed (failed_validation)"
+    },
+    {
+      "study_id": "PMID:31691472",
+      "field": "population_size",
+      "gold": 64,
+      "model": "not reported",
+      "why": "missed (failed_validation)"
+    }
+  ]
+}

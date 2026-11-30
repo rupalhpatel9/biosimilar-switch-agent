@@ -1,0 +1,2332 @@
+{
+ "schema": "dossier/v1",
+ "session_id": "a2e8d425-62d6-4d8b-9755-646b01535e62",
+ "question": "Is it safe and cost-effective to switch stable patients from Remicade to an infliximab biosimilar?",
+ "drug": {
+  "family": "infliximab",
+  "path": "biologic",
+  "route": "purple_book",
+  "reference": "Remicade",
+  "alternatives": [
+   {
+    "brand": "Avsola",
+    "generic_name": "infliximab-axxq",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Inflectra",
+    "generic_name": "infliximab-dyyb",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Renflexis",
+    "generic_name": "infliximab-abda",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Ixifi",
+    "generic_name": "infliximab-qbtx",
+    "active": false,
+    "interchangeable": false
+   }
+  ],
+  "data_as_of": {
+   "purple_book": "2026-10",
+   "orange_book": "2026-10"
+  }
+ },
+ "recommendation": {
+  "level": "CONDITIONAL",
+  "level_reasons": [
+   "Inflectra is not designated interchangeable: the switch is prescriber-led"
+  ],
+  "outcome": "SELECTED",
+  "best_overall": {
+   "node_id": "L3-2.1.1",
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Inflectra (prescriber-led switch) \u2192 New starts first, then opt-in by indication",
+   "product": "Inflectra",
+   "scope": "new_starts",
+   "weighted": 3.496,
+   "tied_with": []
+  },
+  "best_conditions": {
+   "timing": "Start all new patients on Inflectra once the committee approves, and open opt-in for current patients at their next scheduled infusion after a prescriber review.",
+   "phasing": "Open opt-in first for spondyloarthritis, then IBD and rheumatoid arthritis, with each wave reviewed before the next opens.",
+   "exclusions": [
+    "Patients with a prior failed switch or unstable disease",
+    "Indications with little or no switching evidence in the evidence set"
+   ],
+   "monitoring": "Track disease activity and retention on Inflectra at about one year, as the key studies did, plus adverse events.",
+   "switch_back": "Prescriber returns the patient to Remicade if disease worsens or Inflectra is not tolerated, with the reason recorded; no switch-back rate was applied in the cost inputs."
+  },
+  "lowest_risk": {
+   "node_id": "L3-2.1.3",
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Inflectra (prescriber-led switch) \u2192 Cautious opt-in excluding mixed-evidence groups",
+   "risk": 4.5,
+   "weighted": 3.146
+  },
+  "sensitivity": {
+   "weights": {
+    "evidence": 0.225,
+    "regulatory": 0.15,
+    "savings": 0.15,
+    "risk": 0.4,
+    "gaps": 0.075
+   },
+   "winner": "L3-2.1.1",
+   "winner_decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Inflectra (prescriber-led switch) \u2192 New starts first, then opt-in by indication",
+   "winner_score": 3.622,
+   "flips": false,
+   "ranking": [
+    {
+     "node_id": "L3-2.1.1",
+     "score": 3.622
+    },
+    {
+     "node_id": "L3-2.1.3",
+     "score": 3.485
+    },
+    {
+     "node_id": "L3-2.2.2",
+     "score": 3.355
+    },
+    {
+     "node_id": "L3-2.1.2",
+     "score": 3.284
+    }
+   ]
+  },
+  "defer_reasons": [],
+  "population_only": true
+ },
+ "sections": {
+  "executive_summary": {
+   "text": "Question: should the hospital move Remicade patients to an infliximab biosimilar? Recommendation level: CONDITIONAL. None of the three biosimilars is designated interchangeable [C2, C4, C6], so any switch is prescriber-led. Best overall strategy: start new patients on Inflectra, then open opt-in for current patients by indication, beginning with spondyloarthritis. Inflectra has the largest switching evidence base, including a randomised trial [C7, C14]. Main limits: some indications have mixed or thin evidence, and prices are unvalidated benchmarks. Inflectra's benchmark saving is $318 per patient-year.",
+   "cited_claims": [
+    "C2",
+    "C4",
+    "C6",
+    "C7",
+    "C14",
+    "C178"
+   ],
+   "flags": []
+  },
+  "regulatory_status": {
+   "text": "All three products are licensed infliximab biosimilars: Avsola [C1], Inflectra [C3] and Renflexis [C5]. None is designated interchangeable [C2, C4, C6]. A switch to any of them therefore cannot rest on pharmacy-level substitution. It must be a prescriber decision, and the tree labels each option a prescriber-led switch.\n\nAll three are listed in the FDA NDC Directory [C180]. Inflectra has been listed since 2016-11-21 [C181], Renflexis since 2017-04-21 [C182] and Avsola since 2019-12-12 [C183]. A listing date is not a launch date, so these dates do not show when each product reached the market. No claim establishes actual launch dates or supply.\n\nThe store also holds different numbers of abstracts that name each product: Inflectra 74 [C207], Renflexis 16 [C208] and Avsola 2 [C206].",
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C180",
+    "C181",
+    "C182",
+    "C183",
+    "C206",
+    "C207",
+    "C208"
+   ],
+   "flags": []
+  },
+  "product_comparison": {
+   "text": "Product scores run 0 to 100 and do not include patient fit. Inflectra scores 64.3. Renflexis scores 64.0. Avsola scores 36.0.\n\nEvidence: Inflectra scores 35.0, Renflexis 30.0 and Avsola 6.0. Avsola's low score reflects an evidence gap, not a risk signal. Only one claimed study names Avsola, and it covers Renflexis or Avsola together [C42]. An evidence gap is not a negative finding.\n\nRegulatory: all three score the same, 15.0. Each is licensed and not interchangeable [C1-C6].\n\nCost: Inflectra scores 2.3, Renflexis 7.0 and Avsola 0.0. At the benchmark, Renflexis has the larger saving ($957 per patient-year). Inflectra's saving is $318. Avsola costs more than Remicade at the benchmark, with a difference of -$1,099 [C177]. Benchmark prices are unvalidated.\n\nAvailability: Avsola scores 15.0. Inflectra and Renflexis score 12.0 each. All three are NDC-listed [C180].\n\nInflectra and Renflexis are close overall. Inflectra's lead comes from the evidence score. Its cost score is lower than Renflexis's.",
+   "cited_claims": [
+    "C42",
+    "C177",
+    "C178",
+    "C179",
+    "C180"
+   ],
+   "flags": []
+  },
+  "switch_strategy": {
+   "text": "Selected strategy (L3-2.1.1, weighted 3.496 of 5): start new patients on Inflectra, then open opt-in for current patients by indication. The switch is prescriber-led. Conditions set by code:\n- Timing: start all new patients on Inflectra once the committee approves. Open opt-in for current patients at their next scheduled infusion after a prescriber review.\n- Phasing: spondyloarthritis first, then IBD and rheumatoid arthritis. Review each wave before the next opens.\n- Exclusions: patients with a prior failed switch or unstable disease. Also indications with little or no switching evidence in the evidence set.\n- Monitoring: track disease activity, retention and adverse events at about one year, as the key studies did.\n- Switch-back: the prescriber returns the patient to Remicade if disease worsens or Inflectra is not tolerated, and records the reason. No switch-back rate was applied in the cost inputs.\n\nRationale: the best-controlled switching evidence is a randomised trial plus its extension in spondyloarthritis [C7, C122]. Observational and extension data exist in IBD and RA.\n\nNext best: the closest alternative is L3-2.1.3, a cautious Inflectra opt-in that excludes mixed-evidence groups (weighted 3.146). It is also the lowest-risk strategy (risk 4.5 of 5), so the lowest-risk option differs from the overall winner only by scoring lower overall. Close behind are Renflexis with a stable-disease, single-switch opt-in (L3-2.2.2, 3.14) and Inflectra with IBD-focused opt-in and drug-level checks (L3-2.1.2, 3.046).\n\nSensitivity: the check raised the weight given to risk. The winner did not change.\n\nPruned: the Avsola branch under switching stable current patients (L2-1.3) scored 2.1, below the 2.5 minimum. The other pruned branches fell outside the beam on rank, not on a safety finding: Renflexis under switching stable current patients (L2-1.2), Avsola under opt-in (L2-2.3), Renflexis with nocebo counselling (L3-2.2.1), and the three Inflectra branches that switch stable current patients on a phased schedule (L3-1.1.1, L3-1.1.2, L3-1.1.3). Keeping the reference product for now (defer) is reported only as the fallback and was not expanded.",
+   "cited_claims": [
+    "C7",
+    "C122"
+   ],
+   "flags": []
+  },
+  "clinical_evidence": {
+   "text": "Inflectra (CT-P13)\n- NOR-SWITCH (PMID:28502609) is counted as an RCT [C7]. It switched originator infliximab to CT-P13 in 482 patients over about 52 weeks. The primary endpoint was disease worsening [C8, C9, C11-C13]. The authors concluded switching had no negative impact [C14]. It was government-funded [C15]. Its extension had 380 patients over about 78 weeks, with the same conclusion [C122, C126, C127, C129]. The funding statement is partial, because it refers to the parent trial [C130].\n- An RA extension study of CT-P13 had 302 patients over about 102 weeks [C24, C28, C29]. The conclusion is only partly verified [C30].\n- IBD studies are observational, not RCTs. An Australian study had 204 patients over about 48 weeks and reported no negative impact [C16, C20, C21, C23]. PubMed lists it as an RCT, but the abstract-based design is observational. Another IBD cohort had 83 patients with 1-year follow-up [C78, C79, C80, C81]. Its enrolment and discontinuation figures are only partly verified [C79, C82].\n- Multiple successive switches from SB2 to CT-P13 in 297 patients were reported as effective and safe [C31, C35, C37]. The conclusion is partial.\n- A real-life spondyloarthritis cohort of 89 patients over about 33 weeks reported a notable discontinuation rate [C67-C74].\n- Smaller or less certain data: a 45-patient rheumatology study over about 104 weeks, designed as other [C83, C87, C88, C91]. A pediatric IBD study with 38 patients was mixed or not definitive [C92, C96, C99]. A 120-patient pharmacokinetic study over 16 weeks was funded by Mundipharma [C138, C142, C143, C146]. A mandatory non-medical switch study had 264 patients, a partial count [C100, C104, C106].\n- A registry of 802 patients was mixed or not definitive [C170, C174, C176].\n\nRenflexis (SB2)\n- One RCT in RA had 94 patients over about 78 weeks and concluded no negative impact [C131, C135-C137]. A 45-patient nocebo-mitigation study of SB2 retention over 34 weeks is observational [C157, C161-C163]. A systematic review of SB2 reported no negative impact [C165, C169].\n\nAvsola\n- No claim isolates Avsola. One 180-patient observational study covers Renflexis or Avsola together [C40, C42, C43]. Its conclusion emphasises financial advantage without sacrificing outcomes, and is only partly verified [C44]. This is an evidence gap, not a negative finding.\n\nReviews and conflicts\n- Reviews that concluded no negative impact: IBD meta-analysis [C109, C115] and a review that may consider switching [C60, C65]. The conclusion in C115 and C65 is partial. A further review is listed without a stated conclusion [C117-C120].\n- Reviews or studies with mixed or not definitive conclusions: [C47] (pediatric, 19 patients; the count is partial [C46]), [C52], [C150], [C156] and [C176]. These conflict with the reviews above, and we have not averaged them.\n- A CT-P13 to GP1111 study (1605 patients) is a biosimilar-to-biosimilar switch with a partial period qualifier. GP1111 is not among the three products assessed [C53-C58].",
+   "cited_claims": [
+    "C7",
+    "C14",
+    "C15",
+    "C16",
+    "C20",
+    "C21",
+    "C23",
+    "C24",
+    "C28",
+    "C29",
+    "C30",
+    "C31",
+    "C35",
+    "C37",
+    "C40",
+    "C42",
+    "C43",
+    "C44",
+    "C46",
+    "C47",
+    "C52",
+    "C60",
+    "C65",
+    "C78",
+    "C79",
+    "C80",
+    "C81",
+    "C82",
+    "C83",
+    "C87",
+    "C88",
+    "C91",
+    "C92",
+    "C96",
+    "C99",
+    "C100",
+    "C104",
+    "C106",
+    "C109",
+    "C115",
+    "C122",
+    "C126",
+    "C127",
+    "C129",
+    "C130",
+    "C138",
+    "C142",
+    "C143",
+    "C146",
+    "C150",
+    "C156",
+    "C165",
+    "C169",
+    "C170",
+    "C174",
+    "C176"
+   ],
+   "flags": []
+  },
+  "cost_analysis": {
+   "text": "All prices here are benchmarks from the Part B benchmark as of October 2026 (2026-10-01 to 2026-12-31). The savings defaults are unvalidated. They are not hospital contract prices.\n\nRemicade, the reference, is $6,792 per patient-year at this benchmark [C178].\n- Inflectra: $6,474 per patient-year, a saving of $318 [C178].\n- Renflexis: $5,835 per patient-year, a saving of $957 [C179].\n- Avsola: $7,891 per patient-year, a difference of -$1,099 [C177]. It costs more than Remicade at this benchmark.\n\nInflectra was selected on the combined score, with its evidence base weighing more than its smaller saving. At the benchmark Renflexis saves more per patient-year. A local price check could change the ranking. No switch-back rate was applied in the cost inputs, so real savings may be lower.",
+   "cited_claims": [
+    "C177",
+    "C178",
+    "C179"
+   ],
+   "flags": []
+  },
+  "state_rules": {
+   "text": "The loaded state rules cover substitution of interchangeable biologics. None of the three products is designated interchangeable [C2, C4, C6], and the selected strategy is a prescriber-led switch. These pharmacy-substitution rules therefore do not govern this switch. The prescriber writes the order for the biosimilar.\n\nThe rules would matter if an interchangeable designation were later granted, or if the pharmacy dispensed a different product than prescribed:\n- CA: substitution is permitted, and the prescriber can block it [C184].\n- FL: permitted. The prescriber can block it, and the patient can refuse [C185].\n- NY: substitution is mandatory, and the prescriber can block it [C186].\n- PA: permitted. The prescriber can block it, and the patient can refuse [C187].\n- TX: permitted. The prescriber can block it, and the patient can refuse [C188].\n\nEach state also sets its own prescriber-notice timing [C184-C188]. The claims are truncated here. Check the full text for the state or states where the hospital operates.",
+   "cited_claims": [
+    "C2",
+    "C4",
+    "C6",
+    "C184",
+    "C185",
+    "C186",
+    "C187",
+    "C188"
+   ],
+   "flags": []
+  },
+  "limitations": {
+   "text": "- Prices are benchmarks only, from the Part B benchmark as of October 2026. The savings defaults are unvalidated. Hospital contract prices were not used.\n- Many claims are partial: [C30], [C37], [C44], [C46], [C58], [C65], [C79], [C82], [C104], [C115], [C130], [C145], [C160], [C175]. Read the qualifiers before relying on them.\n- Several studies are observational, and some PubMed labels differ from the abstract-based design [C16, C24, C157]. Only NOR-SWITCH [C7] and the SB2 trial [C131] are counted as RCTs.\n- Evidence on Avsola is thin, and the one study naming it also covers Renflexis [C42]. This is a gap, not a safety signal.\n- Evidence for the IBD, rheumatoid arthritis and pediatric groups is mixed or not definitive in places [C47, C52, C99, C150, C156, C176].\n- NDC listing dates are not launch dates [C181-C183]. Supply was not established.\n- Pharmacist checks before acting: confirm current FDA interchangeability status, the local contract price, the state notice rules, and that a prescriber order is in place. Confirm that patients with a prior failed switch or unstable disease are excluded, and that the switch-back process and one-year monitoring are in place.",
+   "cited_claims": [
+    "C7",
+    "C16",
+    "C24",
+    "C30",
+    "C37",
+    "C42",
+    "C44",
+    "C46",
+    "C47",
+    "C52",
+    "C58",
+    "C65",
+    "C79",
+    "C82",
+    "C99",
+    "C104",
+    "C115",
+    "C130",
+    "C131",
+    "C145",
+    "C150",
+    "C156",
+    "C157",
+    "C160",
+    "C175",
+    "C176"
+   ],
+   "flags": []
+  }
+ },
+ "products": [
+  {
+   "rank": 1,
+   "product": "Inflectra",
+   "score": 64.3,
+   "components": {
+    "evidence": 35.0,
+    "regulatory": 15.0,
+    "cost": 2.3,
+    "availability": 12.0
+   },
+   "labels": [
+    "not interchangeable"
+   ],
+   "reasons": {
+    "evidence": "12 verified switching studies; best PMID:28502609 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Remicade, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 4.7% of the reference's annual cost at the benchmark (Inflectra)",
+    "availability": "NDC Directory listing since 2016-11-21; benchmark price exists"
+   },
+   "credited_studies": [
+    "PMID:28502609",
+    "PMID:30762274",
+    "PMID:27130908",
+    "PMID:29753532",
+    "PMID:33070332",
+    "PMID:28667429",
+    "PMID:31970610",
+    "PMID:32935741",
+    "PMID:36802176",
+    "PMID:29390113",
+    "PMID:28473425",
+    "PMID:29606564"
+   ],
+   "tied_with": [],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 2,
+   "product": "Renflexis",
+   "score": 64.0,
+   "components": {
+    "evidence": 30.0,
+    "regulatory": 15.0,
+    "cost": 7.0,
+    "availability": 12.0
+   },
+   "labels": [
+    "not interchangeable"
+   ],
+   "reasons": {
+    "evidence": "3 verified switching studies; best PMID:29042358 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Remicade, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 14.1% of the reference's annual cost at the benchmark (Renflexis)",
+    "availability": "NDC Directory listing since 2017-04-21; benchmark price exists"
+   },
+   "credited_studies": [
+    "PMID:29042358",
+    "PMID:34314284",
+    "PMID:38153865"
+   ],
+   "tied_with": [],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 3,
+   "product": "Avsola",
+   "score": 36.0,
+   "components": {
+    "evidence": 6.0,
+    "regulatory": 15.0,
+    "cost": 0.0,
+    "availability": 15.0
+   },
+   "labels": [
+    "not interchangeable",
+    "costs more at benchmark"
+   ],
+   "reasons": {
+    "evidence": "1 verified switching study; best PMID:38153865 (observational, PASS PARTIAL, 6 points)",
+    "regulatory": "licensed biosimilar of Remicade, not designated interchangeable (prescriber-led switch only)",
+    "cost": "costs more than the reference at the benchmark unless the discount is at least 13.9%",
+    "availability": "NDC Directory listing since 2019-12-12; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [
+    "PMID:38153865"
+   ],
+   "tied_with": [],
+   "to_strategy_tree": true
+  }
+ ],
+ "class_evidence": [
+  {
+   "study_id": "PMID:41247367",
+   "design": "systematic",
+   "tier": 2,
+   "outcome": "PASS",
+   "claim_ids": [
+    "C109",
+    "C111",
+    "C115"
+   ]
+  }
+ ],
+ "strategy_tree": [
+  {
+   "node_id": "L1-1",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased",
+   "scope": "switch_all",
+   "product": null,
+   "mode": null,
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.232,
+   "score_runs": [
+    3.282,
+    3.182
+   ],
+   "scores": {
+    "evidence": 4.5,
+    "regulatory": 3.0,
+    "savings": 1.41,
+    "risk": 2.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Randomised and observational switching data from originator infliximab to CT-P13 in several indications report no negative impact on disease control, including a 52-week randomised trial in 482 patients and a large systematic review in inflammatory bowel disease. Against this, some reviews and cohorts are mixed or inconclusive, and some cohorts report discontinuation after switching, so a switch-back plan is needed. The cost model does not yet apply discontinuation or switch-back, and all three biosimilars are prescriber-led and not interchangeable, so each patient needs an individual prescriber decision.",
+   "conditions": null,
+   "cited_claims": [
+    "C2",
+    "C7",
+    "C11",
+    "C14",
+    "C52",
+    "C65",
+    "C74",
+    "C156"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L1-2",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Start new patients on the alternative; current patients opt in, phased",
+   "scope": "new_starts",
+   "product": null,
+   "mode": null,
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 2.89,
+   "score_runs": [
+    2.84,
+    2.94
+   ],
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 4.0,
+    "savings": 0.7,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Starting new patients on a biosimilar avoids a switch of established patients, and the biosimilars are licensed and listed in the NDC Directory. Letting current patients opt in limits exposure to the nocebo and discontinuation concerns seen in open-label switching cohorts. Most of the evidence in the store is on switching rather than on new starts, so it does not directly address new starts. Opt-in only would also give a smaller and slower benchmark saving than a full switch, and the products are not interchangeable, so each patient needs a prescriber decision.",
+   "conditions": null,
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C74",
+    "C163",
+    "C180"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L1-3",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Defer: keep the reference product for now and revisit",
+   "scope": "defer",
+   "product": null,
+   "mode": null,
+   "status": "fallback",
+   "reason": "defer is reported as the fallback, not expanded",
+   "note": "defer is the fallback, not scored (8.5)",
+   "weighted": null,
+   "score_runs": null,
+   "scores": null,
+   "flags": [],
+   "rationale": "Deferring avoids switching-related uncertainty where evidence is mixed, for example in pediatric disease, in some systematic reviews, and in a nationwide non-medical switch. It also leaves the 'No patient factors given' gap and the unapplied switch-back rate unresolved for later review. The cost is that the benchmark saving is forgone for the biosimilars that cost less (Inflectra, Renflexis), while Avsola costs more at the benchmark. Randomised evidence of no negative impact already exists for CT-P13.",
+   "conditions": null,
+   "cited_claims": [
+    "C14",
+    "C47",
+    "C52",
+    "C156",
+    "C176",
+    "C177",
+    "C178",
+    "C179"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-1.1",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Inflectra (prescriber-led switch)",
+   "scope": "switch_all",
+   "product": "Inflectra",
+   "mode": "prescriber_led",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 2.994,
+   "score_runs": [
+    2.994,
+    2.994
+   ],
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 3.0,
+    "savings": 0.47,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Inflectra (CT-P13) has the broadest switching evidence of the three: a randomised switch trial and its extension, plus observational IBD and rheumatology cohorts. Systematic reviews and a nationwide registry are partly mixed or not definitive, and one multiple-switch cohort and one real-life cohort report discontinuations. It is a licensed biosimilar but not interchangeable, so switching of current patients would be prescriber-led, and it saves only modestly at the benchmark.",
+   "conditions": null,
+   "cited_claims": [
+    "C3",
+    "C4",
+    "C7",
+    "C24",
+    "C48",
+    "C52",
+    "C176",
+    "C178"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-1.2",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Renflexis (prescriber-led switch)",
+   "scope": "switch_all",
+   "product": "Renflexis",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "outside the beam (rank 4 of 5)",
+   "note": null,
+   "weighted": 2.782,
+   "score_runs": [
+    2.882,
+    2.682
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 3.0,
+    "savings": 1.41,
+    "risk": 2.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Renflexis (SB2) has a randomised switch study in rheumatoid arthritis with a small sample, and its systematic review and observational data are thinner than for Inflectra. Its abstract count is much lower than Inflectra's, and one observational cohort pools it with Avsola. It is licensed but not interchangeable, so the switch of stable patients would be prescriber-led, and it gives the larger benchmark saving of the three.",
+   "conditions": null,
+   "cited_claims": [
+    "C5",
+    "C6",
+    "C42",
+    "C131",
+    "C135",
+    "C137",
+    "C179",
+    "C208"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-1.3",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Avsola (prescriber-led switch)",
+   "scope": "switch_all",
+   "product": "Avsola",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "weighted score 2.1 below 2.5",
+   "note": null,
+   "weighted": 2.1,
+   "score_runs": [
+    2.1,
+    2.1
+   ],
+   "scores": {
+    "evidence": 2.0,
+    "regulatory": 3.0,
+    "savings": 0.0,
+    "risk": 2.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Avsola has very little product-specific switching evidence: few abstracts name it, and the one cohort that includes it pools it with Renflexis. That cohort's conclusion is partial and centres on financial advantage. It is licensed but not interchangeable, so a switch of stable patients would be prescriber-led, and it costs more than Remicade at the benchmark.",
+   "conditions": null,
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C42",
+    "C44",
+    "C177",
+    "C206"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-2.1",
+   "parent": "L1-2",
+   "level": 2,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Inflectra (prescriber-led switch)",
+   "scope": "new_starts",
+   "product": "Inflectra",
+   "mode": "prescriber_led",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.346,
+   "score_runs": [
+    3.346,
+    3.346
+   ],
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 4.0,
+    "savings": 0.23,
+    "risk": 4.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Inflectra has the most switching data to inform patients who opt in, including a randomised switch trial and observational cohorts, though systematic reviews are partly mixed. It is licensed but not interchangeable, so the opt-in and any new starts remain prescriber-led. A smaller scope would capture only a modest benchmark saving.",
+   "conditions": null,
+   "cited_claims": [
+    "C3",
+    "C4",
+    "C7",
+    "C14",
+    "C52",
+    "C176",
+    "C178"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-2.2",
+   "parent": "L1-2",
+   "level": 2,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Renflexis (prescriber-led switch)",
+   "scope": "new_starts",
+   "product": "Renflexis",
+   "mode": "prescriber_led",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.04,
+   "score_runs": [
+    3.14,
+    2.94
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 4.0,
+    "savings": 0.7,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Renflexis has a small randomised switch study and an observational cohort that tested a team intervention to limit nocebo effects, which may suit an opt-in approach. The evidence base is much smaller than Inflectra's. It is licensed but not interchangeable, so the choice stays with the prescriber, and it gives the larger benchmark saving of the three.",
+   "conditions": null,
+   "cited_claims": [
+    "C6",
+    "C131",
+    "C137",
+    "C157",
+    "C163",
+    "C179",
+    "C208"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-2.3",
+   "parent": "L1-2",
+   "level": 2,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Avsola (prescriber-led switch)",
+   "scope": "new_starts",
+   "product": "Avsola",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "outside the beam (rank 5 of 5)",
+   "note": null,
+   "weighted": 2.5,
+   "score_runs": [
+    2.5,
+    2.5
+   ],
+   "scores": {
+    "evidence": 2.0,
+    "regulatory": 4.0,
+    "savings": 0.0,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Avsola has the thinnest product-specific evidence of the three, with few abstracts and one pooled cohort whose conclusion is only partly supported. It is licensed but not interchangeable, so opt-in would be prescriber-led. It costs more than Remicade at the benchmark, so an opt-in scope would not capture a saving.",
+   "conditions": null,
+   "cited_claims": [
+    "C2",
+    "C42",
+    "C44",
+    "C177",
+    "C206"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-2.1.1",
+   "parent": "L2-2.1",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Inflectra (prescriber-led switch) \u2192 New starts first, then opt-in by indication",
+   "scope": "new_starts",
+   "product": "Inflectra",
+   "mode": "prescriber_led",
+   "status": "selected",
+   "reason": null,
+   "note": null,
+   "weighted": 3.496,
+   "score_runs": [
+    3.646,
+    3.346
+   ],
+   "scores": {
+    "evidence": 4.5,
+    "regulatory": 4.0,
+    "savings": 0.23,
+    "risk": 4.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Inflectra is a licensed biosimilar but not designated interchangeable, so the change stays a prescriber decision. The best-controlled switching evidence is a randomised trial plus its extension in spondyloarthritis, with observational and extension data in IBD and RA, so opt-in can open first where the evidence is strongest.",
+   "conditions": {
+    "timing": "Start all new patients on Inflectra once the committee approves, and open opt-in for current patients at their next scheduled infusion after a prescriber review.",
+    "phasing": "Open opt-in first for spondyloarthritis, then IBD and rheumatoid arthritis, with each wave reviewed before the next opens.",
+    "exclusions": [
+     "Patients with a prior failed switch or unstable disease",
+     "Indications with little or no switching evidence in the evidence set"
+    ],
+    "monitoring": "Track disease activity and retention on Inflectra at about one year, as the key studies did, plus adverse events.",
+    "switch_back": "Prescriber returns the patient to Remicade if disease worsens or Inflectra is not tolerated, with the reason recorded; no switch-back rate was applied in the cost inputs."
+   },
+   "cited_claims": [
+    "C3",
+    "C4",
+    "C7",
+    "C10",
+    "C14",
+    "C19",
+    "C27",
+    "C129"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-2.1.2",
+   "parent": "L2-2.1",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Inflectra (prescriber-led switch) \u2192 IBD-focused opt-in with drug-level checks",
+   "scope": "new_starts",
+   "product": "Inflectra",
+   "mode": "prescriber_led",
+   "status": "kept",
+   "reason": null,
+   "note": "tie at the beam edge: kept",
+   "weighted": 3.046,
+   "score_runs": [
+    3.046,
+    3.046
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 4.0,
+    "savings": 0.23,
+    "risk": 4.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Observational IBD cohorts and large systematic reviews of CT-P13 mostly report no negative impact, but several conclusions were mixed and one real-life cohort had notable discontinuation. This set adds drug-level and retention checks to catch problems early, noting that the serum concentration study was industry-funded.",
+   "conditions": {
+    "timing": "Offer opt-in to stable IBD patients at a planned infusion visit, with a baseline assessment and drug level recorded before the first Inflectra dose.",
+    "phasing": "Switch small cohorts in sequence, pausing to review retention and adverse events before enlarging the next cohort.",
+    "exclusions": [
+     "Patients with active or unstable disease or recent dose escalation",
+     "Patients who previously failed a switch"
+    ],
+    "monitoring": "Check drug level and clinical activity after the switch and review retention at one year, since the evidence on discontinuation is mixed.",
+    "switch_back": "Prescriber-led return to Remicade for loss of response or a falling drug level that cannot be explained, using a pre-agreed pathway."
+   },
+   "cited_claims": [
+    "C19",
+    "C23",
+    "C52",
+    "C74",
+    "C115",
+    "C144",
+    "C145",
+    "C146"
+   ],
+   "tie_with": [
+    "L3-2.2.2",
+    "L3-1.1.3"
+   ]
+  },
+  {
+   "node_id": "L3-2.1.3",
+   "parent": "L2-2.1",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Inflectra (prescriber-led switch) \u2192 Cautious opt-in excluding mixed-evidence groups",
+   "scope": "new_starts",
+   "product": "Inflectra",
+   "mode": "prescriber_led",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.146,
+   "score_runs": [
+    3.046,
+    3.246
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 4.0,
+    "savings": 0.23,
+    "risk": 4.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Evidence is mixed or not definitive for pediatric patients, in a nationwide non-medical switch registry, and in some IBD reviews, and evidence for repeated switches is observational only. This set keeps those groups out or on closer review, and keeps the switch prescriber-led because Inflectra is not interchangeable.",
+   "conditions": {
+    "timing": "Start new adult patients on Inflectra immediately and invite current stable adult patients to opt in only after a documented discussion.",
+    "phasing": "Move to a second wave only after the first wave's retention and safety review is complete.",
+    "exclusions": [
+     "Pediatric patients",
+     "Patients already on another infliximab biosimilar, because repeated switching evidence is observational",
+     "Patients with a prior failed switch or unstable disease"
+    ],
+    "monitoring": "Record retention, disease activity and adverse events at set visits and report discontinuations to the committee.",
+    "switch_back": "Prescriber may return the patient to Remicade at any time on clinical grounds, with the switch-back and its reason logged for committee review."
+   },
+   "cited_claims": [
+    "C4",
+    "C31",
+    "C37",
+    "C38",
+    "C47",
+    "C99",
+    "C156",
+    "C176"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-2.2.1",
+   "parent": "L2-2.2",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Renflexis (prescriber-led switch) \u2192 Opt-in with counselling to limit nocebo effect",
+   "scope": "new_starts",
+   "product": "Renflexis",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "outside the beam (rank 7 of 8)",
+   "note": null,
+   "weighted": 2.89,
+   "score_runs": [
+    3.14,
+    2.64
+   ],
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 4.0,
+    "savings": 0.7,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "A small observational study of SB2 used a multidisciplinary intervention to reduce the nocebo effect and measured retention at 34 weeks. That supports counselled opt-in, but it was small and the indication listing is only partly verified. Other observational reports of this product show switching is feasible, with benefits described as financial.",
+   "conditions": {
+    "timing": "Offer opt-in at a scheduled infusion visit after counselling, not at the same visit as any other treatment change.",
+    "phasing": "Start with patients who volunteer after counselling, then widen as retention at about 34 weeks matches expectations.",
+    "exclusions": [
+     "Patients who decline after counselling",
+     "Patients with a prior failed switch",
+     "Patients with active flare or recent dose escalation"
+    ],
+    "monitoring": "Record retention at about 34 weeks and reasons for stopping, separating subjective complaints from objective loss of response.",
+    "switch_back": "A named prescriber approves return to the previous infliximab product if objective loss of response is confirmed; subjective symptoms alone prompt review first."
+   },
+   "cited_claims": [
+    "C42",
+    "C44",
+    "C157",
+    "C159",
+    "C160",
+    "C161",
+    "C162",
+    "C163"
+   ],
+   "tie_with": [
+    "L3-1.1.2"
+   ]
+  },
+  {
+   "node_id": "L3-2.2.2",
+   "parent": "L2-2.2",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Renflexis (prescriber-led switch) \u2192 Stable-disease opt-in with a single-switch rule",
+   "scope": "new_starts",
+   "product": "Renflexis",
+   "mode": "prescriber_led",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.14,
+   "score_runs": [
+    3.14,
+    3.14
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 4.0,
+    "savings": 0.7,
+    "risk": 4.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Evidence from a mandatory-switch IBD cohort and an SB2-to-CT-P13 cohort suggests repeated switching adds complexity, so this set limits patients to one switch. The Renflexis-specific data are observational and the review evidence is not definitive on every point, so the set keeps tight monitoring. Only 16 abstracts in the store name Renflexis.",
+   "conditions": {
+    "timing": "Switch only patients in sustained stable disease, at a regular infusion visit, and after the new-start experience has been reviewed.",
+    "phasing": "Small cohorts per service line, each reviewed at one year before the next opens.",
+    "exclusions": [
+     "Patients who have already switched once",
+     "Patients with unstable disease",
+     "Patients who decline"
+    ],
+    "monitoring": "Review retention and discontinuation at the first-year point for each cohort, as the studies did, and report to the committee.",
+    "switch_back": "If a patient stops Renflexis, the prescriber chooses the next step individually; the committee does not pre-set a second switch."
+   },
+   "cited_claims": [
+    "C32",
+    "C37",
+    "C38",
+    "C44",
+    "C102",
+    "C166",
+    "C167",
+    "C208"
+   ],
+   "tie_with": [
+    "L3-2.1.2"
+   ]
+  },
+  {
+   "node_id": "L3-1.1.1",
+   "parent": "L2-1.1",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Inflectra (prescriber-led switch) \u2192 phased by indication, stable patients first",
+   "scope": "switch_all",
+   "product": "Inflectra",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "outside the beam (rank 5 of 8)",
+   "note": null,
+   "weighted": 3.244,
+   "score_runs": [
+    3.294,
+    3.194
+   ],
+   "scores": {
+    "evidence": 4.5,
+    "regulatory": 3.0,
+    "savings": 0.47,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Inflectra (CT-P13) has the largest body of switching evidence here, including a randomised trial and its extension in spondyloarthritis and observational and systematic data in inflammatory bowel disease. Starting with indications that have the most data limits exposure where evidence is thinner, but the pediatric and systematic review conclusions were mixed. The switch is prescriber-led because Inflectra is not designated interchangeable.",
+   "conditions": {
+    "timing": "Begin with spondyloarthritis and inflammatory bowel disease patients on stable maintenance therapy, and bring in other indications only after an early review of the first wave.",
+    "phasing": "Run in waves by indication, with the prescriber ordering each switch and no pharmacy-level substitution, and start new infliximab patients on Inflectra from the first wave.",
+    "exclusions": "Exclude patients with a prior failed switch, unstable or active disease, and indications or age groups with little or mixed evidence, such as pediatric-onset disease, until reviewed.",
+    "monitoring": "Track disease activity, treatment retention and adverse events at each infusion for the first year, since the key trials ran about a year.",
+    "switch_back": "Prescriber may return a patient to Remicade for loss of response or an adverse event, with the reason recorded and reviewed by the committee."
+   },
+   "cited_claims": [
+    "C4",
+    "C7",
+    "C10",
+    "C14",
+    "C52",
+    "C65",
+    "C129",
+    "C207"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-1.1.2",
+   "parent": "L2-1.1",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Inflectra (prescriber-led switch) \u2192 phased by site with retention audit",
+   "scope": "switch_all",
+   "product": "Inflectra",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "outside the beam (rank 8 of 8)",
+   "note": null,
+   "weighted": 2.794,
+   "score_runs": [
+    2.694,
+    2.894
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 3.0,
+    "savings": 0.47,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Real-world switch cohorts and registries show discontinuation that varies widely, from low to high, and some conclusions were mixed. A staged site rollout with a retention audit lets the committee see local discontinuation before widening. The rate has not been applied to the cost figures, so the audit also fills that gap.",
+   "conditions": {
+    "timing": "Roll out one clinic or infusion site at a time, with a pause for retention review at about 6 and 12 months before the next site.",
+    "phasing": "Switch stable patients site by site on prescriber order, and start new patients on Inflectra at every site once the pilot site passes review.",
+    "exclusions": "Exclude patients with a previous failed switch, recent flare or dose escalation, and anyone unwilling after counselling.",
+    "monitoring": "Audit retention and reasons for discontinuation against the published ranges, and record disease activity and adverse events.",
+    "switch_back": "Set a predefined retention threshold that pauses the next phase, and allow individual prescriber-led return to Remicade."
+   },
+   "cited_claims": [
+    "C4",
+    "C66",
+    "C74",
+    "C82",
+    "C91",
+    "C116",
+    "C156",
+    "C176"
+   ],
+   "tie_with": [
+    "L3-2.2.1"
+   ]
+  },
+  {
+   "node_id": "L3-1.1.3",
+   "parent": "L2-1.1",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Inflectra (prescriber-led switch) \u2192 phased with nocebo mitigation and counselling",
+   "scope": "switch_all",
+   "product": "Inflectra",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "outside the beam (rank 6 of 8)",
+   "note": null,
+   "weighted": 3.044,
+   "score_runs": [
+    2.894,
+    3.194
+   ],
+   "scores": {
+    "evidence": 3.5,
+    "regulatory": 3.0,
+    "savings": 0.47,
+    "risk": 4.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "One observational study tested a multidisciplinary team intervention around a switch, so counselling is supported only by limited evidence, and it used a different biosimilar (SB2). The Inflectra evidence applies to the switch itself, while the nocebo evidence is indirect. Discontinuation in switch cohorts is partly attributed to non-medical causes, which counselling aims to reduce.",
+   "conditions": {
+    "timing": "Hold counselling visits before the first Inflectra infusion, then switch at the next scheduled infusion.",
+    "phasing": "Switch in small groups so the team can counsel each group, with new patients started on Inflectra after counselling is standard.",
+    "exclusions": "Exclude patients with a prior failed switch, unstable disease, or an indication with little evidence, and flag those with high anxiety about the change for review.",
+    "monitoring": "Record retention and patient-reported worsening at each infusion for the first year, with discontinuation reasons coded.",
+    "switch_back": "Prescriber-led return to Remicade is available if objective worsening or an adverse event is confirmed, and subjective complaints alone prompt review first."
+   },
+   "cited_claims": [
+    "C4",
+    "C74",
+    "C157",
+    "C159",
+    "C161",
+    "C163",
+    "C207"
+   ],
+   "tie_with": [
+    "L3-2.1.2"
+   ]
+  }
+ ],
+ "cost_table": [
+  {
+   "alternative": "Avsola",
+   "reference_price": 2.9856,
+   "alternative_price": 3.4686,
+   "per_patient_year_at_benchmark": -1098.82,
+   "reference_cost_per_patient_year": 6792.24,
+   "alternative_cost_per_patient_year": 7891.06,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": -1098.82
+    },
+    {
+     "discount": 0.1,
+     "savings": -309.72
+    },
+    {
+     "discount": 0.2,
+     "savings": 479.39
+    },
+    {
+     "discount": 0.3,
+     "savings": 1268.49
+    }
+   ],
+   "range": {
+    "low": -98894.25,
+    "high": 114164.51
+   },
+   "break_even_discount": 0.1392,
+   "claim": "C177",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  },
+  {
+   "alternative": "Inflectra",
+   "reference_price": 2.9856,
+   "alternative_price": 2.8456,
+   "per_patient_year_at_benchmark": 318.5,
+   "reference_cost_per_patient_year": 6792.24,
+   "alternative_cost_per_patient_year": 6473.74,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 318.5
+    },
+    {
+     "discount": 0.1,
+     "savings": 965.87
+    },
+    {
+     "discount": 0.2,
+     "savings": 1613.25
+    },
+    {
+     "discount": 0.3,
+     "savings": 2260.62
+    }
+   ],
+   "range": {
+    "low": 15925.0,
+    "high": 203455.98
+   },
+   "break_even_discount": null,
+   "claim": "C178",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  },
+  {
+   "alternative": "Renflexis",
+   "reference_price": 2.9856,
+   "alternative_price": 2.5649,
+   "per_patient_year_at_benchmark": 957.09,
+   "reference_cost_per_patient_year": 6792.24,
+   "alternative_cost_per_patient_year": 5835.15,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 957.09
+    },
+    {
+     "discount": 0.1,
+     "savings": 1540.61
+    },
+    {
+     "discount": 0.2,
+     "savings": 2124.12
+    },
+    {
+     "discount": 0.3,
+     "savings": 2707.64
+    }
+   ],
+   "range": {
+    "low": 47854.63,
+    "high": 243687.31
+   },
+   "break_even_discount": null,
+   "claim": "C179",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  }
+ ],
+ "state_rules": [
+  {
+   "state": "CA",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": null,
+   "prescriber_notice": "Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026",
+   "notice_days": 5,
+   "citation": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+   "as_of": "2026-11-20",
+   "claim": "C184"
+  },
+  {
+   "state": "FL",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "None in the current text found",
+   "notice_days": null,
+   "citation": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+   "as_of": "2026-11-20",
+   "claim": "C185"
+  },
+  {
+   "state": "NY",
+   "substitution": "mandatory",
+   "prescriber_can_block": true,
+   "patient_can_refuse": null,
+   "prescriber_notice": "Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026",
+   "notice_days": 5,
+   "citation": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+   "as_of": "2026-11-20",
+   "claim": "C186"
+  },
+  {
+   "state": "PA",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026",
+   "notice_days": 3,
+   "citation": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+   "as_of": "2026-11-20",
+   "claim": "C187"
+  },
+  {
+   "state": "TX",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026",
+   "notice_days": 3,
+   "citation": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+   "as_of": "2026-11-20",
+   "claim": "C188"
+  }
+ ],
+ "citations": [
+  {
+   "id": "C1",
+   "kind": "regulatory",
+   "text": "Avsola is a licensed biosimilar of infliximab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C2",
+   "kind": "regulatory",
+   "text": "Avsola is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C3",
+   "kind": "regulatory",
+   "text": "Inflectra is a licensed biosimilar of infliximab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C4",
+   "kind": "regulatory",
+   "text": "Inflectra is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C5",
+   "kind": "regulatory",
+   "text": "Renflexis is a licensed biosimilar of infliximab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C6",
+   "kind": "regulatory",
+   "text": "Renflexis is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C7",
+   "kind": "study_design",
+   "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): design counted as rct",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C10",
+   "kind": "study_field",
+   "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): The study included patients with ankylosing spondylitis / axial spondyloarthritis, Crohn's disease, psoriatic arthritis, plaque psoriasis, rheumatoid arthritis, ulcerative colitis.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+   "quote": "155 (32%) patients in the full analysis set had Crohn's disease, 93 (19%) had ulcerative colitis, 91 (19%) had spondyloarthritis, 77 (16%) had rheumatoid arthritis, 30 (6%) had psoriatic arthritis, and 35 (7%) had chronic plaque psoriasis.",
+   "qualifier": null,
+   "as_of": "2017-06-10",
+   "time_sensitive": false
+  },
+  {
+   "id": "C14",
+   "kind": "study_field",
+   "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+   "quote": "switching from infliximab originator to CT-P13 was not inferior to continued treatment with infliximab originator according to a prespecified non-inferiority margin of 15%.",
+   "qualifier": null,
+   "as_of": "2017-06-10",
+   "time_sensitive": false
+  },
+  {
+   "id": "C15",
+   "kind": "study_field",
+   "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): The study was funded by Norwegian Ministry of Health and Care Services.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+   "quote": "FUNDING: Norwegian Ministry of Health and Care Services.",
+   "qualifier": null,
+   "as_of": "2017-06-10",
+   "time_sensitive": false
+  },
+  {
+   "id": "C16",
+   "kind": "study_design",
+   "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): design counted as observational (PubMed lists rct; the abstract-based design is observational, VERIFIED)",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C19",
+   "kind": "study_field",
+   "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): The study included patients with inflammatory bowel disease.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+   "quote": "non-medical switching of patients with inflammatory bowel disease (IBD) from originator infliximab",
+   "qualifier": null,
+   "as_of": "2021-02-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C20",
+   "kind": "study_field",
+   "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): 204 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+   "quote": "The switch group included 204 patients",
+   "qualifier": null,
+   "as_of": "2021-02-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C21",
+   "kind": "study_field",
+   "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): The study period was about 48 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+   "quote": "Prospective, open label, multicentre, parallel cohort, non-inferiority study in seven Australian hospitals over 48 weeks",
+   "qualifier": null,
+   "as_of": "2021-02-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C23",
+   "kind": "study_field",
+   "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+   "quote": "Switching patients with IBD from originator to biosimilar infliximab is safe and non-inferior to continuing treatment with originator infliximab.",
+   "qualifier": null,
+   "as_of": "2021-02-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C24",
+   "kind": "study_design",
+   "text": "PMID:27130908 (Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with): design counted as extension (PubMed lists rct; the abstract-based design is extension, VERIFIED)",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C27",
+   "kind": "study_field",
+   "text": "PMID:27130908 (Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with): The study included patients with rheumatoid arthritis.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+   "quote": "patients with rheumatoid arthritis (RA)",
+   "qualifier": null,
+   "as_of": "2017-02-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C28",
+   "kind": "study_field",
+   "text": "PMID:27130908 (Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with): 302 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+   "quote": "Overall, 302 of 455 patients who completed the PLANETRA study enrolled into the extension.",
+   "qualifier": null,
+   "as_of": "2017-02-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C29",
+   "kind": "study_field",
+   "text": "PMID:27130908 (Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with): The study period was about 102 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+   "quote": "CT-P13 (3 mg/kg) was administered intravenously every 8 weeks from weeks 62 to 102.",
+   "qualifier": null,
+   "as_of": "2017-02-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C30",
+   "kind": "study_field",
+   "text": "PMID:27130908 (Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+   "quote": "Comparable efficacy and tolerability were observed in patients who switched from RP to its biosimilar CT-P13 for an additional year",
+   "qualifier": "The conclusion states comparable efficacy and tolerability between switch and maintenance groups, which supports no negative impact. However, the abstract does not describe a formal non-inferiority or equivalence test; 'comparable' without a stated formal test falls under INCONCLUSIVE per the definition.",
+   "as_of": "2017-02-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C31",
+   "kind": "study_design",
+   "text": "PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36802176/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C35",
+   "kind": "study_field",
+   "text": "PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): 297 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36802176/",
+   "quote": "297 patients (CD n = 196 [66%]",
+   "qualifier": null,
+   "as_of": "2023-03-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C37",
+   "kind": "study_field",
+   "text": "PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36802176/",
+   "quote": "Multiple successive switches from IFX originator to biosimilars are effective and safe in patients with IBD, irrespective of the number of IFX switches.",
+   "qualifier": "The authors conclude multiple successive switches are effective and safe irrespective of the number of switches, and nothing in the conclusion argues against switching. The abstract does not use non-inferiority or equivalence wording, and its comparisons are p-values for remission at baseline, week 12 and week 24 without a formal non-inferiority test. Under the field definition this is INCONCLUSIV",
+   "as_of": "2023-03-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C40",
+   "kind": "study_design",
+   "text": "PMID:38153865 (Outcomes of the use of infliximab biosimilars in rheumatology and gast): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/38153865/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C42",
+   "kind": "study_field",
+   "text": "PMID:38153865 (Outcomes of the use of infliximab biosimilars in rheumatology and gast): Patients were switched to biosimilar agents Renflexis or Avsola.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/38153865/",
+   "quote": "convert patients from the originator infliximab product to biosimilar agents Renflexis or Avsola",
+   "qualifier": null,
+   "as_of": "2024-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C43",
+   "kind": "study_field",
+   "text": "PMID:38153865 (Outcomes of the use of infliximab biosimilars in rheumatology and gast): 180 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/38153865/",
+   "quote": "A total of 180 patients were analyzed",
+   "qualifier": null,
+   "as_of": "2024-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C44",
+   "kind": "study_field",
+   "text": "PMID:38153865 (Outcomes of the use of infliximab biosimilars in rheumatology and gast): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/38153865/",
+   "quote": "without sacrificing overall clinical control",
+   "qualifier": "The conclusion says the conversion effort resulted in financial advantages 'without sacrificing overall clinical control'. The quote is negated and so supports no negative impact. However, the abstract gives no formal non-inferiority or equivalence test; the conclusion rests on a retrospective description, so the no-negative-impact reading is only partly supported and the claim's PASS value is not",
+   "as_of": "2024-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C46",
+   "kind": "study_field",
+   "text": "PMID:39480210 (Comparison of Reference and Biosimilar Medications for Pediatric Nonin): 19 patients were randomised or enrolled in the switching comparison.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39480210/",
+   "quote": "47.4% (9/19) were female",
+   "qualifier": "The quoted 9/19 is the female subset, not the enrolled number. The abstract does state that nineteen patients met inclusion criteria, so the total of 19 is supported, but the claim's quote does not contain the number as the enrolled total. The claim's value of 19 is correct for the switched/enrolled group, but the extractor quote points to a subset; the value itself matches the abstract's total.",
+   "as_of": "2024-10-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C47",
+   "kind": "study_field",
+   "text": "PMID:39480210 (Comparison of Reference and Biosimilar Medications for Pediatric Nonin): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39480210/",
+   "quote": "they were also on the biosimilar for a shorter duration of time compared with the reference which may confound an accurate assessment.",
+   "qualifier": null,
+   "as_of": "2024-10-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C52",
+   "kind": "study_field",
+   "text": "PMID:31970610 (Systematic Review: Non-medical Switching of Infliximab to CT-P13 in In): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/31970610/",
+   "quote": "However, clinicians and regulatory bodies should be aware of differences and limitations in study designs when making inferences about the risks and benefits of switching stable IBD patients to biosimilars.",
+   "qualifier": null,
+   "as_of": "2020-08-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C58",
+   "kind": "study_field",
+   "text": "PMID:36418087 (Infliximab biosimilar-to-biosimilar switching in patients with inflamm): The study period was about 52 weeks.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36418087/",
+   "quote": "Retention rates of 1-year GP1111 treatment were explored (Kaplan-Meier).",
+   "qualifier": "The study period is not stated as 52 weeks. The abstract gives 1-year retention (a treatment-retention outcome) and 4-month pre/post disease activity windows. The 1-year value is a follow-up/retention measure rather than the overall study period, and the quote cited is about retention analysis, so the study period value is not clearly stated as the study period.",
+   "as_of": "2022-11-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C60",
+   "kind": "study_design",
+   "text": "PMID:29753532 (Switching from an originator anti-TNF to a biosimilar in patients with): design counted as systematic",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29753532/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C65",
+   "kind": "study_field",
+   "text": "PMID:29753532 (Switching from an originator anti-TNF to a biosimilar in patients with): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29753532/",
+   "quote": "there seem to be no safety or efficacy concerns about switching. Therefore, switching from originator to biosimilar infliximab in patients with IBD may be considered acceptable.",
+   "qualifier": "The conclusion says there seem to be no safety or efficacy concerns and switching may be considered acceptable, which is a no-negative-impact conclusion. However, it is hedged ('seem to be', 'may be considered') and the abstract notes limited real-world evidence, and it is a review with no formal non-inferiority test. The definition requires a PASS conclusion with nothing against it; the hedging a",
+   "as_of": "2018-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C78",
+   "kind": "study_field",
+   "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): The study included patients with Crohn's disease, ulcerative colitis.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+   "quote": "57 Crohn's disease, 24 ulcerative colitis, and 2 IBD unclassified",
+   "qualifier": null,
+   "as_of": "2017-11-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C79",
+   "kind": "study_field",
+   "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): 83 patients were randomised or enrolled in the switching comparison.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+   "quote": "7 out of 83 patients (8%) demonstrated detectable antidrug antibodies during follow-up",
+   "qualifier": "The quoted 7 of 83 is the number with detectable antidrug antibodies, not the enrolled population. The enrolled/switched total of 83 is stated in the results ('Eighty-three patients were included'), but the quote given does not contain that statement and the claimed value's quote is the wrong number. The value 83 is correct as the enrolled total, though the quote supports a different figure.",
+   "as_of": "2017-11-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C80",
+   "kind": "study_field",
+   "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): The study period was about 52 weeks.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+   "quote": "did not change significantly during the 1-year follow-up",
+   "qualifier": "Abstract states 1-year follow-up, which is about 52 weeks (1 x 52.18). The quoted sentence is negated ('did not change'), but the duration itself is stated as 1-year follow-up. Quote does not contain the converted number, so support is only via 'one-year'.",
+   "as_of": "2017-11-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C81",
+   "kind": "study_field",
+   "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+   "quote": "These 1-year data suggest that switching to CT-P13 in Remicade\u00ae-treated IBD patients is safe and feasible.",
+   "qualifier": null,
+   "as_of": "2017-11-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C82",
+   "kind": "study_field",
+   "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): 18% of the switched patients discontinued.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+   "quote": "82% of IBD patients continued treatment through 1 year",
+   "qualifier": "The abstract gives 82% continued through 1 year, so 18% discontinued by retention arithmetic (100 minus 82). The 'If only retention is given, 100 minus it' rule applies, so 18% is supported; but the quote shows 82%, not 18%, and the stated percentage 18 is not written in the abstract.",
+   "as_of": "2017-11-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C83",
+   "kind": "study_design",
+   "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): design counted as other",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C87",
+   "kind": "study_field",
+   "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): 45 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+   "quote": "45 patients switched from Remicade to Remsima",
+   "qualifier": null,
+   "as_of": "2019-05-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C88",
+   "kind": "study_field",
+   "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): The study period was about 104.36 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+   "quote": "follow-up period of 2 years",
+   "qualifier": null,
+   "as_of": "2019-05-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C91",
+   "kind": "study_field",
+   "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): 13% of the switched patients discontinued.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+   "quote": "39 patients (87%) continued with Remsima",
+   "qualifier": null,
+   "as_of": "2019-05-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C92",
+   "kind": "study_design",
+   "text": "PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29390113/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C96",
+   "kind": "study_field",
+   "text": "PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): 38 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29390113/",
+   "quote": "Thirty-six patients were recruited to the RP maintenance group and 38 to the CT-P13 switch group.",
+   "qualifier": null,
+   "as_of": "2018-02-15",
+   "time_sensitive": false
+  },
+  {
+   "id": "C99",
+   "kind": "study_field",
+   "text": "PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29390113/",
+   "quote": "Switching from maintenance infliximab RP to CT-P13 did not result in any significant differences in efficacy, pharmacokinetics, or immunogenicity",
+   "qualifier": null,
+   "as_of": "2018-02-15",
+   "time_sensitive": false
+  },
+  {
+   "id": "C100",
+   "kind": "study_design",
+   "text": "PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C104",
+   "kind": "study_field",
+   "text": "PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): 264 patients were randomised or enrolled in the switching comparison.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+   "quote": "biosimilar switch group (n = 264)",
+   "qualifier": "The biosimilar switch group is stated as n = 264; the claim describes it as randomised or enrolled in the switching comparison. The study is non-randomised, so 'randomised' is wrong wording, but the number 264 is the switched group count, which the field definition accepts as the enrolled switched group.",
+   "as_of": "2024-08-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C106",
+   "kind": "study_field",
+   "text": "PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): The primary endpoint was treatment continuation at 12 \u00b1 2 months post-switch.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+   "quote": "The primary outcome is treatment continuation at 12 \u00b1 2 months post-switch.",
+   "qualifier": null,
+   "as_of": "2024-08-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C109",
+   "kind": "study_design",
+   "text": "PMID:41247367 (Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 1): design counted as systematic",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/41247367/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C115",
+   "kind": "study_field",
+   "text": "PMID:41247367 (Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 1): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/41247367/",
+   "quote": "Biosimilars maintain comparable efficacy, safety, and immunogenicity to originators in IBD",
+   "qualifier": "The conclusion states biosimilars maintain comparable efficacy, safety and immunogenicity. The abstract gives no formal non-inferiority or equivalence test, and the results are mixed (CD OR 0.87 with CI upper bound 0.96, UC CI spanning 1, a non-significant ADA CI) with heterogeneity noted and standardised reporting called critical. Under the definition, 'no significant difference' without a formal",
+   "as_of": "2025-11-17",
+   "time_sensitive": false
+  },
+  {
+   "id": "C122",
+   "kind": "study_design",
+   "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): design counted as extension (PubMed lists rct; the abstract-based design is extension, VERIFIED)",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C126",
+   "kind": "study_field",
+   "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): 380 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+   "quote": "380 of 438 patients who completed the main study: 197 in the maintenance group and 183 in the switch group",
+   "qualifier": null,
+   "as_of": "2019-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C127",
+   "kind": "study_field",
+   "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): The study period was about 78 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+   "quote": "throughout the 78-week study period",
+   "qualifier": null,
+   "as_of": "2019-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C129",
+   "kind": "study_field",
+   "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+   "quote": "supporting that switching from originator infliximab to CT-P13 is safe and efficacious",
+   "qualifier": null,
+   "as_of": "2019-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C130",
+   "kind": "study_field",
+   "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): The study was funded by government-funded.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+   "quote": "The 52-week, randomized, double-blind, noninferiority, government-funded NOR-SWITCH trial",
+   "qualifier": "Abstract describes the main NOR-SWITCH trial as government-funded, but this refers to the parent trial's funding, not explicitly the extension study's funder. The claim names the funder as 'government-funded', which is a descriptor rather than a funding source. The abstract does say government-funded, so the value is partly supported with a qualifier about the main trial.",
+   "as_of": "2019-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C131",
+   "kind": "study_design",
+   "text": "PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): design counted as rct",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29042358/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C138",
+   "kind": "study_design",
+   "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): design counted as other (PubMed lists trial; the abstract-based design is other, PARTIAL)",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C142",
+   "kind": "study_field",
+   "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): 120 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+   "quote": "120 consecutive patients with inflammatory bowel disease were recruited",
+   "qualifier": null,
+   "as_of": "2018-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C143",
+   "kind": "study_field",
+   "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): The study period was about 16 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+   "quote": "Patients were followed up for 16 weeks after switching",
+   "qualifier": null,
+   "as_of": "2018-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C145",
+   "kind": "study_field",
+   "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+   "quote": "In both cases, the lower bound of the 90% CI was higher than the prespecified non-inferiority margin of 85%.",
+   "qualifier": "The quoted sentence is a results statement about CI bounds, not the authors' conclusion. The conclusion states switching to CT-P13 is safe and well tolerated in remission; it does not explicitly state non-inferiority conclusion. The claim's 'no negative impact' is a PASS-like conclusion from the non-inferiority result, but the decisive conclusion sentence is about safety and tolerability, and the ",
+   "as_of": "2018-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C146",
+   "kind": "study_field",
+   "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): The study was funded by Mundipharma.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+   "quote": "FUNDING: Mundipharma.",
+   "qualifier": null,
+   "as_of": "2018-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C150",
+   "kind": "study_field",
+   "text": "PMID:39533176 (The efficacy of CT-P13, a biosimilar of infliximab, in inflammatory bo): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39533176/",
+   "quote": "RCT studies showed no significant change in efficacy after switching, whether Crohn's disease or ulcerative colitis.",
+   "qualifier": null,
+   "as_of": "2024-11-12",
+   "time_sensitive": false
+  },
+  {
+   "id": "C156",
+   "kind": "study_field",
+   "text": "PMID:32935741 (DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMI): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/32935741/",
+   "quote": "However, it was not possible to confirm the nocebo effect as a reason for discontinuation.",
+   "qualifier": null,
+   "as_of": "2020-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C157",
+   "kind": "study_design",
+   "text": "PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): design counted as observational (PubMed lists systematic; the abstract-based design is observational, VERIFIED)",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33495387/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C160",
+   "kind": "study_field",
+   "text": "PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): The study included patients with ankylosing spondylitis / axial spondyloarthritis, rheumatoid arthritis.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33495387/",
+   "quote": "rheumatoid arthritis, n=17, spondylarthritis, n=28",
+   "qualifier": "The abstract lists rheumatoid arthritis (n=17) and spondylarthritis (n=28). Spondylarthritis is the axial spondyloarthritis/ankylosing spondylitis category in the key set (axspa); the abstract does not specify ankylosing spondylitis or axial disease, so the mapping to axspa is reasonable but the claim's wording adds 'ankylosing spondylitis / axial' which the abstract does not state explicitly. Key",
+   "as_of": "2021-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C165",
+   "kind": "study_design",
+   "text": "PMID:34314284 (A Systematic Review on Infliximab Biosimilar SB2: From Pre-Clinical Da): design counted as systematic",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34314284/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C169",
+   "kind": "study_field",
+   "text": "PMID:34314284 (A Systematic Review on Infliximab Biosimilar SB2: From Pre-Clinical Da): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34314284/",
+   "quote": "Switching from originator or biosimilar infliximab to SB2 including both single and multiple switches was not associated with an increased risk of loss of treatment response",
+   "qualifier": null,
+   "as_of": "2022-02-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C170",
+   "kind": "study_design",
+   "text": "PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): design counted as registry",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28473425/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C174",
+   "kind": "study_field",
+   "text": "PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): 802 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28473425/",
+   "quote": "Eight hundred and two patients switched (403 RA/120 PsA/279 AxSpA",
+   "qualifier": null,
+   "as_of": "2017-08-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C175",
+   "kind": "study_field",
+   "text": "PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): The study period was about 52 weeks.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28473425/",
+   "quote": "Crude 1-year CT-P13 retention rate (84.1 (95% CI 81.3 to 86.5))",
+   "qualifier": "The claim's value is about 52 weeks, from the '1-year' retention endpoint. However, the quote given is only the retention rate result and does not contain the study period number; the abstract gives follow-up as 413 (339-442) days, i.e. about 59 weeks median, and '1-year' as the endpoint. The study period as stated is ambiguous, and the quote does not contain the number converted.",
+   "as_of": "2017-08-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C176",
+   "kind": "study_field",
+   "text": "PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28473425/",
+   "quote": "Adjusted 1-year CT-P13 retention rate was slightly lower than for INX in a historic cohort.",
+   "qualifier": null,
+   "as_of": "2017-08-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C177",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Avsola costs $7,891 per patient-year against $6,792 for Remicade: a saving of -$1,099 per patient-year before contract discounts; 100 patients, all scenarios: -$98,894 to $114,165 (unvalidated default assumptions); costs more unless the discount is at least 13.9%",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C178",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Inflectra costs $6,474 per patient-year against $6,792 for Remicade: a saving of $318 per patient-year before contract discounts; 100 patients, all scenarios: $15,925 to $203,456 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C179",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Renflexis costs $5,835 per patient-year against $6,792 for Remicade: a saving of $957 per patient-year before contract discounts; 100 patients, all scenarios: $47,855 to $243,687 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C180",
+   "kind": "entry_timing",
+   "text": "3 of 3 active biosimilars are currently listed in the FDA NDC Directory (earliest listing date 2016-11-21, Inflectra).",
+   "status": "COMPUTED",
+   "source": "purple_book, fda_ndc_directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C181",
+   "kind": "availability",
+   "text": "Inflectra is listed in the FDA NDC Directory (listing since 2016-11-21; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C182",
+   "kind": "availability",
+   "text": "Renflexis is listed in the FDA NDC Directory (listing since 2017-04-21; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C183",
+   "kind": "availability",
+   "text": "Avsola is listed in the FDA NDC Directory (listing since 2019-12-12; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C184",
+   "kind": "state_rule",
+   "text": "CA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026 (Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C185",
+   "kind": "state_rule",
+   "text": "FL: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: None in the current text found (Fla. Stat. \u00a7 465.0252 (ch. 2013-102))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C186",
+   "kind": "state_rule",
+   "text": "NY: substitution of interchangeable_biologic is mandatory; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026 (N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19))",
+   "status": "AUTHOR_APPROVED",
+   "source": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C187",
+   "kind": "state_rule",
+   "text": "PA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026 (35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18))",
+   "status": "AUTHOR_APPROVED",
+   "source": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C188",
+   "kind": "state_rule",
+   "text": "TX: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026 (Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C206",
+   "kind": "product_mentions",
+   "text": "2 PubMed abstract(s) in the evidence store name Avsola (as Avsola, ABP 710, infliximab-axxq)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C207",
+   "kind": "product_mentions",
+   "text": "74 PubMed abstract(s) in the evidence store name Inflectra (as Inflectra, CT-P13, Remsima, infliximab-dyyb)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C208",
+   "kind": "product_mentions",
+   "text": "16 PubMed abstract(s) in the evidence store name Renflexis (as Renflexis, SB2, Flixabi, infliximab-abda)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  }
+ ],
+ "gaps": [
+  {
+   "section": "patient_fit",
+   "reason": "No patient factors given: population-level ranking only."
+  },
+  {
+   "section": "switch_strategy",
+   "reason": "The Tree of Thought synthesizer is Phase 8; this run gathers and verifies the evidence only."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies."
+  }
+ ],
+ "labels": {
+  "prices": "benchmark prices (source and date per row), not acquisition cost; savings defaults unvalidated (pharmacist check pending)",
+  "use": "professional decision support for a P&T committee; pharmacist review and sign-off required"
+ },
+ "run": {
+  "engine": "langgraph",
+  "tree_seconds": 67.3,
+  "synthesizer_seconds": 143.9,
+  "synthesizer_cost_usd": 0.45878,
+  "calls": {
+   "generator": 6,
+   "critic": 6,
+   "writer": 2
+  },
+  "retries": {
+   "generator": 1,
+   "critic": 0,
+   "writer": 1
+  },
+  "errors": [],
+  "unresolved": [],
+  "topup": [
+   [
+    "Avsola",
+    "PMID:38153865"
+   ]
+  ],
+  "limits": {
+   "width": 3,
+   "depth": 3,
+   "min_score": 2.5,
+   "tie": 0.2,
+   "max_seconds": 150,
+   "max_cost_usd": 0.6
+  }
+ },
+ "research_notes": "## Drug and route\nRemicade (infliximab) is an IV biologic, assessed through the FDA Purple Book. The alternatives are Avsola (infliximab-axxq), Inflectra (infliximab-dyyb) and Renflexis (infliximab-abda). Ixifi is inactive.\n\n## Regulatory status (FDA Purple Book, 2026-10)\n- Avsola, Inflectra and Renflexis are each VERIFIED as licensed biosimilars of infliximab.\n- Interchangeability is CONTRADICTED for all three. None is designated interchangeable.\n- Confirm in the live Purple Book before acting.\n\n## Market entry\n- All 3 active biosimilars are listed in the FDA NDC Directory (as of 2026-11-20). Listing dates are Inflectra 2016-11-21, Renflexis 2017-04-21 and Avsola 2019-12-12.\n- No barriers are running.\n- Main caveat: a listing date is the start-marketing date, not a launch date. Patent expiry dates are not in the loaded data.\n\n## Clinical switching evidence\n- **NOR-SWITCH, PMID:28502609:** RCT of originator to CT-P13. 482 patients, 52 weeks, several indications (axSpA, CD, PsA, PsO, RA, UC). Outcome PASS, VERIFIED. The endpoint was disease worsening, and the funder was the Norwegian Ministry of Health.\n- **Australian IBD study, PMID:33070332:** 204 patients, 48 weeks, originator to CT-P13. Outcome PASS, VERIFIED. PubMed lists it as an RCT, but the abstract supports an observational design, so I report it as observational. Its primary endpoint was UNSUPPORTED and is left out.\n- **RA extension, PMID:27130908:** 302 patients, 102 weeks, Remicade to CT-P13 versus maintained treatment. Design is extension, and the outcome PASS is PARTIAL. The abstract says efficacy and tolerability were \"comparable\" but gives no formal non-inferiority or equivalence test.\n- **Multiple-switch IBD cohort, PMID:36802176:** observational, 297 patients with CD or UC. It covers SB2 to CT-P13, a biosimilar-to-biosimilar switch, not Remicade to a biosimilar. Discontinuation was 9.4% (VERIFIED). Outcome PASS is PARTIAL because the abstract has no equivalence wording.\n- **Systematic review, PMID:30411382:** only the drug family was verified. No outcome facts were extracted.\n- Avsola has only 2 studies in the store and none were extracted. Most evidence is for CT-P13 (Inflectra). Evidence for Renflexis and Avsola is thinner.\n\n## Cost scenarios\n- **Source:** Medicare Part B payment limit (ASP-based), October 2026. It is not acquisition cost.\n- **Reference:** Remicade costs $6,792.24 per patient-year, based on 2275 mg a year (5 mg/kg every 8 weeks, 70 kg, vial waste ignored). It would be lower for RA at 3 mg/kg.\n- **Savings per patient-year at 0%, 10%, 20% and 30% contract discount:**\n\n| Biosimilar | 0% | 10% | 20% | 30% |\n|---|---|---|---|---|\n| Renflexis | $957.09 | $1,540.61 | $2,124.12 | $2,707.64 |\n| Inflectra | $318.50 | $965.87 | $1,613.25 | $2,260.62 |\n| Avsola | \u2212$1,098.82 | \u2212$309.72 | $479.39 | $1,268.49 |\n\n- **Cohort ranges for 100 patients:** these span the 50\u201390% conversion rates and 0\u201330% discounts.\n  - Renflexis: $47,854.63 to $243,687.31.\n  - Inflectra: $15,925.00 to $203,455.98.\n  - Avsola: \u2212$98,894.25 to $114,164.51.\n- **Avsola break-even:** it costs more than Remicade at this benchmark. The break-even discount is 13.92%.\n- **Assumptions:** the defaults for conversion rate, discount and dosing are unvalidated assumptions. Switch-back is not applied.\n\n## State substitution rules\nThese rules apply to interchangeable biologics. None of these biosimilars is interchangeable, so they may not apply to this switch. Rows are as of 2026-11-20.\n- **CA:** permitted. The prescriber can block it. Notice is due within 5 days (Cal. Bus. & Prof. Code \u00a7 4073.5).\n- **FL:** permitted. The prescriber can block it and the patient can refuse. No prescriber notice was found (Fla. Stat. \u00a7 465.0252).\n- **NY:** mandatory. The prescriber can block it. Notice is due within 5 business days (N.Y. Educ. Law \u00a7 6816-a).\n- **PA:** permitted. The prescriber can block it and the patient can refuse. Notice is due within 72 hours (35 P.S. \u00a7 960.3).\n- **TX:** permitted. The prescriber can block it and the patient can refuse. Notice is due by the 3rd business day (Tex. Occ. Code \u00a7\u00a7 562.008, 562.009).\n\n## Flags for the pharmacist\n- PMID:33070332: the primary endpoint is UNSUPPORTED and was dropped. The design conflict (PubMed RCT versus observational) was resolved to observational.\n- PMID:27130908 and PMID:36802176: outcomes are PARTIAL, because no formal equivalence test is stated.\n- The 9.4% discontinuation from PMID:36802176 comes from a biosimilar-to-biosimilar switch. It is only a rough proxy for switch-back from Remicade, so I did not feed it into the savings calculation.\n- Part B limits are not acquisition cost. Avsola is more expensive than Remicade at this benchmark.\n\n## Gaps\n- The plan lists patient fit, switch strategy and cost inputs as gaps. Local acquisition prices and rebates are not available.\n- I could not check long-term safety, immunogenicity, or switch-back after a Remicade-to-biosimilar switch from verified data.\n- Avsola and Renflexis have little or no extracted switching evidence.\n\nI have not made a switch recommendation. That is a later phase."
+}

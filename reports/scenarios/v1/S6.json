@@ -1,0 +1,1154 @@
+{
+ "id": "S6",
+ "question": "Switching Lantus patients to an interchangeable biosimilar",
+ "indications": null,
+ "expect": "Semglee and Rezvoglar interchangeable (VERIFIED); at least one glargine switching study extracted",
+ "ran_at": "2026-11-19T23:34:22",
+ "seconds": 86.8,
+ "status": "done",
+ "error": null,
+ "answer": "**Drug and route**\n- Lantus is insulin glargine, a biologic. It is checked against the Purple Book.\n\n**Regulatory status (FDA Purple Book, 2026-10)**\n- Langlara (insulin glargine-aldy): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.\n- Rezvoglar (insulin glargine-aglr): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.\n- Semglee (insulin glargine-yfgn): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.\n- Basaglar and Toujeo hold their own 351(a) licences. They are not biosimilars and cannot be substituted at the pharmacy. The Purple Book entry also lists Semglee as a 351(a) product, which conflicts with the check above, so confirm it in the live Purple Book.\n- Approval is not the same as commercial availability.\n\n**Clinical switching evidence** (all observational or post hoc; none is a formal non-inferiority test)\n- **PMID:35691731:** mandatory non-medical switch from originator to biosimilar glargine. Observational, about 52 weeks (design and duration VERIFIED). The authors report marginal changes. The outcome was not verified (see flags).\n- **PMID:35769787:** Lantus to Basaglar. Observational, n=100 (VERIFIED). The authors conclude cost savings without compromising care, but this is PARTIAL. The A1C difference was not significant, and no non-inferiority test was done. Basaglar is not a biosimilar, so this study does not show biosimilar outcomes.\n- **PMID:35471721:** LY2963016 (Basaglar) versus Lantus in type 1 diabetes, a post hoc analysis of a randomized trial. n=210, 24 weeks (VERIFIED). The authors report similar efficacy and safety after switching. The design and outcome labels were not verified.\n- **PMID:33030354:** switch to biosimilar glargine (GLY) in type 2 diabetes. Observational, n=565 (VERIFIED). Duration is about 12 months (PARTIAL). The authors report similar satisfaction, safety and effectiveness. The outcome label was not verified.\n- **PMID:29862021:** reverse switch from biosimilar (Basalin) to Lantus in type 1 and type 2 diabetes. Observational, n=73 (VERIFIED). The outcome is INCONCLUSIVE (VERIFIED).\n\n**Flags for the pharmacist**\n- Outcome grades were UNSUPPORTED for PMID:35691731, PMID:35471721 and PMID:33030354, and the design grade for PMID:35471721. I left these labels out. My one targeted search found only labels and PMID:42044400 (glargine-yfgn in older adults, not extracted).\n- PMID:33030354: the source drug (glargine U100 or degludec) needs pharmacist review. Some patients came from degludec, not Lantus.\n- PMID:35769787 and PMID:35471721 study Basaglar, which is not a biosimilar or an interchangeable product.\n- No randomized trial of switching to an interchangeable product was retrieved. The one randomized hit was an insulin aspart study, which I excluded.\n\n**Gaps**\n- Not covered: patent timing, cost analysis, state substitution rules, patient fit and switch strategy.\n- No evidence was extracted for Langlara or Rezvoglar.\n- PMID:42044400 and the NCT04591457 trial (Sansulin Log-G versus Lantus) were not reviewed.",
+ "totals": {
+  "steps": 14,
+  "actions": 4,
+  "input_tokens": 90444,
+  "output_tokens": 13711,
+  "cost_usd": 0.21798,
+  "seconds": 86.6
+ },
+ "tried_queries": [
+  {
+   "query": "switching from Lantus to a biosimilar insulin glargine: efficacy and safety",
+   "normalized": "switching from lantus to a biosimilar insulin glargine efficacy and safety",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "plan",
+   "after_step": 5
+  },
+  {
+   "query": "insulin glargine biosimilar non-medical switch outcomes",
+   "normalized": "insulin glargine biosimilar non-medical switch outcomes",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "plan",
+   "after_step": 5
+  },
+  {
+   "query": "switching to Langlara (insulin glargine) from the reference product",
+   "normalized": "switching to langlara insulin glargine from the reference product",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "plan",
+   "after_step": 5
+  },
+  {
+   "query": "switching from Lantus to a biosimilar insulin glargine in type 2 diabetes",
+   "normalized": "switching from lantus to a biosimilar insulin glargine in type 2 diabetes",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "indication:t2d",
+   "after_step": 5
+  },
+  {
+   "query": "switching from Lantus to a biosimilar insulin glargine in diabetes mellitus",
+   "normalized": "switching from lantus to a biosimilar insulin glargine in diabetes mellitus",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "indication:diabetes",
+   "after_step": 5
+  },
+  {
+   "query": "switching from Lantus to a biosimilar insulin glargine in type 1 diabetes",
+   "normalized": "switching from lantus to a biosimilar insulin glargine in type 1 diabetes",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "indication:t1d",
+   "after_step": 5
+  },
+  {
+   "query": "randomized controlled trial of switching from Lantus to a biosimilar insulin glargine",
+   "normalized": "randomized controlled trial of switching from lantus to a biosimilar insulin glargine",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "design:rct",
+   "after_step": 5
+  },
+  {
+   "query": "real-world cohort or registry of switching from Lantus to a biosimilar insulin glargine",
+   "normalized": "real-world cohort or registry of switching from lantus to a biosimilar insulin glargine",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "design:real_world",
+   "after_step": 5
+  },
+  {
+   "query": "Outcomes of switching from Lantus (reference insulin glargine) to a biosimilar insulin glargine",
+   "normalized": "outcomes of switching from lantus reference insulin glargine to a biosimilar insulin glargine",
+   "tool": "extract_and_verify",
+   "n_results": 5,
+   "note": null,
+   "after_step": 8
+  },
+  {
+   "query": "insulin glargine-yfgn Semglee interchangeable switch from Lantus glycemic control HbA1c",
+   "normalized": "insulin glargine-yfgn semglee interchangeable switch from lantus glycemic control hba1c",
+   "tool": "search_evidence",
+   "n_results": 5,
+   "note": null,
+   "after_step": 11
+  }
+ ],
+ "checks": [
+  {
+   "check": [
+    "status_in",
+    [
+     "done"
+    ]
+   ],
+   "passed": true,
+   "detail": "status done"
+  },
+  {
+   "check": [
+    "reg_product",
+    "Semglee",
+    "interchangeable",
+    "VERIFIED"
+   ],
+   "passed": true,
+   "detail": "Semglee interchangeable: ['VERIFIED']"
+  },
+  {
+   "check": [
+    "reg_product",
+    "Rezvoglar",
+    "interchangeable",
+    "VERIFIED"
+   ],
+   "passed": true,
+   "detail": "Rezvoglar interchangeable: ['VERIFIED']"
+  },
+  {
+   "check": [
+    "study_title_matches",
+    "glargine|semglee|rezvoglar|basaglar|mylan|myl-1501d|ly ?iglar|gan-?lee|insulin"
+   ],
+   "passed": true,
+   "detail": "matching studies ['PMID:29862021', 'PMID:33030354', 'PMID:35471721', 'PMID:35691731', 'PMID:35769787'] of 5"
+  }
+ ],
+ "code_passed": true,
+ "author_checks": [],
+ "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+ "session": {
+  "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+  "question": "Switching Lantus patients to an interchangeable biosimilar",
+  "status": "done",
+  "resolved": {
+   "path": "biologic",
+   "input": "Lantus",
+   "family": "insulin glargine",
+   "status": "EXACT",
+   "data_as_of": {
+    "orange_book": "2026-10",
+    "purple_book": "2026-10"
+   }
+  },
+  "plan": {
+   "path": "biologic",
+   "flags": [],
+   "route": "purple_book",
+   "family": "insulin glargine",
+   "question": "Switching Lantus patients to an interchangeable biosimilar",
+   "sections": {
+    "patient_fit": {
+     "how": null,
+     "reason": "No patient factors given: population-level ranking only.",
+     "status": "gap"
+    },
+    "state_rules": {
+     "how": null,
+     "reason": "The state substitution rules table is not loaded yet; deferred to Phase 6.",
+     "status": "gap"
+    },
+    "alternatives": {
+     "how": "resolve_drug (FDA tables)",
+     "status": "done"
+    },
+    "cost_analysis": {
+     "how": null,
+     "reason": "Benchmark prices (CMS ASP, NADAC) are not loaded yet; deferred to Phase 6.",
+     "status": "gap"
+    },
+    "patent_timing": {
+     "how": null,
+     "reason": "Earliest-entry calculation is the Phase 6 calculator; exclusivity dates from the FDA books are listed where available.",
+     "status": "gap"
+    },
+    "switch_strategy": {
+     "how": null,
+     "reason": "The Tree of Thought synthesizer is Phase 8; this run gathers and verifies the evidence only.",
+     "status": "gap"
+    },
+    "clinical_evidence": {
+     "how": "search_evidence, then extract_and_verify",
+     "status": "planned"
+    },
+    "regulatory_status": {
+     "how": "regulatory_status (code, FDA tables)",
+     "status": "planned"
+    }
+   },
+   "reference": "Lantus",
+   "data_as_of": {
+    "orange_book": "2026-10",
+    "purple_book": "2026-10"
+   },
+   "references": [
+    "Basaglar",
+    "Lantus",
+    "Semglee",
+    "Toujeo"
+   ],
+   "exclusivity": [
+    {
+     "product": "Semglee",
+     "ref_product_excl_exp": null,
+     "first_interchangeable_excl_exp": "2022-11-15"
+    }
+   ],
+   "indications": [],
+   "alternatives": [
+    {
+     "brand": "Langlara",
+     "active": true,
+     "generic_name": "insulin glargine-aldy",
+     "interchangeable": true
+    },
+    {
+     "brand": "Rezvoglar",
+     "active": true,
+     "generic_name": "insulin glargine-aglr",
+     "interchangeable": true
+    },
+    {
+     "brand": "Semglee",
+     "active": true,
+     "generic_name": "insulin glargine-yfgn",
+     "interchangeable": true
+    }
+   ],
+   "evidence_queries": [
+    "switching from Lantus to a biosimilar insulin glargine: efficacy and safety",
+    "insulin glargine biosimilar non-medical switch outcomes",
+    "switching to Langlara (insulin glargine) from the reference product"
+   ],
+   "regulatory_checks": [
+    {
+     "product": "Langlara",
+     "assertion": "biosimilar_of",
+     "reference": "insulin glargine"
+    },
+    {
+     "product": "Langlara",
+     "assertion": "interchangeable",
+     "reference": "insulin glargine"
+    },
+    {
+     "product": "Rezvoglar",
+     "assertion": "biosimilar_of",
+     "reference": "insulin glargine"
+    },
+    {
+     "product": "Rezvoglar",
+     "assertion": "interchangeable",
+     "reference": "insulin glargine"
+    },
+    {
+     "product": "Semglee",
+     "assertion": "biosimilar_of",
+     "reference": "insulin glargine"
+    },
+    {
+     "product": "Semglee",
+     "assertion": "interchangeable",
+     "reference": "insulin glargine"
+    }
+   ],
+   "other_351a_products": [
+    {
+     "note": "own 351(a) licence (e.g. a follow-on product): not a biosimilar, not substitutable at the pharmacy",
+     "brand": "Basaglar"
+    },
+    {
+     "note": "own 351(a) licence (e.g. a follow-on product): not a biosimilar, not substitutable at the pharmacy",
+     "brand": "Semglee"
+    },
+    {
+     "note": "own 351(a) licence (e.g. a follow-on product): not a biosimilar, not substitutable at the pharmacy",
+     "brand": "Toujeo"
+    }
+   ],
+   "checked_alternatives": [
+    "Langlara",
+    "Rezvoglar",
+    "Semglee"
+   ]
+  },
+  "tried_queries": [
+   {
+    "note": "plan",
+    "tool": "gather_evidence",
+    "query": "switching from Lantus to a biosimilar insulin glargine: efficacy and safety",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from lantus to a biosimilar insulin glargine efficacy and safety"
+   },
+   {
+    "note": "plan",
+    "tool": "gather_evidence",
+    "query": "insulin glargine biosimilar non-medical switch outcomes",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "insulin glargine biosimilar non-medical switch outcomes"
+   },
+   {
+    "note": "plan",
+    "tool": "gather_evidence",
+    "query": "switching to Langlara (insulin glargine) from the reference product",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching to langlara insulin glargine from the reference product"
+   },
+   {
+    "note": "indication:t2d",
+    "tool": "gather_evidence",
+    "query": "switching from Lantus to a biosimilar insulin glargine in type 2 diabetes",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from lantus to a biosimilar insulin glargine in type 2 diabetes"
+   },
+   {
+    "note": "indication:diabetes",
+    "tool": "gather_evidence",
+    "query": "switching from Lantus to a biosimilar insulin glargine in diabetes mellitus",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from lantus to a biosimilar insulin glargine in diabetes mellitus"
+   },
+   {
+    "note": "indication:t1d",
+    "tool": "gather_evidence",
+    "query": "switching from Lantus to a biosimilar insulin glargine in type 1 diabetes",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from lantus to a biosimilar insulin glargine in type 1 diabetes"
+   },
+   {
+    "note": "design:rct",
+    "tool": "gather_evidence",
+    "query": "randomized controlled trial of switching from Lantus to a biosimilar insulin glargine",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "randomized controlled trial of switching from lantus to a biosimilar insulin glargine"
+   },
+   {
+    "note": "design:real_world",
+    "tool": "gather_evidence",
+    "query": "real-world cohort or registry of switching from Lantus to a biosimilar insulin glargine",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "real-world cohort or registry of switching from lantus to a biosimilar insulin glargine"
+   },
+   {
+    "note": null,
+    "tool": "extract_and_verify",
+    "query": "Outcomes of switching from Lantus (reference insulin glargine) to a biosimilar insulin glargine",
+    "n_results": 5,
+    "after_step": 8,
+    "normalized": "outcomes of switching from lantus reference insulin glargine to a biosimilar insulin glargine"
+   },
+   {
+    "note": null,
+    "tool": "search_evidence",
+    "query": "insulin glargine-yfgn Semglee interchangeable switch from Lantus glycemic control HbA1c",
+    "n_results": 5,
+    "after_step": 11,
+    "normalized": "insulin glargine-yfgn semglee interchangeable switch from lantus glycemic control hba1c"
+   }
+  ],
+  "evidence": {
+   "PMID:29862021": {
+    "kind": "study",
+    "title": "Switching from biosimilar (Basalin) to originator (Lantus) insulin glargine is effective in Chinese patients with diabetes mellitus: a retrospective chart review.",
+    "origin": "new",
+    "verdicts": {
+     "VERIFIED": 7
+    },
+    "extraction_id": 51
+   },
+   "PMID:33030354": {
+    "kind": "study",
+    "title": "Treatment satisfaction, safety, and effectiveness of biosimilar insulin glargine is comparable in patients with type 2 diabetes mellitus after switching from insulin glargine or insulin degludec: a post-marketing safety study.",
+    "origin": "new",
+    "verdicts": {
+     "PARTIAL": 1,
+     "VERIFIED": 5,
+     "UNSUPPORTED": 2
+    },
+    "extraction_id": 50
+   },
+   "PMID:35471721": {
+    "kind": "study",
+    "title": "Efficacy and Safety of LY2963016 Insulin Glargine in Chinese Patients with Type 1 Diabetes Previously Treated with Insulin Glargine (Lantus\u00ae): a Post Hoc Analysis of a Randomized, Open-Label, Phase 3 Trial.",
+    "origin": "stored",
+    "verdicts": {
+     "VERIFIED": 6,
+     "UNSUPPORTED": 2
+    },
+    "extraction_id": 24
+   },
+   "PMID:35691731": {
+    "kind": "study",
+    "title": "The Impact of Mandatory Nonmedical Switching From Originator to Biosimilar Insulin Glargine.",
+    "origin": "new",
+    "verdicts": {
+     "VERIFIED": 5,
+     "UNSUPPORTED": 1
+    },
+    "extraction_id": 48
+   },
+   "PMID:35769787": {
+    "kind": "study",
+    "title": "Real-World Impact of Switching From Insulin Glargine (Lantus\u00ae) to Basaglar\u00ae and Potential Cost Saving in a Large Public Healthcare System in Saudi Arabia.",
+    "origin": "new",
+    "verdicts": {
+     "PARTIAL": 2,
+     "VERIFIED": 6
+    },
+    "extraction_id": 49
+   },
+   "regulatory:Semglee:biosimilar_of:insulin glargine": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "Semglee is a licensed biosimilar of insulin glargine.",
+    "reason": "Semglee is licensed under 351(k) with reference insulin glargine.",
+    "status": "VERIFIED"
+   },
+   "regulatory:Langlara:biosimilar_of:insulin glargine": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "Langlara is a licensed biosimilar of insulin glargine.",
+    "reason": "Langlara is licensed under 351(k) with reference insulin glargine.",
+    "status": "VERIFIED"
+   },
+   "regulatory:Rezvoglar:biosimilar_of:insulin glargine": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "Rezvoglar is a licensed biosimilar of insulin glargine.",
+    "reason": "Rezvoglar is licensed under 351(k) with reference insulin glargine.",
+    "status": "VERIFIED"
+   },
+   "regulatory:Semglee:interchangeable:insulin glargine": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "Semglee is designated interchangeable with insulin glargine.",
+    "reason": "All 2 listed presentation(s) are 351(k) Interchangeable.",
+    "status": "VERIFIED"
+   },
+   "regulatory:Langlara:interchangeable:insulin glargine": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "Langlara is designated interchangeable with insulin glargine.",
+    "reason": "All 1 listed presentation(s) are 351(k) Interchangeable.",
+    "status": "VERIFIED"
+   },
+   "regulatory:Rezvoglar:interchangeable:insulin glargine": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "Rezvoglar is designated interchangeable with insulin glargine.",
+    "reason": "All 1 listed presentation(s) are 351(k) Interchangeable.",
+    "status": "VERIFIED"
+   }
+  },
+  "gaps": [
+   {
+    "reason": "Earliest-entry calculation is the Phase 6 calculator; exclusivity dates from the FDA books are listed where available.",
+    "section": "patent_timing"
+   },
+   {
+    "reason": "Benchmark prices (CMS ASP, NADAC) are not loaded yet; deferred to Phase 6.",
+    "section": "cost_analysis"
+   },
+   {
+    "reason": "The state substitution rules table is not loaded yet; deferred to Phase 6.",
+    "section": "state_rules"
+   },
+   {
+    "reason": "No patient factors given: population-level ranking only.",
+    "section": "patient_fit"
+   },
+   {
+    "reason": "The Tree of Thought synthesizer is Phase 8; this run gathers and verifies the evidence only.",
+    "section": "switch_strategy"
+   }
+  ],
+  "limits": {
+   "max_steps": 12,
+   "max_seconds": 240,
+   "max_cost_usd": 1.0,
+   "max_retries_per_action": 3
+  },
+  "totals": {
+   "steps": 14,
+   "actions": 4,
+   "seconds": 86.5,
+   "cost_usd": 0.21798,
+   "input_tokens": 90444,
+   "output_tokens": 13711
+  },
+  "models": {
+   "verifier": null,
+   "extractor": null,
+   "orchestrator": "claude-sonnet-5-5"
+  },
+  "error": null,
+  "created_at": "2026-11-20 04:32:55.797392+00:00",
+  "updated_at": "2026-11-20 04:34:22.332518+00:00",
+  "steps": [
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 1,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "Thought: Start by resolving the drug name Lantus.",
+     "thinking": "",
+     "tool_calls": [
+      "resolve_drug"
+     ]
+    },
+    "input_tokens": 3117,
+    "output_tokens": 73,
+    "cost_usd": "0.00696",
+    "ms": 1663,
+    "at": "2026-11-20 04:32:57+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 2,
+    "kind": "action",
+    "tool": "resolve_drug",
+    "args": {
+     "name": "Lantus"
+    },
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:32:57+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 3,
+    "kind": "observation",
+    "tool": "resolve_drug",
+    "args": null,
+    "summary": {
+     "gaps": [
+      "patent_timing",
+      "cost_analysis",
+      "state_rules",
+      "patient_fit",
+      "switch_strategy"
+     ],
+     "path": "biologic",
+     "flags": [],
+     "input": "Lantus",
+     "route": "purple_book",
+     "family": "insulin glargine",
+     "status": "EXACT",
+     "warnings": [
+      "Interchangeability and licensure come from the Purple Book snapshot of 2026-10. Confirm in the live Purple Book before acting. Approval is not the same as commercial availability."
+     ],
+     "reference": "Lantus",
+     "data_as_of": {
+      "orange_book": "2026-10",
+      "purple_book": "2026-10"
+     },
+     "alternatives": [
+      {
+       "brand": "Langlara",
+       "active": true,
+       "generic_name": "insulin glargine-aldy",
+       "interchangeable": true
+      },
+      {
+       "brand": "Rezvoglar",
+       "active": true,
+       "generic_name": "insulin glargine-aglr",
+       "interchangeable": true
+      },
+      {
+       "brand": "Semglee",
+       "active": true,
+       "generic_name": "insulin glargine-yfgn",
+       "interchangeable": true
+      }
+     ],
+     "regulatory_note": "planned checks, run by code from the FDA tables",
+     "evidence_queries": [
+      "switching from Lantus to a biosimilar insulin glargine: efficacy and safety",
+      "insulin glargine biosimilar non-medical switch outcomes",
+      "switching to Langlara (insulin glargine) from the reference product"
+     ],
+     "regulatory_results": [
+      {
+       "as_of": "2026-10",
+       "claim": "Langlara is a licensed biosimilar of insulin glargine.",
+       "status": "VERIFIED"
+      },
+      {
+       "as_of": "2026-10",
+       "claim": "Langlara is designated interchangeable with insulin glargine.",
+       "status": "VERIFIED"
+      },
+      {
+       "as_of": "2026-10",
+       "claim": "Rezvoglar is a licensed biosimilar of insulin glargine.",
+       "status": "VERIFIED"
+      },
+      {
+       "as_of": "2026-10",
+       "claim": "Rezvoglar is designated interchangeable with insulin glargine.",
+       "status": "VERIFIED"
+      },
+      {
+       "as_of": "2026-10",
+       "claim": "Semglee is a licensed biosimilar of insulin glargine.",
+       "status": "VERIFIED"
+      },
+      {
+       "as_of": "2026-10",
+       "claim": "Semglee is designated interchangeable with insulin glargine.",
+       "status": "VERIFIED"
+      }
+     ],
+     "other_351a_products": [
+      {
+       "note": "own 351(a) licence (e.g. a follow-on product): not a biosimilar, not substitutable at the pharmacy",
+       "brand": "Basaglar"
+      },
+      {
+       "note": "own 351(a) licence (e.g. a follow-on product): not a biosimilar, not substitutable at the pharmacy",
+       "brand": "Semglee"
+      },
+      {
+       "note": "own 351(a) licence (e.g. a follow-on product): not a biosimilar, not substitutable at the pharmacy",
+       "brand": "Toujeo"
+      }
+     ],
+     "checked_alternatives": [
+      "Langlara",
+      "Rezvoglar",
+      "Semglee"
+     ]
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 1808,
+    "at": "2026-11-20 04:32:59+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 4,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "",
+     "thinking": "",
+     "tool_calls": [
+      "gather_evidence"
+     ]
+    },
+    "input_tokens": 4200,
+    "output_tokens": 29,
+    "cost_usd": "0.00869",
+    "ms": 1358,
+    "at": "2026-11-20 04:33:01+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 5,
+    "kind": "action",
+    "tool": "gather_evidence",
+    "args": {},
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:33:01+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 6,
+    "kind": "observation",
+    "tool": "gather_evidence",
+    "args": null,
+    "summary": {
+     "next": "pick up to 5 studies (mix of designs and indications) and call extract_and_verify with study_ids; search_evidence for anything still missing",
+     "family": "insulin glargine",
+     "status": "OK",
+     "queries": [
+      {
+       "n": 6,
+       "why": "plan",
+       "query": "switching from Lantus to a biosimilar insulin glargine: efficacy and safety"
+      },
+      {
+       "n": 6,
+       "why": "plan",
+       "query": "insulin glargine biosimilar non-medical switch outcomes"
+      },
+      {
+       "n": 6,
+       "why": "plan",
+       "query": "switching to Langlara (insulin glargine) from the reference product"
+      },
+      {
+       "n": 6,
+       "why": "indication:t2d",
+       "query": "switching from Lantus to a biosimilar insulin glargine in type 2 diabetes"
+      },
+      {
+       "n": 6,
+       "why": "indication:diabetes",
+       "query": "switching from Lantus to a biosimilar insulin glargine in diabetes mellitus"
+      },
+      {
+       "n": 6,
+       "why": "indication:t1d",
+       "query": "switching from Lantus to a biosimilar insulin glargine in type 1 diabetes"
+      },
+      {
+       "n": 6,
+       "why": "design:rct",
+       "query": "randomized controlled trial of switching from Lantus to a biosimilar insulin glargine"
+      },
+      {
+       "n": 6,
+       "why": "design:real_world",
+       "query": "real-world cohort or registry of switching from Lantus to a biosimilar insulin glargine"
+      }
+     ],
+     "coverage": {
+      "by_design": {
+       "rct": 1,
+       "other": 10
+      },
+      "by_indication": {
+       "t1d": 4,
+       "t2d": 5,
+       "diabetes": 5
+      },
+      "indications_without_studies": []
+     },
+     "documents": [
+      {
+       "id": "PMID:38420944",
+       "design": "rct",
+       "found_by": [
+        "plan",
+        "indication:diabetes",
+        "indication:t1d",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "PMID:29862021",
+       "design": "other",
+       "found_by": [
+        "plan",
+        "indication:t2d",
+        "indication:diabetes",
+        "indication:t1d"
+       ]
+      },
+      {
+       "id": "PMID:35471721",
+       "design": "other",
+       "found_by": [
+        "plan",
+        "indication:diabetes",
+        "indication:t1d",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "NCT04591457",
+       "design": "trial",
+       "found_by": [
+        "plan",
+        "indication:t2d",
+        "indication:diabetes",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "PMID:33432547",
+       "design": "other",
+       "found_by": [
+        "plan",
+        "indication:t2d",
+        "indication:t1d",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "PMID:35769787",
+       "design": "other",
+       "found_by": [
+        "indication:t2d",
+        "indication:diabetes",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:32215829",
+       "design": "other",
+       "found_by": [
+        "plan",
+        "indication:diabetes",
+        "indication:t1d"
+       ]
+      },
+      {
+       "id": "PMID:29938887",
+       "design": "other",
+       "found_by": [
+        "plan",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "632d9f68-f184-43d5-b184-a3af23f12ad9",
+       "design": "other",
+       "found_by": [
+        "plan",
+        "indication:t2d"
+       ]
+      },
+      {
+       "id": "PMID:35691731",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "5328761e-59d3-ca7a-e063-6394a90ae810",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "PMID:32271092",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "536a4b0a-4b7c-2d23-e063-6294a90a7b7c",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "PMID:31256905",
+       "design": "other",
+       "found_by": [
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:33030354",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      }
+     ],
+     "n_documents": 15
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 37117,
+    "at": "2026-11-20 04:33:38+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 7,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "",
+     "thinking": "",
+     "tool_calls": [
+      "extract_and_verify"
+     ]
+    },
+    "input_tokens": 6926,
+    "output_tokens": 312,
+    "cost_usd": "0.01697",
+    "ms": 2775,
+    "at": "2026-11-20 04:33:41+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 8,
+    "kind": "action",
+    "tool": "extract_and_verify",
+    "args": {
+     "question": "Outcomes of switching from Lantus (reference insulin glargine) to a biosimilar insulin glargine",
+     "study_ids": [
+      "PMID:35691731",
+      "PMID:35769787",
+      "PMID:35471721",
+      "PMID:33030354",
+      "PMID:29862021"
+     ]
+    },
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:33:41+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 9,
+    "kind": "observation",
+    "tool": "extract_and_verify",
+    "args": null,
+    "summary": {
+     "status": "OK",
+     "skipped": 0,
+     "studies": [
+      {
+       "study": "PMID:35691731",
+       "origin": "new",
+       "verdicts": {
+        "VERIFIED": 5,
+        "UNSUPPORTED": 1
+       }
+      },
+      {
+       "study": "PMID:35769787",
+       "origin": "new",
+       "verdicts": {
+        "PARTIAL": 2,
+        "VERIFIED": 6
+       }
+      },
+      {
+       "study": "PMID:35471721",
+       "origin": "stored",
+       "verdicts": {
+        "VERIFIED": 6,
+        "UNSUPPORTED": 2
+       }
+      },
+      {
+       "study": "PMID:33030354",
+       "origin": "new",
+       "verdicts": {
+        "PARTIAL": 1,
+        "VERIFIED": 5,
+        "UNSUPPORTED": 2
+       }
+      },
+      {
+       "study": "PMID:29862021",
+       "origin": "new",
+       "verdicts": {
+        "VERIFIED": 7
+       }
+      }
+     ],
+     "cost_usd": 0.1282,
+     "question": "Outcomes of switching from Lantus (reference insulin glargine) to a biosimilar insulin glargine",
+     "n_studies": 5,
+     "send_backs": [
+      {
+       "field": "outcome",
+       "study": "PMID:35691731",
+       "reason": "The abstract reports increases in insulin glargine use, oral antidiabetic use and outpatient visits, with likelihood ratios above threshold signalling possible policy impact. Conclusion is 'marginal changes' without detecting negative signals, but there is no formal non-inferiority or equivalence test and the findings are mixed (utilization increases flagged as signals), so it is not a clear PASS.",
+       "status": "UNSUPPORTED",
+       "next_action": "retrieve_more_or_drop"
+      },
+      {
+       "field": "design",
+       "study": "PMID:35471721",
+       "reason": "The parent ABES trial is described as randomized, but this analysis is a post hoc analysis of it. The field definition asks for the design of the study reported; a post hoc analysis falls under 'other' per the rules, not RCT.",
+       "status": "UNSUPPORTED",
+       "next_action": "retrieve_more_or_drop"
+      },
+      {
+       "field": "outcome",
+       "study": "PMID:35471721",
+       "reason": "The claim says the conclusion was mixed or not definitive, but the authors conclude switching resulted in similar efficacy and safety as remaining on IGlar. No mixed findings or need for more data are stated; this is a no-negative-impact conclusion, which fits PASS. The abstract does not use a formal non-inferiority test, though, so this is closer to INCONCLUSIVE by definition; the claim's 'mixed",
+       "status": "UNSUPPORTED",
+       "next_action": "retrieve_more_or_drop"
+      },
+      {
+       "field": "switch_from",
+       "study": "PMID:33030354",
+       "reason": "The verifier gave no usable answer with words from the abstract; needs review. (it cited: \"who switched from either insulin glargine U100/mL (n = 470) or insulin degludec (n = 95) to GLY\")",
+       "status": "UNSUPPORTED",
+       "next_action": "pharmacist_review"
+      },
+      {
+       "field": "outcome",
+       "study": "PMID:33030354",
+       "reason": "The conclusion is that treatment satisfaction does not change significantly and that safety and effectiveness were similar over 12 months. This is a favourable no-negative-impact conclusion with no mixed or against-switch statement. The claim labels it mixed or not definitive, which the abstract does not support. The negation in the quoted sentence does not change the PASS reading.",
+       "status": "UNSUPPORTED",
+       "next_action": "retrieve_more_or_drop"
+      }
+     ]
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 23143,
+    "at": "2026-11-20 04:34:05+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 10,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "",
+     "thinking": "",
+     "tool_calls": [
+      "search_evidence"
+     ]
+    },
+    "input_tokens": 10270,
+    "output_tokens": 217,
+    "cost_usd": "0.02271",
+    "ms": 2552,
+    "at": "2026-11-20 04:34:08+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 11,
+    "kind": "action",
+    "tool": "search_evidence",
+    "args": {
+     "k": 5,
+     "query": "insulin glargine-yfgn Semglee interchangeable switch from Lantus glycemic control HbA1c"
+    },
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:34:08+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 12,
+    "kind": "observation",
+    "tool": "search_evidence",
+    "args": null,
+    "summary": {
+     "n": 5,
+     "query": "insulin glargine-yfgn Semglee interchangeable switch from Lantus glycemic control HbA1c",
+     "status": "OK",
+     "results": [
+      {
+       "id": "8cf5544f-87d6-468b-f6ae-898b1fdb5d80",
+       "rank": 1,
+       "design": "other"
+      },
+      {
+       "id": "216f2167-c201-76fe-81ed-0d51fe53832f",
+       "rank": 2,
+       "design": "other"
+      },
+      {
+       "id": "3ac85ebb-5594-59c8-77fd-df254329d151",
+       "rank": 3,
+       "design": "other"
+      },
+      {
+       "id": "72cfe377-52f6-0348-fc71-5d4ac1992ffb",
+       "rank": 4,
+       "design": "other"
+      },
+      {
+       "id": "PMID:42044400",
+       "rank": 5,
+       "design": "other"
+      }
+     ],
+     "families": [
+      "insulin glargine"
+     ]
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 4989,
+    "at": "2026-11-20 04:34:13+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 13,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "**Drug and route**\n- Lantus is insulin glargine, a biologic. It is checked against the Purple Book.\n\n**Regulatory status (FDA Purple Book, 2026-10)**\n- Langlara (insulin glargine-aldy): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.\n- Rezvoglar (insulin glargine-aglr): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.\n- Semglee (insulin glargine-yfgn): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.\n- Basaglar and Toujeo hold their own 351(a) licences. They are not biosimilars and cannot be substituted at the pharmacy. The Purple Book entry also lists Semglee as a 351(a) product, which conflicts with the check above, so confirm it in the live Purple Book.\n- Approval is not the same as commercial availability.\n\n**Clinical switching evidence** (all observational or post hoc; none is a formal non-inferiority test)\n- **PMID:35691731:** mandatory non-medical switch from originator to biosimilar glargine. Observational, about 52 weeks (design and duration VERIFIED). The authors report marginal changes. The outcome was not verified (see flags).\n- **PMID:35769787:** Lantus to Basaglar. Observational, n=100 (VERIFIED). The authors conclude cost savings without compromising care, but this is PARTIAL. The A1C difference was not significant, and no non-inferiority test was done. Basaglar is not a biosimilar, so this study does not show biosimilar outcomes.\n- **PMID:35471721:** LY2963016 (Basaglar) versus Lantus in type 1 diabetes, a post hoc analysis of a ran",
+     "thinking": "",
+     "tool_calls": []
+    },
+    "input_tokens": 11095,
+    "output_tokens": 1226,
+    "cost_usd": "0.03445",
+    "ms": 8342,
+    "at": "2026-11-20 04:34:21+00:00"
+   },
+   {
+    "session_id": "8c883aef-a06d-45ab-849b-9364d2ab52e4",
+    "step_no": 14,
+    "kind": "system",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "status": "done",
+     "final_answer": "**Drug and route**\n- Lantus is insulin glargine, a biologic. It is checked against the Purple Book.\n\n**Regulatory status (FDA Purple Book, 2026-10)**\n- Langlara (insulin glargine-aldy): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.\n- Rezvoglar (insulin glargine-aglr): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.\n- Semglee (insulin glargine-yfgn): licensed biosimilar, VERIFIED. Interchangeable, VERIFIED.\n- Basaglar and Toujeo hold their own 351(a) licences. They are not biosimilars and cannot be substituted at the pharmacy. The Purple Book entry also lists Semglee as a 351(a) product, which conflicts with the check above, so confirm it in the live Purple Book.\n- Approval is not the same as commercial availability.\n\n**Clinical switching evidence** (all observational or post hoc; none is a formal non-inferiority test)\n- **PMID:35691731:** mandatory non-medical switch from originator to biosimilar glargine. Observational, about 52 weeks (design and duration VERIFIED). The authors report marginal changes. The outcome was not verified (see flags).\n- **PMID:35769787:** Lantus to Basaglar. Observational, n=100 (VERIFIED). The authors conclude cost savings without compromising care, but this is PARTIAL. The A1C difference was not significant, and no non-inferiority test was done. Basaglar is not a biosimilar, so this study does not show biosimilar outcomes.\n- **PMID:35471721:** LY2963016 (Basaglar) versus Lantus in type 1 diabetes, a post hoc analysis of a randomized trial. n=210, 24 weeks (VERIFIED). The authors report similar efficacy and safety after switching. The design and outcome labels were not verified.\n- **PMID:33030354:** switch to biosimilar glargine (GLY) in type 2 diabetes. Observational, n=565 (VERIFIED). Duration is about 12 months (PARTIAL). The authors report similar satisfaction, safety and effectiveness. The outcome label was not verified.\n- **PMID:29862021:** reverse switch from biosimilar (Basalin) to Lantus in type 1 and type 2 diabetes. Observational, n=73 (VERIFIED). The outcome is INCONCLUSIVE (VERIFIED).\n\n**Flags for the pharmacist**\n- Outcome grades were UNSUPPORTED for PMID:35691731, PMID:35471721 and PMID:33030354, and the design grade for PMID:35471721. I left these labels out. My one targeted search found only labels and PMID:42044400 (glargine-yfgn in older adults, not extracted).\n- PMID:33030354: the source drug (glargine U100 or degludec) needs pharmacist review. Some patients came from degludec, not Lantus.\n- PMID:35769787 and PMID:35471721 study Basaglar, which is not a biosimilar or an interchangeable product.\n- No randomized trial of switching to an interchangeable product was retrieved. The one randomized hit was an insulin aspart study, which I excluded.\n\n**Gaps**\n- Not covered: patent timing, cost analysis, state substitution rules, patient fit and switch strategy.\n- No evidence was extracted for Langlara or Rezvoglar.\n- PMID:42044400 and the NCT04591457 trial (Sansulin Log-G versus Lantus) were not reviewed."
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:34:22+00:00"
+   }
+  ]
+ }
+}

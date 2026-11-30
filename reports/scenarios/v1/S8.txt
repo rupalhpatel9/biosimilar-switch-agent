@@ -1,0 +1,70 @@
+S8: Is it safe to switch stable patients from Remicade to a biosimilar infliximab?  [indications ['cd']]
+Expected: searches aimed at Crohn's; at least 1 IBD or Crohn's study extracted
+Session 4d825156-7ce7-499c-ad07-e618132c7d83
+
+[01] THOUGHT  Thought: Start by resolving the drug name.   (3134/69 tok, $0.0070)
+[02] ACTION   resolve_drug({'name': 'Remicade'})
+[03] OBSERVE  resolve_drug: EXACT route=purple_book family=infliximab reference=Remicade   (1332 ms)
+[04] THOUGHT  (no text)   (4057/55 tok, $0.0087)
+[05] ACTION   gather_evidence({'indications': ['cd']})
+[06] OBSERVE  gather_evidence: OK family=infliximab next=pick up to 5 studies (mix of designs and indications) and call extract_and_verify with study_ids; search_ev...   (28153 ms)
+[07] THOUGHT  (no text)   (6561/179 tok, $0.0149)
+[08] ACTION   extract_and_verify({'question': "Safety and efficacy of switching stable patients from Remicade to biosimilar infliximab in Crohn's disease", 'study_ids': ['PMID:28502609', 'PMID:33070332', 'PMID:29606564', 'PMID:28667429', 'PMID:41247367'], 'indications': ['cd']})
+[09] OBSERVE  extract_and_verify: OK n_studies=5 cost_usd=0.0328 send_backs=3   (18008 ms)
+[10] THOUGHT  **Drug and route**
+- Remicade (infliximab) is a biologic and was checked against the FDA Purple Book.
+
+**Regulatory status (FDA Purple Book, 2026-10)**
+- Avsola, Inflectra and Renflexis are each VERIFIED as licensed infliximab biosimilars.
+- Interchangeability is CONTRADICTED for all three. None is designated interchangeable with Remicade.
+- Ixifi (infliximab-qbtx) is listed as inactive and was not checked.
+- Confirm in the live Purple Book before acting. Approval is not the same as commercial availability.
+
+**Clinical switching evidence (Crohn's disease, plus mixed IBD)**
+- **PMID:28502609 (NOR-SWITCH):** RCT, n=482, 52 weeks, Remicade to CT-P13. The outcome was PASS on disease worsening. All fields were VERIFIED. It covers several indications, including Crohn's disease.
+- **PMID:33070332:** The search labelled it an RCT, but extraction classed it as observational (VERIFIED). It is a multicentre study of IBD patients, n=204, 48 weeks, Remicade to CT-P13, with outcome PASS (VERIFIED).
+- **PMID:29606564:** Prospective open-label phase 4 non-inferiority trial, n=120, 16 weeks, Crohn's disease and ulcerative colitis (CD/UC). The primary endpoint was serum infliximab concentration, VERIFIED. The funder was Mundipharma. The PASS outcome and the design label are PARTIAL (see flags).
+- **PMID:28667429:** Observational study, CD/UC, switch to CT-P13, 1-year follow-up. Design and outcome PASS were VERIFIED.
+  - Sample size of 83 is PARTIAL.
+  - Duration of 52 weeks is PARTIAL (derived   (10047/1572 tok, $0.0358)
+
+STATUS: done
+CODE CHECKS:
+  [PASS] status_in: status done
+  [PASS] gather_why: gather searches: ['design:rct', 'design:real_world', 'indication:cd', 'plan']
+  [PASS] study_title_matches: matching studies ['PMID:28667429', 'PMID:29606564', 'PMID:33070332', 'PMID:41247367'] of 5
+
+ANSWER
+------
+**Drug and route**
+- Remicade (infliximab) is a biologic and was checked against the FDA Purple Book.
+
+**Regulatory status (FDA Purple Book, 2026-10)**
+- Avsola, Inflectra and Renflexis are each VERIFIED as licensed infliximab biosimilars.
+- Interchangeability is CONTRADICTED for all three. None is designated interchangeable with Remicade.
+- Ixifi (infliximab-qbtx) is listed as inactive and was not checked.
+- Confirm in the live Purple Book before acting. Approval is not the same as commercial availability.
+
+**Clinical switching evidence (Crohn's disease, plus mixed IBD)**
+- **PMID:28502609 (NOR-SWITCH):** RCT, n=482, 52 weeks, Remicade to CT-P13. The outcome was PASS on disease worsening. All fields were VERIFIED. It covers several indications, including Crohn's disease.
+- **PMID:33070332:** The search labelled it an RCT, but extraction classed it as observational (VERIFIED). It is a multicentre study of IBD patients, n=204, 48 weeks, Remicade to CT-P13, with outcome PASS (VERIFIED).
+- **PMID:29606564:** Prospective open-label phase 4 non-inferiority trial, n=120, 16 weeks, Crohn's disease and ulcerative colitis (CD/UC). The primary endpoint was serum infliximab concentration, VERIFIED. The funder was Mundipharma. The PASS outcome and the design label are PARTIAL (see flags).
+- **PMID:28667429:** Observational study, CD/UC, switch to CT-P13, 1-year follow-up. Design and outcome PASS were VERIFIED.
+  - Sample size of 83 is PARTIAL.
+  - Duration of 52 weeks is PARTIAL (derived from "1-year").
+  - Discontinuation of 18% is PARTIAL (derived as 100 minus the 82% retention).
+- **PMID:41247367:** Systematic review and meta-analysis, n=10,812, CD/UC. Design and size were VERIFIED, and the discontinuation rate of 13% was VERIFIED. The PASS outcome is PARTIAL.
+
+**Flags for the pharmacist**
+- PMID:29606564, drug_family is UNSUPPORTED (pharmacist_review). The verifier could not tie it to the abstract wording.
+- PMID:29606564, design is PARTIAL. It is a non-randomised phase 4 trial, not post hoc. The PASS outcome is PARTIAL because the abstract's conclusion is "safe and well tolerated", not a formal non-inferiority statement.
+- PMID:33070332, primary endpoint is UNSUPPORTED. The abstract never calls any outcome "primary", so I left it out. I did not run a follow-up search.
+- PMID:41247367, drug_family is UNSUPPORTED. The review covers infliximab and adalimumab, and the extractor's "infliximab and adalimumab" value did not match how the document is filed. I left it out, so the infliximab-specific share of the 10,812 patients is unknown. Its PASS outcome is PARTIAL: the abstract reports no formal equivalence test, results are mixed (CD OR 0.87, UC confidence interval spanning 1), and heterogeneity is noted.
+- The search labelled PMID:33070332 as an RCT, but extraction classed it as observational. Check the study design.
+- Most studies are CT-P13 (Inflectra) only. I found no switching data for Avsola or Renflexis, and I did not search for them specifically.
+
+**Gaps**
+- The plan lists these as not covered: patent timing, cost analysis, state rules, patient fit and switch strategy.
+- I did not extract or verify the other retrieved documents, including the systematic reviews PMID:30411382, PMID:29753532 and PMID:38979696, the multiple-switch cohort PMID:36802176, or the switchback review PMID:42690624.
+- I did not assess multiple or switchback outcomes.
+- These findings are evidence only. This phase makes no switch recommendation.

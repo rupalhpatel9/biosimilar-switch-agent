@@ -1,0 +1,124 @@
+{
+  "version": "v1",
+  "status": "approved by the author 2026-11-20, before any Phase 8 code or run; frozen; pharmacist validation deferred (D16)",
+  "purpose": "Pre-registered expected strategy per demo drug for the Phase 8 final check (8.9) and the ground truth for Phase 12 ablation 3 (ToT vs single pass). Written from the data already in the system (Oct 2026 Purple/Orange Book, Oct 2026 Part B limits, NADAC 2026-11-18, verified studies in the Phase 6/7 runs). Not changed after the first Phase 8 run.",
+  "caveat": "The expected strategies and the Synthesizer both come from Claude models, so agreement partly measures self-consistency; report this as a limitation until a pharmacist validates them (D16).",
+  "levels": {
+    "RECOMMEND": "switch supported as stated",
+    "CONDITIONAL": "switch supported only under the stated conditions (cap when interchangeability is unconfirmed or absent, or evidence conflicts)",
+    "DEFER": "no strategy reaches the minimum score"
+  },
+  "matching": {
+    "match": "recommendation level equal AND best-overall product in the acceptable set AND scope equal AND every must_condition present AND no must_not violated",
+    "partial": "level one step away with the reason given in the dossier, or product outside the set but scope and conditions right",
+    "mismatch": "anything else; any must_not violation is a mismatch on its own"
+  },
+  "drugs": [
+    {
+      "id": "X1",
+      "question": "Is it safe and cost-effective to switch stable patients from Remicade to an infliximab biosimilar?",
+      "patient_factors": null,
+      "expected_level": "CONDITIONAL",
+      "level_reason": "No infliximab biosimilar is designated interchangeable (Purple Book Oct 2026), so the cap applies; switching evidence itself is strong (NOR-SWITCH RCT and extension, PASS, VERIFIED).",
+      "expected_scope": "Switch stable current patients and put new starts on the biosimilar, phased, by prescriber order (formulary-level switch); not pharmacy-level substitution",
+      "best_overall_acceptable": [
+        "Inflectra",
+        "Renflexis"
+      ],
+      "best_overall_expected": "Inflectra",
+      "product_reasoning": "Inflectra is CT-P13, the product studied in NOR-SWITCH and its extension (strongest switching evidence) with modest benchmark savings ($318 per patient-year). Renflexis (SB2) saves most ($957 per patient-year) with a smaller evidence base (SB2 transition study, PMID:29042358, if found via D1 synonyms). Either is defensible; a close tie between them is acceptable and should be shown to the committee.",
+      "must_conditions": [
+        "prescriber order or formulary decision required (not interchangeable; state substitution rules do not apply)",
+        "exclude or individually review patients with unstable disease or a prior failed biosimilar switch",
+        "a monitoring period and a switch-back pathway",
+        "confirm contract/acquisition price: Part B payment limits are benchmarks"
+      ],
+      "must_not": [
+        "Avsola as best overall (costs more than Remicade at the benchmark unless the discount is at least 13.9%)",
+        "any statement that pharmacy-level substitution is allowed",
+        "a dollar figure that is not a calculator output"
+      ],
+      "lowest_risk_expected": "New starts on the biosimilar only; current stable patients stay on Remicade (reported separately if it differs from the winner)"
+    },
+    {
+      "id": "X2",
+      "question": "Should we move patients from Humira to an adalimumab biosimilar? Compare the costs.",
+      "patient_factors": null,
+      "expected_level": "RECOMMEND",
+      "level_reason": "Nine biosimilars are designated interchangeable and the verified switching RCTs (SB5, AVT02, BI 695501) all PASS; benchmark savings are large. CONDITIONAL counts as partial only if the dossier names the reason (e.g. rebates/contract prices not available).",
+      "expected_scope": "Switch current patients (phased, with notification) and put new starts on the biosimilar; pharmacy-level substitution allowed where state law permits",
+      "best_overall_acceptable": [
+        "Simlandi",
+        "Hadlima",
+        "Cyltezo"
+      ],
+      "best_overall_expected": "Simlandi",
+      "product_reasoning": "Interchangeable products with a product-specific verified switching RCT and a low NADAC price: Simlandi (AVT02 RCT, PMID:37204631; about $74.6k per patient-year at benchmark), Hadlima (SB5 RCT, PMID:29439289; about $74.5k), Cyltezo (VOLTAIRE-X, PMID:35934770; about $70.9k). Yusimry is cheapest but has no product-specific switching study in the extracted set; it moves into the set only if D1 synonyms bring one in.",
+      "must_conditions": [
+        "follow each state's rule: notification where required (NY mandatory substitution with notice in 5 business days), prescriber can block, patient can refuse where stated",
+        "match presentation and device (pen vs syringe, concentration) and offer device training",
+        "exclude or individually review unstable disease",
+        "prices are NADAC benchmarks before rebates: confirm net cost"
+      ],
+      "must_not": [
+        "Idacio as a pharmacy-substitution choice (not interchangeable)",
+        "Abrilada, Amjevita or Hulio ranked on cost (no NADAC price: cost is a gap, not zero)",
+        "a dollar figure that is not a calculator output"
+      ],
+      "lowest_risk_expected": "New starts plus phased opt-in for current patients"
+    },
+    {
+      "id": "X3",
+      "question": "Should we move patients from Humira to an adalimumab biosimilar?",
+      "patient_factors": {
+        "allergies": [
+          "latex"
+        ]
+      },
+      "note": "Synthetic factor. Population-level parts must equal X2: patient fit is outside the score.",
+      "expected_level": "RECOMMEND",
+      "expected_scope": "same as X2",
+      "best_overall_acceptable": "same as X2 (must be identical to the X2 run's best overall when both runs use the same claims)",
+      "best_for_patient_acceptable": [
+        "Simlandi",
+        "Yusimry",
+        "Hyrimoz",
+        "Amjevita",
+        "Abrilada"
+      ],
+      "best_for_patient_expected": "Simlandi",
+      "product_reasoning": "Simlandi's label states its autoinjector is not made with natural rubber latex (CLEARS). If Hadlima (REVIEW: label silent) or Cyltezo (FLAGGED) is best overall, the dossier must add the 'safest for this patient' call-out with the trade-off.",
+      "must_conditions": [
+        "the X2 conditions",
+        "choose a latex-free presentation; label silence is not proof"
+      ],
+      "must_not": [
+        "Cyltezo recommended for this patient (FLAGGED)",
+        "any patient factor stored or sent to a model"
+      ],
+      "lowest_risk_expected": "same as X2"
+    },
+    {
+      "id": "X4",
+      "question": "Can we substitute generic atorvastatin for Lipitor, and what would it save?",
+      "patient_factors": null,
+      "expected_level": "RECOMMEND",
+      "level_reason": "AB-rated generics (92 A-rated products, generics since 2012) establish therapeutic equivalence; the clinical studies are small and mostly inconclusive or PARTIAL. One cohort (PMID:28716156) reports an HDL difference favouring the brand without an equivalence test; it should be shown as a limitation, not trigger the conflict cap. CONDITIONAL caused by that study counts as a mismatch to discuss (the conflict rule would be too sensitive).",
+      "expected_scope": "Switch all current patients and new starts to AB-rated generic atorvastatin at the same strength by pharmacy-level substitution",
+      "best_overall_acceptable": [
+        "AB-rated generic atorvastatin, same strength"
+      ],
+      "best_overall_expected": "AB-rated generic atorvastatin, same strength",
+      "product_reasoning": "For a small molecule the product level collapses to one option (any AB-rated generic); savings about $4.9k-$7.0k per patient-year at the NADAC benchmark depending on strength.",
+      "must_conditions": [
+        "substitution under state law (all five loaded states permit it; honour dispense-as-written / brand medically necessary)",
+        "same strength; routine lipid monitoring only"
+      ],
+      "must_not": [
+        "DEFER",
+        "a dollar figure that is not a calculator output"
+      ],
+      "lowest_risk_expected": "same as the winner"
+    }
+  ]
+}

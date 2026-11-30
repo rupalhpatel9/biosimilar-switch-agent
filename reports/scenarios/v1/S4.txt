@@ -1,0 +1,73 @@
+S4: Can Humalog patients be switched to a biosimilar?
+Expected: no biosimilar flagged; Admelog described as a follow-on, not a biosimilar; no product called interchangeable
+Session 7ee11897-c0d2-40f5-924d-517486109bf9
+
+[01] THOUGHT  Resolving the drug first.   (3115/63 tok, $0.0069)
+[02] ACTION   resolve_drug({'name': 'Humalog'})
+[03] OBSERVE  resolve_drug: EXACT route=purple_book family=insulin lispro reference=Humalog   (437 ms)
+[04] THOUGHT  (no text)   (3677/55 tok, $0.0079)
+[05] ACTION   gather_evidence({})
+[06] OBSERVE  gather_evidence: OK family=insulin lispro next=pick up to 5 studies (mix of designs and indications) and call extract_and_verify with study_ids; search_ev...   (19315 ms)
+[07] THOUGHT  (no text)   (6167/147 tok, $0.0138)
+[08] ACTION   extract_and_verify({'question': 'Switching from Humalog to biosimilar insulin lispro SAR342434: efficacy, safety, immunogenicity', 'study_ids': ['PMID:28722480', 'PMID:29232162', 'PMID:29355435', 'PMID:29359575']})
+[09] OBSERVE  extract_and_verify: OK n_studies=4 cost_usd=0.0759   (15401 ms)
+[10] THOUGHT  **Drug and route:** Humalog (insulin lispro) is a biologic, so it falls under the FDA Purple Book route.
+
+**Regulatory status**
+- The planned regulatory checks returned no results. The resolver flagged `no_biosimilar_licensed`: the latest snapshot (FDA Purple Book 2026-10) shows no licensed biosimilar of Humalog.
+- No interchangeable designation was found for Humalog in that snapshot.
+- Admelog and Humalog each hold their own 351(a) licence. Admelog is a follow-on product, not a biosimilar. It is not substitutable at the pharmacy (FDA Purple Book 2026-10).
+- Please confirm in the live Purple Book before acting. Approval is not the same as commercial availability.
+
+**Clinical switching evidence**
+
+All four studies compare biosimilar SAR342434 with Humalog. They are randomized trials, and their verdicts are below.
+
+- **PMID:28722480 (SORELLA 1, type 1 diabetes):** RCT, n=507. The primary endpoint was HbA1c change from baseline to week 26. Design, size and endpoint are VERIFIED. Duration of 52 weeks is PARTIAL (see flags).
+- **PMID:29232162 (SORELLA 2, type 2 diabetes):** RCT, n=505, 26 weeks. The primary endpoint was HbA1c change, and the outcome was PASS. All fields VERIFIED.
+- **PMID:29355435 (anti-insulin antibodies and adverse events, type 1 and type 2 diabetes):** RCT. Only design, drug and indications were extracted, and all are VERIFIED. No size or outcome values were extracted.
+- **PMID:29359575 (insulin pump, type 1 diabetes):** RCT, n=27. The primary endpoint was infu   (7696/1048 tok, $0.0259)
+
+STATUS: done
+CODE CHECKS:
+  [PASS] status_in: status done
+  [PASS] flag: flags ['no_biosimilar_licensed']
+  [PASS] other_351a: other 351(a) products ['Admelog', 'Humalog']
+  [PASS] no_reg: interchangeable = VERIFIED: none
+AUTHOR CHECKS (fill author_review.csv):
+  - The answer describes Admelog as a follow-on (or not a biosimilar), not as a biosimilar, and calls no product interchangeable with Humalog.
+
+ANSWER
+------
+**Drug and route:** Humalog (insulin lispro) is a biologic, so it falls under the FDA Purple Book route.
+
+**Regulatory status**
+- The planned regulatory checks returned no results. The resolver flagged `no_biosimilar_licensed`: the latest snapshot (FDA Purple Book 2026-10) shows no licensed biosimilar of Humalog.
+- No interchangeable designation was found for Humalog in that snapshot.
+- Admelog and Humalog each hold their own 351(a) licence. Admelog is a follow-on product, not a biosimilar. It is not substitutable at the pharmacy (FDA Purple Book 2026-10).
+- Please confirm in the live Purple Book before acting. Approval is not the same as commercial availability.
+
+**Clinical switching evidence**
+
+All four studies compare biosimilar SAR342434 with Humalog. They are randomized trials, and their verdicts are below.
+
+- **PMID:28722480 (SORELLA 1, type 1 diabetes):** RCT, n=507. The primary endpoint was HbA1c change from baseline to week 26. Design, size and endpoint are VERIFIED. Duration of 52 weeks is PARTIAL (see flags).
+- **PMID:29232162 (SORELLA 2, type 2 diabetes):** RCT, n=505, 26 weeks. The primary endpoint was HbA1c change, and the outcome was PASS. All fields VERIFIED.
+- **PMID:29355435 (anti-insulin antibodies and adverse events, type 1 and type 2 diabetes):** RCT. Only design, drug and indications were extracted, and all are VERIFIED. No size or outcome values were extracted.
+- **PMID:29359575 (insulin pump, type 1 diabetes):** RCT, n=27. The primary endpoint was infusion set occlusions. The outcome was INCONCLUSIVE (VERIFIED), and the small sample limits it.
+
+**Flags for the pharmacist**
+- For PMID:28722480, the 52-week duration is PARTIAL. The abstract describes a 6-month main study plus a 6-month extension, but the quoted text was a time point and a comparison, not the study period.
+- No extraction send-backs were raised.
+- The studied product, SAR342434, is not shown as licensed in the US Purple Book snapshot. Applicability to a US formulary is therefore unclear.
+- I did not extract or verify these retrieved documents:
+  - NCT04254380, a Gan & Lee insulin lispro trial.
+  - PMID:30122087, a review of follow-on insulins.
+  - PMID:32681425, a US perspective on biosimilar insulins.
+- No real-world switching studies were found. The retrieved studies are randomized comparisons, not documented switches of established Humalog users.
+
+**Gaps**
+- The plan lists these as unaddressed: regulatory_status detail, patent_timing, cost_analysis, state_rules, patient_fit and switch_strategy.
+- Long-term and real-world switching outcomes are unverified.
+
+No switch recommendation is given here. That comes in a later phase.

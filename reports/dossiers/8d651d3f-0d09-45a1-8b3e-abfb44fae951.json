@@ -1,0 +1,1907 @@
+{
+ "schema": "dossier/v1",
+ "session_id": "8d651d3f-0d09-45a1-8b3e-abfb44fae951",
+ "question": "Should we switch stable patients from Avastin to a bevacizumab biosimilar? Compare the evidence, regulatory status, cost and state rules.",
+ "drug": {
+  "family": "bevacizumab",
+  "path": "biologic",
+  "route": "purple_book",
+  "reference": "Avastin",
+  "alternatives": [
+   {
+    "brand": "Alymsys",
+    "generic_name": "bevacizumab-maly",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Avzivi",
+    "generic_name": "bevacizumab-tnjn",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Jobevne",
+    "generic_name": "bevacizumab-nwgd",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Mvasi",
+    "generic_name": "bevacizumab-awwb",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Vegzelma",
+    "generic_name": "bevacizumab-adcd",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Zirabev",
+    "generic_name": "bevacizumab-bvzr",
+    "active": true,
+    "interchangeable": false
+   }
+  ],
+  "data_as_of": {
+   "purple_book": "2026-10",
+   "orange_book": "2026-10"
+  }
+ },
+ "recommendation": {
+  "level": "CONDITIONAL",
+  "level_reasons": [
+   "Zirabev is not designated interchangeable: the switch is prescriber-led"
+  ],
+  "outcome": "SELECTED",
+  "best_overall": {
+   "node_id": "L3-1.3.2",
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Zirabev (prescriber-led switch) \u2192 Phased by indication with observational evidence check",
+   "product": "Zirabev",
+   "scope": "switch_all",
+   "weighted": 3.35,
+   "tied_with": []
+  },
+  "best_conditions": {
+   "timing": "Convert one indication group at a time, with a committee review before each next group is opened.",
+   "phasing": "Begin with the indication group best represented in the local patient mix and the observational switching cohort, and add other groups only after review.",
+   "exclusions": [
+    "Indications not covered by the evidence the committee has reviewed",
+    "Patients previously switched between products who had a problem",
+    "Patients on a bevacizumab biosimilar other than Zirabev, unless the prescriber decides otherwise"
+   ],
+   "monitoring": "Record disease-control and safety events for each converted indication group against the pre-switch local baseline, and flag the descriptive and uncontrolled nature of the supporting evidence in the review.",
+   "switch_back": "Each indication group has a defined review point at which the committee can pause conversions and prescribers can revert patients to Avastin by order."
+  },
+  "lowest_risk": {
+   "node_id": "L3-1.2.3",
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Vegzelma (prescriber-led switch) \u2192 Pilot with audit gate and stop rule",
+   "risk": 4.0,
+   "weighted": 2.85
+  },
+  "sensitivity": {
+   "weights": {
+    "evidence": 0.225,
+    "regulatory": 0.15,
+    "savings": 0.15,
+    "risk": 0.4,
+    "gaps": 0.075
+   },
+   "winner": "L3-1.3.2",
+   "winner_decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Zirabev (prescriber-led switch) \u2192 Phased by indication with observational evidence check",
+   "winner_score": 3.388,
+   "flips": false,
+   "ranking": [
+    {
+     "node_id": "L3-1.3.2",
+     "score": 3.388
+    },
+    {
+     "node_id": "L3-1.1.2",
+     "score": 3.188
+    },
+    {
+     "node_id": "L3-1.2.3",
+     "score": 3.138
+    },
+    {
+     "node_id": "L3-1.1.3",
+     "score": 3.025
+    }
+   ]
+  },
+  "defer_reasons": [],
+  "population_only": true
+ },
+ "sections": {
+  "executive_summary": {
+   "text": "Question: should the hospital move bevacizumab patients from Avastin to a biosimilar? Recommendation level: CONDITIONAL. Zirabev is not designated interchangeable, so any switch is prescriber-led [C12]. Best overall strategy: switch stable current patients and start new patients on Zirabev, phased one indication group at a time, with a committee review before each next group. Zirabev's only switching evidence is one observational study of 206 patients [C22, C25]. It is descriptive and not randomised. Prices are benchmarks only, and the savings defaults are unvalidated. Alymsys, Jobevne, Avzivi and Vegzelma have no abstracts in the evidence store [C78, C79, C80, C82]. That is a gap, not a negative finding.",
+   "cited_claims": [
+    "C12",
+    "C22",
+    "C25",
+    "C78",
+    "C79",
+    "C80",
+    "C82"
+   ],
+   "flags": []
+  },
+  "regulatory_status": {
+   "text": "All six products are licensed bevacizumab biosimilars: Alymsys [C1], Avzivi [C3], Jobevne [C5], Mvasi [C7], Vegzelma [C9] and Zirabev [C11]. None is designated interchangeable [C2, C4, C6, C8, C10, C12]. Any switch away from Avastin is therefore a prescriber-led switch, not a pharmacy-level substitution.\n\nListing: 5 of 6 active biosimilars are listed in the FDA NDC Directory. The earliest listing is Mvasi, on 2018-06-01 [C39, C40]. Other listing dates: Zirabev 2020-01-13 [C41], Alymsys 2022-04-15 [C42], Vegzelma 2023-04-03 [C43], Jobevne 2025-04-10 [C44]. A listing date is not a launch date. No listing claim exists for Avzivi, so its availability is an availability gap. The provided claims do not establish market-entry dates beyond listing.",
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C39",
+    "C40",
+    "C41",
+    "C42",
+    "C43",
+    "C44"
+   ],
+   "flags": []
+  },
+  "product_comparison": {
+   "text": "Product scores run 0 to 100 and never include patient fit. They combine evidence, regulatory, cost and availability components.\n\nMvasi, Vegzelma and Zirabev each score 55.0. The evidence component is 0 for all three. The regulatory component is 15.0 because each is licensed but not interchangeable. The cost component is 25.0 because each costs less per mg than Avastin at benchmark [C36, C37, C38]. The availability component is 15.0 because each is listed [C40, C41, C43].\n\nAlymsys and Jobevne each score 30.0. They get the same evidence, regulatory and availability components as above, but a cost component of 0 because they cost more per mg than Avastin at benchmark [C34, C35]. Both carry the label 'costs more at benchmark'.\n\nAvzivi scores 15.0. It has a regulatory component only. It has a cost gap and an availability gap, with no benchmark price claim and no NDC listing claim in the store.\n\nThe evidence component is 0 for every product, so it does not separate them. Every product is labelled 'evidence gap' and 'not interchangeable'. Evidence gaps are not risk signals. No claim here reports a safety or efficacy problem for any product. The three top products tie on score, so the tree's choice rests on strategy-level scoring, not on the product score.",
+   "cited_claims": [
+    "C34",
+    "C35",
+    "C36",
+    "C37",
+    "C38",
+    "C40",
+    "C41",
+    "C43"
+   ],
+   "flags": []
+  },
+  "switch_strategy": {
+   "text": "Recommendation level: CONDITIONAL, because Zirabev is not designated interchangeable and the switch is prescriber-led [C12].\n\nSelected strategy (L3-1.3.2, weighted 3.35 of 5): switch stable current patients and start new patients on Zirabev, phased by indication with an observational evidence check. The tree ran with width 3, depth 3 and a minimum score of 2.5.\n\nConditions:\n- Timing: convert one indication group at a time. The committee reviews before each next group is opened.\n- Phasing: begin with the indication group best represented in the local patient mix and the observational switching cohort. Add other groups only after review.\n- Exclusions: indications not covered by the evidence the committee has reviewed; patients previously switched between products who had a problem; patients on a biosimilar other than Zirabev, unless the prescriber decides otherwise.\n- Monitoring: record disease-control and safety events for each converted group against the pre-switch local baseline. Flag in each review that the supporting evidence is descriptive and uncontrolled.\n- Switch-back: each group has a defined review point. At that point the committee can pause conversions, and prescribers can revert patients to Avastin by order.\n\nRationale from the tree: the only Zirabev-specific switching evidence is one observational study [C22, C24]. It is not a randomised comparison.\n\nRunner-up: the Mvasi strategy, phased by indication and prescriber (L3-1.1.2), scored 3.25 of 5. This is close to the winner, so the margin is narrow.\n\nLowest-risk strategy, which differs: Vegzelma with a pilot, audit gate and stop rule (L3-1.2.3). It has a risk score of 4.0 of 5 and a weighted score of 2.85 of 5.\n\nSensitivity: the tree re-ran with a heavier weight on risk. The winner did not change.\n\nPruned: L1-2 (start new patients on the alternative; current patients opt in) scored 2.2, below the 2.5 minimum. The Alymsys branch (L2-1.4) scored 1.5, below the minimum. Several third-level options were outside the beam: new-starts-first for Mvasi, Zirabev and Vegzelma; Vegzelma phased by clinic or prescriber group; and Zirabev opt-in with an order-set default. Keeping the reference product for now is reported as the fallback and was not expanded.",
+   "cited_claims": [
+    "C12",
+    "C22",
+    "C24"
+   ],
+   "flags": []
+  },
+  "clinical_evidence": {
+   "text": "The evidence store holds a few switching studies. Most are observational, and they are not pooled or averaged here.\n\nZirabev (bevacizumab-bvzr): one abstract names it [C83]. PMID:35420744 is observational [C22]. It studied patients switched from the reference drug or another bevacizumab biosimilar to bevacizumab-bvzr [C23, C24], with 206 patients in the switching comparison [C25]. The claims given do not state an outcome result. It is the only Zirabev-specific switching evidence.\n\nMvasi (bevacizumab-awwb): 8 abstracts name it [C81]. PMID:37360769 is observational [C17]. It studied 105 patients with metastatic colorectal cancer switched from the reference product to bevacizumab-awwb [C18, C19, C20]. PMID:40040560 is an observational safety study of intravitreal Mvasi [C30]. The claims give no detail on its outcomes and no basis for applying it to oncology switching. A cost-effectiveness paper (design 'other') is also in the store [C33]. Its findings are not described in the claims.\n\nAlymsys [C78], Avzivi [C79], Jobevne [C80] and Vegzelma [C82]: no abstracts in the store. This is an evidence gap, not a negative finding.\n\nOther biosimilar studies:\n- PMID:34993498 is a randomised trial of BI 695502 versus the reference product [C13]. It had 671 patients [C14] and about 18 weeks of study period (partial qualifier) [C15]. The primary endpoint was best overall response rate per RECIST 1.1 [C16].\n- PMID:36418209 is an observational study of IBI305. Patients were switched from the reference product or other biosimilars [C26, C27, C28]. The 259 patients are all adults who received IBI305, and the study is descriptive (partial qualifier) [C29].\n\nThese two studies cover products not among the six assessed here. They are context only and not Zirabev evidence.\n\nThere are no conflicting results to report. The claims give no outcome results to compare.",
+   "cited_claims": [
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C33",
+    "C78",
+    "C79",
+    "C80",
+    "C81",
+    "C82",
+    "C83"
+   ],
+   "flags": []
+  },
+  "cost_analysis": {
+   "text": "All prices are benchmarks, not hospital contract prices. They come from the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31). The savings defaults are unvalidated and need checking against local acquisition cost.\n\nSelected product, Zirabev: benchmark $2.5939 per unit per mg against $7.5492 per unit for Avastin. That is a unit difference of 65.6% less per unit before contract discounts [C38].\n\nOther products at benchmark:\n- Mvasi: $2.8294 per unit per mg, a unit difference of 62.5% less per unit [C36].\n- Vegzelma: $2.1139 per unit per mg, a unit difference of 72.0% less per unit [C37]. It is the lowest benchmark price of the products with a price claim.\n- Alymsys: $7.9982 per unit per mg, a unit difference of 5.9% more per unit [C34]. It costs more than Avastin at benchmark.\n- Jobevne: $8.2139 per unit per mg, a unit difference of 8.8% more per unit [C35]. It costs more than Avastin at benchmark.\n- Avzivi: no benchmark price claim. This is a cost gap.\n\nPer-patient-year figures are not stated here. The claims given do not show them, so the committee should compute them from local dosing and contract prices.",
+   "cited_claims": [
+    "C34",
+    "C35",
+    "C36",
+    "C37",
+    "C38"
+   ],
+   "flags": []
+  },
+  "state_rules": {
+   "text": "Loaded rules cover CA [C45], FL [C46], NY [C47], PA [C48] and TX [C49]. They address substitution of interchangeable biologics.\n\nNo product here is designated interchangeable, Zirabev included [C12]. These rules therefore do not authorize pharmacy-level substitution for this switch. The switch has to be a prescriber decision by order.\n\nFor the record, the loaded rules differ. Substitution is permitted in CA, FL, PA and TX. It is mandatory in NY [C47]. In every loaded state the prescriber can block substitution [C45, C46, C47, C48, C49]. FL, PA and TX also let the patient refuse [C46, C48, C49]. Prescriber notice windows range from 72 hours (PA) to 5 business days (NY) [C47, C48]. These apply only if a product is later designated interchangeable.\n\nThe claims do not establish how these rules apply to hospital inpatient or institutional formulary settings. States outside this list are not covered.",
+   "cited_claims": [
+    "C12",
+    "C45",
+    "C46",
+    "C47",
+    "C48",
+    "C49"
+   ],
+   "flags": []
+  },
+  "limitations": {
+   "text": "- Zirabev has one observational switching study, with no randomised comparison [C22]. Outcome results are not stated in the claims given.\n- The evidence component of the product score is 0 for every product, so the score does not separate the three top products.\n- Four products have no abstracts in the store [C78, C79, C80, C82]. That is an evidence gap, not a negative finding.\n- Some claims are only partly verified. The study period for PMID:34993498 is partial [C15]. The count of 259 patients in PMID:36418209 is partial and the study is descriptive [C29].\n- The BI 695502 and IBI305 studies concern products outside the six assessed [C13, C26].\n- The intravitreal Mvasi study does not address oncology switching [C30]. The cost-effectiveness paper's findings are not described [C33].\n- Prices are part_b benchmarks for October 2026 (2026-10-01 to 2026-12-31). They are not contract prices, and the savings defaults are unvalidated. Avzivi has no price claim.\n- Listing dates are not launch dates [C40, C41, C42, C43, C44]. Avzivi has no listing claim.\n- The state rules cover only five states, and their applicability to institutional settings is not established.\n\nA pharmacist must check:\n- local acquisition cost and contract terms;\n- current NDC listing and supply;\n- the indication mix against the observational cohort;\n- each prescriber order, since none of these products is interchangeable;\n- the local baseline for disease-control and safety monitoring.",
+   "cited_claims": [
+    "C13",
+    "C15",
+    "C22",
+    "C26",
+    "C29",
+    "C30",
+    "C33",
+    "C40",
+    "C41",
+    "C42",
+    "C43",
+    "C44",
+    "C78",
+    "C79",
+    "C80",
+    "C82"
+   ],
+   "flags": []
+  }
+ },
+ "products": [
+  {
+   "rank": 1,
+   "product": "Mvasi",
+   "score": 55.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (8 abstract(s) in the store name it; 3 extracted and verified (PMID:42447659, PMID:40040560, PMID:37360769) but none is a verified switching study to it)",
+    "regulatory": "licensed biosimilar of Avastin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 62.5% per unit at the benchmark (Mvasi; no annual dose set, so no per-patient-year figure)",
+    "availability": "NDC Directory listing since 2018-06-01; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Vegzelma",
+    "Zirabev"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 2,
+   "product": "Vegzelma",
+   "score": 55.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (no abstract in the store names it)",
+    "regulatory": "licensed biosimilar of Avastin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 72.0% per unit at the benchmark (Vegzelma; no annual dose set, so no per-patient-year figure)",
+    "availability": "NDC Directory listing since 2023-04-03; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Mvasi",
+    "Zirabev"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 3,
+   "product": "Zirabev",
+   "score": 55.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (1 abstract(s) in the store name it; 1 extracted and verified (PMID:35420744) but none is a verified switching study to it)",
+    "regulatory": "licensed biosimilar of Avastin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 65.6% per unit at the benchmark (Zirabev; no annual dose set, so no per-patient-year figure)",
+    "availability": "NDC Directory listing since 2020-01-13; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Mvasi",
+    "Vegzelma"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 4,
+   "product": "Alymsys",
+   "score": 30.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 0.0,
+    "availability": 15.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable",
+    "costs more at benchmark"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (no abstract in the store names it)",
+    "regulatory": "licensed biosimilar of Avastin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "costs 5.9% more per unit than the reference at the benchmark",
+    "availability": "NDC Directory listing since 2022-04-15; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Jobevne"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 5,
+   "product": "Jobevne",
+   "score": 30.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 0.0,
+    "availability": 15.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable",
+    "costs more at benchmark"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (no abstract in the store names it)",
+    "regulatory": "licensed biosimilar of Avastin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "costs 8.8% more per unit than the reference at the benchmark",
+    "availability": "NDC Directory listing since 2025-04-10; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Alymsys"
+   ],
+   "to_strategy_tree": false
+  },
+  {
+   "rank": 6,
+   "product": "Avzivi",
+   "score": 15.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 0.0,
+    "availability": 0.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable",
+    "cost gap",
+    "availability gap"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (no abstract in the store names it)",
+    "regulatory": "licensed biosimilar of Avastin, not designated interchangeable (prescriber-led switch only)",
+    "cost": "no benchmark price",
+    "availability": "no listing or price found"
+   },
+   "credited_studies": [],
+   "tied_with": [],
+   "to_strategy_tree": false
+  }
+ ],
+ "class_evidence": [],
+ "strategy_tree": [
+  {
+   "node_id": "L1-1",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased",
+   "scope": "switch_all",
+   "product": null,
+   "mode": null,
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 2.8,
+   "score_runs": [
+    2.7,
+    2.9
+   ],
+   "scores": {
+    "evidence": 2.0,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 1.5,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "Switching stable current patients as well as new starts reaches the larger benchmark saving per mg for Mvasi, Vegzelma and Zirabev, which cost less than Avastin (C36, C37, C38). Switching evidence is limited: one randomised trial (C13) and observational reports for Zirabev (C22), with no abstracts naming Vegzelma (C82). None of the products is designated interchangeable, so each switch would need a prescriber decision and no pharmacy-level substitution (C8, C10, C12). Annual quantity and switch-back rates were not applied, so the size and durability of the saving are uncertain.",
+   "conditions": null,
+   "cited_claims": [
+    "C8",
+    "C10",
+    "C13",
+    "C22",
+    "C36",
+    "C37",
+    "C38",
+    "C82"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L1-2",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Start new patients on the alternative; current patients opt in, phased",
+   "scope": "new_starts",
+   "product": null,
+   "mode": null,
+   "status": "pruned",
+   "reason": "weighted score 2.2 below 2.5",
+   "note": null,
+   "weighted": 2.2,
+   "score_runs": [
+    2.2,
+    2.2
+   ],
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 4.0,
+    "savings": 2.5,
+    "risk": 3.0,
+    "gaps": 3.0
+   },
+   "flags": [
+    "uncited_evidence"
+   ],
+   "rationale": "Starting only new patients on a biosimilar limits the number of switches while still using products that cost less per mg than Avastin (C36, C37, C38). Mvasi has the longest NDC listing history and the most abstracts naming it, while Zirabev has one abstract and Vegzelma has none (C40, C81, C83, C82). The biosimilars are not designated interchangeable, so the choice stays with the prescriber (C8, C10, C12). Opt-in switching for current patients would capture less of the saving than a full switch, but the run did not quantify this.",
+   "conditions": null,
+   "cited_claims": [
+    "C8",
+    "C36",
+    "C37",
+    "C38",
+    "C40",
+    "C81",
+    "C82",
+    "C83"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L1-3",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Defer: keep the reference product for now and revisit",
+   "scope": "defer",
+   "product": null,
+   "mode": null,
+   "status": "fallback",
+   "reason": "defer is reported as the fallback, not expanded",
+   "note": "defer is the fallback, not scored (8.5)",
+   "weighted": null,
+   "score_runs": null,
+   "scores": null,
+   "flags": [],
+   "rationale": "Deferring avoids switching decisions while the evidence is thin: one randomised switching trial and a few observational studies exist, and several products have no abstracts naming them (C13, C25, C78, C80, C82). The cost is that the larger benchmark saving available from Mvasi, Vegzelma or Zirabev is not taken (C36, C37, C38). The missing abstracts are an evidence gap, not a negative finding (C82), so the gap could narrow as more data appear.",
+   "conditions": null,
+   "cited_claims": [
+    "C13",
+    "C25",
+    "C36",
+    "C37",
+    "C38",
+    "C78",
+    "C80",
+    "C82"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-1.1",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Mvasi (prescriber-led switch)",
+   "scope": "switch_all",
+   "product": "Mvasi",
+   "mode": "prescriber_led",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.25,
+   "score_runs": [
+    3.1,
+    3.4
+   ],
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 3.0,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "Mvasi has the deepest product-specific record in the store, including an observational real-world cohort switching patients from the reference product to bevacizumab-awwb; that design is non-randomised, so it supports feasibility more than equivalence after a switch. It is a licensed biosimilar but not designated interchangeable, so a phased switch of stable and new patients must be prescriber-led, not pharmacy substitution. At the benchmark it costs less per mg than Avastin, though by a smaller margin than Vegzelma or Zirabev, and it has been listed the longest.",
+   "conditions": null,
+   "cited_claims": [
+    "C7",
+    "C8",
+    "C17",
+    "C18",
+    "C19",
+    "C36",
+    "C40",
+    "C81"
+   ],
+   "tie_with": [
+    "L2-1.3"
+   ]
+  },
+  {
+   "node_id": "L2-1.2",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Vegzelma (prescriber-led switch)",
+   "scope": "switch_all",
+   "product": "Vegzelma",
+   "mode": "prescriber_led",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 2.5,
+   "score_runs": [
+    2.5,
+    2.5
+   ],
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 3.0,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "No PubMed abstract in the store names Vegzelma, so there is no product-specific switching evidence; this is a gap, not a negative finding. It is licensed but not interchangeable, so any phased switch is prescriber-led. At the benchmark it costs less per mg than Avastin and shows the larger benchmark saving of the four products, but it has been listed only since 2023, so there is less market history behind that advantage.",
+   "conditions": null,
+   "cited_claims": [
+    "C9",
+    "C10",
+    "C36",
+    "C37",
+    "C38",
+    "C43",
+    "C82"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-1.3",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Zirabev (prescriber-led switch)",
+   "scope": "switch_all",
+   "product": "Zirabev",
+   "mode": "prescriber_led",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.1,
+   "score_runs": [
+    3.1,
+    3.1
+   ],
+   "scores": {
+    "evidence": 2.0,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 3.0,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "Zirabev has one abstract in the store, an observational real-world cohort of patients switched from the reference product or another biosimilar to bevacizumab-bvzr. That design is non-randomised and descriptive, so the evidence for stable patients is thin. It is licensed but not interchangeable, so the phased switch is prescriber-led. At the benchmark it costs less per mg than Avastin, and it has been listed since 2020.",
+   "conditions": null,
+   "cited_claims": [
+    "C11",
+    "C12",
+    "C22",
+    "C23",
+    "C24",
+    "C38",
+    "C41",
+    "C83"
+   ],
+   "tie_with": [
+    "L2-1.1"
+   ]
+  },
+  {
+   "node_id": "L2-1.4",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Alymsys (prescriber-led switch)",
+   "scope": "switch_all",
+   "product": "Alymsys",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "weighted score 1.5 below 2.5",
+   "note": null,
+   "weighted": 1.5,
+   "score_runs": [
+    1.5,
+    1.5
+   ],
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 3.0,
+    "savings": 0.0,
+    "risk": 3.0,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "No PubMed abstract in the store names Alymsys, so there is no product-specific switching evidence; this is a gap, not a negative finding. It is licensed but not interchangeable, so a phased switch is prescriber-led. It costs more per mg than Avastin at the benchmark, so a phased switch of stable and new patients would not give a benchmark saving. That is a trade-off to weigh against any non-cost reason to choose it.",
+   "conditions": null,
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C34",
+    "C42",
+    "C78"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-1.1.1",
+   "parent": "L2-1.1",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Mvasi (prescriber-led switch) \u2192 New starts first, then stable patients",
+   "scope": "switch_all",
+   "product": "Mvasi",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "outside the beam (rank 7 of 9)",
+   "note": null,
+   "weighted": 2.5,
+   "score_runs": [
+    2.5,
+    2.5
+   ],
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 3.0,
+    "gaps": 3.0
+   },
+   "flags": [
+    "uncited_evidence"
+   ],
+   "rationale": "Mvasi has the longest NDC listing history and the most abstracts naming it, though it is not designated interchangeable, so each switch is a prescriber decision. Starting new patients first limits exposure while the committee reviews local experience, but it delays benchmark savings on current patients, which are larger per mg than the reference.",
+   "conditions": {
+    "timing": "Begin Mvasi for new starts at formulary change and review local experience before moving stable current patients.",
+    "phasing": "Phase 1 new starts only; phase 2 stable current patients by prescriber order, in treatment-cycle blocks.",
+    "exclusions": [
+     "Patients with a prior failed or poorly tolerated switch",
+     "Unstable or rapidly progressing disease",
+     "Indications not covered by the cited switching studies"
+    ],
+    "monitoring": "Track response, adverse events and treatment discontinuation at each cycle, and report to the committee at review.",
+    "switch_back": "Prescriber may return a patient to Avastin on documented intolerance or loss of response, with each event logged for review."
+   },
+   "cited_claims": [
+    "C2",
+    "C8",
+    "C36",
+    "C40",
+    "C45",
+    "C47",
+    "C81"
+   ],
+   "tie_with": [
+    "L3-1.2.1"
+   ]
+  },
+  {
+   "node_id": "L3-1.1.2",
+   "parent": "L2-1.1",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Mvasi (prescriber-led switch) \u2192 Phased by indication and prescriber",
+   "scope": "switch_all",
+   "product": "Mvasi",
+   "mode": "prescriber_led",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.25,
+   "score_runs": [
+    3.1,
+    3.4
+   ],
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 3.0,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "The switching evidence for Mvasi is observational (one real-world colorectal cohort), and the randomised trial in the claims tested another biosimilar, so evidence is uneven across indications. Phasing by indication and prescriber lets the committee start where evidence is closest and keep prescriber-led control, since Mvasi is not interchangeable.",
+   "conditions": {
+    "timing": "Start with the indication closest to the real-world colorectal cohort, then add other indications after a committee review.",
+    "phasing": "Enable Mvasi by named prescriber or service line, each moving to the next indication only after review.",
+    "exclusions": [
+     "Indications with no switching data in the cited evidence",
+     "Patients with a prior failed switch",
+     "Unstable disease"
+    ],
+    "monitoring": "Collect outcome and safety data by indication and compare them with the real-world cohort findings.",
+    "switch_back": "Indication-level pause, with return to Avastin for affected patients, if the committee sees a signal in local monitoring."
+   },
+   "cited_claims": [
+    "C8",
+    "C13",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C36",
+    "C81"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-1.1.3",
+   "parent": "L2-1.1",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Mvasi (prescriber-led switch) \u2192 Prescriber-led opt-in with state-rule checks",
+   "scope": "switch_all",
+   "product": "Mvasi",
+   "mode": "prescriber_led",
+   "status": "kept",
+   "reason": null,
+   "note": "tie at the beam edge: kept",
+   "weighted": 2.7,
+   "score_runs": [
+    2.7,
+    2.7
+   ],
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 4.0,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "Mvasi is not designated interchangeable, so pharmacy-level substitution is not an option and every change needs a prescriber order. The state rules in the claims address interchangeable biologics and differ between states, so the committee should confirm at each site that the process rests on prescriber orders.",
+   "conditions": {
+    "timing": "Roll out site by site after prescribers are informed and order sets are updated.",
+    "phasing": "Opt-in by prescriber order for new starts and stable patients, with no automatic pharmacy substitution.",
+    "exclusions": [
+     "Patients whose prescriber declines the switch",
+     "Prior failed switch",
+     "Unstable disease"
+    ],
+    "monitoring": "Audit that every Mvasi dispense matches a prescriber order and review outcomes and adverse events at set intervals.",
+    "switch_back": "Prescriber order returns the patient to Avastin, and the reason is recorded for committee review."
+   },
+   "cited_claims": [
+    "C2",
+    "C8",
+    "C40",
+    "C45",
+    "C46",
+    "C47",
+    "C48",
+    "C49"
+   ],
+   "tie_with": [
+    "L3-1.2.3",
+    "L3-1.2.2"
+   ]
+  },
+  {
+   "node_id": "L3-1.3.1",
+   "parent": "L2-1.3",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Zirabev (prescriber-led switch) \u2192 New starts first, then stable patients in waves",
+   "scope": "switch_all",
+   "product": "Zirabev",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "outside the beam (rank 9 of 9)",
+   "note": null,
+   "weighted": 2.5,
+   "score_runs": [
+    2.5,
+    2.5
+   ],
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 3.0,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "Zirabev is a licensed biosimilar that is not designated interchangeable, so every move needs a prescriber order. Its benchmark price is lower than Avastin's, but only one abstract in the evidence store names it, so starting with new patients limits exposure while experience builds.",
+   "conditions": {
+    "timing": "Start all new bevacizumab orders on Zirabev at go-live, and move stable current patients in later waves only after the committee reviews the early experience.",
+    "phasing": "Wave 1 is new starts only; wave 2 is current patients in a stable maintenance phase, converted at a scheduled treatment cycle.",
+    "exclusions": [
+     "Patients who have already failed or reversed a prior switch",
+     "Patients with unstable or rapidly progressing disease",
+     "Indications for which the committee finds no supporting evidence for Zirabev"
+    ],
+    "monitoring": "Track the number of prescriber switch orders, treatment interruptions and infusion reactions by wave, and report them to the committee at each wave gate.",
+    "switch_back": "A prescriber may return a patient to Avastin through a new order if there is a clinical concern, and each return is logged for committee review; no switch-back rate was available from the verified studies."
+   },
+   "cited_claims": [
+    "C11",
+    "C12",
+    "C38",
+    "C41",
+    "C83"
+   ],
+   "tie_with": [
+    "L3-1.2.1"
+   ]
+  },
+  {
+   "node_id": "L3-1.3.2",
+   "parent": "L2-1.3",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Zirabev (prescriber-led switch) \u2192 Phased by indication with observational evidence check",
+   "scope": "switch_all",
+   "product": "Zirabev",
+   "mode": "prescriber_led",
+   "status": "selected",
+   "reason": null,
+   "note": null,
+   "weighted": 3.35,
+   "score_runs": [
+    3.1,
+    3.6
+   ],
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 3.5,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "The only Zirabev-specific switching evidence is one observational real-world study of patients moved to bevacizumab-bvzr from the reference drug or another biosimilar. That evidence is descriptive and not a randomised comparison, so phasing by indication lets the committee convert first where it is most comfortable.",
+   "conditions": {
+    "timing": "Convert one indication group at a time, with a committee review before each next group is opened.",
+    "phasing": "Begin with the indication group best represented in the local patient mix and the observational switching cohort, and add other groups only after review.",
+    "exclusions": [
+     "Indications not covered by the evidence the committee has reviewed",
+     "Patients previously switched between products who had a problem",
+     "Patients on a bevacizumab biosimilar other than Zirabev, unless the prescriber decides otherwise"
+    ],
+    "monitoring": "Record disease-control and safety events for each converted indication group against the pre-switch local baseline, and flag the descriptive and uncontrolled nature of the supporting evidence in the review.",
+    "switch_back": "Each indication group has a defined review point at which the committee can pause conversions and prescribers can revert patients to Avastin by order."
+   },
+   "cited_claims": [
+    "C12",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C83"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-1.3.3",
+   "parent": "L2-1.3",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Zirabev (prescriber-led switch) \u2192 Prescriber-opt-in conversion with order-set default",
+   "scope": "switch_all",
+   "product": "Zirabev",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "outside the beam (rank 6 of 9)",
+   "note": null,
+   "weighted": 2.7,
+   "score_runs": [
+    2.7,
+    2.7
+   ],
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 4.0,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "Because Zirabev is not designated interchangeable, pharmacy cannot substitute it, so conversion depends on prescriber action. An order-set default for new starts and a prescriber opt-in for stable patients keeps the choice with the prescriber. Zirabev costs less at the benchmark, but the evidence on it is thin.",
+   "conditions": {
+    "timing": "Set Zirabev as the default in the bevacizumab order set at go-live, and invite prescribers to convert stable patients at their own pace within an agreed window.",
+    "phasing": "New starts follow the default; stable patients are converted only on a prescriber's written order, with no pharmacy-level substitution.",
+    "exclusions": [
+     "Patients whose prescriber opts out",
+     "Patients with a prior failed switch",
+     "Patients with unstable disease or a recent change in treatment plan"
+    ],
+    "monitoring": "Report opt-in and opt-out counts by prescriber, plus adverse events and treatment delays after conversion, at regular committee meetings.",
+    "switch_back": "The order set keeps Avastin available so a prescriber can revert a patient at any time, with the reason recorded for the committee's review."
+   },
+   "cited_claims": [
+    "C12",
+    "C25",
+    "C38",
+    "C41",
+    "C83"
+   ],
+   "tie_with": [
+    "L3-1.2.2"
+   ]
+  },
+  {
+   "node_id": "L3-1.2.1",
+   "parent": "L2-1.2",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Vegzelma (prescriber-led switch) \u2192 New starts first, then stable patients",
+   "scope": "switch_all",
+   "product": "Vegzelma",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "outside the beam (rank 8 of 9)",
+   "note": null,
+   "weighted": 2.5,
+   "score_runs": [
+    2.5,
+    2.5
+   ],
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 3.0,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "Starting new patients on Vegzelma first limits exposure while the committee watches local experience, and the benchmark price is lower than the reference, so the saving is larger. No PubMed abstract names Vegzelma, which is an evidence gap and not a negative finding. Switching evidence comes from other bevacizumab biosimilars.",
+   "conditions": {
+    "timing": "Begin with new starts after P&T approval, and move stable patients only after a pre-agreed review of the first new-start cohort.",
+    "phasing": "Phase 1 is new starts only, phase 2 is stable patients who are mid-course and clinically steady, moved at a planned treatment cycle.",
+    "exclusions": [
+     "Patients who failed or did not tolerate a previous bevacizumab switch",
+     "Patients with unstable or rapidly progressing disease",
+     "Indications for which the committee finds little supporting evidence"
+    ],
+    "monitoring": "Audit response, adverse events and infusion reactions locally, and record the product and lot given for each dose.",
+    "switch_back": "The prescriber decides on switch-back to the reference product for any clinically concerning change, and the P&T committee sets the audit trigger before phase 2."
+   },
+   "cited_claims": [
+    "C9",
+    "C10",
+    "C13",
+    "C17",
+    "C37",
+    "C43",
+    "C82"
+   ],
+   "tie_with": [
+    "L3-1.1.1",
+    "L3-1.3.1"
+   ]
+  },
+  {
+   "node_id": "L3-1.2.2",
+   "parent": "L2-1.2",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Vegzelma (prescriber-led switch) \u2192 Phased by clinic or prescriber group",
+   "scope": "switch_all",
+   "product": "Vegzelma",
+   "mode": "prescriber_led",
+   "status": "pruned",
+   "reason": "outside the beam (rank 5 of 9)",
+   "note": null,
+   "weighted": 2.7,
+   "score_runs": [
+    2.7,
+    2.7
+   ],
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 4.0,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "Because Vegzelma is not designated interchangeable, every change is prescriber-led and no pharmacy-level substitution applies, so rollout can go clinic by clinic with explicit orders. This option allows for the evidence gap for Vegzelma but gives slower and less uniform realised savings.",
+   "conditions": {
+    "timing": "Roll out one participating clinic or prescriber group at a time, with a review point before each next group.",
+    "phasing": "Each group moves new starts and stable patients together under a written prescriber order naming Vegzelma, with no pharmacy substitution.",
+    "exclusions": [
+     "Patients with a prior failed switch",
+     "Patients whose treating prescriber opts out",
+     "Patients with unstable disease"
+    ],
+    "monitoring": "Track the prescriber-order name and product dispensed to confirm no automatic substitution, and collect safety and response signals per group.",
+    "switch_back": "Each group keeps a documented route to reorder the reference product, and the committee reviews the switch-back experience before the next group starts."
+   },
+   "cited_claims": [
+    "C10",
+    "C37",
+    "C45",
+    "C47",
+    "C48",
+    "C82"
+   ],
+   "tie_with": [
+    "L3-1.1.3",
+    "L3-1.3.3"
+   ]
+  },
+  {
+   "node_id": "L3-1.2.3",
+   "parent": "L2-1.2",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Vegzelma (prescriber-led switch) \u2192 Pilot with audit gate and stop rule",
+   "scope": "switch_all",
+   "product": "Vegzelma",
+   "mode": "prescriber_led",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 2.85,
+   "score_runs": [
+    3.0,
+    2.7
+   ],
+   "scores": {
+    "evidence": 0.5,
+    "regulatory": 3.0,
+    "savings": 5.0,
+    "risk": 4.0,
+    "gaps": 3.0
+   },
+   "flags": [],
+   "rationale": "A small pilot suits the lack of Vegzelma-specific published evidence and the missing switch-back rate, which the run did not apply. It delays the larger benchmark saving but gives local data before wider use. Evidence on switching other biosimilars is observational in the real-world studies and randomised in one trial.",
+   "conditions": {
+    "timing": "Run a defined pilot period, then hold a P&T audit gate before any wider rollout.",
+    "phasing": "Pilot covers new starts and a limited group of stable patients, and expands only if the audit gate is passed.",
+    "exclusions": [
+     "Patients with a prior failed switch",
+     "Patients with unstable disease",
+     "Indications with little evidence, as identified by the committee"
+    ],
+    "monitoring": "Collect response, safety and discontinuation data during the pilot, including the switch-back rate that is currently missing from the analysis.",
+    "switch_back": "Set a stop rule in advance: if the audit shows a concerning signal, pause new switches and offer the reference product to affected patients at prescriber discretion."
+   },
+   "cited_claims": [
+    "C13",
+    "C17",
+    "C22",
+    "C26",
+    "C37",
+    "C82"
+   ],
+   "tie_with": [
+    "L3-1.1.3"
+   ]
+  }
+ ],
+ "cost_table": [
+  {
+   "alternative": "Alymsys",
+   "reference_price": 7.5492,
+   "alternative_price": 7.9982,
+   "unit_saving_share": -0.0595,
+   "compared_per": "mg",
+   "claim": "C34",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  },
+  {
+   "alternative": "Jobevne",
+   "reference_price": 7.5492,
+   "alternative_price": 8.2139,
+   "unit_saving_share": -0.088,
+   "compared_per": "mg",
+   "claim": "C35",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  },
+  {
+   "alternative": "Mvasi",
+   "reference_price": 7.5492,
+   "alternative_price": 2.8294,
+   "unit_saving_share": 0.6252,
+   "compared_per": "mg",
+   "claim": "C36",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  },
+  {
+   "alternative": "Vegzelma",
+   "reference_price": 7.5492,
+   "alternative_price": 2.1139,
+   "unit_saving_share": 0.72,
+   "compared_per": "mg",
+   "claim": "C37",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  },
+  {
+   "alternative": "Zirabev",
+   "reference_price": 7.5492,
+   "alternative_price": 2.5939,
+   "unit_saving_share": 0.6564,
+   "compared_per": "mg",
+   "claim": "C38",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)"
+  }
+ ],
+ "state_rules": [
+  {
+   "state": "CA",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": null,
+   "prescriber_notice": "Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026",
+   "notice_days": 5,
+   "citation": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+   "as_of": "2026-11-20",
+   "claim": "C45"
+  },
+  {
+   "state": "FL",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "None in the current text found",
+   "notice_days": null,
+   "citation": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+   "as_of": "2026-11-20",
+   "claim": "C46"
+  },
+  {
+   "state": "NY",
+   "substitution": "mandatory",
+   "prescriber_can_block": true,
+   "patient_can_refuse": null,
+   "prescriber_notice": "Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026",
+   "notice_days": 5,
+   "citation": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+   "as_of": "2026-11-20",
+   "claim": "C47"
+  },
+  {
+   "state": "PA",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026",
+   "notice_days": 3,
+   "citation": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+   "as_of": "2026-11-20",
+   "claim": "C48"
+  },
+  {
+   "state": "TX",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026",
+   "notice_days": 3,
+   "citation": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+   "as_of": "2026-11-20",
+   "claim": "C49"
+  }
+ ],
+ "citations": [
+  {
+   "id": "C1",
+   "kind": "regulatory",
+   "text": "Alymsys is a licensed biosimilar of bevacizumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C2",
+   "kind": "regulatory",
+   "text": "Alymsys is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C3",
+   "kind": "regulatory",
+   "text": "Avzivi is a licensed biosimilar of bevacizumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C4",
+   "kind": "regulatory",
+   "text": "Avzivi is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C5",
+   "kind": "regulatory",
+   "text": "Jobevne is a licensed biosimilar of bevacizumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C6",
+   "kind": "regulatory",
+   "text": "Jobevne is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C7",
+   "kind": "regulatory",
+   "text": "Mvasi is a licensed biosimilar of bevacizumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C8",
+   "kind": "regulatory",
+   "text": "Mvasi is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C9",
+   "kind": "regulatory",
+   "text": "Vegzelma is a licensed biosimilar of bevacizumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C10",
+   "kind": "regulatory",
+   "text": "Vegzelma is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C11",
+   "kind": "regulatory",
+   "text": "Zirabev is a licensed biosimilar of bevacizumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C12",
+   "kind": "regulatory",
+   "text": "Zirabev is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C13",
+   "kind": "study_design",
+   "text": "PMID:34993498 (Phase 3 Trial of BI 695502 Plus Chemotherapy Versus Bevacizumab Refere): design counted as rct",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34993498/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C14",
+   "kind": "study_field",
+   "text": "PMID:34993498 (Phase 3 Trial of BI 695502 Plus Chemotherapy Versus Bevacizumab Refere): 671 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34993498/",
+   "quote": "In total, 671 patients were randomized at one-to-one ratio to BI 695502 or bevacizumab RP",
+   "qualifier": null,
+   "as_of": "2022-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C15",
+   "kind": "study_field",
+   "text": "PMID:34993498 (Phase 3 Trial of BI 695502 Plus Chemotherapy Versus Bevacizumab Refere): The study period was about 18 weeks.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34993498/",
+   "quote": "received up to 18 weeks of induction treatment with BI 695502 or bevacizumab RP",
+   "qualifier": "The abstract says patients received up to 18 weeks of induction treatment, and the primary endpoint is assessed until 18 weeks. The study period as stated is 18 weeks, though the abstract describes treatment exposure and maintenance continues until progression. The number 18 matches the stated period for the endpoint window, so the value is supported as the study period stated.",
+   "as_of": "2022-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C16",
+   "kind": "study_field",
+   "text": "PMID:34993498 (Phase 3 Trial of BI 695502 Plus Chemotherapy Versus Bevacizumab Refere): The primary endpoint was best overall response rate (ORR) per RECIST version 1.1 assessed by central imaging review, until 18 weeks after the start of treatment.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/34993498/",
+   "quote": "The primary end point was the best overall response rate (ORR) per Response Evaluation Criteria in Solid Tumors version 1.1 assessed by central imaging review, until 18 weeks after the start of treatment.",
+   "qualifier": null,
+   "as_of": "2022-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C17",
+   "kind": "study_design",
+   "text": "PMID:37360769 (Real-world outcomes among patients with metastatic colorectal cancer t): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37360769/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C18",
+   "kind": "study_field",
+   "text": "PMID:37360769 (Real-world outcomes among patients with metastatic colorectal cancer t): Patients were switched from RP.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37360769/",
+   "quote": "switchers (patients who switched to bevacizumab-awwb from RP without advancing the line of therapy)",
+   "qualifier": null,
+   "as_of": "2023-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C19",
+   "kind": "study_field",
+   "text": "PMID:37360769 (Real-world outcomes among patients with metastatic colorectal cancer t): Patients were switched to bevacizumab-awwb.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37360769/",
+   "quote": "switchers (patients who switched to bevacizumab-awwb from RP without advancing the line of therapy)",
+   "qualifier": null,
+   "as_of": "2023-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C20",
+   "kind": "study_field",
+   "text": "PMID:37360769 (Real-world outcomes among patients with metastatic colorectal cancer t): 105 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37360769/",
+   "quote": "Switchers (n = 105) had a median 1L PFS of 14.1 months",
+   "qualifier": null,
+   "as_of": "2023-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C22",
+   "kind": "study_design",
+   "text": "PMID:35420744 (Real-world usage of bevacizumab-bvzr biosimilar in US oncology practic): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35420744/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C23",
+   "kind": "study_field",
+   "text": "PMID:35420744 (Real-world usage of bevacizumab-bvzr biosimilar in US oncology practic): Patients were switched from reference drug or another bevacizumab biosimilar.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35420744/",
+   "quote": "had switched to bevacizumab-bvzr from the reference drug or another bevacizumab biosimilar",
+   "qualifier": null,
+   "as_of": "2022-04-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C24",
+   "kind": "study_field",
+   "text": "PMID:35420744 (Real-world usage of bevacizumab-bvzr biosimilar in US oncology practic): Patients were switched to bevacizumab-bvzr.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35420744/",
+   "quote": "had switched to bevacizumab-bvzr from the reference drug or another bevacizumab biosimilar",
+   "qualifier": null,
+   "as_of": "2022-04-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C25",
+   "kind": "study_field",
+   "text": "PMID:35420744 (Real-world usage of bevacizumab-bvzr biosimilar in US oncology practic): 206 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35420744/",
+   "quote": "A total of 206 patients were included",
+   "qualifier": null,
+   "as_of": "2022-04-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C26",
+   "kind": "study_design",
+   "text": "PMID:36418209 (Real-world use of IBI305, a bevacizumab biosimilar, in a tertiary cane): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36418209/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C27",
+   "kind": "study_field",
+   "text": "PMID:36418209 (Real-world use of IBI305, a bevacizumab biosimilar, in a tertiary cane): Patients were switched from reference product (RP) or other biosimilars.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36418209/",
+   "quote": "the majority of them were switched from reference product (RP) or other biosimilars to IBI305 within 28 days",
+   "qualifier": null,
+   "as_of": "2022-12-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C28",
+   "kind": "study_field",
+   "text": "PMID:36418209 (Real-world use of IBI305, a bevacizumab biosimilar, in a tertiary cane): Patients were switched to IBI305.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36418209/",
+   "quote": "the majority of them were switched from reference product (RP) or other biosimilars to IBI305 within 28 days",
+   "qualifier": null,
+   "as_of": "2022-12-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C29",
+   "kind": "study_field",
+   "text": "PMID:36418209 (Real-world use of IBI305, a bevacizumab biosimilar, in a tertiary cane): 259 patients were randomised or enrolled in the switching comparison.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36418209/",
+   "quote": "Among 259 cases, 186 patients were non-small cell lung cancer (NSCLC)",
+   "qualifier": "259 is the total of adult patients who received IBI305 (cases), but the study is a descriptive observational study with no randomised or switching comparison; 259 is not stated as the number enrolled in a switching comparison, and the 186 NSCLC figure is a subgroup. The population definition asks for the enrolled/switched group, which the abstract does not state as a switching-comparison number.",
+   "as_of": "2022-12-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C30",
+   "kind": "study_design",
+   "text": "PMID:40040560 (Safety of an Intravitreal Bevacizumab Biosimilar (MVASI).): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40040560/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C33",
+   "kind": "study_design",
+   "text": "PMID:42447659 (Cost-effectiveness of a bevacizumab biosimilar for the treatment of re): design counted as other",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42447659/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C34",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Alymsys costs $7.9982 per mg against $7.5492 for Avastin: 5.9% more per mg before contract discounts (no annual dose is set for this drug, so no per-patient-year figure)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C35",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Jobevne costs $8.2139 per mg against $7.5492 for Avastin: 8.8% more per mg before contract discounts (no annual dose is set for this drug, so no per-patient-year figure)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C36",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Mvasi costs $2.8294 per mg against $7.5492 for Avastin: 62.5% less per mg before contract discounts (no annual dose is set for this drug, so no per-patient-year figure)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C37",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Vegzelma costs $2.1139 per mg against $7.5492 for Avastin: 72.0% less per mg before contract discounts (no annual dose is set for this drug, so no per-patient-year figure)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C38",
+   "kind": "savings",
+   "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Zirabev costs $2.5939 per mg against $7.5492 for Avastin: 65.6% less per mg before contract discounts (no annual dose is set for this drug, so no per-patient-year figure)",
+   "status": "COMPUTED",
+   "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+   "time_sensitive": true
+  },
+  {
+   "id": "C39",
+   "kind": "entry_timing",
+   "text": "5 of 6 active biosimilars are currently listed in the FDA NDC Directory (earliest listing date 2018-06-01, Mvasi).",
+   "status": "COMPUTED",
+   "source": "purple_book, fda_ndc_directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C40",
+   "kind": "availability",
+   "text": "Mvasi is listed in the FDA NDC Directory (listing since 2018-06-01; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C41",
+   "kind": "availability",
+   "text": "Zirabev is listed in the FDA NDC Directory (listing since 2020-01-13; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C42",
+   "kind": "availability",
+   "text": "Alymsys is listed in the FDA NDC Directory (listing since 2022-04-15; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C43",
+   "kind": "availability",
+   "text": "Vegzelma is listed in the FDA NDC Directory (listing since 2023-04-03; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C44",
+   "kind": "availability",
+   "text": "Jobevne is listed in the FDA NDC Directory (listing since 2025-04-10; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C45",
+   "kind": "state_rule",
+   "text": "CA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026 (Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C46",
+   "kind": "state_rule",
+   "text": "FL: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: None in the current text found (Fla. Stat. \u00a7 465.0252 (ch. 2013-102))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C47",
+   "kind": "state_rule",
+   "text": "NY: substitution of interchangeable_biologic is mandatory; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026 (N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19))",
+   "status": "AUTHOR_APPROVED",
+   "source": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C48",
+   "kind": "state_rule",
+   "text": "PA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026 (35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18))",
+   "status": "AUTHOR_APPROVED",
+   "source": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C49",
+   "kind": "state_rule",
+   "text": "TX: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026 (Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C78",
+   "kind": "product_mentions",
+   "text": "No PubMed abstract in the evidence store names Alymsys or its codes (Alymsys, bevacizumab-maly): an evidence gap, not a negative finding",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C79",
+   "kind": "product_mentions",
+   "text": "No PubMed abstract in the evidence store names Avzivi or its codes (Avzivi, bevacizumab-tnjn): an evidence gap, not a negative finding",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C80",
+   "kind": "product_mentions",
+   "text": "No PubMed abstract in the evidence store names Jobevne or its codes (Jobevne, bevacizumab-nwgd): an evidence gap, not a negative finding",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C81",
+   "kind": "product_mentions",
+   "text": "8 PubMed abstract(s) in the evidence store name Mvasi (as Mvasi, bevacizumab-awwb)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C82",
+   "kind": "product_mentions",
+   "text": "No PubMed abstract in the evidence store names Vegzelma or its codes (Vegzelma, bevacizumab-adcd): an evidence gap, not a negative finding",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C83",
+   "kind": "product_mentions",
+   "text": "1 PubMed abstract(s) in the evidence store name Zirabev (as Zirabev, bevacizumab-bvzr)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  }
+ ],
+ "gaps": [
+  {
+   "section": "patient_fit",
+   "reason": "No patient factors given: population-level ranking only."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "No annual quantity per patient for bevacizumab: savings are shown per unit only."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "No part_b benchmark price for Avzivi."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies."
+  }
+ ],
+ "labels": {
+  "prices": "benchmark prices (source and date per row), not acquisition cost; savings defaults unvalidated (pharmacist check pending)",
+  "use": "professional decision support for a P&T committee; pharmacist review and sign-off required"
+ },
+ "run": {
+  "engine": "langgraph",
+  "tree_seconds": 68.8,
+  "synthesizer_seconds": 122.7,
+  "synthesizer_cost_usd": 0.29469,
+  "calls": {
+   "generator": 7,
+   "critic": 7,
+   "writer": 2
+  },
+  "retries": {
+   "generator": 2,
+   "critic": 1,
+   "writer": 1
+  },
+  "errors": [],
+  "unresolved": [],
+  "topup": [
+   [
+    "Mvasi",
+    "PMID:42447659"
+   ]
+  ],
+  "limits": {
+   "width": 3,
+   "depth": 3,
+   "min_score": 2.5,
+   "tie": 0.2,
+   "max_seconds": 150,
+   "max_cost_usd": 0.6
+  }
+ },
+ "research_notes": "**Drug and route:** Avastin (bevacizumab) is a biologic, handled through the FDA Purple Book. It is given IV.\n\n**Regulatory status (FDA Purple Book, Oct 2026)**\n- Six biosimilars are licensed and active: Alymsys, Avzivi, Jobevne, Mvasi, Vegzelma and Zirabev. All six checks came back VERIFIED.\n- None is designated interchangeable. All six interchangeability checks came back CONTRADICTED.\n- Confirm in the live Purple Book before acting.\n\n**Market entry**\n- Five of the six are listed in the FDA NDC Directory (as of 2026-11-20): Mvasi (2018-06-01), Zirabev (2020-01-13), Alymsys (2022-04-15), Vegzelma (2023-04-03) and Jobevne (2025-04-10). Avzivi is not listed.\n- The listing date is a start-marketing date, not a launch date. Licensure is not launch.\n- Biosimilar patent dates are not in the loaded data, and litigation or settlements may set the real launch date.\n- An orphan-exclusivity carve-out (orphan indication only) runs to 2027-05-29.\n\n**Clinical switching evidence**\n- **PMID:34993498:** RCT of BI 695502 versus reference bevacizumab plus chemotherapy in non-squamous NSCLC. It enrolled 671 patients. The primary endpoint was best overall response rate to week 18 (VERIFIED). The 18-week duration is PARTIAL, because maintenance continued beyond it. This trial compares starting each product. It is not a switching study.\n- **PMID:37360769:** Real-world study of bevacizumab-awwb (Mvasi) in first-line metastatic colorectal cancer, 105 patients. The authors report effectiveness and tolerability as expected and consistent with reference-product real-world data. Size and design are VERIFIED. My \"inconclusive\" outcome label was CONTRADICTED and has been dropped.\n- **PMID:35420744:** Real-world use of bevacizumab-bvzr (Zirabev) in US oncology practice, 206 patients, some moved from the reference product or another biosimilar. Observational, VERIFIED. The abstract gave no outcome field.\n- **PMID:36418209:** Descriptive real-world study of IBI305 in China. Observational, with 259 patients PARTIAL: it is the total treated, not a switching cohort, and the NSCLC figure (186) is a subgroup. IBI305 is not US-licensed.\n- **PMID:40040560:** Safety of intravitreal Mvasi, observational. The 1682 count is UNSUPPORTED because it refers to eyes, not patients, so I dropped it. The \"inconclusive\" label was CONTRADICTED. The authors report a similar ophthalmic safety profile.\n- None of these studies gave a verified switch-back or discontinuation rate. I therefore did not re-run the savings scenarios.\n\n**Cost scenarios**\n- The source is the Medicare Part B payment limit (ASP-based) for October 2026. It is **not acquisition cost**. Prices are per mg.\n- Avastin is $7.5492 per mg.\n\n| Biosimilar | Price per mg | Versus Avastin |\n|---|---|---|\n| Mvasi | $2.8294 | Lower |\n| Vegzelma | $2.1139 | Lower |\n| Zirabev | $2.5939 | Lower |\n| Alymsys | $7.9982 | Higher |\n| Jobevne | $8.2139 | Higher |\n\n- The calculator output has no savings-range or break-even figures: no annual quantity per patient was available, so I can't state any.\n- Avzivi has no Part B price.\n- The scenario defaults are unvalidated assumptions: 100 patients, 50/75/90% conversion, and 0\u201330% contract discounts.\n\n**State substitution rules**\nThese rules are for interchangeable biologics. No bevacizumab biosimilar is currently interchangeable, so they would not apply to substitution today.\n- **CA:** Permitted. The prescriber can block it, with notice within 5 days. Cal. Bus. & Prof. Code \u00a74073.5.\n- **FL:** Permitted. The prescriber can block it and the patient can refuse. No prescriber notice found. Fla. Stat. \u00a7465.0252.\n- **NY:** Mandatory. The prescriber can block it, with notice within 5 business days. N.Y. Educ. Law \u00a76816-a.\n- **PA:** Permitted. The prescriber can block it and the patient can refuse. Notice within 72 hours. 35 P.S. \u00a7960.3.\n- **TX:** Permitted. The prescriber can block it and the patient can refuse. Notice by the 3rd business day. Tex. Occ. Code \u00a7\u00a7562.008\u2013.009.\n- All rules are as of 2026-11-20.\n\n**Flags for the pharmacist**\n- Two outcome labels (PMID:37360769 and PMID:40040560) were CONTRADICTED and dropped. The authors' conclusions are favorable, but neither study ran a formal non-inferiority test.\n- The population sizes for PMID:36418209 (PARTIAL) and PMID:40040560 (UNSUPPORTED) need review.\n- Without an interchangeable designation, a switch is a formulary or prescriber-level decision rather than pharmacy-level substitution.\n\n**Gaps**\n- I found no RCT of switching stable patients from Avastin. The evidence is initiation RCTs plus observational data.\n- Alymsys, Avzivi, Jobevne and Vegzelma have no product-specific evidence in this search.\n- I have no switch-back rate, annual quantity, or Avzivi price.\n- The plan also lists patient fit and switch strategy as gaps. Patient fit is screened separately."
+}

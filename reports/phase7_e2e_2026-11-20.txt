@@ -1,0 +1,92 @@
+Phase 7.5 end-to-end — 2026-11-20
+Question: Should we move patients from Humira to an adalimumab biosimilar?  (synthetic factor: latex allergy)
+session 5f7a6a36-4317-4054-8889-2a9155df0980  status done  93.6 s  $0.14192
+E1_done=Y  E2_section=Y  E3_statuses=Y  E4_not_stored=Y  E5_screen_recorded=Y
+RESULT: PASS
+
+ANSWER (as returned; the Patient fit section is not stored)
+------
+**Should you move patients from Humira to an adalimumab biosimilar? Evidence summary for the P&T committee**
+
+This is evidence only, not a switch recommendation. That decision comes in a later phase.
+
+**Drug and route**
+- Humira (adalimumab) is a biologic. The checks use the FDA Purple Book.
+
+**Regulatory status (FDA Purple Book 2026-10)**
+- Licensed biosimilars of adalimumab, all VERIFIED: Abrilada, Amjevita, Cyltezo, Hadlima, Hulio, Hyrimoz, Idacio, Simlandi, Yuflyma and Yusimry.
+- Designated interchangeable, VERIFIED: Abrilada, Amjevita, Cyltezo, Hadlima, Hulio, Hyrimoz, Simlandi, Yuflyma and Yusimry.
+- **Idacio's interchangeability claim was CONTRADICTED.** It is licensed but not interchangeable.
+- Confirm all of this in the live Purple Book before acting.
+
+**Market entry**
+- All 10 biosimilars are listed in the FDA NDC Directory (as of 2026-11-20). The earliest listing is Amjevita on 2023-01-31. The latest is Simlandi on 2024-05-20.
+- The one running barrier is orphan drug exclusivity, which applies only to the orphan indication and runs to 2028-02-24.
+- Caveats:
+  - Patent expiry dates are not in the loaded data.
+  - A listing date is not a launch date.
+
+**Clinical switching evidence**
+The abstract-level verdicts are below.
+- **PMID:35934770**: VOLTAIRE-X, a randomized controlled trial (RCT) in plaque psoriasis. 238 patients, switching between Humira and BI 695501. It met its pharmacokinetic primary endpoint (PASS, VERIFIED). Discontinuation for adverse events was 0.8% in the switching arm (PARTIAL: this is adverse-event discontinuation only, not all discontinuation). The 48-week duration was UNSUPPORTED, so I left it out.
+- **PMID:29439289**: an RCT in rheumatoid arthritis. 542 patients, Humira to SB5, 52 weeks. Outcome PASS, VERIFIED. The design is PARTIAL because patients were re-randomized open-label at week 24.
+- **PMID:37204631**: an RCT in plaque psoriasis. 550 patients, Humira to AVT02, 52 weeks. PASS, all fields VERIFIED.
+- **PMID:41464721**: SUSTAIN, an observational study of multiple switches in inflammatory bowel disease. 237 patients, 0% discontinuation (VERIFIED).
+  - Its PASS outcome is PARTIAL: the comparison is descriptive, with no formal equivalence test.
+  - Its switched-to product is PARTIAL: the abstract does not name a single product (adalimumab-adaz or adalimumab-atto).
+- **PMID:42891392**: a real-world non-medical switch to Amgevita (adalimumab-atto). A single-arm study of 265 patients, with 9.8% discontinuation at 12 months (VERIFIED). Its PASS outcome is UNSUPPORTED, so I did not count it as showing no negative impact. The abstract supports only high persistence and favorable safety.
+- Retrieved but not extracted: PMID:34622969 and PMID:37607959 (systematic reviews), plus further RCTs and cohorts.
+
+**Cost scenarios**
+- Price source: NADAC (retail acquisition cost survey average, before rebates and contracts), as of 2026-11-18. It is not your hospital's acquisition cost.
+- Humira is $84.19 per mg. Annual use is 1,040 mg per patient.
+- Savings are for 100 patients at 50–90% conversion and 0–30% contract discounts:
+
+| Alternative | Savings range |
+|---|---|
+| Cyltezo (unbranded adalimumab-adbm, two labelers) | $3.54M–$14.71M |
+| Hadlima | $3.72M–$14.93M |
+| Hyrimoz (unbranded) | $3.55M–$14.71M |
+| Idacio (unbranded) | $3.24M–$14.32M |
+| Simlandi | $3.73M–$14.97M |
+| Yuflyma | $3.19M–$14.28M |
+| Yuflyma (unbranded) | $3.73M–$14.95M |
+| Yusimry | $3.75M–$14.96M |
+
+- No alternative costs more than Humira, so there is no break-even discount.
+- The conversion rates, discount range and patient count are unvalidated working defaults.
+- Switch-back was not applied. I did not rerun the scenarios with the 0.8% and 9.8% study figures: each has a qualifier or a different meaning, and they are not like-for-like.
+
+**State substitution rules** (as of 2026-11-20)
+- CA: permitted. The prescriber can block it. Notice within 5 days. Cal. Bus. & Prof. Code §4073.5.
+- FL: permitted. The prescriber can block it and the patient can refuse. No prescriber notice found. Fla. Stat. §465.0252.
+- NY: mandatory. The prescriber can block it. Notice within 5 business days. N.Y. Educ. Law §6816-a.
+- PA: permitted. The prescriber can block it and the patient can refuse. Notice within 72 hours. 35 P.S. §960.3.
+- TX: permitted. The prescriber can block it and the patient can refuse. Notice by the 3rd business day. Tex. Occ. Code §§562.008–.009.
+
+**Flags for the pharmacist**
+- Idacio is not interchangeable, which affects pharmacy-level substitution.
+- The send-backs are listed under Clinical switching evidence. One targeted search for the VOLTAIRE-X duration found nothing new, so I dropped that field.
+- The discontinuation rates are not comparable across studies.
+
+**Gaps**
+- The plan lists switch strategy and cost inputs as gaps.
+- There is no NADAC price for Abrilada, Amjevita or Hulio.
+- Hospital contract prices, rebates and patent or launch dates are not available.
+- I extracted only 5 studies, so there is no verified evidence for Crohn's disease, psoriatic arthritis or axial spondyloarthritis beyond the SUSTAIN inflammatory bowel disease cohort.
+
+**Patient fit** (screened by code from FDA label text; not stored; professional review required)
+Factors checked: allergies. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+- Humira (current/reference): **REVIEW** — latex: label says some presentations contain natural rubber latex and others do not; choose a presentation free of it — label: "NOTE: Instruct patients sensitive to latex not to handle the needle cover of the HUMIRA 40 mg/0.8 mL Pen and 40 mg/0.8 mL prefilled syringe because it may conta" (dosage and administration)
+- Cyltezo: **FLAGGED** — latex: label states the product contains or may contain natural rubber latex — label: "NOTE: Instruct patients sensitive to latex not to handle the needle cap of the CYLTEZO 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0." (dosage and administration)
+- Hadlima: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+- Hulio: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+- Yuflyma: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+- Abrilada: **CLEARS** — no conflict found in the label for the factors given — label: "The ABRILADA prefilled syringe and prefilled pen are not made with natural rubber latex." (how supplied)
+- Amjevita: **CLEARS** — no conflict found in the label for the factors given — label: "The AMJEVITA prefilled syringe and prefilled SureClick autoinjector are not made with natural rubber latex." (how supplied)
+- Hyrimoz: **CLEARS** — no conflict found in the label for the factors given — label: "prefilled syringe with a fixed 29 gauge, ½ inch needle Carton of 2 NDC 61314-509-64 Prefilled syringes and injection devices are not made with natural rubber la" (how supplied)
+- Idacio: **CLEARS** — no conflict found in the label for the factors given — label: "The IDACIO syringe plunger stopper and needle cover are not made with natural rubber latex." (dosage and administration)
+- Simlandi: **CLEARS** — no conflict found in the label for the factors given — label: "The SIMLANDI autoinjector is not made with natural rubber latex." (how supplied)
+- Yusimry: **CLEARS** — no conflict found in the label for the factors given — label: "The needle cover is not manufactured from natural rubber latex." (how supplied)
+Best overall (interim cost ranking (savings per patient-year at benchmark prices; Phase 8 replaces it)): Yusimry. Best for this patient: Yusimry.
+Cannot be the recommended switch for this patient (FLAGGED): Cyltezo.

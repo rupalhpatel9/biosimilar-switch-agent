@@ -1,0 +1,90 @@
+Question: Is it safe to switch stable patients from Remicade to a biosimilar infliximab?
+Session bb676abd-d5bd-4a29-b3e6-e112b6e2ecdb (stored: True)
+
+[01] THOUGHT  Thought: Start by resolving the drug name.   (3125/69 tok, $0.0069)
+[02] ACTION   resolve_drug({'name': 'Remicade'})
+[03] OBSERVE  resolve_drug: EXACT route=purple_book family=infliximab reference=Remicade   (1756 ms)
+[04] THOUGHT  (no text)   (4048/29 tok, $0.0084)
+[05] ACTION   gather_evidence({})
+[06] OBSERVE  gather_evidence: OK family=infliximab next=pick up to 5 studies (mix of designs and indications) and call extract_and_verify with study_ids; search_ev...   (43848 ms)
+[07] THOUGHT  (no text)   (6809/145 tok, $0.0151)
+[08] ACTION   extract_and_verify({'question': 'Safety and efficacy of switching stable patients from Remicade to biosimilar infliximab', 'study_ids': ['PMID:28502609', 'PMID:33070332', 'PMID:27130908', 'PMID:30762274', 'PMID:36802176']})
+[09] OBSERVE  extract_and_verify: OK n_studies=5 cost_usd=0.0324 send_backs=1   (17244 ms)
+[10] THOUGHT  (no text)   (9569/176 tok, $0.0209)
+[11] ACTION   search_evidence({'k': 3, 'query': 'Australian IBD switch originator to biosimilar infliximab CT-P13 primary endpoint clinical disease worsening'})
+[12] OBSERVE  search_evidence: OK n=3 top=PMID:28502609, PMID:33070332, PMID:30929895   (4749 ms)
+[13] THOUGHT  **Drug and route:** Remicade (infliximab) is a biologic. The route is the FDA Purple Book.
+
+**Regulatory status (FDA Purple Book, 2026-10)**
+- Avsola (infliximab-axxq): licensed biosimilar, VERIFIED. Interchangeable designation, CONTRADICTED, so it is not designated interchangeable.
+- Inflectra (infliximab-dyyb): licensed biosimilar, VERIFIED. Interchangeable designation, CONTRADICTED.
+- Renflexis (infliximab-abda): licensed biosimilar, VERIFIED. Interchangeable designation, CONTRADICTED.
+- Ixifi (infliximab-qbtx) is listed as inactive. I did not check it.
+- This is a snapshot, so confirm it in the live Purple Book. Approval does not mean the product is commercially available.
+
+**Clinical switching evidence**
+- **PMID:28502609 (NOR-SWITCH):**
+  - Design: RCT. Size: 482. Duration: 52 weeks.
+  - Switch: originator to CT-P13, across several indications (axSpA, CD, PsA, PsO, RA, UC).
+  - Outcome: PASS on disease worsening. All fields VERIFIED.
+- **PMID:30762274 (NOR-SWITCH open-label extension):**
+  - Design: extension. Size: 380. Duration: 78 weeks.
+  - Outcome: PASS, VERIFIED.
+  - Funding: PARTIAL. The abstract calls the parent trial government-funded, not necessarily the extension.
+- **PMID:27130908 (RA):**
+  - Design: extension. Size: 302. Duration: 102 weeks. Switch: Remicade to CT-P13.
+  - Outcome: PARTIAL. The abstract says efficacy and tolerability were "comparable", but it describes no formal non-inferiority or equivalence test.
+- **PMID:33070332 (Australian IBD):**
+  -    (10194/1259 tok, $0.0330)
+
+STATUS: done
+tool calls 4 · tokens 50872/4815 · est $0.117 · 86.9 s
+queries tried: 'switching from Remicade to a biosimilar infliximab: efficacy and safety' -> 6; 'infliximab biosimilar non-medical switch outcomes' -> 6; 'switching to Avsola (infliximab) from the reference product' -> 6; 'switching from Remicade to a biosimilar infliximab in rheumatoid arthritis' -> 6; "switching from Remicade to a biosimilar infliximab in Crohn's disease" -> 6; 'switching from Remicade to a biosimilar infliximab in ulcerative colitis' -> 6; 'switching from Remicade to a biosimilar infliximab in plaque psoriasis' -> 6; 'randomized controlled trial of switching from Remicade to a biosimilar infliximab' -> 6; 'real-world cohort or registry of switching from Remicade to a biosimilar infliximab' -> 6; 'Safety and efficacy of switching stable patients from Remicade to biosimilar infliximab' -> 5; 'Australian IBD switch originator to biosimilar infliximab CT-P13 primary endpoint clinical disease worsening' -> 3
+gaps: patent_timing; cost_analysis; state_rules; patient_fit; switch_strategy
+
+ANSWER
+------
+**Drug and route:** Remicade (infliximab) is a biologic. The route is the FDA Purple Book.
+
+**Regulatory status (FDA Purple Book, 2026-10)**
+- Avsola (infliximab-axxq): licensed biosimilar, VERIFIED. Interchangeable designation, CONTRADICTED, so it is not designated interchangeable.
+- Inflectra (infliximab-dyyb): licensed biosimilar, VERIFIED. Interchangeable designation, CONTRADICTED.
+- Renflexis (infliximab-abda): licensed biosimilar, VERIFIED. Interchangeable designation, CONTRADICTED.
+- Ixifi (infliximab-qbtx) is listed as inactive. I did not check it.
+- This is a snapshot, so confirm it in the live Purple Book. Approval does not mean the product is commercially available.
+
+**Clinical switching evidence**
+- **PMID:28502609 (NOR-SWITCH):**
+  - Design: RCT. Size: 482. Duration: 52 weeks.
+  - Switch: originator to CT-P13, across several indications (axSpA, CD, PsA, PsO, RA, UC).
+  - Outcome: PASS on disease worsening. All fields VERIFIED.
+- **PMID:30762274 (NOR-SWITCH open-label extension):**
+  - Design: extension. Size: 380. Duration: 78 weeks.
+  - Outcome: PASS, VERIFIED.
+  - Funding: PARTIAL. The abstract calls the parent trial government-funded, not necessarily the extension.
+- **PMID:27130908 (RA):**
+  - Design: extension. Size: 302. Duration: 102 weeks. Switch: Remicade to CT-P13.
+  - Outcome: PARTIAL. The abstract says efficacy and tolerability were "comparable", but it describes no formal non-inferiority or equivalence test.
+- **PMID:33070332 (Australian IBD):**
+  - Size: 204. Duration: 48 weeks. Switch: originator to CT-P13.
+  - Outcome: PASS, VERIFIED.
+  - Design: the extraction labeled it observational and the search index labeled it RCT. I did not resolve this.
+- **PMID:36802176 (real-world IBD):**
+  - Design: observational. Size: 297.
+  - Switch: SB2 to CT-P13, so this is a switch between biosimilars, not from Remicade.
+  - Discontinuation: 9.4%, VERIFIED.
+  - Outcome: PARTIAL. The authors conclude multiple switches were safe and effective, but the abstract has no formal equivalence testing.
+
+**Flags for the pharmacist**
+- PMID:33070332 primary endpoint: UNSUPPORTED. The abstract never calls the endpoint "primary". My one targeted search did not resolve it, so I left it out.
+- PMID:27130908 and PMID:36802176 outcomes are PARTIAL (see qualifiers above).
+- PMID:30762274 funding is PARTIAL.
+- The design conflict for PMID:33070332 needs a source check.
+- All the studies I extracted involved CT-P13 (Inflectra or its equivalent) or SB2. I extracted none on Avsola or Renflexis.
+- I did not extract the systematic reviews (PMID:30411382, PMID:31970610) or the switchback review (PMID:42690624).
+
+**Gaps**
+- The plan listed these as gaps: patent timing, cost analysis, state rules, patient fit, switch strategy.
+- I did not verify long-term data on multiple switches, or data in psoriasis.
+
+I'm not giving a switch recommendation. That is a later phase.

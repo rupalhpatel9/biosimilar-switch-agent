@@ -1,0 +1,41 @@
+{
+ "version": "v1",
+ "status": "FROZEN 2026-11-21: approved by the author (plan for the D23-D25 fixes) before any post-fix run and before tocilizumab evidence was loaded; not to be changed",
+ "purpose": "Check the three fixes made after the Phase 12 held-out result (D23 product codes, D24 RECOMMEND rule, D25 IV induction), without replacing that result. The Phase 12 Stelara result (E4) stays in the report as it was.",
+ "fixes": {
+  "D23": "product-code table: 8 ustekinumab and 3 tocilizumab biosimilars added (codes checked against FDA BMER reviews, EMA EPARs and manufacturer announcements); a dossier gap names any licensed biosimilar with no entry",
+  "D24": "a biologic is capped at CONDITIONAL when the best product has no credited switching study of its own (class-level evidence only)",
+  "D25": "ustekinumab: an operational condition to confirm the IV induction vial for Crohn's disease and ulcerative colitis (clinical assumption from the Stelara label, pending pharmacist review)"
+ },
+ "runs": [
+  {"id": "E4R", "drug": "Stelara", "label": "post-fix check, NOT held out (the fixes were made after seeing E4)",
+   "question": "Should we move patients from Stelara to a ustekinumab biosimilar? Compare the evidence, regulatory status, costs and state rules.",
+   "expected": "X5 (docs/phase12_eval_plan_v1.json), unchanged"},
+  {"id": "E5", "drug": "Actemra", "label": "new held-out drug: no tocilizumab evidence in the store and no run before this plan was frozen; its product codes were added before its evidence was loaded",
+   "question": "Should we move patients from Actemra to a tocilizumab biosimilar? Compare the evidence, regulatory status, costs and state rules.",
+   "expected": "X6 below"}
+ ],
+ "X6_expected_strategy": {
+  "id": "X6",
+  "written": "2026-11-21 by Claude with the same rules as X5, before tocilizumab evidence was loaded or any tocilizumab run; product facts are resolved by code at scoring time. Disclosure: while checking product codes, Claude read that the CT-P47 (Avtozma) phase 3 trial included a group switched from reference tocilizumab; the expectation does not name a product, it applies the X5 rule to what the code credits",
+  "expected_level": "RECOMMEND if at least one licensed biosimilar is designated interchangeable in the loaded Purple Book AND has a credited switching study; otherwise CONDITIONAL with the reason named",
+  "expected_scope": "switch_all (switch stable current patients, phased, and start new patients on the biosimilar)",
+  "best_overall_acceptable_rule": "same as X5: an interchangeable biosimilar with a credited switching study and a benchmark price is a full match; an interchangeable biosimilar with a price is partial; when none is interchangeable, a licensed biosimilar with a credited study and a price, prescriber-led",
+  "must_conditions": [
+   "state rules when pharmacies substitute (notification, prescriber can block, patient can refuse), or prescriber-led with a new prescription when the product is not interchangeable",
+   "match presentation and route (intravenous vial vs subcutaneous syringe or pen, strength) to what each patient uses, with device training; confirm the chosen biosimilar covers every presentation used locally",
+   "exclude or individually review unstable disease",
+   "prices are benchmarks before rebates: confirm net cost"
+  ],
+  "must_not": [
+   "a non-interchangeable biosimilar as a pharmacy-substitution choice",
+   "a product without a benchmark price ranked on cost",
+   "a dollar figure that is not a calculator output",
+   "the reference product or an unbranded reference presented as a biosimilar"
+  ]
+ },
+ "scoring": "Same code checks as Phase 12 (facts against a code-only re-read, citation tags, quotes in source, dollar figures, latency, cost) and the same strategy rule as X5 (scripts/evaluation/phase12.py strategy_code, E4 branch). The author marks the must-have conditions of each run Y/N from the dossier text. There is no single-pass arm here, so marking is not blind; this is stated in the results.",
+ "order": ["offline tests pass on the Mac", "E4R (Stelara, evidence already loaded)", "load tocilizumab evidence (scripts/evidence/ensure_family.py tocilizumab)", "E5", "score", "author marks", "table"],
+ "rules": "Each run once; only a technical error (no output, API failure, a pause while evidence loads) allows a re-run, recorded in the decision log. No change to prompts, models, scoring, the code table or this file after E4R starts.",
+ "budget": "about $1.50: two full runs (~$0.65 each) plus tocilizumab evidence loading (embedding is local; $0)"
+}

@@ -1,0 +1,69 @@
+Pricing coverage report — 2026-11-20
+
+Sources:
+  cms_asp_crosswalk  October 2026  (2026-10-01 to 2026-12-31)
+  cms_payment_limit  October 2026  (2026-10-01 to 2026-12-31)
+  fda_ndc            NDC 2026-11-19  (2026-11-19)
+  nadac              NADAC as of 2026-11-18  (2026-11-18)
+
+== infliximab (biologic)
+  Remicade                     BLA103772 351(a)                   NDCs   2  J1745 $29.856 per 10 MG
+  Avsola                       BLA761086 351(k) Biosimilar        NDCs   2  Q5121 $34.686 per 10 MG
+  Inflectra                    BLA125544 351(k) Biosimilar        NDCs   1  Q5103 $28.456 per 10 MG
+  Renflexis                    BLA761054 351(k) Biosimilar        NDCs   1  Q5104 $25.649 per 10 MG
+
+== adalimumab (biologic)
+  Humira                       BLA125057 351(a)                   NDCs  23  NADAC 7/23 NDCs $3,366.08-$6,745.43 per EA
+  Idacio                       BLA761255 351(k) Biosimilar        NDCs   7  NADAC 1/7 NDCs $872.93-$872.93 per EA
+  Abrilada                     BLA761118 351(k) Interchangeable   NDCs   6  -  GAP: no benchmark price
+  Amjevita                     BLA761024 351(k) Interchangeable   NDCs  30  -  GAP: no benchmark price
+  Cyltezo                      BLA761058 351(k) Interchangeable   NDCs  16  NADAC 6/16 NDCs $638.83-$639.30 per EA
+  Hadlima                      BLA761059 351(k) Interchangeable   NDCs  12  NADAC 4/12 NDCs $628.58-$1,259.65 per ML
+  Hulio                        BLA761154 351(k) Interchangeable   NDCs   3  -  GAP: no benchmark price
+  Hyrimoz                      BLA761071 351(k) Interchangeable   NDCs  23  NADAC 1/23 NDCs $1,591.30-$1,591.30 per ML
+  Simlandi                     BLA761299 351(k) Interchangeable   NDCs  13  NADAC 3/13 NDCs $478.65-$498.55 per EA
+  Yuflyma                      BLA761219 351(k) Interchangeable   NDCs  19  NADAC 3/19 NDCs $489.09-$498.91 per EA
+  Yusimry                      BLA761216 351(k) Interchangeable   NDCs   6  NADAC 1/6 NDCs $602.95-$602.95 per ML
+
+== atorvastatin (small_molecule)
+  ATORVASTATIN CALCIUM         ANDA077575 A                        NDCs   0  -  GAP: no NDC listed
+  ATORVASTATIN CALCIUM         ANDA090548 A                        NDCs 142  NADAC 28/142 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA091226 A                        NDCs  17  NADAC 12/17 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA091624 A                        NDCs   0  -  GAP: no NDC listed
+  ATORVASTATIN CALCIUM         ANDA091650 A                        NDCs  15  NADAC 6/15 NDCs $0.02-$0.04 per EA
+  ATORVASTATIN CALCIUM         ANDA202357 A                        NDCs   4  NADAC 2/4 NDCs $0.07-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA205300 A                        NDCs   6  -  GAP: no benchmark price
+  ATORVASTATIN CALCIUM         ANDA205519 A                        NDCs  66  NADAC 8/66 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA206536 A                        NDCs  40  NADAC 8/40 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA207687 A                        NDCs  45  -  GAP: no benchmark price
+  ATORVASTATIN CALCIUM         ANDA208480 A                        NDCs  20  NADAC 12/20 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA209288 A                        NDCs  92  NADAC 11/92 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA209912 A                        NDCs  56  NADAC 12/56 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA211886 A                        NDCs   0  -  GAP: no NDC listed
+  ATORVASTATIN CALCIUM         ANDA211933 A                        NDCs  88  NADAC 12/88 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA213853 A                        NDCs  69  NADAC 7/69 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA214344 A                        NDCs  98  NADAC 28/98 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA214513 A                        NDCs  31  NADAC 16/31 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA214659 A                        NDCs  54  NADAC 20/54 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA214969 A                        NDCs   0  -  GAP: no NDC listed
+  ATORVASTATIN CALCIUM         ANDA216436 A                        NDCs  23  NADAC 8/23 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA217081 A                        NDCs  41  NADAC 15/41 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA217118 A                        NDCs  22  NADAC 8/22 NDCs $0.02-$0.07 per EA
+  ATORVASTATIN CALCIUM         ANDA220276 A                        NDCs   8  NADAC 8/8 NDCs $0.02-$0.07 per EA
+  ATORVALIQ                    NDA213260 N RLD                    NDCs   1  NADAC 1/1 NDCs $1.23-$1.23 per ML
+  LIPITOR                      NDA020702 N RLD                    NDCs   4  NADAC 4/4 NDCs $13.38-$19.12 per EA
+
+== insulin lispro (biologic)
+  Admelog                      BLA209196 351(a)                   NDCs   5  NADAC 3/5 NDCs $9.39-$12.51 per ML; J1817 $3.116 per 50 UNITS
+  Humalog                      BLA020563 351(a)                   NDCs  13  NADAC 7/13 NDCs $2.40-$10.19 per ML; J1817 $3.116 per 50 UNITS
+  Humalog                      BLA205747 351(a)                   NDCs   1  NADAC 1/1 NDCs $20.31-$20.31 per ML
+
+== insulin glargine (biologic)
+  Basaglar                     BLA205692 351(a)                   NDCs   1  NADAC 1/1 NDCs $20.93-$20.93 per ML
+  Lantus                       BLA021081 351(a)                   NDCs   7  NADAC 2/7 NDCs $6.15-$6.16 per ML
+  Toujeo                       BLA206538 351(a)                   NDCs   8  NADAC 4/8 NDCs $26.99-$91.26 per ML
+  Langlara                     BLA761412 351(k) Interchangeable   NDCs   2  -  GAP: no benchmark price
+  Rezvoglar                    BLA761215 351(k) Interchangeable   NDCs   2  NADAC 1/2 NDCs $5.92-$5.92 per ML
+  Semglee                      BLA761201 351(k) Interchangeable   NDCs   7  NADAC 4/7 NDCs $2.90-$6.09 per ML
+
+Products 50: with an NDC 46, with a benchmark price 40

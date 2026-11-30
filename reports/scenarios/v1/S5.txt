@@ -1,0 +1,65 @@
+S5: Switching patients from Lipitor to generic atorvastatin
+Expected: Orange Book route; A-rated generic VERIFIED; generic-substitution evidence
+Session e08c47cf-1071-4ad3-8f69-a7454ab77292
+
+[01] THOUGHT  (no text)   (3116/54 tok, $0.0068)
+[02] ACTION   resolve_drug({'name': 'Lipitor'})
+[03] OBSERVE  resolve_drug: EXACT route=orange_book family=atorvastatin reference=LIPITOR   (3544 ms)
+[04] THOUGHT  (no text)   (3624/29 tok, $0.0075)
+[05] ACTION   gather_evidence({})
+[06] OBSERVE  gather_evidence: OK family=atorvastatin next=pick up to 5 studies (mix of designs and indications) and call extract_and_verify with study_ids; search_ev...   (29129 ms)
+[07] THOUGHT  (no text)   (6072/143 tok, $0.0136)
+[08] ACTION   extract_and_verify({'question': 'Clinical outcomes of switching from brand Lipitor to generic atorvastatin', 'study_ids': ['PMID:21095484', 'PMID:27098970', 'PMID:28716156', 'PMID:40349283', 'PMID:22840301']})
+[09] OBSERVE  extract_and_verify: OK n_studies=5 cost_usd=0.0698 send_backs=1   (28126 ms)
+[10] THOUGHT  (no text)   (8862/170 tok, $0.0194)
+[11] ACTION   search_evidence({'k': 3, 'query': 'generic atorvastatin versus Lipitor acute coronary syndrome propensity-matched cohort size'})
+[12] OBSERVE  search_evidence: OK n=3 top=PMID:27098970, PMID:40696368, PMID:41311562   (4746 ms)
+[13] THOUGHT  **Drug and route**
+Lipitor (atorvastatin) is a small molecule, so it falls under the Orange Book route. The reference product is LIPITOR, an oral tablet.
+
+**Regulatory status**
+- LIPITOR has an AB-rated (therapeutically equivalent) generic. Status: VERIFIED (FDA Orange Book 2026-10).
+- There are 92 active A-rated generic tablet products (FDA Orange Book 2026-10).
+
+**Clinical switching evidence**
+Each study's outcome label is shown with its verdict.
+- **PMID:21095484** is an RCT of generic vs brand atorvastatin 20 mg in Korean adults with hypercholesterolemia. It enrolled 244 patients and ran 8 weeks. The primary endpoint was % change in LDL-C. Outcome INCONCLUSIVE (VERIFIED).
+- **PMID:27098970** is an observational study in acute coronary syndrome. The endpoint was 1-year death or recurrent ACS hospitalization. The authors found no significant difference. Outcome INCONCLUSIVE (PARTIAL): no formal non-inferiority test was reported. Duration is about 52 weeks (VERIFIED). Population size is not reported here (see Flags).
+- **PMID:28716156** is a retrospective cross-sectional cohort of 266 patients, switching from Lipitor to Ranbaxy generic atorvastatin. Outcome PASS (PARTIAL): it used Wilcoxon tests with no equivalence test, and HDL was significantly different, favouring the brand.
+- **PMID:22840301** is an observational study of 85 lipid-clinic patients switched from proprietary to generic atorvastatin. Outcome PASS (PARTIAL): the authors found no significant change in efficacy   (9464/1173 tok, $0.0307)
+
+STATUS: done
+CODE CHECKS:
+  [PASS] status_in: status done
+  [PASS] route: route orange_book
+  [PASS] reg_product: LIPITOR ab_rated_generic: ['VERIFIED']
+  [PASS] studies_min: 5 studies extracted
+
+ANSWER
+------
+**Drug and route**
+Lipitor (atorvastatin) is a small molecule, so it falls under the Orange Book route. The reference product is LIPITOR, an oral tablet.
+
+**Regulatory status**
+- LIPITOR has an AB-rated (therapeutically equivalent) generic. Status: VERIFIED (FDA Orange Book 2026-10).
+- There are 92 active A-rated generic tablet products (FDA Orange Book 2026-10).
+
+**Clinical switching evidence**
+Each study's outcome label is shown with its verdict.
+- **PMID:21095484** is an RCT of generic vs brand atorvastatin 20 mg in Korean adults with hypercholesterolemia. It enrolled 244 patients and ran 8 weeks. The primary endpoint was % change in LDL-C. Outcome INCONCLUSIVE (VERIFIED).
+- **PMID:27098970** is an observational study in acute coronary syndrome. The endpoint was 1-year death or recurrent ACS hospitalization. The authors found no significant difference. Outcome INCONCLUSIVE (PARTIAL): no formal non-inferiority test was reported. Duration is about 52 weeks (VERIFIED). Population size is not reported here (see Flags).
+- **PMID:28716156** is a retrospective cross-sectional cohort of 266 patients, switching from Lipitor to Ranbaxy generic atorvastatin. Outcome PASS (PARTIAL): it used Wilcoxon tests with no equivalence test, and HDL was significantly different, favouring the brand.
+- **PMID:22840301** is an observational study of 85 lipid-clinic patients switched from proprietary to generic atorvastatin. Outcome PASS (PARTIAL): the authors found no significant change in efficacy or adverse events, but no formal equivalence test was reported.
+- **PMID:40349283** is a 6-month retrospective cohort of 1,727 patients switched between atorvastatin brands, from Xarator or Sandoz generic to Lipostat. Outcome INCONCLUSIVE (VERIFIED). It is a generic-to-generic switch, so it is not directly a Lipitor-to-generic comparison.
+
+**Flags for the pharmacist**
+- PMID:27098970 population size: the extracted value of 15 was UNSUPPORTED. The abstract describes a propensity-matched cohort of 15,726 patients (7,863 pairs). My one targeted search did not return a confirming number, so I left the size out of the verified evidence. Please check it against the source.
+- The PARTIAL qualifiers above apply to PMID:27098970, PMID:28716156 and PMID:22840301. None of these studies used a formal non-inferiority or equivalence test, so "PASS" here means no significant difference found.
+- PMID:28716156 reported a significant HDL difference favouring the brand. Please review it.
+- Only one of the five studies is an RCT. The other four are observational.
+
+**Gaps**
+- The plan's gaps are patent timing, cost analysis, state substitution rules, patient fit and switch strategy. None of these was assessed.
+- I did not extract the other retrieved studies (e.g. PMID:33707972, PMID:40696368).
+- Two retrieved studies describe statin-to-statin therapeutic switches, not brand-to-generic switches (PMID:24417785 and PMID:26589368). I did not use them.
+- I did not extract the trial registry records (NCT numbers).

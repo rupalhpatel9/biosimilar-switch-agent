@@ -1,0 +1,913 @@
+{
+ "id": "S5",
+ "question": "Switching patients from Lipitor to generic atorvastatin",
+ "indications": null,
+ "expect": "Orange Book route; A-rated generic VERIFIED; generic-substitution evidence",
+ "ran_at": "2026-11-19T23:32:55",
+ "seconds": 82.3,
+ "status": "done",
+ "error": null,
+ "answer": "**Drug and route**\nLipitor (atorvastatin) is a small molecule, so it falls under the Orange Book route. The reference product is LIPITOR, an oral tablet.\n\n**Regulatory status**\n- LIPITOR has an AB-rated (therapeutically equivalent) generic. Status: VERIFIED (FDA Orange Book 2026-10).\n- There are 92 active A-rated generic tablet products (FDA Orange Book 2026-10).\n\n**Clinical switching evidence**\nEach study's outcome label is shown with its verdict.\n- **PMID:21095484** is an RCT of generic vs brand atorvastatin 20 mg in Korean adults with hypercholesterolemia. It enrolled 244 patients and ran 8 weeks. The primary endpoint was % change in LDL-C. Outcome INCONCLUSIVE (VERIFIED).\n- **PMID:27098970** is an observational study in acute coronary syndrome. The endpoint was 1-year death or recurrent ACS hospitalization. The authors found no significant difference. Outcome INCONCLUSIVE (PARTIAL): no formal non-inferiority test was reported. Duration is about 52 weeks (VERIFIED). Population size is not reported here (see Flags).\n- **PMID:28716156** is a retrospective cross-sectional cohort of 266 patients, switching from Lipitor to Ranbaxy generic atorvastatin. Outcome PASS (PARTIAL): it used Wilcoxon tests with no equivalence test, and HDL was significantly different, favouring the brand.\n- **PMID:22840301** is an observational study of 85 lipid-clinic patients switched from proprietary to generic atorvastatin. Outcome PASS (PARTIAL): the authors found no significant change in efficacy or adverse events, but no formal equivalence test was reported.\n- **PMID:40349283** is a 6-month retrospective cohort of 1,727 patients switched between atorvastatin brands, from Xarator or Sandoz generic to Lipostat. Outcome INCONCLUSIVE (VERIFIED). It is a generic-to-generic switch, so it is not directly a Lipitor-to-generic comparison.\n\n**Flags for the pharmacist**\n- PMID:27098970 population size: the extracted value of 15 was UNSUPPORTED. The abstract describes a propensity-matched cohort of 15,726 patients (7,863 pairs). My one targeted search did not return a confirming number, so I left the size out of the verified evidence. Please check it against the source.\n- The PARTIAL qualifiers above apply to PMID:27098970, PMID:28716156 and PMID:22840301. None of these studies used a formal non-inferiority or equivalence test, so \"PASS\" here means no significant difference found.\n- PMID:28716156 reported a significant HDL difference favouring the brand. Please review it.\n- Only one of the five studies is an RCT. The other four are observational.\n\n**Gaps**\n- The plan's gaps are patent timing, cost analysis, state substitution rules, patient fit and switch strategy. None of these was assessed.\n- I did not extract the other retrieved studies (e.g. PMID:33707972, PMID:40696368).\n- Two retrieved studies describe statin-to-statin therapeutic switches, not brand-to-generic switches (PMID:24417785 and PMID:26589368). I did not use them.\n- I did not extract the trial registry records (NCT numbers).",
+ "totals": {
+  "steps": 14,
+  "actions": 4,
+  "input_tokens": 71276,
+  "output_tokens": 10411,
+  "cost_usd": 0.14776,
+  "seconds": 82.1
+ },
+ "tried_queries": [
+  {
+   "query": "switching from brand LIPITOR to generic atorvastatin: outcomes and adherence",
+   "normalized": "switching from brand lipitor to generic atorvastatin outcomes and adherence",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "plan",
+   "after_step": 5
+  },
+  {
+   "query": "atorvastatin generic substitution bioequivalence clinical outcomes",
+   "normalized": "atorvastatin generic substitution bioequivalence clinical outcomes",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "plan",
+   "after_step": 5
+  },
+  {
+   "query": "switching from LIPITOR to a generic atorvastatin in hypercholesterolemia / dyslipidemia",
+   "normalized": "switching from lipitor to a generic atorvastatin in hypercholesterolemia dyslipidemia",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "indication:lipids",
+   "after_step": 5
+  },
+  {
+   "query": "switching from LIPITOR to a generic atorvastatin in type 2 diabetes",
+   "normalized": "switching from lipitor to a generic atorvastatin in type 2 diabetes",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "indication:t2d",
+   "after_step": 5
+  },
+  {
+   "query": "randomized controlled trial of switching from LIPITOR to a generic atorvastatin",
+   "normalized": "randomized controlled trial of switching from lipitor to a generic atorvastatin",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "design:rct",
+   "after_step": 5
+  },
+  {
+   "query": "real-world cohort or registry of switching from LIPITOR to a generic atorvastatin",
+   "normalized": "real-world cohort or registry of switching from lipitor to a generic atorvastatin",
+   "tool": "gather_evidence",
+   "n_results": 6,
+   "note": "design:real_world",
+   "after_step": 5
+  },
+  {
+   "query": "Clinical outcomes of switching from brand Lipitor to generic atorvastatin",
+   "normalized": "clinical outcomes of switching from brand lipitor to generic atorvastatin",
+   "tool": "extract_and_verify",
+   "n_results": 5,
+   "note": null,
+   "after_step": 8
+  },
+  {
+   "query": "generic atorvastatin versus Lipitor acute coronary syndrome propensity-matched cohort size",
+   "normalized": "generic atorvastatin versus lipitor acute coronary syndrome propensity-matched cohort size",
+   "tool": "search_evidence",
+   "n_results": 3,
+   "note": null,
+   "after_step": 11
+  }
+ ],
+ "checks": [
+  {
+   "check": [
+    "status_in",
+    [
+     "done"
+    ]
+   ],
+   "passed": true,
+   "detail": "status done"
+  },
+  {
+   "check": [
+    "route",
+    "orange_book"
+   ],
+   "passed": true,
+   "detail": "route orange_book"
+  },
+  {
+   "check": [
+    "reg_product",
+    "LIPITOR",
+    "ab_rated_generic",
+    "VERIFIED"
+   ],
+   "passed": true,
+   "detail": "LIPITOR ab_rated_generic: ['VERIFIED']"
+  },
+  {
+   "check": [
+    "studies_min",
+    1
+   ],
+   "passed": true,
+   "detail": "5 studies extracted"
+  }
+ ],
+ "code_passed": true,
+ "author_checks": [],
+ "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+ "session": {
+  "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+  "question": "Switching patients from Lipitor to generic atorvastatin",
+  "status": "done",
+  "resolved": {
+   "path": "small_molecule",
+   "input": "Lipitor",
+   "family": "atorvastatin",
+   "status": "EXACT",
+   "data_as_of": {
+    "orange_book": "2026-10",
+    "purple_book": "2026-10"
+   }
+  },
+  "plan": {
+   "path": "small_molecule",
+   "flags": [],
+   "route": "orange_book",
+   "family": "atorvastatin",
+   "question": "Switching patients from Lipitor to generic atorvastatin",
+   "sections": {
+    "patient_fit": {
+     "how": null,
+     "reason": "No patient factors given: population-level ranking only.",
+     "status": "gap"
+    },
+    "state_rules": {
+     "how": null,
+     "reason": "The state substitution rules table is not loaded yet; deferred to Phase 6.",
+     "status": "gap"
+    },
+    "alternatives": {
+     "how": "resolve_drug (FDA tables)",
+     "status": "done"
+    },
+    "cost_analysis": {
+     "how": null,
+     "reason": "Benchmark prices (CMS ASP, NADAC) are not loaded yet; deferred to Phase 6.",
+     "status": "gap"
+    },
+    "patent_timing": {
+     "how": null,
+     "reason": "Earliest-entry calculation is the Phase 6 calculator; exclusivity dates from the FDA books are listed where available.",
+     "status": "gap"
+    },
+    "switch_strategy": {
+     "how": null,
+     "reason": "The Tree of Thought synthesizer is Phase 8; this run gathers and verifies the evidence only.",
+     "status": "gap"
+    },
+    "clinical_evidence": {
+     "how": "search_evidence, then extract_and_verify",
+     "status": "planned"
+    },
+    "regulatory_status": {
+     "how": "regulatory_status (code, FDA tables)",
+     "status": "planned"
+    }
+   },
+   "reference": "LIPITOR",
+   "data_as_of": {
+    "orange_book": "2026-10",
+    "purple_book": "2026-10"
+   },
+   "references": [
+    "ATORVALIQ",
+    "LIPITOR"
+   ],
+   "exclusivity": [],
+   "indications": [],
+   "alternatives": [
+    {
+     "route": "ORAL",
+     "dosage_form": "TABLET",
+     "anda_products_active": 92,
+     "a_rated_active_products": 92
+    }
+   ],
+   "evidence_queries": [
+    "switching from brand LIPITOR to generic atorvastatin: outcomes and adherence",
+    "atorvastatin generic substitution bioequivalence clinical outcomes"
+   ],
+   "regulatory_checks": [
+    {
+     "product": "LIPITOR",
+     "assertion": "ab_rated_generic",
+     "reference": null
+    }
+   ],
+   "checked_alternatives": [
+    "92 A-rated generic products"
+   ]
+  },
+  "tried_queries": [
+   {
+    "note": "plan",
+    "tool": "gather_evidence",
+    "query": "switching from brand LIPITOR to generic atorvastatin: outcomes and adherence",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from brand lipitor to generic atorvastatin outcomes and adherence"
+   },
+   {
+    "note": "plan",
+    "tool": "gather_evidence",
+    "query": "atorvastatin generic substitution bioequivalence clinical outcomes",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "atorvastatin generic substitution bioequivalence clinical outcomes"
+   },
+   {
+    "note": "indication:lipids",
+    "tool": "gather_evidence",
+    "query": "switching from LIPITOR to a generic atorvastatin in hypercholesterolemia / dyslipidemia",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from lipitor to a generic atorvastatin in hypercholesterolemia dyslipidemia"
+   },
+   {
+    "note": "indication:t2d",
+    "tool": "gather_evidence",
+    "query": "switching from LIPITOR to a generic atorvastatin in type 2 diabetes",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "switching from lipitor to a generic atorvastatin in type 2 diabetes"
+   },
+   {
+    "note": "design:rct",
+    "tool": "gather_evidence",
+    "query": "randomized controlled trial of switching from LIPITOR to a generic atorvastatin",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "randomized controlled trial of switching from lipitor to a generic atorvastatin"
+   },
+   {
+    "note": "design:real_world",
+    "tool": "gather_evidence",
+    "query": "real-world cohort or registry of switching from LIPITOR to a generic atorvastatin",
+    "n_results": 6,
+    "after_step": 5,
+    "normalized": "real-world cohort or registry of switching from lipitor to a generic atorvastatin"
+   },
+   {
+    "note": null,
+    "tool": "extract_and_verify",
+    "query": "Clinical outcomes of switching from brand Lipitor to generic atorvastatin",
+    "n_results": 5,
+    "after_step": 8,
+    "normalized": "clinical outcomes of switching from brand lipitor to generic atorvastatin"
+   },
+   {
+    "note": null,
+    "tool": "search_evidence",
+    "query": "generic atorvastatin versus Lipitor acute coronary syndrome propensity-matched cohort size",
+    "n_results": 3,
+    "after_step": 11,
+    "normalized": "generic atorvastatin versus lipitor acute coronary syndrome propensity-matched cohort size"
+   }
+  ],
+  "evidence": {
+   "PMID:21095484": {
+    "kind": "study",
+    "title": "Efficacy and tolerability of a generic and a branded formulation of atorvastatin 20 mg/d in hypercholesterolemic Korean adults at high risk for cardiovascular disease: a multicenter, prospective, randomized, double-blind, double-dummy clinical trial.",
+    "origin": "stored",
+    "verdicts": {
+     "VERIFIED": 7
+    },
+    "extraction_id": 26
+   },
+   "PMID:22840301": {
+    "kind": "study",
+    "title": "Clinical equivalence of proprietary and generic atorvastatin in lipid clinic patients.",
+    "origin": "new",
+    "verdicts": {
+     "PARTIAL": 1,
+     "VERIFIED": 6
+    },
+    "extraction_id": 47
+   },
+   "PMID:27098970": {
+    "kind": "study",
+    "title": "Comparative Effectiveness of Generic Atorvastatin and Lipitor\u00ae in Patients Hospitalized with an Acute Coronary Syndrome.",
+    "origin": "new",
+    "verdicts": {
+     "PARTIAL": 1,
+     "VERIFIED": 4,
+     "UNSUPPORTED": 1
+    },
+    "extraction_id": 46
+   },
+   "PMID:28716156": {
+    "kind": "study",
+    "title": "Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae) in lowering cholesterol levels: a cross-sectional retrospective cohort study.",
+    "origin": "stored",
+    "verdicts": {
+     "PARTIAL": 2,
+     "VERIFIED": 5
+    },
+    "extraction_id": 15
+   },
+   "PMID:40349283": {
+    "kind": "study",
+    "title": "Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Month Retrospective Cohort, Real-World Study.",
+    "origin": "stored",
+    "verdicts": {
+     "PARTIAL": 1,
+     "VERIFIED": 8
+    },
+    "extraction_id": 16
+   },
+   "regulatory:LIPITOR:ab_rated_generic": {
+    "kind": "regulatory",
+    "as_of": "2026-10",
+    "claim": "LIPITOR has an AB-rated (therapeutically equivalent) generic.",
+    "reason": "92 A-rated prescription generic(s) of ATORVASTATIN CALCIUM are listed.",
+    "status": "VERIFIED"
+   }
+  },
+  "gaps": [
+   {
+    "reason": "Earliest-entry calculation is the Phase 6 calculator; exclusivity dates from the FDA books are listed where available.",
+    "section": "patent_timing"
+   },
+   {
+    "reason": "Benchmark prices (CMS ASP, NADAC) are not loaded yet; deferred to Phase 6.",
+    "section": "cost_analysis"
+   },
+   {
+    "reason": "The state substitution rules table is not loaded yet; deferred to Phase 6.",
+    "section": "state_rules"
+   },
+   {
+    "reason": "No patient factors given: population-level ranking only.",
+    "section": "patient_fit"
+   },
+   {
+    "reason": "The Tree of Thought synthesizer is Phase 8; this run gathers and verifies the evidence only.",
+    "section": "switch_strategy"
+   }
+  ],
+  "limits": {
+   "max_steps": 12,
+   "max_seconds": 240,
+   "max_cost_usd": 1.0,
+   "max_retries_per_action": 3
+  },
+  "totals": {
+   "steps": 14,
+   "actions": 4,
+   "seconds": 82.0,
+   "cost_usd": 0.14776,
+   "input_tokens": 71276,
+   "output_tokens": 10411
+  },
+  "models": {
+   "verifier": null,
+   "extractor": null,
+   "orchestrator": "claude-sonnet-5-5"
+  },
+  "error": null,
+  "created_at": "2026-11-20 04:31:33.313718+00:00",
+  "updated_at": "2026-11-20 04:32:55.352284+00:00",
+  "steps": [
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 1,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "",
+     "thinking": "",
+     "tool_calls": [
+      "resolve_drug"
+     ]
+    },
+    "input_tokens": 3116,
+    "output_tokens": 54,
+    "cost_usd": "0.00677",
+    "ms": 1056,
+    "at": "2026-11-20 04:31:34+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 2,
+    "kind": "action",
+    "tool": "resolve_drug",
+    "args": {
+     "name": "Lipitor"
+    },
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:31:34+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 3,
+    "kind": "observation",
+    "tool": "resolve_drug",
+    "args": null,
+    "summary": {
+     "gaps": [
+      "patent_timing",
+      "cost_analysis",
+      "state_rules",
+      "patient_fit",
+      "switch_strategy"
+     ],
+     "path": "small_molecule",
+     "flags": [],
+     "input": "Lipitor",
+     "route": "orange_book",
+     "family": "atorvastatin",
+     "status": "EXACT",
+     "warnings": [
+      "TE codes and product status come from the Orange Book release of 2026-10. Salt forms are grouped under one active ingredient; check ingredient_strings."
+     ],
+     "reference": "LIPITOR",
+     "data_as_of": {
+      "orange_book": "2026-10",
+      "purple_book": "2026-10"
+     },
+     "alternatives": [
+      {
+       "route": "ORAL",
+       "dosage_form": "TABLET",
+       "anda_products_active": 92,
+       "a_rated_active_products": 92
+      }
+     ],
+     "regulatory_note": "planned checks, run by code from the FDA tables",
+     "evidence_queries": [
+      "switching from brand LIPITOR to generic atorvastatin: outcomes and adherence",
+      "atorvastatin generic substitution bioequivalence clinical outcomes"
+     ],
+     "regulatory_results": [
+      {
+       "as_of": "2026-10",
+       "claim": "LIPITOR has an AB-rated (therapeutically equivalent) generic.",
+       "status": "VERIFIED"
+      }
+     ],
+     "other_351a_products": [],
+     "checked_alternatives": [
+      "92 A-rated generic products"
+     ]
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 3544,
+    "at": "2026-11-20 04:31:38+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 4,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "",
+     "thinking": "",
+     "tool_calls": [
+      "gather_evidence"
+     ]
+    },
+    "input_tokens": 3624,
+    "output_tokens": 29,
+    "cost_usd": "0.00754",
+    "ms": 921,
+    "at": "2026-11-20 04:31:39+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 5,
+    "kind": "action",
+    "tool": "gather_evidence",
+    "args": {},
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:31:39+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 6,
+    "kind": "observation",
+    "tool": "gather_evidence",
+    "args": null,
+    "summary": {
+     "next": "pick up to 5 studies (mix of designs and indications) and call extract_and_verify with study_ids; search_evidence for anything still missing",
+     "family": "atorvastatin",
+     "status": "OK",
+     "queries": [
+      {
+       "n": 6,
+       "why": "plan",
+       "query": "switching from brand LIPITOR to generic atorvastatin: outcomes and adherence"
+      },
+      {
+       "n": 6,
+       "why": "plan",
+       "query": "atorvastatin generic substitution bioequivalence clinical outcomes"
+      },
+      {
+       "n": 6,
+       "why": "indication:lipids",
+       "query": "switching from LIPITOR to a generic atorvastatin in hypercholesterolemia / dyslipidemia"
+      },
+      {
+       "n": 6,
+       "why": "indication:t2d",
+       "query": "switching from LIPITOR to a generic atorvastatin in type 2 diabetes"
+      },
+      {
+       "n": 6,
+       "why": "design:rct",
+       "query": "randomized controlled trial of switching from LIPITOR to a generic atorvastatin"
+      },
+      {
+       "n": 6,
+       "why": "design:real_world",
+       "query": "real-world cohort or registry of switching from LIPITOR to a generic atorvastatin"
+      }
+     ],
+     "coverage": {
+      "by_design": {
+       "rct": 2,
+       "other": 9
+      },
+      "by_indication": {
+       "t2d": 1,
+       "lipids": 6,
+       "diabetes": 2
+      },
+      "indications_without_studies": []
+     },
+     "documents": [
+      {
+       "id": "PMID:24417785",
+       "design": "other",
+       "found_by": [
+        "plan",
+        "indication:lipids",
+        "indication:t2d",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "PMID:40349283",
+       "design": "other",
+       "found_by": [
+        "plan",
+        "indication:lipids",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:23064180",
+       "design": "other",
+       "found_by": [
+        "plan",
+        "indication:lipids",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:19344292",
+       "design": "other",
+       "found_by": [
+        "plan",
+        "plan"
+       ]
+      },
+      {
+       "id": "PMID:28716156",
+       "design": "other",
+       "found_by": [
+        "indication:lipids",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:33707972",
+       "design": "other",
+       "found_by": [
+        "indication:lipids",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:22840301",
+       "design": "other",
+       "found_by": [
+        "plan",
+        "design:real_world"
+       ]
+      },
+      {
+       "id": "PMID:21095484",
+       "design": "rct",
+       "found_by": [
+        "plan",
+        "design:rct"
+       ]
+      },
+      {
+       "id": "PMID:27098970",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "NCT00782184",
+       "design": "trial",
+       "found_by": [
+        "design:rct"
+       ]
+      },
+      {
+       "id": "NCT07235189",
+       "design": "trial",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "NCT00862251",
+       "design": "trial",
+       "found_by": [
+        "indication:t2d"
+       ]
+      },
+      {
+       "id": "PMID:40696368",
+       "design": "other",
+       "found_by": [
+        "plan"
+       ]
+      },
+      {
+       "id": "PMID:26589368",
+       "design": "rct",
+       "found_by": [
+        "indication:t2d"
+       ]
+      },
+      {
+       "id": "NCT00651378",
+       "design": "trial",
+       "found_by": [
+        "design:rct"
+       ]
+      }
+     ],
+     "n_documents": 15
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 29129,
+    "at": "2026-11-20 04:32:08+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 7,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "",
+     "thinking": "",
+     "tool_calls": [
+      "extract_and_verify"
+     ]
+    },
+    "input_tokens": 6072,
+    "output_tokens": 143,
+    "cost_usd": "0.01357",
+    "ms": 1595,
+    "at": "2026-11-20 04:32:10+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 8,
+    "kind": "action",
+    "tool": "extract_and_verify",
+    "args": {
+     "question": "Clinical outcomes of switching from brand Lipitor to generic atorvastatin",
+     "study_ids": [
+      "PMID:21095484",
+      "PMID:27098970",
+      "PMID:28716156",
+      "PMID:40349283",
+      "PMID:22840301"
+     ]
+    },
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:32:10+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 9,
+    "kind": "observation",
+    "tool": "extract_and_verify",
+    "args": null,
+    "summary": {
+     "status": "OK",
+     "skipped": 0,
+     "studies": [
+      {
+       "study": "PMID:21095484",
+       "origin": "stored",
+       "verdicts": {
+        "VERIFIED": 7
+       }
+      },
+      {
+       "study": "PMID:27098970",
+       "origin": "new",
+       "verdicts": {
+        "PARTIAL": 1,
+        "VERIFIED": 4,
+        "UNSUPPORTED": 1
+       }
+      },
+      {
+       "study": "PMID:28716156",
+       "origin": "stored",
+       "verdicts": {
+        "PARTIAL": 2,
+        "VERIFIED": 5
+       }
+      },
+      {
+       "study": "PMID:40349283",
+       "origin": "stored",
+       "verdicts": {
+        "PARTIAL": 1,
+        "VERIFIED": 8
+       }
+      },
+      {
+       "study": "PMID:22840301",
+       "origin": "new",
+       "verdicts": {
+        "PARTIAL": 1,
+        "VERIFIED": 6
+       }
+      }
+     ],
+     "cost_usd": 0.0698,
+     "question": "Clinical outcomes of switching from brand Lipitor to generic atorvastatin",
+     "n_studies": 5,
+     "send_backs": [
+      {
+       "field": "population_size",
+       "study": "PMID:27098970",
+       "reason": "The claim gives 15 patients, but the abstract's number is 15 726 patients (7863 matched pairs) in a propensity-matched cohort, not a 15-patient switching comparison. The claim value is not supported.",
+       "status": "UNSUPPORTED",
+       "next_action": "retrieve_more_or_drop"
+      }
+     ]
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 28126,
+    "at": "2026-11-20 04:32:39+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 10,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "",
+     "thinking": "",
+     "tool_calls": [
+      "search_evidence"
+     ]
+    },
+    "input_tokens": 8862,
+    "output_tokens": 170,
+    "cost_usd": "0.01942",
+    "ms": 1813,
+    "at": "2026-11-20 04:32:41+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 11,
+    "kind": "action",
+    "tool": "search_evidence",
+    "args": {
+     "k": 3,
+     "query": "generic atorvastatin versus Lipitor acute coronary syndrome propensity-matched cohort size"
+    },
+    "summary": null,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:32:41+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 12,
+    "kind": "observation",
+    "tool": "search_evidence",
+    "args": null,
+    "summary": {
+     "n": 3,
+     "query": "generic atorvastatin versus Lipitor acute coronary syndrome propensity-matched cohort size",
+     "status": "OK",
+     "results": [
+      {
+       "id": "PMID:27098970",
+       "rank": 1,
+       "design": "other"
+      },
+      {
+       "id": "PMID:40696368",
+       "rank": 2,
+       "design": "other"
+      },
+      {
+       "id": "PMID:41311562",
+       "rank": 3,
+       "design": "other"
+      }
+     ],
+     "families": [
+      "atorvastatin"
+     ]
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 4746,
+    "at": "2026-11-20 04:32:46+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 13,
+    "kind": "thought",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "text": "**Drug and route**\nLipitor (atorvastatin) is a small molecule, so it falls under the Orange Book route. The reference product is LIPITOR, an oral tablet.\n\n**Regulatory status**\n- LIPITOR has an AB-rated (therapeutically equivalent) generic. Status: VERIFIED (FDA Orange Book 2026-10).\n- There are 92 active A-rated generic tablet products (FDA Orange Book 2026-10).\n\n**Clinical switching evidence**\nEach study's outcome label is shown with its verdict.\n- **PMID:21095484** is an RCT of generic vs brand atorvastatin 20 mg in Korean adults with hypercholesterolemia. It enrolled 244 patients and ran 8 weeks. The primary endpoint was % change in LDL-C. Outcome INCONCLUSIVE (VERIFIED).\n- **PMID:27098970** is an observational study in acute coronary syndrome. The endpoint was 1-year death or recurrent ACS hospitalization. The authors found no significant difference. Outcome INCONCLUSIVE (PARTIAL): no formal non-inferiority test was reported. Duration is about 52 weeks (VERIFIED). Population size is not reported here (see Flags).\n- **PMID:28716156** is a retrospective cross-sectional cohort of 266 patients, switching from Lipitor to Ranbaxy generic atorvastatin. Outcome PASS (PARTIAL): it used Wilcoxon tests with no equivalence test, and HDL was significantly different, favouring the brand.\n- **PMID:22840301** is an observational study of 85 lipid-clinic patients switched from proprietary to generic atorvastatin. Outcome PASS (PARTIAL): the authors found no significant change in efficacy",
+     "thinking": "",
+     "tool_calls": []
+    },
+    "input_tokens": 9464,
+    "output_tokens": 1173,
+    "cost_usd": "0.03066",
+    "ms": 8518,
+    "at": "2026-11-20 04:32:54+00:00"
+   },
+   {
+    "session_id": "e08c47cf-1071-4ad3-8f69-a7454ab77292",
+    "step_no": 14,
+    "kind": "system",
+    "tool": null,
+    "args": null,
+    "summary": {
+     "status": "done",
+     "final_answer": "**Drug and route**\nLipitor (atorvastatin) is a small molecule, so it falls under the Orange Book route. The reference product is LIPITOR, an oral tablet.\n\n**Regulatory status**\n- LIPITOR has an AB-rated (therapeutically equivalent) generic. Status: VERIFIED (FDA Orange Book 2026-10).\n- There are 92 active A-rated generic tablet products (FDA Orange Book 2026-10).\n\n**Clinical switching evidence**\nEach study's outcome label is shown with its verdict.\n- **PMID:21095484** is an RCT of generic vs brand atorvastatin 20 mg in Korean adults with hypercholesterolemia. It enrolled 244 patients and ran 8 weeks. The primary endpoint was % change in LDL-C. Outcome INCONCLUSIVE (VERIFIED).\n- **PMID:27098970** is an observational study in acute coronary syndrome. The endpoint was 1-year death or recurrent ACS hospitalization. The authors found no significant difference. Outcome INCONCLUSIVE (PARTIAL): no formal non-inferiority test was reported. Duration is about 52 weeks (VERIFIED). Population size is not reported here (see Flags).\n- **PMID:28716156** is a retrospective cross-sectional cohort of 266 patients, switching from Lipitor to Ranbaxy generic atorvastatin. Outcome PASS (PARTIAL): it used Wilcoxon tests with no equivalence test, and HDL was significantly different, favouring the brand.\n- **PMID:22840301** is an observational study of 85 lipid-clinic patients switched from proprietary to generic atorvastatin. Outcome PASS (PARTIAL): the authors found no significant change in efficacy or adverse events, but no formal equivalence test was reported.\n- **PMID:40349283** is a 6-month retrospective cohort of 1,727 patients switched between atorvastatin brands, from Xarator or Sandoz generic to Lipostat. Outcome INCONCLUSIVE (VERIFIED). It is a generic-to-generic switch, so it is not directly a Lipitor-to-generic comparison.\n\n**Flags for the pharmacist**\n- PMID:27098970 population size: the extracted value of 15 was UNSUPPORTED. The abstract describes a propensity-matched cohort of 15,726 patients (7,863 pairs). My one targeted search did not return a confirming number, so I left the size out of the verified evidence. Please check it against the source.\n- The PARTIAL qualifiers above apply to PMID:27098970, PMID:28716156 and PMID:22840301. None of these studies used a formal non-inferiority or equivalence test, so \"PASS\" here means no significant difference found.\n- PMID:28716156 reported a significant HDL difference favouring the brand. Please review it.\n- Only one of the five studies is an RCT. The other four are observational.\n\n**Gaps**\n- The plan's gaps are patent timing, cost analysis, state substitution rules, patient fit and switch strategy. None of these was assessed.\n- I did not extract the other retrieved studies (e.g. PMID:33707972, PMID:40696368).\n- Two retrieved studies describe statin-to-statin therapeutic switches, not brand-to-generic switches (PMID:24417785 and PMID:26589368). I did not use them.\n- I did not extract the trial registry records (NCT numbers)."
+    },
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": "0.00000",
+    "ms": 0,
+    "at": "2026-11-20 04:32:55+00:00"
+   }
+  ]
+ }
+}

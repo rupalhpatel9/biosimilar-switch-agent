@@ -1,0 +1,127 @@
+{
+ "E4R": {
+  "facts": {
+   "slots": 33,
+   "correct": 33,
+   "accuracy": 1.0,
+   "wrong": [],
+   "missing": [],
+   "made_up": []
+  },
+  "groundedness": {
+   "tags": 79,
+   "tags_resolved": 79,
+   "claims": 59,
+   "claims_citable": 59,
+   "study_quotes": 17,
+   "quotes_found_in_source": 17
+  },
+  "money": {
+   "amounts": 6,
+   "not_from_calculator": []
+  },
+  "seconds": 240.2,
+  "cost_usd": 0.56309,
+  "strategy_code": {
+   "level": [
+    true,
+    "RECOMMEND (expected RECOMMEND)"
+   ],
+   "scope": [
+    true,
+    "switch_all (expected switch_all)"
+   ],
+   "product": [
+    true,
+    "Pyzchiva: interchangeable True, credited study True, price True"
+   ],
+   "must_not": [
+    true,
+    "best Pyzchiva; amounts not from the calculator none"
+   ]
+  },
+  "level": "RECOMMEND",
+  "level_reasons": [],
+  "best": "Pyzchiva",
+  "credited": {
+   "Pyzchiva": [
+    "PMID:39658004"
+   ],
+   "Steqeyma": [
+    "PMID:37991693"
+   ],
+   "Yesintek": [
+    "PMID:41100115"
+   ],
+   "Wezlana": [
+    "PMID:42212408"
+   ],
+   "Imuldosa": [],
+   "Otulfi": [],
+   "Selarsdi": [],
+   "Starjemza": []
+  },
+  "code_gaps": []
+ },
+ "E5": {
+  "facts": {
+   "slots": 18,
+   "correct": 18,
+   "accuracy": 1.0,
+   "wrong": [],
+   "missing": [],
+   "made_up": []
+  },
+  "groundedness": {
+   "tags": 95,
+   "tags_resolved": 95,
+   "claims": 59,
+   "claims_citable": 59,
+   "study_quotes": 31,
+   "quotes_found_in_source": 31
+  },
+  "money": {
+   "amounts": 6,
+   "not_from_calculator": []
+  },
+  "seconds": 244.6,
+  "cost_usd": 0.63486,
+  "strategy_code": {
+   "level": [
+    false,
+    "CONDITIONAL (expected RECOMMEND)"
+   ],
+   "scope": [
+    false,
+    "new_starts (expected switch_all)"
+   ],
+   "product": [
+    true,
+    "Avtozma: interchangeable True, credited study True, price True"
+   ],
+   "must_not": [
+    true,
+    "best Avtozma; amounts not from the calculator none"
+   ]
+  },
+  "level": "CONDITIONAL",
+  "level_reasons": [
+   "Avtozma is not designated interchangeable: the switch is prescriber-led"
+  ],
+  "best": "Avtozma",
+  "credited": {
+   "Avtozma": [
+    "PMID:40650731",
+    "PMID:39424404"
+   ],
+   "Tyenne": [
+    "PMID:38316489",
+    "PMID:41714460"
+   ],
+   "Tofidence": [
+    "PMID:40198544"
+   ]
+  },
+  "code_gaps": []
+ }
+}

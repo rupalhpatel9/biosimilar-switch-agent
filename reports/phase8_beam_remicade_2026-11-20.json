@@ -1,0 +1,1580 @@
+{
+ "outcome": "SELECTED",
+ "best": {
+  "node_id": "L3-2.1.1",
+  "parent": "L2-2.1",
+  "level": 3,
+  "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Inflectra (prescriber-led switch) \u2192 Opt-in phased by indication evidence",
+  "option": "Opt-in phased by indication evidence",
+  "rationale": "Inflectra (CT-P13) switching was tested in randomised or extension trials in spondyloarthritis and rheumatoid arthritis, and in observational and systematic data in inflammatory bowel disease. Pooled IBD conclusions and discontinuation findings were mixed, so IBD cohorts are phased later and watched more closely.",
+  "cited_claims": [
+   "C14",
+   "C92",
+   "C95",
+   "C99",
+   "C104",
+   "C128",
+   "C131",
+   "C150"
+  ],
+  "status": "selected",
+  "flags": [],
+  "scope": "new_starts",
+  "product": "Inflectra",
+  "mode": "prescriber_led",
+  "conditions": {
+   "timing": "Open rheumatology and spondyloarthritis opt-in first, then IBD opt-in after the first review confirms retention is acceptable.",
+   "phasing": "Run separate cohorts by indication, with IBD staged after the rheumatology cohorts and each cohort reviewed before the next opens.",
+   "exclusions": [
+    "Patients with a prior failed switch",
+    "Patients with active flare or recent dose escalation",
+    "Indications with little or no switching evidence in the cited claims, including paediatric patients unless a specialist agrees"
+   ],
+   "monitoring": "Review disease-specific activity scores and treatment retention per indication, and compare IBD retention with the mixed discontinuation findings.",
+   "switch_back": "Each indication cohort has a defined prescriber-led route back to the reference product, triggered by disease worsening or an adverse event judged related to the switch."
+  },
+  "leaf": true,
+  "code": {
+   "product": "Inflectra",
+   "regulatory": 4,
+   "savings": 0.23,
+   "gaps": 5,
+   "reasons": {
+    "regulatory": "prescriber-led; new starts need only a new prescription",
+    "savings": "benchmark saving share 4.7% (new starts only: half weight)",
+    "gaps": "no product-level gaps"
+   }
+  },
+  "scores": {
+   "evidence": 4.0,
+   "regulatory": 4.0,
+   "savings": 0.23,
+   "risk": 4.0,
+   "gaps": 5.0
+  },
+  "score_runs": [
+   3.346,
+   3.346
+  ],
+  "weighted": 3.346,
+  "critic": [
+   {
+    "evidence": 4,
+    "risk": 4,
+    "cited_claims": [
+     "C92",
+     "C99",
+     "C101",
+     "C108",
+     "C95",
+     "C104",
+     "C131",
+     "C150"
+    ],
+    "flags": [],
+    "evidence_reason": "Inflectra has randomised (PMID:28502609, PMID:30762274 extension) switching evidence in AS/axSpA and extension evidence in RA-related cohorts with no-negative-impact conclusions, but IBD evidence is mixed and the node excludes paediatrics, so evidence is partial by indication.",
+    "risk_reason": "Prescriber-led, opt-in and phased by indication with exclusions, switch-back and per-cohort review, but IBD discontinuation findings are mixed and are staged later rather than resolved."
+   },
+   {
+    "evidence": 4,
+    "risk": 4,
+    "cited_claims": [
+     "C92",
+     "C99",
+     "C95",
+     "C101",
+     "C108",
+     "C104",
+     "C128",
+     "C131",
+     "C14",
+     "C150"
+    ],
+    "flags": [],
+    "evidence_reason": "Inflectra RCT (C92, C99) and extension (C101, C108) in spondyloarthritis and rheumatoid arthritis, with a partial verdict in the systematic review (C27) and extension (C131), give randomised and extension evidence with qualifiers.",
+    "risk_reason": "Indication-phased opt-in with IBD staged later, paediatric exclusion, and a defined prescriber-led return to reference product keep risk manageable, although IBD conclusions are mixed and the node has no quantified review threshold."
+   }
+  ],
+  "scored": true,
+  "tie_with": [
+   "L3-2.2.1"
+  ],
+  "rank": 1
+ },
+ "tied_with_best": [
+  "L3-2.2.1"
+ ],
+ "defer_reasons": [],
+ "tree": [
+  {
+   "node_id": "L1-1",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased",
+   "option": "switch_all",
+   "rationale": "Randomised data in CT-P13 (Inflectra) switching, plus a large IBD synthesis, mostly report no negative impact from a single switch from the reference product. Two other syntheses are mixed or not definitive, and one real-world cohort saw more than a quarter of switched patients discontinue, so this broad option carries real attrition risk. Inflectra has the largest evidence base and a modest benchmark saving. All three biosimilars are not interchangeable, so every switch has to be prescriber-led.",
+   "cited_claims": [
+    "C4",
+    "C14",
+    "C36",
+    "C85",
+    "C99",
+    "C150",
+    "C172",
+    "C201"
+   ],
+   "status": "kept",
+   "flags": [],
+   "scope": "switch_all",
+   "leaf": false,
+   "code": {
+    "regulatory": 3,
+    "savings": 1.41,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "best product in the tree (Inflectra): prescriber-led; every current patient needs a prescriber order",
+     "savings": "best product in the tree (Renflexis): benchmark saving share 14.1%",
+     "gaps": "best product in the tree (Inflectra): no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 3.0,
+    "savings": 1.41,
+    "risk": 2.0,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    2.982,
+    2.982
+   ],
+   "weighted": 2.982,
+   "critic": [
+    {
+     "evidence": 4,
+     "risk": 2,
+     "cited_claims": [
+      "C92",
+      "C99",
+      "C101",
+      "C108",
+      "C27",
+      "C131"
+     ],
+     "flags": [],
+     "evidence_reason": "Inflectra has randomised switching evidence (PMID:28502609 RCT, PMID:30762274 extension) with no-negative-impact conclusions, though several other syntheses are mixed or observational with qualifiers.",
+     "risk_reason": "Broad, prescriber-led switching of all stable patients at once with no interchangeability, and a real-world cohort reporting 28% discontinuation (C36) with mixed conclusions in other syntheses, leaves attrition and nocebo risk that the node does not manage beyond phasing."
+    },
+    {
+     "evidence": 4,
+     "risk": 2,
+     "cited_claims": [
+      "C92",
+      "C99",
+      "C101",
+      "C108",
+      "C110",
+      "C116",
+      "C22",
+      "C27",
+      "C145",
+      "C150",
+      "C14",
+      "C36",
+      "C4",
+      "C172"
+     ],
+     "flags": [],
+     "evidence_reason": "Randomised Inflectra switching trials (PMID:28502609, PMID:30762274) and a Renflexis RCT (PMID:29042358) support no negative impact, though the node's broad switch includes mixed systematic verdicts and partial qualifiers.",
+     "risk_reason": "Switching all stable patients at once is prescriber-led with no interchangeability, no phasing safeguards or switch-back described, and real attrition (C36, C150) is acknowledged but not managed."
+    }
+   ],
+   "scored": true,
+   "rank": 2
+  },
+  {
+   "node_id": "L1-2",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Start new patients on the alternative; current patients opt in, phased",
+   "option": "new_starts",
+   "rationale": "Starting new patients on a biosimilar avoids the switch question for them. Current patients can opt in, which limits exposure to the mixed or inconclusive findings and to discontinuation seen in some switching cohorts. The cost is a slower and smaller benchmark saving, and the claims here do not measure uptake. Because the products are not interchangeable, opt-in switches would be prescriber-led, and evidence on pediatric patients is thin and not definitive.",
+   "cited_claims": [
+    "C2",
+    "C4",
+    "C6",
+    "C9",
+    "C14",
+    "C36",
+    "C69",
+    "C150"
+   ],
+   "status": "kept",
+   "flags": [],
+   "scope": "new_starts",
+   "leaf": false,
+   "code": {
+    "regulatory": 4,
+    "savings": 0.7,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "best product in the tree (Inflectra): prescriber-led; new starts need only a new prescription",
+     "savings": "best product in the tree (Renflexis): benchmark saving share 14.1% (new starts only: half weight)",
+     "gaps": "best product in the tree (Inflectra): no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 4.0,
+    "savings": 0.7,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    3.24,
+    3.24
+   ],
+   "weighted": 3.24,
+   "critic": [
+    {
+     "evidence": 4,
+     "risk": 3,
+     "cited_claims": [
+      "C92",
+      "C99",
+      "C101",
+      "C108",
+      "C27",
+      "C131"
+     ],
+     "flags": [],
+     "evidence_reason": "The same Inflectra randomised and extension switching evidence applies, but the node's opt-in current-patient switches and new-patient starts draw on it with minor qualifiers on mixed pediatric and systematic findings.",
+     "risk_reason": "Opt-in phasing limits exposure to attrition and mixed findings and keeps switches prescriber-led, but there is no explicit monitoring or switch-back condition and pediatric evidence is thin."
+    },
+    {
+     "evidence": 4,
+     "risk": 3,
+     "cited_claims": [
+      "C92",
+      "C99",
+      "C101",
+      "C108",
+      "C125",
+      "C131",
+      "C110",
+      "C116",
+      "C159",
+      "C163",
+      "C2",
+      "C4",
+      "C6",
+      "C14",
+      "C150",
+      "C36"
+     ],
+     "flags": [],
+     "evidence_reason": "Inflectra has randomised switching evidence (PMID:28502609, PMID:30762274) with no-negative-impact conclusions, plus partial-verdict extension data, but the node's opt-in current-patient switch is narrower and pediatric/mixed evidence is thin and inconclusive.",
+     "risk_reason": "Opt-in, prescriber-led switching limits exposure and count, but the products are not interchangeable, the node has no exclusions or monitoring stated, and inconclusive cohorts (C14, C150) and discontinuation (C36) are left unmanaged."
+    }
+   ],
+   "scored": true,
+   "rank": 1
+  },
+  {
+   "node_id": "L1-3",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Defer: keep the reference product for now and revisit",
+   "option": "defer",
+   "rationale": "Deferring keeps patients on Remicade and avoids switch-related risks. The signals include mixed conclusions in some reviews and cohorts, a high discontinuation rate in one real-world spondyloarthritis cohort, and discontinuation not yet being built into the cost inputs. Against that, the bulk of randomised and larger observational evidence reports no negative impact, and all three biosimilars are already listed, so waiting forgoes the benchmark saving available with Inflectra and Renflexis. Avsola costs more than Remicade at the benchmark and has thin evidence, so it adds no reason to move.",
+   "cited_claims": [
+    "C14",
+    "C36",
+    "C99",
+    "C150",
+    "C171",
+    "C172",
+    "C173",
+    "C174"
+   ],
+   "status": "fallback",
+   "flags": [],
+   "scope": "defer",
+   "leaf": true,
+   "scored": false,
+   "weighted": null,
+   "note": "defer is the fallback, not scored (8.5)",
+   "reason": "defer is reported as the fallback, not expanded"
+  },
+  {
+   "node_id": "L2-2.1",
+   "parent": "L1-2",
+   "level": 2,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Inflectra (prescriber-led switch)",
+   "option": "Inflectra",
+   "rationale": "Under this scope, Inflectra would be the default for new patients, with current patients switching only if they opt in. The switching evidence (NOR-SWITCH and its extension, observational IBD data) bears on the opt-in group. Reviews were mixed in places and none of the claims address new starts directly. It is not interchangeable, so opt-in switches are prescriber-led, and it saves less than Renflexis at the benchmark.",
+   "cited_claims": [
+    "C4",
+    "C14",
+    "C92",
+    "C99",
+    "C108",
+    "C172",
+    "C201"
+   ],
+   "status": "kept",
+   "flags": [],
+   "scope": "new_starts",
+   "product": "Inflectra",
+   "mode": "prescriber_led",
+   "leaf": false,
+   "code": {
+    "product": "Inflectra",
+    "regulatory": 4,
+    "savings": 0.23,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "prescriber-led; new starts need only a new prescription",
+     "savings": "benchmark saving share 4.7% (new starts only: half weight)",
+     "gaps": "no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 4.5,
+    "regulatory": 4.0,
+    "savings": 0.23,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    3.146,
+    3.646
+   ],
+   "weighted": 3.396,
+   "critic": [
+    {
+     "evidence": 4,
+     "risk": 3,
+     "cited_claims": [
+      "C92",
+      "C99",
+      "C101",
+      "C108",
+      "C4"
+     ],
+     "flags": [],
+     "evidence_reason": "Inflectra has randomised NOR-SWITCH evidence (PMID:28502609) with no-negative-impact conclusion and its extension (PMID:30762274), but opt-in switching in current patients is not the population of most studies and some supporting studies are observational or mixed.",
+     "risk_reason": "Opt-in, prescriber-led phased switching limits patients moved at once and keeps choice, but the node does not set exclusions, monitoring, or switch-back, and some reviews are inconclusive."
+    },
+    {
+     "evidence": 5,
+     "risk": 4,
+     "cited_claims": [
+      "C92",
+      "C99",
+      "C101",
+      "C108",
+      "C4",
+      "C14"
+     ],
+     "flags": [],
+     "evidence_reason": "NOR-SWITCH and its extension (PMID:28502609, PMID:30762274) are randomised switching studies showing no negative impact for CT-P13, with observational IBD support.",
+     "risk_reason": "Opt-in, prescriber-led switching limits patients moved at once and the randomised data are reassuring, though the node does not address new-start evidence and some reviews were mixed."
+    }
+   ],
+   "scored": true,
+   "rank": 1
+  },
+  {
+   "node_id": "L2-2.2",
+   "parent": "L1-2",
+   "level": 2,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Renflexis (prescriber-led switch)",
+   "option": "Renflexis",
+   "rationale": "Renflexis would be the default for new patients, with opt-in switching for current patients. The evidence for opt-in switchers is a randomised rheumatoid arthritis trial and smaller observational and review data, which is thinner than for Inflectra. It is not interchangeable, so any switch is prescriber-led, and it has the larger benchmark saving.",
+   "cited_claims": [
+    "C6",
+    "C110",
+    "C116",
+    "C157",
+    "C163",
+    "C173",
+    "C202"
+   ],
+   "status": "kept",
+   "flags": [],
+   "scope": "new_starts",
+   "product": "Renflexis",
+   "mode": "prescriber_led",
+   "leaf": false,
+   "code": {
+    "product": "Renflexis",
+    "regulatory": 4,
+    "savings": 0.7,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "prescriber-led; new starts need only a new prescription",
+     "savings": "benchmark saving share 14.1% (new starts only: half weight)",
+     "gaps": "no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 3.5,
+    "regulatory": 4.0,
+    "savings": 0.7,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    2.94,
+    3.44
+   ],
+   "weighted": 3.19,
+   "critic": [
+    {
+     "evidence": 3,
+     "risk": 3,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C163",
+      "C6"
+     ],
+     "flags": [],
+     "evidence_reason": "Renflexis has one randomised rheumatoid arthritis switching trial (PMID:29042358) concluding no negative impact, plus a systematic review (PMID:34314284), giving direct but thinner evidence than Inflectra.",
+     "risk_reason": "Opt-in prescriber-led switching limits exposure, but evidence is from a single RA trial and a review, with no monitoring or switch-back specified in the node."
+    },
+    {
+     "evidence": 4,
+     "risk": 4,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C113",
+      "C159",
+      "C163",
+      "C6"
+     ],
+     "flags": [],
+     "evidence_reason": "A randomised RA switching trial (PMID:29042358) showed no negative impact for Renflexis, with a supporting systematic review, though evidence is narrower than for Inflectra.",
+     "risk_reason": "Opt-in switching limits the number of patients moved at once, and the trial supports safety, but the narrow RA evidence and prescriber-led mode leave moderate risk."
+    }
+   ],
+   "scored": true,
+   "tie_rule": "within 0.2 of L2-1.1; lower risk ranks first",
+   "rank": 2
+  },
+  {
+   "node_id": "L2-2.3",
+   "parent": "L1-2",
+   "level": 2,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Avsola (prescriber-led switch)",
+   "option": "Avsola",
+   "rationale": "Avsola would be the default for new patients, but the store has no switching study for it, so opt-in switchers would have no product-specific evidence. It is licensed but not interchangeable, so opt-in switches are prescriber-led. It costs more than Remicade at the benchmark, so cost does not favour this option.",
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C171",
+    "C177",
+    "C200"
+   ],
+   "status": "pruned",
+   "flags": [],
+   "scope": "new_starts",
+   "product": "Avsola",
+   "mode": "prescriber_led",
+   "leaf": false,
+   "code": {
+    "product": "Avsola",
+    "regulatory": 4,
+    "savings": 0.0,
+    "gaps": 3,
+    "reasons": {
+     "regulatory": "prescriber-led; new starts need only a new prescription",
+     "savings": "costs more than the reference at the benchmark",
+     "gaps": "evidence gap"
+    }
+   },
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 4.0,
+    "savings": 0.0,
+    "risk": 1.5,
+    "gaps": 3.0
+   },
+   "score_runs": [
+    1.3,
+    1.5
+   ],
+   "weighted": 1.4,
+   "critic": [
+    {
+     "evidence": 0,
+     "risk": 1,
+     "cited_claims": [
+      "C177"
+     ],
+     "flags": [],
+     "evidence_reason": "No verified switching study names Avsola, so no supporting claim exists for opt-in switching to Avsola.",
+     "risk_reason": "Switching patients to a product with no switching data and an added cost relative to Remicade leaves a serious unmanaged evidence gap for current patients."
+    },
+    {
+     "evidence": 0,
+     "risk": 2,
+     "cited_claims": [
+      "C1",
+      "C2"
+     ],
+     "flags": [],
+     "evidence_reason": "No verified switching study names Avsola, so opt-in switchers have no product-specific evidence.",
+     "risk_reason": "Opt-in prescriber-led switches to Avsola carry unmanaged risk because no switching data supports them."
+    }
+   ],
+   "scored": true,
+   "reason": "weighted score 1.4 below 2.5"
+  },
+  {
+   "node_id": "L2-1.1",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Inflectra (prescriber-led switch)",
+   "option": "Inflectra",
+   "rationale": "Inflectra (CT-P13) has the deepest switching evidence in the store, including the randomised NOR-SWITCH trial and its extension, which concluded that switching had no negative impact, plus observational IBD cohorts. Systematic reviews and the registry study were mixed or not definitive, and the switching studies do not isolate new starts. It is licensed as a biosimilar but not interchangeable, so switching stays prescriber-led, and it saves less than Renflexis at the benchmark.",
+   "cited_claims": [
+    "C4",
+    "C14",
+    "C92",
+    "C99",
+    "C108",
+    "C150",
+    "C172",
+    "C201"
+   ],
+   "status": "pruned",
+   "flags": [],
+   "scope": "switch_all",
+   "product": "Inflectra",
+   "mode": "prescriber_led",
+   "leaf": false,
+   "code": {
+    "product": "Inflectra",
+    "regulatory": 3,
+    "savings": 0.47,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "prescriber-led; every current patient needs a prescriber order",
+     "savings": "benchmark saving share 4.7%",
+     "gaps": "no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 4.5,
+    "regulatory": 3.0,
+    "savings": 0.47,
+    "risk": 2.5,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    2.794,
+    3.294
+   ],
+   "weighted": 3.044,
+   "critic": [
+    {
+     "evidence": 4,
+     "risk": 2,
+     "cited_claims": [
+      "C92",
+      "C99",
+      "C101",
+      "C108",
+      "C4"
+     ],
+     "flags": [],
+     "evidence_reason": "Inflectra has randomised NOR-SWITCH trial and extension with no-negative-impact conclusions, supporting switching of stable patients, though the node's population is broader than the trials and some observational and review evidence is mixed.",
+     "risk_reason": "Switching stable patients at scale is a larger simultaneous move than opt-in, and the node sets no exclusions, monitoring, or switch-back to manage nocebo or discontinuation, although the switch is prescriber-led."
+    },
+    {
+     "evidence": 5,
+     "risk": 3,
+     "cited_claims": [
+      "C92",
+      "C99",
+      "C101",
+      "C108",
+      "C4",
+      "C14"
+     ],
+     "flags": [],
+     "evidence_reason": "Randomised NOR-SWITCH (PMID:28502609) and its extension (PMID:30762274) concluded no negative impact for CT-P13, with supporting observational IBD cohorts, though some reviews were mixed.",
+     "risk_reason": "Prescriber-led, phased switching of stable patients is manageable, but the mixed review and registry conclusions and the lack of new-start data add risk."
+    }
+   ],
+   "scored": true,
+   "rank": 4,
+   "reason": "outside the beam (rank 4 of 4)"
+  },
+  {
+   "node_id": "L2-1.2",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Renflexis (prescriber-led switch)",
+   "option": "Renflexis",
+   "rationale": "Renflexis (SB2) has a randomised switching trial in rheumatoid arthritis that concluded switching had no negative impact. The rest is smaller, mainly an observational nocebo-mitigation cohort and a systematic review of SB2, with far fewer abstracts than Inflectra. It is not interchangeable, so a stable-patient switch must be prescriber-led, and it has the larger benchmark saving of the three.",
+   "cited_claims": [
+    "C6",
+    "C110",
+    "C113",
+    "C116",
+    "C157",
+    "C163",
+    "C173",
+    "C202"
+   ],
+   "status": "kept",
+   "flags": [],
+   "scope": "switch_all",
+   "product": "Renflexis",
+   "mode": "prescriber_led",
+   "leaf": false,
+   "code": {
+    "product": "Renflexis",
+    "regulatory": 3,
+    "savings": 1.41,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "prescriber-led; every current patient needs a prescriber order",
+     "savings": "benchmark saving share 14.1%",
+     "gaps": "no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 3.5,
+    "regulatory": 3.0,
+    "savings": 1.41,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    2.682,
+    3.382
+   ],
+   "weighted": 3.032,
+   "critic": [
+    {
+     "evidence": 3,
+     "risk": 2,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C163",
+      "C6"
+     ],
+     "flags": [],
+     "evidence_reason": "Renflexis has a single randomised RA switching trial with a no-negative-impact conclusion plus a systematic review, which is direct but limited evidence for switching stable patients broadly.",
+     "risk_reason": "Moving stable patients to a product with only one RA trial and a review, without monitoring or switch-back, leaves a meaningful unmanaged risk even though the switch is prescriber-led."
+    },
+    {
+     "evidence": 4,
+     "risk": 4,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C113",
+      "C159",
+      "C163",
+      "C6"
+     ],
+     "flags": [],
+     "evidence_reason": "A randomised rheumatoid arthritis switching trial (PMID:29042358) concluded no negative impact, supported by a systematic review (PMID:34314284), though the evidence is limited to RA and SB2.",
+     "risk_reason": "The switch is prescriber-led for stable patients with a randomised no-harm result, but the phased approach and the thin evidence beyond RA leave some risk."
+    }
+   ],
+   "scored": true,
+   "tie_rule": "within 0.2 of L2-1.1; lower risk ranks first",
+   "rank": 3
+  },
+  {
+   "node_id": "L2-1.3",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Avsola (prescriber-led switch)",
+   "option": "Avsola",
+   "rationale": "No switching study for Avsola appears in the evidence store, and only a couple of abstracts mention it, so this is an evidence gap for switching stable patients. It is licensed but not interchangeable, so any switch would be prescriber-led. It costs more than Remicade at the benchmark, so there is no saving to offset the evidence gap.",
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C171",
+    "C177",
+    "C200"
+   ],
+   "status": "pruned",
+   "flags": [],
+   "scope": "switch_all",
+   "product": "Avsola",
+   "mode": "prescriber_led",
+   "leaf": false,
+   "code": {
+    "product": "Avsola",
+    "regulatory": 3,
+    "savings": 0.0,
+    "gaps": 3,
+    "reasons": {
+     "regulatory": "prescriber-led; every current patient needs a prescriber order",
+     "savings": "costs more than the reference at the benchmark",
+     "gaps": "evidence gap"
+    }
+   },
+   "scores": {
+    "evidence": 0.0,
+    "regulatory": 3.0,
+    "savings": 0.0,
+    "risk": 1.5,
+    "gaps": 3.0
+   },
+   "score_runs": [
+    1.1,
+    1.3
+   ],
+   "weighted": 1.2,
+   "critic": [
+    {
+     "evidence": 0,
+     "risk": 1,
+     "cited_claims": [
+      "C177"
+     ],
+     "flags": [],
+     "evidence_reason": "No verified switching study names Avsola, so no supporting claim exists for switching stable patients to it.",
+     "risk_reason": "Switching stable patients to Avsola without any switching data, at higher cost than Remicade, carries a serious risk that nothing in the node manages."
+    },
+    {
+     "evidence": 0,
+     "risk": 2,
+     "cited_claims": [
+      "C1",
+      "C2"
+     ],
+     "flags": [],
+     "evidence_reason": "No verified switching study names Avsola, so there is no product-specific switching evidence to support this switch.",
+     "risk_reason": "Prescriber-led switch of stable patients to a non-interchangeable product with no switching data leaves the switch risk unmanaged by any cited evidence."
+    }
+   ],
+   "scored": true,
+   "reason": "weighted score 1.2 below 2.5"
+  },
+  {
+   "node_id": "L3-2.1.1",
+   "parent": "L2-2.1",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Inflectra (prescriber-led switch) \u2192 Opt-in phased by indication evidence",
+   "option": "Opt-in phased by indication evidence",
+   "rationale": "Inflectra (CT-P13) switching was tested in randomised or extension trials in spondyloarthritis and rheumatoid arthritis, and in observational and systematic data in inflammatory bowel disease. Pooled IBD conclusions and discontinuation findings were mixed, so IBD cohorts are phased later and watched more closely.",
+   "cited_claims": [
+    "C14",
+    "C92",
+    "C95",
+    "C99",
+    "C104",
+    "C128",
+    "C131",
+    "C150"
+   ],
+   "status": "selected",
+   "flags": [],
+   "scope": "new_starts",
+   "product": "Inflectra",
+   "mode": "prescriber_led",
+   "conditions": {
+    "timing": "Open rheumatology and spondyloarthritis opt-in first, then IBD opt-in after the first review confirms retention is acceptable.",
+    "phasing": "Run separate cohorts by indication, with IBD staged after the rheumatology cohorts and each cohort reviewed before the next opens.",
+    "exclusions": [
+     "Patients with a prior failed switch",
+     "Patients with active flare or recent dose escalation",
+     "Indications with little or no switching evidence in the cited claims, including paediatric patients unless a specialist agrees"
+    ],
+    "monitoring": "Review disease-specific activity scores and treatment retention per indication, and compare IBD retention with the mixed discontinuation findings.",
+    "switch_back": "Each indication cohort has a defined prescriber-led route back to the reference product, triggered by disease worsening or an adverse event judged related to the switch."
+   },
+   "leaf": true,
+   "code": {
+    "product": "Inflectra",
+    "regulatory": 4,
+    "savings": 0.23,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "prescriber-led; new starts need only a new prescription",
+     "savings": "benchmark saving share 4.7% (new starts only: half weight)",
+     "gaps": "no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 4.0,
+    "savings": 0.23,
+    "risk": 4.0,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    3.346,
+    3.346
+   ],
+   "weighted": 3.346,
+   "critic": [
+    {
+     "evidence": 4,
+     "risk": 4,
+     "cited_claims": [
+      "C92",
+      "C99",
+      "C101",
+      "C108",
+      "C95",
+      "C104",
+      "C131",
+      "C150"
+     ],
+     "flags": [],
+     "evidence_reason": "Inflectra has randomised (PMID:28502609, PMID:30762274 extension) switching evidence in AS/axSpA and extension evidence in RA-related cohorts with no-negative-impact conclusions, but IBD evidence is mixed and the node excludes paediatrics, so evidence is partial by indication.",
+     "risk_reason": "Prescriber-led, opt-in and phased by indication with exclusions, switch-back and per-cohort review, but IBD discontinuation findings are mixed and are staged later rather than resolved."
+    },
+    {
+     "evidence": 4,
+     "risk": 4,
+     "cited_claims": [
+      "C92",
+      "C99",
+      "C95",
+      "C101",
+      "C108",
+      "C104",
+      "C128",
+      "C131",
+      "C14",
+      "C150"
+     ],
+     "flags": [],
+     "evidence_reason": "Inflectra RCT (C92, C99) and extension (C101, C108) in spondyloarthritis and rheumatoid arthritis, with a partial verdict in the systematic review (C27) and extension (C131), give randomised and extension evidence with qualifiers.",
+     "risk_reason": "Indication-phased opt-in with IBD staged later, paediatric exclusion, and a defined prescriber-led return to reference product keep risk manageable, although IBD conclusions are mixed and the node has no quantified review threshold."
+    }
+   ],
+   "scored": true,
+   "tie_with": [
+    "L3-2.2.1"
+   ],
+   "rank": 1
+  },
+  {
+   "node_id": "L3-2.1.2",
+   "parent": "L2-2.1",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Inflectra (prescriber-led switch) \u2192 Opt-in with drug-level and retention monitoring",
+   "option": "Opt-in with drug-level and retention monitoring",
+   "rationale": "Observational and trial data on CT-P13 report continued treatment after a switch, but some real-life cohorts saw notable discontinuation, and one pooled analysis was mixed. A structured monitoring plan lets the committee see whether local retention matches the published studies.",
+   "cited_claims": [
+    "C36",
+    "C43",
+    "C44",
+    "C139",
+    "C150",
+    "C170",
+    "C201"
+   ],
+   "status": "kept",
+   "flags": [],
+   "scope": "new_starts",
+   "product": "Inflectra",
+   "mode": "prescriber_led",
+   "conditions": {
+    "timing": "Start monitoring at the first Inflectra dose and continue through the first year after each patient's switch, with a committee review at an agreed interval.",
+    "phasing": "Enrol current patients in small opt-in cohorts, and start the next cohort only after the previous cohort's early drug-level and retention results are reviewed.",
+    "exclusions": [
+     "Patients with a prior failed switch",
+     "Patients with antidrug antibodies or low drug levels before the switch",
+     "Patients who decline after counselling"
+    ],
+    "monitoring": "Record serum drug levels and antidrug antibodies where clinically used, clinical response, adverse events and discontinuations with their reasons.",
+    "switch_back": "Prescriber-led return to the reference product if retention in a cohort falls clearly below the published switching cohorts or if an individual patient loses response, with each case logged."
+   },
+   "leaf": true,
+   "code": {
+    "product": "Inflectra",
+    "regulatory": 4,
+    "savings": 0.23,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "prescriber-led; new starts need only a new prescription",
+     "savings": "benchmark saving share 4.7% (new starts only: half weight)",
+     "gaps": "no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 4.0,
+    "savings": 0.23,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    3.046,
+    2.846
+   ],
+   "weighted": 2.946,
+   "critic": [
+    {
+     "evidence": 3,
+     "risk": 4,
+     "cited_claims": [
+      "C36",
+      "C43",
+      "C44",
+      "C139",
+      "C150",
+      "C170",
+      "C201"
+     ],
+     "flags": [],
+     "evidence_reason": "Several observational Inflectra switching studies and the randomised CT-P13 trials support continued treatment after switching, but some real-life cohorts show notable discontinuation and one pooled analysis is mixed.",
+     "risk_reason": "Opt-in, prescriber-led, small cohorts with drug-level, antidrug antibody and retention monitoring and a defined switch-back, which contains risk well."
+    },
+    {
+     "evidence": 3,
+     "risk": 3,
+     "cited_claims": [
+      "C92",
+      "C99",
+      "C101",
+      "C108",
+      "C10",
+      "C14",
+      "C145",
+      "C150",
+      "C36",
+      "C44"
+     ],
+     "flags": [],
+     "evidence_reason": "Inflectra has an RCT (C92, C99) and extension (C101, C108) with no-negative-impact conclusions, plus observational and systematic data with mixed conclusions (C10, C14, C145, C150), giving several direct switching studies.",
+     "risk_reason": "Opt-in cohorts with drug-level monitoring and a prescriber switch-back are reasonable, but the node relies on mixed discontinuation findings and does not set a retention threshold for pausing cohorts beyond a vague comparison."
+    }
+   ],
+   "scored": true,
+   "tie_with": [
+    "L3-1.2.1",
+    "L3-2.2.2"
+   ],
+   "note": "tie at the beam edge: kept",
+   "rank": 4
+  },
+  {
+   "node_id": "L3-2.2.1",
+   "parent": "L2-2.2",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Renflexis (prescriber-led switch) \u2192 Phased by indication, rheumatoid arthritis and IBD first",
+   "option": "Phased by indication, rheumatoid arthritis and IBD first",
+   "rationale": "Renflexis-specific switching evidence in the claims is a randomised rheumatoid arthritis trial of SB2 and a systematic review of SB2 in inflammatory bowel disease, both concluding no negative impact. A further IBD cohort switched to CT-P13 or SB2 together, so SB2 effects cannot be separated there.",
+   "cited_claims": [
+    "C72",
+    "C112",
+    "C113",
+    "C116",
+    "C161",
+    "C162",
+    "C163",
+    "C202"
+   ],
+   "status": "kept",
+   "flags": [],
+   "scope": "new_starts",
+   "product": "Renflexis",
+   "mode": "prescriber_led",
+   "conditions": {
+    "timing": "Open opt-in for rheumatoid arthritis and inflammatory bowel disease patients first, and add other indications only after the committee reviews early results.",
+    "phasing": "Start with the indications that have Renflexis-specific evidence, then widen in later waves, with new starts on Renflexis throughout.",
+    "exclusions": [
+     "Indications with no Renflexis-specific evidence in the claims, held back until reviewed",
+     "Pediatric patients, as the claims hold no Renflexis-specific pediatric data",
+     "Patients with a prior failed switch"
+    ],
+    "monitoring": "Review retention and disease activity by indication at the end of each wave before the next wave opens.",
+    "switch_back": "Prescriber-led return to the previous infliximab product for any patient who loses response, with the reason logged by indication."
+   },
+   "leaf": true,
+   "code": {
+    "product": "Renflexis",
+    "regulatory": 4,
+    "savings": 0.7,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "prescriber-led; new starts need only a new prescription",
+     "savings": "benchmark saving share 14.1% (new starts only: half weight)",
+     "gaps": "no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 3.5,
+    "regulatory": 4.0,
+    "savings": 0.7,
+    "risk": 4.0,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    3.14,
+    3.44
+   ],
+   "weighted": 3.29,
+   "critic": [
+    {
+     "evidence": 3,
+     "risk": 4,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C159",
+      "C163",
+      "C112",
+      "C113",
+      "C161",
+      "C162"
+     ],
+     "flags": [],
+     "evidence_reason": "Renflexis has one randomised RA switching trial (PMID:29042358) and a systematic review of SB2 in IBD (PMID:34314284) with no-negative-impact conclusions, which is direct but limited to two studies and two indications.",
+     "risk_reason": "Prescriber-led opt-in, phased by indication with paediatrics excluded and wave reviews, with switch-back for loss of response; the systematic review conclusion is not fully verified as definitive."
+    },
+    {
+     "evidence": 4,
+     "risk": 4,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C159",
+      "C163",
+      "C112",
+      "C113",
+      "C161",
+      "C162"
+     ],
+     "flags": [],
+     "evidence_reason": "Renflexis-specific RCT in RA (C110, C116) and systematic review of SB2 in IBD with no-negative-impact conclusion (C159, C163) directly support the indications phased first.",
+     "risk_reason": "Opt-in with indication phasing, exclusion of paediatric and flaring patients, and prescriber-led return keep risk manageable, though the review is pooled and wave gates lack quantified thresholds."
+    }
+   ],
+   "scored": true,
+   "tie_with": [
+    "L3-2.1.1"
+   ],
+   "tie_rule": "within 0.2 of L3-1.2.1; lower risk ranks first",
+   "rank": 2,
+   "note": "tied with the selected node: both go to the committee"
+  },
+  {
+   "node_id": "L3-2.2.2",
+   "parent": "L2-2.2",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Renflexis (prescriber-led switch) \u2192 Opt-in with team counselling to limit nocebo effects",
+   "option": "Opt-in with team counselling to limit nocebo effects",
+   "rationale": "A small observational study of a multidisciplinary team intervention around a switch to SB2 used retention at 34 weeks as its endpoint. It is short and small, with a mixed indication group, so it supports counselling as a practical step but not firm conclusions.",
+   "cited_claims": [
+    "C6",
+    "C153",
+    "C154",
+    "C155",
+    "C156",
+    "C157"
+   ],
+   "status": "pruned",
+   "flags": [],
+   "scope": "new_starts",
+   "product": "Renflexis",
+   "mode": "prescriber_led",
+   "conditions": {
+    "timing": "Hold a counselling visit before each opt-in switch, then give the first Renflexis dose at the next scheduled infusion.",
+    "phasing": "Enrol opt-in patients in groups run by a pharmacist, nurse and prescriber team, with new starts counselled at initiation.",
+    "exclusions": [
+     "Patients who decline after counselling",
+     "Patients with a prior failed switch",
+     "Patients in an active flare"
+    ],
+    "monitoring": "Record retention on Renflexis at about 34 weeks, matching the cited study's endpoint, plus patient-reported reasons for stopping.",
+    "switch_back": "Agree the return route before the switch, with the prescriber able to move a patient back to the previous infliximab product and the team reviewing every discontinuation."
+   },
+   "leaf": true,
+   "code": {
+    "product": "Renflexis",
+    "regulatory": 4,
+    "savings": 0.7,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "prescriber-led; new starts need only a new prescription",
+     "savings": "benchmark saving share 14.1% (new starts only: half weight)",
+     "gaps": "no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 4.0,
+    "savings": 0.7,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    2.84,
+    2.94
+   ],
+   "weighted": 2.89,
+   "critic": [
+    {
+     "evidence": 2,
+     "risk": 4,
+     "cited_claims": [
+      "C153",
+      "C154",
+      "C155",
+      "C156",
+      "C157",
+      "C116"
+     ],
+     "flags": [],
+     "evidence_reason": "The only nocebo-focused support is a small observational SB2 study with a mixed group, and the rest rests on the RCT and systematic review cited for product effect, so direct support for counselling is weak.",
+     "risk_reason": "Opt-in, prescriber-led with counselling, exclusions and a defined return route; the main risk is the small, short evidence base for the counselling step itself."
+    },
+    {
+     "evidence": 3,
+     "risk": 3,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C159",
+      "C163",
+      "C153",
+      "C154",
+      "C155",
+      "C156",
+      "C157"
+     ],
+     "flags": [],
+     "evidence_reason": "Renflexis RCT (C110, C116) and systematic review (C159, C163) support the product, but the counselling-to-limit-nocebo evidence rests on a small observational study (C151, C153-C157) with mixed indications.",
+     "risk_reason": "Opt-in and counselling reduce pressure and the prescriber can return patients, but retention is only checked at 34 weeks and the opt-in pathway lacks a defined threshold for pausing groups."
+    }
+   ],
+   "scored": true,
+   "tie_with": [
+    "L3-2.1.2"
+   ],
+   "tie_rule": "within 0.2 of L3-1.2.3; lower risk ranks first",
+   "rank": 5,
+   "reason": "outside the beam (rank 5 of 7)"
+  },
+  {
+   "node_id": "L3-1.2.1",
+   "parent": "L2-1.2",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Renflexis (prescriber-led switch) \u2192 Phased by indication, IBD first",
+   "option": "Phased by indication, IBD first",
+   "rationale": "Renflexis (SB2) switching evidence in the claims is mostly in inflammatory bowel disease, where a systematic review and a mandatory-switch cohort that included SB2 reported no negative impact. Other indications rest on a single small randomised trial in rheumatoid arthritis, so a first wave in IBD followed by a review is the better-supported order. The evidence is largely observational or pooled, and the cohort mixes CT-P13 and SB2.",
+   "cited_claims": [
+    "C72",
+    "C73",
+    "C112",
+    "C113",
+    "C116",
+    "C159",
+    "C162",
+    "C163"
+   ],
+   "status": "kept",
+   "flags": [],
+   "scope": "switch_all",
+   "product": "Renflexis",
+   "mode": "prescriber_led",
+   "conditions": {
+    "timing": "Run the first wave in stable IBD patients at their next scheduled infusion, then decide on the rheumatology wave after a committee review of first-wave outcomes.",
+    "phasing": "Wave 1 stable IBD patients; wave 2 stable rheumatoid arthritis patients; new starts follow the same indication order.",
+    "exclusions": [
+     "Patients with a prior failed switch",
+     "Patients with unstable or recently flared disease",
+     "Indications and age groups with no Renflexis-specific evidence in the claims, such as paediatric patients, until reviewed"
+    ],
+    "monitoring": "Track treatment retention and disease activity per wave against the pre-switch baseline, plus adverse events and any new antidrug antibody results.",
+    "switch_back": "The prescriber decides on return to Remicade for loss of response or an adverse event; the switch-back rate is not applied in the cost inputs, so record every return."
+   },
+   "leaf": true,
+   "code": {
+    "product": "Renflexis",
+    "regulatory": 3,
+    "savings": 1.41,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "prescriber-led; every current patient needs a prescriber order",
+     "savings": "benchmark saving share 14.1%",
+     "gaps": "no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 3.5,
+    "regulatory": 3.0,
+    "savings": 1.41,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    2.882,
+    3.382
+   ],
+   "weighted": 3.132,
+   "critic": [
+    {
+     "evidence": 3,
+     "risk": 3,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C159",
+      "C163",
+      "C112",
+      "C113",
+      "C162",
+      "C73"
+     ],
+     "flags": [],
+     "evidence_reason": "Renflexis has an RA randomised trial (PMID:29042358) and an IBD systematic review (PMID:34314284) supporting no negative impact, though the IBD evidence is pooled with CT-P13 and the switch studies are largely observational.",
+     "risk_reason": "Switches stable current patients by prescriber order in waves with retention review and a switch-back, but moves many patients at once and the evidence is largely observational or pooled."
+    },
+    {
+     "evidence": 4,
+     "risk": 4,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C159",
+      "C163",
+      "C72",
+      "C73",
+      "C112",
+      "C113",
+      "C162"
+     ],
+     "flags": [],
+     "evidence_reason": "Renflexis has a randomised RA trial (C110, C116) and a systematic review in IBD with no-negative-impact conclusion (C159, C163), plus a mandatory-switch cohort including SB2 (C72, C73), with indication-restricted scope.",
+     "risk_reason": "Indication-phased rollout with IBD first, exclusions for unstable disease and paediatric use, prescriber-led switching, and per-wave review keep risk low, though the mixed-product cohort and absence of a defined retention threshold leave some uncertainty."
+    }
+   ],
+   "scored": true,
+   "tie_with": [
+    "L3-2.1.2"
+   ],
+   "rank": 3
+  },
+  {
+   "node_id": "L3-1.2.2",
+   "parent": "L2-1.2",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Renflexis (prescriber-led switch) \u2192 New starts first, then stable current patients",
+   "option": "New starts first, then stable current patients",
+   "rationale": "Starting new patients on Renflexis gives the larger benchmark saving of the two cheaper biosimilars and avoids a switch in patients already on Remicade, since it is listed in the NDC directory. The switching studies in the claims cover patients already on the originator, so they do not directly test starting new patients. Stable patients are switched only after the committee reviews early experience.",
+   "cited_claims": [
+    "C6",
+    "C112",
+    "C116",
+    "C163",
+    "C172",
+    "C173",
+    "C176",
+    "C202"
+   ],
+   "status": "pruned",
+   "flags": [],
+   "scope": "switch_all",
+   "product": "Renflexis",
+   "mode": "prescriber_led",
+   "conditions": {
+    "timing": "Begin with new starts at once, then open the stable-patient switch after the committee reviews the early new-start experience.",
+    "phasing": "Phase 1 new patients start Renflexis by prescriber order; phase 2 stable current patients switch by prescriber order in small batches.",
+    "exclusions": [
+     "Patients with a prior failed switch",
+     "Patients with unstable disease",
+     "Any patient whose prescriber documents a reason to stay on Remicade"
+    ],
+    "monitoring": "Review retention, adverse events and drug availability at each phase gate; Renflexis is not interchangeable, so confirm each change is a written prescriber order and not pharmacy substitution.",
+    "switch_back": "Prescribers may return a patient to Remicade; log the reason and date, and pause the next batch if returns cluster."
+   },
+   "leaf": true,
+   "code": {
+    "product": "Renflexis",
+    "regulatory": 3,
+    "savings": 1.41,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "prescriber-led; every current patient needs a prescriber order",
+     "savings": "benchmark saving share 14.1%",
+     "gaps": "no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 3.0,
+    "savings": 1.41,
+    "risk": 2.5,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    2.582,
+    2.682
+   ],
+   "weighted": 2.632,
+   "critic": [
+    {
+     "evidence": 2,
+     "risk": 3,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C163",
+      "C172",
+      "C173",
+      "C176"
+     ],
+     "flags": [],
+     "evidence_reason": "The cited switching studies cover patients already on originator, so they do not directly test new starts; support for the new-start route is indirect.",
+     "risk_reason": "New starts carry low switching risk, but the node then switches stable patients in batches after review and its gates are only general, with no drug-level or retention thresholds stated."
+    },
+    {
+     "evidence": 3,
+     "risk": 2,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C159",
+      "C163"
+     ],
+     "flags": [],
+     "evidence_reason": "Renflexis switching evidence (RCT C110/C116 and systematic review C159/C163) supports switching, but the node itself starts new patients on Renflexis, which the switching studies do not directly test.",
+     "risk_reason": "Starting new patients first avoids switching, but the node moves to a stable-patient switch with a committee gate, and monitoring does not specify a retention threshold or early-stop criteria for batch opening."
+    }
+   ],
+   "scored": true,
+   "rank": 7,
+   "reason": "outside the beam (rank 7 of 7)"
+  },
+  {
+   "node_id": "L3-1.2.3",
+   "parent": "L2-1.2",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Renflexis (prescriber-led switch) \u2192 Structured switch with nocebo mitigation",
+   "option": "Structured switch with nocebo mitigation",
+   "rationale": "A small observational SB2 cohort used a multidisciplinary team approach to reduce nocebo effects and followed retention to 34 weeks. It is weak evidence from a small mixed rheumatology group, but it points to patient communication as a practical part of a prescriber-led programme. The randomised SB2 trial in rheumatoid arthritis supports that the product itself did not worsen outcomes.",
+   "cited_claims": [
+    "C112",
+    "C113",
+    "C116",
+    "C153",
+    "C154",
+    "C155",
+    "C156",
+    "C157"
+   ],
+   "status": "pruned",
+   "flags": [],
+   "scope": "switch_all",
+   "product": "Renflexis",
+   "mode": "prescriber_led",
+   "conditions": {
+    "timing": "Hold a counselling visit before the first Renflexis infusion, then switch at a scheduled infusion once the patient has been informed.",
+    "phasing": "Switch in small cohorts per clinic, with a team review of retention before the next cohort.",
+    "exclusions": [
+     "Patients with a prior failed switch",
+     "Patients with unstable disease",
+     "Patients who decline after counselling, who stay on Remicade by prescriber decision"
+    ],
+    "monitoring": "Measure retention about 34 weeks after the switch, as in the SB2 cohort, together with patient-reported symptoms and adverse events.",
+    "switch_back": "Agree the return-to-Remicade criteria with the patient before the switch, and have the prescriber review any early stop to separate a nocebo-type complaint from true loss of response."
+   },
+   "leaf": true,
+   "code": {
+    "product": "Renflexis",
+    "regulatory": 3,
+    "savings": 1.41,
+    "gaps": 5,
+    "reasons": {
+     "regulatory": "prescriber-led; every current patient needs a prescriber order",
+     "savings": "benchmark saving share 14.1%",
+     "gaps": "no product-level gaps"
+    }
+   },
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 3.0,
+    "savings": 1.41,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "score_runs": [
+    2.582,
+    2.882
+   ],
+   "weighted": 2.732,
+   "critic": [
+    {
+     "evidence": 2,
+     "risk": 3,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C153",
+      "C154",
+      "C155",
+      "C156",
+      "C157"
+     ],
+     "flags": [],
+     "evidence_reason": "The nocebo-mitigation support rests on a small mixed observational SB2 cohort, with the RCT in RA supporting only product safety, so direct evidence for this structured approach is weak.",
+     "risk_reason": "Counselling, clinic-level cohorts and early-stop review reduce risk, but stable patients are switched in cohorts with weak evidence and no stated retention threshold to trigger a pause."
+    },
+    {
+     "evidence": 3,
+     "risk": 3,
+     "cited_claims": [
+      "C110",
+      "C116",
+      "C159",
+      "C163",
+      "C153",
+      "C154",
+      "C155",
+      "C156",
+      "C157"
+     ],
+     "flags": [],
+     "evidence_reason": "Renflexis has an RCT in rheumatoid arthritis (C110, C116) and a systematic review (C159, C163), but the nocebo-mitigation cohort (C151-C157) is observational, small, mixed-indication, and the node relies on it for its structure.",
+     "risk_reason": "Prescriber-led, small per-clinic cohorts with counselling, retention review at 34 weeks and a defined switch-back give reasonable management, but the 34-week retention endpoint is weak and the nocebo cohort's evidence is limited."
+    }
+   ],
+   "scored": true,
+   "tie_rule": "within 0.2 of L3-1.2.2; lower risk ranks first",
+   "rank": 6,
+   "reason": "outside the beam (rank 6 of 7)"
+  }
+ ],
+ "engine": "langgraph",
+ "stop": null,
+ "depth_reached": 3,
+ "seconds": 66.0,
+ "cost_usd": 0.27339,
+ "stats": {
+  "generator": {
+   "calls": 6,
+   "retries": 1,
+   "input_tokens": 1885,
+   "output_tokens": 11028,
+   "cache_read_tokens": 28724,
+   "cost_usd": 0.26447,
+   "errors": [],
+   "problems": []
+  },
+  "critic": {
+   "calls": 6,
+   "retries": 0,
+   "input_tokens": 15796,
+   "output_tokens": 6350,
+   "cache_read_tokens": 57404,
+   "cost_usd": 0.00892,
+   "errors": [],
+   "problems": []
+  }
+ },
+ "log": [
+  {
+   "agent": "Thought generator",
+   "level": 1,
+   "from": "Beam controller",
+   "to": "Critic",
+   "nodes": 3,
+   "seconds": 16.2
+  },
+  {
+   "agent": "Critic",
+   "level": 1,
+   "from": "Thought generator",
+   "to": "Beam controller",
+   "scored": 2,
+   "seconds": 3.0
+  },
+  {
+   "agent": "Beam controller",
+   "level": 1,
+   "kept": [
+    "L1-2",
+    "L1-1"
+   ],
+   "pruned": []
+  },
+  {
+   "agent": "Thought generator",
+   "level": 2,
+   "from": "Beam controller",
+   "to": "Critic",
+   "nodes": 6,
+   "seconds": 12.6
+  },
+  {
+   "agent": "Critic",
+   "level": 2,
+   "from": "Thought generator",
+   "to": "Beam controller",
+   "scored": 6,
+   "seconds": 5.3
+  },
+  {
+   "agent": "Beam controller",
+   "level": 2,
+   "kept": [
+    "L2-2.1",
+    "L2-2.2",
+    "L2-1.2"
+   ],
+   "pruned": [
+    "L2-2.3",
+    "L2-1.1",
+    "L2-1.3"
+   ]
+  },
+  {
+   "agent": "Thought generator",
+   "level": 3,
+   "from": "Beam controller",
+   "to": "Critic",
+   "nodes": 7,
+   "seconds": 21.3
+  },
+  {
+   "agent": "Critic",
+   "level": 3,
+   "from": "Thought generator",
+   "to": "Beam controller",
+   "scored": 7,
+   "seconds": 7.3
+  },
+  {
+   "agent": "Beam controller",
+   "level": 3,
+   "kept": [
+    "L3-2.1.1",
+    "L3-2.2.1",
+    "L3-1.2.1",
+    "L3-2.1.2"
+   ],
+   "pruned": [
+    "L3-2.2.2",
+    "L3-1.2.2",
+    "L3-1.2.3"
+   ]
+  }
+ ],
+ "limits": {
+  "width": 3,
+  "depth": 3,
+  "min_score": 2.5,
+  "tie": 0.2,
+  "max_seconds": 150,
+  "max_cost_usd": 0.6
+ }
+}

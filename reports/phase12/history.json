@@ -1,0 +1,26 @@
+{
+ "sessions": 43,
+ "fallback": {
+  "failed_searches": 3,
+  "recovered_later": 1,
+  "share": 0.333
+ },
+ "escalation": {
+  "asked_for_drug_name": 1,
+  "paused_for_evidence": 0,
+  "share_asked": 0.023,
+  "dossiers": 6,
+  "dossiers_with_stop_escalation": 1
+ },
+ "latency": {
+  "synthesized_runs": 6,
+  "median_seconds": 224.7,
+  "under_240s": 5,
+  "mean_cost_usd": 0.452
+ },
+ "identifier_scan": {
+  "texts": 679,
+  "hits_by_place_and_kind": {},
+  "note": "hits are candidates for a manual look; study text quoted in dossiers can contain names of trials or authors, never patients"
+ }
+}

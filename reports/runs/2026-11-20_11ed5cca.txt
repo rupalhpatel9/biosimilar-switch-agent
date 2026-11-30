@@ -1,0 +1,153 @@
+Question: Should we move patients from Humira to an adalimumab biosimilar?
+Session 11ed5cca-af8f-41c5-ab6b-fcbbfc386a5c (stored: True)
+
+[01] THOUGHT  (no text)   (4376/52 tok, $0.0093)
+[02] ACTION   resolve_drug({'name': 'Humira'})
+[03] OBSERVE  resolve_drug:    (13864 ms)
+[04] THOUGHT  (no text)   (9344/29 tok, $0.0190)
+[05] ACTION   gather_evidence({})
+[06] OBSERVE  gather_evidence: OK family=adalimumab next=pick up to 5 studies (mix of designs and indications) and call extract_and_verify with study_ids; search_ev...   (47304 ms)
+[07] THOUGHT  (no text)   (12207/171 tok, $0.0261)
+[08] ACTION   extract_and_verify({'question': 'Outcomes of switching from Humira reference adalimumab to biosimilar adalimumab: efficacy, safety, immunogenicity, switch-back/discontinuation', 'study_ids': ['PMID:35934770', 'PMID:29439289', 'PMID:41954860', 'PMID:42891392', 'PMID:41464721']})
+[09] OBSERVE  extract_and_verify: OK n_studies=5 cost_usd=0.0 send_backs=2   (464 ms)
+[10] THOUGHT  (no text)   (15777/309 tok, $0.0346)
+[11] ACTION   search_evidence({'k': 3, 'query': 'VOLTAIRE-X BI 695501 interchangeability study duration weeks'})
+[12] OBSERVE  search_evidence: OK n=3 top=PMID:35934770, PMID:34388360, PMID:35392668   (4832 ms)
+[13] ACTION   search_evidence({'k': 3, 'query': 'non-medical switch adalimumab-atto Humira persistence Saudi conclusion non-inferior'})
+[14] OBSERVE  search_evidence: OK n=3 top=PMID:42891392, PMID:41954860, PMID:42384038   (4954 ms)
+[15] THOUGHT  **Drug and route**
+Humira (adalimumab), a biologic. Regulatory source is the FDA Purple Book. Cost source is NADAC.
+
+**Regulatory status (FDA Purple Book 2026-10)**
+- Licensed biosimilars: all 10 checked are VERIFIED. They are Abrilada, Amjevita, Cyltezo, Hadlima, Hulio, Hyrimoz, Idacio, Simlandi, Yuflyma and Yusimry.
+- Interchangeable: VERIFIED for 9 of 10. These are Abrilada, Amjevita, Cyltezo, Hadlima, Hulio, Hyrimoz, Simlandi, Yuflyma and Yusimry.
+- **Idacio's interchangeability claim was CONTRADICTED.** Idacio is licensed but not interchangeable.
+- Confirm in the live Purple Book before acting.
+
+**Market entry**
+- All 10 biosimilars are listed in the FDA NDC Directory (as of 2026-11-20), from Amjevita on 2023-01-31 to Simlandi on 2024-05-20.
+- The only running barrier is orphan exclusivity, which applies to the orphan indication only (to 2028-02-24).
+- Caveats:
+  - Patent expiry dates are not in the data.
+  - A listing date is not a launch date.
+  - Licensure is not the same as availability.
+
+**Clinical switching evidence**
+Only fields graded VERIFIED or PARTIAL are reported.
+- **PMID:35934770 (VOLTAIRE-X):**
+  - RCT in plaque psoriasis, n=238, Humira to BI 695501 (Cyltezo) with multiple switches.
+  - Outcome: PASS on the pharmacokinetic primary endpoint (VERIFIED).
+  - Discontinuation was 0.8% in the switching arm (PARTIAL). That figure covers adverse-event discontinuations only, not all discontinuations.
+  - Duration is UNSUPPORTED and left out.
+- **PMID:29439289:**
+     (17016/2477 tok, $0.0588)
+[16] CODE     None
+
+STATUS: done
+tool calls 5 · tokens 58720/3038 · est $0.148 · 98.5 s
+queries tried: 'switching from Humira to a biosimilar adalimumab: efficacy and safety' -> 6; 'adalimumab biosimilar non-medical switch outcomes' -> 6; 'switching to Abrilada (adalimumab) from the reference product' -> 6; 'switching from Humira to a biosimilar adalimumab in rheumatoid arthritis' -> 6; 'switching from Humira to a biosimilar adalimumab in plaque psoriasis' -> 6; "switching from Humira to a biosimilar adalimumab in Crohn's disease" -> 6; 'switching from Humira to a biosimilar adalimumab in psoriatic arthritis' -> 6; 'randomized controlled trial of switching from Humira to a biosimilar adalimumab' -> 6; 'real-world cohort or registry of switching from Humira to a biosimilar adalimumab' -> 6; 'Outcomes of switching from Humira reference adalimumab to biosimilar adalimumab: efficacy, safety, immunogenicity, switch-back/discontinuation' -> 5; 'VOLTAIRE-X BI 695501 interchangeability study duration weeks' -> 3; 'non-medical switch adalimumab-atto Humira persistence Saudi conclusion non-inferior' -> 3
+gaps: switch_strategy; cost_inputs; cost_inputs; cost_inputs; cost_inputs
+
+ANSWER
+------
+**Drug and route**
+Humira (adalimumab), a biologic. Regulatory source is the FDA Purple Book. Cost source is NADAC.
+
+**Regulatory status (FDA Purple Book 2026-10)**
+- Licensed biosimilars: all 10 checked are VERIFIED. They are Abrilada, Amjevita, Cyltezo, Hadlima, Hulio, Hyrimoz, Idacio, Simlandi, Yuflyma and Yusimry.
+- Interchangeable: VERIFIED for 9 of 10. These are Abrilada, Amjevita, Cyltezo, Hadlima, Hulio, Hyrimoz, Simlandi, Yuflyma and Yusimry.
+- **Idacio's interchangeability claim was CONTRADICTED.** Idacio is licensed but not interchangeable.
+- Confirm in the live Purple Book before acting.
+
+**Market entry**
+- All 10 biosimilars are listed in the FDA NDC Directory (as of 2026-11-20), from Amjevita on 2023-01-31 to Simlandi on 2024-05-20.
+- The only running barrier is orphan exclusivity, which applies to the orphan indication only (to 2028-02-24).
+- Caveats:
+  - Patent expiry dates are not in the data.
+  - A listing date is not a launch date.
+  - Licensure is not the same as availability.
+
+**Clinical switching evidence**
+Only fields graded VERIFIED or PARTIAL are reported.
+- **PMID:35934770 (VOLTAIRE-X):**
+  - RCT in plaque psoriasis, n=238, Humira to BI 695501 (Cyltezo) with multiple switches.
+  - Outcome: PASS on the pharmacokinetic primary endpoint (VERIFIED).
+  - Discontinuation was 0.8% in the switching arm (PARTIAL). That figure covers adverse-event discontinuations only, not all discontinuations.
+  - Duration is UNSUPPORTED and left out.
+- **PMID:29439289:**
+  - Phase III trial in rheumatoid arthritis, n=542, Humira to SB5 (Hadlima), 52 weeks.
+  - Outcome: PASS (VERIFIED).
+  - Design is PARTIAL. It was randomized at the start, with open-label re-randomization at week 24.
+- **PMID:41954860:**
+  - RCT in psoriasis, n=425, multiple switches between ABP 501 (Amjevita) and Humira.
+  - Outcome: PASS on pharmacokinetics (VERIFIED).
+  - The 28-week duration is PARTIAL (it is not stated as an overall study duration).
+- **PMID:42891392:**
+  - Real-world single-arm cohort in Saudi Arabia, n=265, Humira to adalimumab-atto, 12 months.
+  - Treatment persistence was the endpoint. Discontinuation was 9.8% (VERIFIED).
+  - The "PASS" outcome is UNSUPPORTED. There was no equivalence or non-inferiority test, so I report it as feasibility data only.
+  - The list of indications is PARTIAL. The abstract names only the three most common: Crohn's disease, psoriasis and rheumatoid arthritis.
+- **PMID:41464721 (SUSTAIN):**
+  - Observational multi-switch study in inflammatory bowel disease, n=237, Humira to adalimumab-adaz or adalimumab-atto.
+  - Discontinuation was 0.0% (VERIFIED).
+  - The "PASS" outcome is PARTIAL because the comparison is descriptive only.
+  - The "any biosimilar" switch-to field is PARTIAL.
+
+**Cost scenarios**
+- Source: NADAC (retail acquisition cost survey average, before rebates and contracts), as of 2026-11-18.
+- Humira is $84.19 per mg. Alternatives range from $12.06 to $22.61 per mg.
+- Basis: 100 patients, 1,040 mg per year each, 50–90% conversion, 0–30% contract discount.
+- Savings range per alternative, per year:
+
+| Alternative | Savings range |
+|---|---|
+| Yusimry | $3.75M–$14.96M |
+| Simlandi | $3.73M–$14.97M |
+| Hadlima | $3.72M–$14.93M |
+| Unbranded Yuflyma (Celltrion) | $3.73M–$14.95M |
+| Unbranded Hyrimoz | $3.55M–$14.71M |
+| Cyltezo, unbranded (Boehringer Ingelheim and Quallent) | $3.54M–$14.71M |
+| Idacio, unbranded | $3.24M–$14.32M |
+| Yuflyma | $3.19M–$14.28M |
+
+- No alternative costs more than Humira, so there is no break-even discount.
+- The conversion and discount defaults are **unvalidated assumptions**.
+- Switch-back rates were not applied.
+
+**State substitution rules (as of 2026-11-20)**
+These apply to interchangeable products.
+- CA: permitted. The prescriber can block. Notice within 5 days. Cal. Bus. & Prof. Code §4073.5.
+- FL: permitted. The prescriber can block and the patient can refuse. No prescriber notice found in the current text. Fla. Stat. §465.0252.
+- NY: **mandatory** substitution. The prescriber can block. Notice within 5 business days. N.Y. Educ. Law §6816-a.
+- PA: permitted. The prescriber can block and the patient can refuse. Notice within 72 hours. 35 P.S. §960.3.
+- TX: permitted. The prescriber can block and the patient can refuse. Notice by the 3rd business day. Tex. Occ. Code §§562.008–.009.
+
+**Flags for the pharmacist**
+- Two send-backs came back empty after one targeted search each, so both fields were dropped. These were the VOLTAIRE-X duration and the PMID:42891392 outcome.
+- Review the PARTIAL qualifiers above.
+- Idacio is not interchangeable.
+- The 9.8% discontinuation (real-world) and 0.0% (SUSTAIN) figures differ widely. They are not directly comparable.
+
+**Gaps**
+- Switch strategy and the cost inputs are still open.
+- No NADAC price exists for Abrilada, Amjevita or Hulio.
+- NADAC is not a contract price.
+- Patent and launch dates are not in the data.
+- The evidence covers psoriasis, rheumatoid arthritis and inflammatory bowel disease. The other indications were not extracted.
+- I have not made a switch recommendation. That is a later phase.
+
+**Patient fit** (screened by code from FDA label text; not stored; professional review required)
+Factors checked: allergies. A status is a label check, not a clinical judgement: "CLEARS" means no conflict found in the label, never "safe".
+- Humira (current/reference): **REVIEW** — latex: label says some presentations contain natural rubber latex and others do not; choose a presentation free of it — label: "NOTE: Instruct patients sensitive to latex not to handle the needle cover of the HUMIRA 40 mg/0.8 mL Pen and 40 mg/0.8 mL prefilled syringe because it may conta" (dosage and administration)
+- Cyltezo: **FLAGGED** — latex: label states the product contains or may contain natural rubber latex — label: "NOTE: Instruct patients sensitive to latex not to handle the needle cap of the CYLTEZO 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0." (dosage and administration)
+- Hadlima: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+- Hulio: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+- Yuflyma: **REVIEW** — latex: label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)
+- Abrilada: **CLEARS** — no conflict found in the label for the factors given — label: "The ABRILADA prefilled syringe and prefilled pen are not made with natural rubber latex." (how supplied)
+- Amjevita: **CLEARS** — no conflict found in the label for the factors given — label: "The AMJEVITA prefilled syringe and prefilled SureClick autoinjector are not made with natural rubber latex." (how supplied)
+- Hyrimoz: **CLEARS** — no conflict found in the label for the factors given — label: "prefilled syringe with a fixed 29 gauge, ½ inch needle Carton of 2 NDC 61314-509-64 Prefilled syringes and injection devices are not made with natural rubber la" (how supplied)
+- Idacio: **CLEARS** — no conflict found in the label for the factors given — label: "The IDACIO syringe plunger stopper and needle cover are not made with natural rubber latex." (dosage and administration)
+- Simlandi: **CLEARS** — no conflict found in the label for the factors given — label: "The SIMLANDI autoinjector is not made with natural rubber latex." (how supplied)
+- Yusimry: **CLEARS** — no conflict found in the label for the factors given — label: "The needle cover is not manufactured from natural rubber latex." (how supplied)
+Best overall (interim cost ranking (savings per patient-year at benchmark prices; Phase 8 replaces it)): Yusimry. Best for this patient: Yusimry.
+Cannot be the recommended switch for this patient (FLAGGED): Cyltezo.

@@ -1,0 +1,2891 @@
+{
+  "run_date": "2026-11-17",
+  "family_filter": null,
+  "one_per_document": true,
+  "questions": 10,
+  "targeted_questions": 5,
+  "top_n": 5,
+  "recall_k": 10,
+  "pass_marks": {
+    "A": 4,
+    "B": 0,
+    "C": 1.0
+  },
+  "verdict_rerank": {
+    "A": false,
+    "B": false,
+    "C": true
+  },
+  "passed": false,
+  "known_not_in_corpus": [
+    "DANBIO nationwide switch (ARD 2017)"
+  ],
+  "modes": {
+    "semantic": {
+      "nor_switch_top5_targeted": 1,
+      "nor_switch_top5_all": 1,
+      "nor_switch_mean_rank_targeted": 9.2,
+      "wrong_drug_top5": 3,
+      "mixed_drug_top5": 5,
+      "label_top5": 4,
+      "top5_results": 50,
+      "known_recall": 1.0,
+      "known_found": [
+        "NOR-SWITCH (Lancet 2017)",
+        "NOR-SWITCH IBD analyses (BioDrugs 2020)",
+        "NOR-SWITCH extension (JIM 2019)",
+        "PLANETAS extension (ARD 2017)",
+        "PLANETRA extension (ARD 2017)",
+        "SB2 transition study (ARD 2018)"
+      ],
+      "known_missed": [],
+      "seconds": 5.2,
+      "questions": [
+        {
+          "question": "Is it safe to switch stable patients from Remicade to a biosimilar infliximab?",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [
+            {
+              "rank": 5,
+              "id": "PMID:21948942",
+              "check": "mixed",
+              "title": "Switch to adalimumab in patients with Crohn's disease controlled by maintenance infliximab: prospective randomised SWITCH trial."
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:30767391",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacious transition from reference infliximab to biosimilar infliximab in clinical practice."
+            },
+            {
+              "rank": 2,
+              "id": "PMID:38153865",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Outcomes of the use of infliximab biosimilars in rheumatology and gastroenterology clinics."
+            },
+            {
+              "rank": 3,
+              "id": "PMID:40850756",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching from originator infliximab to biosimilar infliximab in Japanese patients with rheumatoid arthritis achieving clinical remission (t"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:30411382",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 4,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Systematic review: efficacy and safety of switching patients between reference and biosimilar infliximab."
+            },
+            {
+              "rank": 5,
+              "id": "PMID:21948942",
+              "section": "abstract",
+              "check": "mixed",
+              "sem_rank": 5,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switch to adalimumab in patients with Crohn's disease controlled by maintenance infliximab: prospective randomised SWITCH trial."
+            }
+          ]
+        },
+        {
+          "question": "Randomized trial of switching from originator infliximab to CT-P13",
+          "targeted": true,
+          "nor_switch_rank": 2,
+          "known_studies_top10": [
+            "NOR-SWITCH (Lancet 2017)",
+            "NOR-SWITCH extension (JIM 2019)",
+            "NOR-SWITCH IBD analyses (BioDrugs 2020)"
+          ],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:32965617",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and Safety of CT-P13 in Inflammatory Bowel Disease after Switching from Originator Infliximab: Exploratory Analyses from the NOR-SW"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:28502609",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching from originator infliximab to biosimilar CT-P13 compared with maintained treatment with originator infliximab (NOR-SWITCH): a 52-w"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:40850756",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching from originator infliximab to biosimilar infliximab in Japanese patients with rheumatoid arthritis achieving clinical remission (t"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:29390113",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 4,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflammatory Bowel Disease: A Single-Center Prospective Observational Study."
+            },
+            {
+              "rank": 5,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 5,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            }
+          ]
+        },
+        {
+          "question": "Does a non-medical switch to biosimilar infliximab cause disease worsening?",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [
+            {
+              "rank": 2,
+              "id": "PMID:21948942",
+              "check": "mixed",
+              "title": "Switch to adalimumab in patients with Crohn's disease controlled by maintenance infliximab: prospective randomised SWITCH trial."
+            },
+            {
+              "rank": 5,
+              "id": "PMID:32935741",
+              "check": "wrong",
+              "title": "DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMILAR BIOLOGIC IN PATIENTS WITH INFLAMMATORY BOWEL DISEASE: A SYSTEMATIC"
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:29368188",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "The nocebo effect challenges the non-medical infliximab switch in practice."
+            },
+            {
+              "rank": 2,
+              "id": "PMID:21948942",
+              "section": "abstract",
+              "check": "mixed",
+              "sem_rank": 2,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switch to adalimumab in patients with Crohn's disease controlled by maintenance infliximab: prospective randomised SWITCH trial."
+            },
+            {
+              "rank": 3,
+              "id": "PMID:35833832",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching from originator infliximab to biosimilar versus continuing on originator in inflammatory bowel disease: results from the observati"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:37802269",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 4,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching From Intravenous to Subcutaneous Infliximab is Safe and Feasible in Patients With Inflammatory Bowel Disease Suffering From Obesit"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:32935741",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": 5,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMILAR BIOLOGIC IN PATIENTS WITH INFLAMMATORY BOWEL DISEASE: A SYSTEMATIC"
+            }
+          ]
+        },
+        {
+          "question": "Do anti-drug antibodies increase after switching to an infliximab biosimilar?",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [
+            {
+              "rank": 4,
+              "id": "PMID:25069030",
+              "check": "mixed",
+              "title": "Antibodies against infliximab are associated with de novo development of antibodies to adalimumab and therapeutic failure in infliximab-to-a"
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:35082920",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Risk of consecutive immunogenic failure in switchers of anti-tumor necrosis factor alpha among patients with inflammatory bowel diseases."
+            },
+            {
+              "rank": 2,
+              "id": "PMID:32268935",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Effects of successive switches to different biosimilars infliximab on immunogenicity in chronic inflammatory diseases in daily clinical prac"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:25069030",
+              "section": "abstract",
+              "check": "mixed",
+              "sem_rank": 4,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Antibodies against infliximab are associated with de novo development of antibodies to adalimumab and therapeutic failure in infliximab-to-a"
+            },
+            {
+              "rank": 5,
+              "id": "NCT:NCT03308357",
+              "section": "summary",
+              "check": "ok",
+              "sem_rank": 5,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Comparison of the Performance of SB2-Infliximab With Originator Infliximab in the Measure of Serum Concentrations in Serum"
+            }
+          ]
+        },
+        {
+          "question": "Long-term outcomes after switching from reference infliximab to biosimilar in inflammatory bowel disease",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:28667429",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimilar CT-P13 in Inflammatory Bowel Disease."
+            },
+            {
+              "rank": 2,
+              "id": "PMID:36802176",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Multiple infliximab biosimilar switches appear to be safe and effective in a real-world inflammatory bowel disease cohort."
+            },
+            {
+              "rank": 3,
+              "id": "PMID:33321025",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "The switch to biosimilar infliximab as a cause of treatment cessation in 3 paediatric patients with Crohn's disease."
+            },
+            {
+              "rank": 4,
+              "id": "NCT:NCT04990258",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": 4,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "A 24-month Real Life PErsistence Efficacy and Safety Study in IBD Patients in REMission Switched From Intravenous Infliximab to Subcutaneous"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:30767391",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 5,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacious transition from reference infliximab to biosimilar infliximab in clinical practice."
+            }
+          ]
+        },
+        {
+          "question": "Switching infliximab to CT-P13 in rheumatoid arthritis and ankylosing spondylitis extension studies",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [
+            "PLANETAS extension (ARD 2017)",
+            "PLANETRA extension (ARD 2017)"
+          ],
+          "flagged_top5": [
+            {
+              "rank": 5,
+              "id": "PMID:17599726",
+              "check": "mixed",
+              "title": "Infliximab and methotrexate as induction therapy in patients with early rheumatoid arthritis."
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:27117698",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and safety of switching from reference infliximab to CT-P13 compared with maintenance of CT-P13 in ankylosing spondylitis: 102-week"
+            },
+            {
+              "rank": 2,
+              "id": "LABEL:b05c174f-832c-4321-b34f-2c4ad3742269",
+              "section": "clinical_studies",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "INFLIXIMAB (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:40850756",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching from originator infliximab to biosimilar infliximab in Japanese patients with rheumatoid arthritis achieving clinical remission (t"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:27130908",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 6,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with rheumatoid arthritis: comparison between switching from reference inf"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:17599726",
+              "section": "abstract",
+              "check": "mixed",
+              "sem_rank": 7,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Infliximab and methotrexate as induction therapy in patients with early rheumatoid arthritis."
+            }
+          ]
+        },
+        {
+          "question": "Outcomes when patients transition from Remicade to Inflectra",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:29368188",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "The nocebo effect challenges the non-medical infliximab switch in practice."
+            },
+            {
+              "rank": 2,
+              "id": "NCT:NCT02998398",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Evaluation of the Switch From the Original Infliximab ( REMICADE\u00ae) to Its Biosimilar (INFLECTRA\u00ae) in Daily Practice at Cochin Hospital"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:30767391",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 4,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacious transition from reference infliximab to biosimilar infliximab in clinical practice."
+            },
+            {
+              "rank": 4,
+              "id": "LABEL:a0a046c1-056d-45a9-bfd9-13b47c24f257",
+              "section": "warnings_and_cautions",
+              "check": "ok",
+              "sem_rank": 5,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "REMICADE (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:31648920",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 7,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Impact of a medical interview on the decision to switch from originator infliximab to its biosimilar in patients with inflammatory bowel dis"
+            }
+          ]
+        },
+        {
+          "question": "Switching from Remicade to SB2 (Renflexis) in rheumatoid arthritis",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [
+            "SB2 transition study (ARD 2018)"
+          ],
+          "flagged_top5": [
+            {
+              "rank": 1,
+              "id": "NCT:NCT01936181",
+              "check": "mixed",
+              "title": "A Randomised, Double-blind, Parallel Group, Multicentre Clinical Study to Evaluate the Efficacy, Safety, Pharmacokinetics and Immunogenicity"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:28363434",
+              "check": "wrong",
+              "title": "Switching biologics in the treatment of psoriatic arthritis."
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "NCT:NCT01936181",
+              "section": "outcomes",
+              "check": "mixed",
+              "sem_rank": 1,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "A Randomised, Double-blind, Parallel Group, Multicentre Clinical Study to Evaluate the Efficacy, Safety, Pharmacokinetics and Immunogenicity"
+            },
+            {
+              "rank": 2,
+              "id": "LABEL:a0a046c1-056d-45a9-bfd9-13b47c24f257",
+              "section": "clinical_studies",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "REMICADE (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 3,
+              "id": "LABEL:dbf738c4-3fac-4422-a9d8-51d9c83a8789",
+              "section": "clinical_studies",
+              "check": "ok",
+              "sem_rank": 4,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Renflexis (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:37802269",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 10,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching From Intravenous to Subcutaneous Infliximab is Safe and Feasible in Patients With Inflammatory Bowel Disease Suffering From Obesit"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:28363434",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": 13,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching biologics in the treatment of psoriatic arthritis."
+            }
+          ]
+        },
+        {
+          "question": "Nationwide mandatory switch to biosimilar infliximab registry retention",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:37582298",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Uptake of Biosimilar Among Privately Insured Patients Undergoing Infliximab Treatment."
+            },
+            {
+              "rank": 2,
+              "id": "PMID:39618177",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Drivers of infliximab biosimilar uptake: A comparative analysis of new biosimilar initiations versus switching in a national rheumatology re"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:36418087",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Infliximab biosimilar-to-biosimilar switching in patients with inflammatory rheumatic disease: clinical outcomes in real-world patients from"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:29633865",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 4,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Uptake of rheumatology biosimilars in the absence of forced switching."
+            },
+            {
+              "rank": 5,
+              "id": "PMID:36380105",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 5,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "TNF-alpha inhibitors biosimilar use in France: a nationwide population-based study using the French National Health Data System."
+            }
+          ]
+        },
+        {
+          "question": "Non-inferiority of switching to biosimilar infliximab across Crohn disease, ulcerative colitis, spondyloarthritis and psoriasis",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [
+            {
+              "rank": 4,
+              "id": "PMID:38314175",
+              "check": "wrong",
+              "title": "An Update on Anti-TNF Biosimilar Switching-Real-World Clinical Effectiveness and Safety."
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:33070332",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching Australian patients with moderate to severe inflammatory bowel disease from originator to biosimilar infliximab: a multicentre, pa"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:26884730",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Current status of biosimilars in the treatment of inflammatory bowel diseases."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:38314175",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": 4,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "An Update on Anti-TNF Biosimilar Switching-Real-World Clinical Effectiveness and Safety."
+            },
+            {
+              "rank": 5,
+              "id": "PMID:26721942",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 5,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching Between Infliximab Originator and Biosimilar in Paediatric Patients with Inflammatory Bowel Disease. Preliminary Observations."
+            }
+          ]
+        }
+      ]
+    },
+    "keyword": {
+      "nor_switch_top5_targeted": 2,
+      "nor_switch_top5_all": 3,
+      "nor_switch_mean_rank_targeted": 7.4,
+      "wrong_drug_top5": 7,
+      "mixed_drug_top5": 2,
+      "label_top5": 8,
+      "top5_results": 50,
+      "known_recall": 1.0,
+      "known_found": [
+        "NOR-SWITCH (Lancet 2017)",
+        "NOR-SWITCH IBD analyses (BioDrugs 2020)",
+        "NOR-SWITCH extension (JIM 2019)",
+        "PLANETAS extension (ARD 2017)",
+        "PLANETRA extension (ARD 2017)",
+        "SB2 transition study (ARD 2018)"
+      ],
+      "known_missed": [],
+      "seconds": 2.3,
+      "questions": [
+        {
+          "question": "Is it safe to switch stable patients from Remicade to a biosimilar infliximab?",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [
+            {
+              "rank": 5,
+              "id": "PMID:25099640",
+              "check": "wrong",
+              "title": "Methotrexate for induction of remission in refractory Crohn's disease."
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "LABEL:b05c174f-832c-4321-b34f-2c4ad3742269",
+              "section": "warnings_and_cautions",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "INFLIXIMAB (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 2,
+              "id": "LABEL:a0a046c1-056d-45a9-bfd9-13b47c24f257",
+              "section": "warnings_and_cautions",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "REMICADE (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:32103457",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 3,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Effectiveness of Switching from Reference Product Infliximab to Infliximab-Dyyb in Patients with Inflammatory Bowel Disease in an Integrated"
+            },
+            {
+              "rank": 4,
+              "id": "NCT:NCT04990258",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "A 24-month Real Life PErsistence Efficacy and Safety Study in IBD Patients in REMission Switched From Intravenous Infliximab to Subcutaneous"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:25099640",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": null,
+              "kw_rank": 5,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Methotrexate for induction of remission in refractory Crohn's disease."
+            }
+          ]
+        },
+        {
+          "question": "Randomized trial of switching from originator infliximab to CT-P13",
+          "targeted": true,
+          "nor_switch_rank": 1,
+          "known_studies_top10": [
+            "NOR-SWITCH (Lancet 2017)",
+            "NOR-SWITCH extension (JIM 2019)",
+            "NOR-SWITCH IBD analyses (BioDrugs 2020)"
+          ],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:28502609",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching from originator infliximab to biosimilar CT-P13 compared with maintained treatment with originator infliximab (NOR-SWITCH): a 52-w"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:30929895",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 3,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and safety of biosimilar CT-P13 compared with originator infliximab in patients with active Crohn's disease: an international, rand"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:30762274",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Long-term efficacy and safety of biosimilar infliximab (CT-P13) after switching from originator infliximab: open-label extension of the NOR-"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:32965617",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 5,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and Safety of CT-P13 in Inflammatory Bowel Disease after Switching from Originator Infliximab: Exploratory Analyses from the NOR-SW"
+            }
+          ]
+        },
+        {
+          "question": "Does a non-medical switch to biosimilar infliximab cause disease worsening?",
+          "targeted": true,
+          "nor_switch_rank": 10,
+          "known_studies_top10": [
+            "NOR-SWITCH (Lancet 2017)",
+            "NOR-SWITCH extension (JIM 2019)"
+          ],
+          "flagged_top5": [
+            {
+              "rank": 4,
+              "id": "PMID:38843858",
+              "check": "wrong",
+              "title": "Outcomes after anti-tumour necrosis factor originator to biosimilar switching in children and young people with juvenile idiopathic arthriti"
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:32103457",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Effectiveness of Switching from Reference Product Infliximab to Infliximab-Dyyb in Patients with Inflammatory Bowel Disease in an Integrated"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:39139221",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Outcomes of a mandatory non-medical switch of infliximab to a biosimilar for inflammatory bowel disease in British Columbia, Canada."
+            },
+            {
+              "rank": 3,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 3,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:38843858",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": null,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Outcomes after anti-tumour necrosis factor originator to biosimilar switching in children and young people with juvenile idiopathic arthriti"
+            },
+            {
+              "rank": 5,
+              "id": "NCT:NCT04990258",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 5,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "A 24-month Real Life PErsistence Efficacy and Safety Study in IBD Patients in REMission Switched From Intravenous Infliximab to Subcutaneous"
+            }
+          ]
+        },
+        {
+          "question": "Do anti-drug antibodies increase after switching to an infliximab biosimilar?",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "LABEL:dbf738c4-3fac-4422-a9d8-51d9c83a8789",
+              "section": "adverse_reactions",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Renflexis (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 2,
+              "id": "LABEL:de34bcb7-b524-45c8-9181-61c6f48d540e",
+              "section": "adverse_reactions",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "AVSOLA (INFLIXIMAB-AXXQ) prescribing information"
+            },
+            {
+              "rank": 3,
+              "id": "LABEL:b05c174f-832c-4321-b34f-2c4ad3742269",
+              "section": "adverse_reactions",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 3,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "INFLIXIMAB (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 4,
+              "id": "LABEL:37eaca10-d812-48bc-8b8e-b836bfa9968f",
+              "section": "adverse_reactions",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "INFLECTRA (INFLIXIMAB-DYYB) prescribing information"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:39618177",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 5,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Drivers of infliximab biosimilar uptake: A comparative analysis of new biosimilar initiations versus switching in a national rheumatology re"
+            }
+          ]
+        },
+        {
+          "question": "Long-term outcomes after switching from reference infliximab to biosimilar in inflammatory bowel disease",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:32103457",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Effectiveness of Switching from Reference Product Infliximab to Infliximab-Dyyb in Patients with Inflammatory Bowel Disease in an Integrated"
+            },
+            {
+              "rank": 2,
+              "id": "NCT:NCT04990258",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "A 24-month Real Life PErsistence Efficacy and Safety Study in IBD Patients in REMission Switched From Intravenous Infliximab to Subcutaneous"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 3,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:39139221",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Outcomes of a mandatory non-medical switch of infliximab to a biosimilar for inflammatory bowel disease in British Columbia, Canada."
+            },
+            {
+              "rank": 5,
+              "id": "PMID:35296993",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 5,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Impact of Infliximab-dyyb (Infliximab Biosimilar) on Clinical and Patient-Reported Outcomes: 1-Year Follow-up Results from an Observational "
+            }
+          ]
+        },
+        {
+          "question": "Switching infliximab to CT-P13 in rheumatoid arthritis and ankylosing spondylitis extension studies",
+          "targeted": false,
+          "nor_switch_rank": 3,
+          "known_studies_top10": [
+            "NOR-SWITCH (Lancet 2017)",
+            "NOR-SWITCH extension (JIM 2019)",
+            "PLANETAS extension (ARD 2017)",
+            "PLANETRA extension (ARD 2017)"
+          ],
+          "flagged_top5": [
+            {
+              "rank": 5,
+              "id": "PMID:25099640",
+              "check": "wrong",
+              "title": "Methotrexate for induction of remission in refractory Crohn's disease."
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:30929895",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and safety of biosimilar CT-P13 compared with originator infliximab in patients with active Crohn's disease: an international, rand"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:27117698",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and safety of switching from reference infliximab to CT-P13 compared with maintenance of CT-P13 in ankylosing spondylitis: 102-week"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:28502609",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 3,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching from originator infliximab to biosimilar CT-P13 compared with maintained treatment with originator infliximab (NOR-SWITCH): a 52-w"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:27130908",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with rheumatoid arthritis: comparison between switching from reference inf"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:25099640",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": null,
+              "kw_rank": 5,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Methotrexate for induction of remission in refractory Crohn's disease."
+            }
+          ]
+        },
+        {
+          "question": "Outcomes when patients transition from Remicade to Inflectra",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [
+            {
+              "rank": 3,
+              "id": "PMID:25099640",
+              "check": "wrong",
+              "title": "Methotrexate for induction of remission in refractory Crohn's disease."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:23235598",
+              "check": "wrong",
+              "title": "Methotrexate for induction of remission in refractory Crohn's disease."
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "LABEL:a0a046c1-056d-45a9-bfd9-13b47c24f257",
+              "section": "warnings_and_cautions",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "REMICADE (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:32223602",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Process and Clinical Outcomes of a Biosimilar Adoption Program with Infliximab-Dyyb."
+            },
+            {
+              "rank": 3,
+              "id": "PMID:25099640",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": null,
+              "kw_rank": 3,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Methotrexate for induction of remission in refractory Crohn's disease."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:23235598",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": null,
+              "kw_rank": 5,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Methotrexate for induction of remission in refractory Crohn's disease."
+            },
+            {
+              "rank": 5,
+              "id": "NCT:NCT06715254",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 9,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "TuBerculosis Incidence in AS, PsA or Pso Patients Treated With Secukinumab: Real World Evidence in Brazilian Environment (ToBeReal)"
+            }
+          ]
+        },
+        {
+          "question": "Switching from Remicade to SB2 (Renflexis) in rheumatoid arthritis",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [
+            "NOR-SWITCH extension (JIM 2019)",
+            "SB2 transition study (ARD 2018)"
+          ],
+          "flagged_top5": [
+            {
+              "rank": 1,
+              "id": "NCT:NCT02762838",
+              "check": "mixed",
+              "title": "International Multi-center Comparative Double-blind Randomized Clinical Trial of Efficacy and Safety of BCD-055 (JSC \"BIOCAD\", Russia) and R"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:38843858",
+              "check": "wrong",
+              "title": "Outcomes after anti-tumour necrosis factor originator to biosimilar switching in children and young people with juvenile idiopathic arthriti"
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "NCT:NCT02762838",
+              "section": "outcomes",
+              "check": "mixed",
+              "sem_rank": null,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "International Multi-center Comparative Double-blind Randomized Clinical Trial of Efficacy and Safety of BCD-055 (JSC \"BIOCAD\", Russia) and R"
+            },
+            {
+              "rank": 2,
+              "id": "LABEL:a0a046c1-056d-45a9-bfd9-13b47c24f257",
+              "section": "adverse_reactions",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "REMICADE (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:29042358",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Safety, immunogenicity and efficacy after switching from reference infliximab to biosimilar SB2 compared with continuing reference inflixima"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:38843858",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": null,
+              "kw_rank": 7,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Outcomes after anti-tumour necrosis factor originator to biosimilar switching in children and young people with juvenile idiopathic arthriti"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:36802176",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 8,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Multiple infliximab biosimilar switches appear to be safe and effective in a real-world inflammatory bowel disease cohort."
+            }
+          ]
+        },
+        {
+          "question": "Nationwide mandatory switch to biosimilar infliximab registry retention",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [
+            {
+              "rank": 4,
+              "id": "PMID:31663154",
+              "check": "wrong",
+              "title": "A novel approach to support implementation of biosimilars within a UK tertiary hospital."
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:39618177",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Drivers of infliximab biosimilar uptake: A comparative analysis of new biosimilar initiations versus switching in a national rheumatology re"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:37582298",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Uptake of Biosimilar Among Privately Insured Patients Undergoing Infliximab Treatment."
+            },
+            {
+              "rank": 3,
+              "id": "PMID:39139221",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 3,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Outcomes of a mandatory non-medical switch of infliximab to a biosimilar for inflammatory bowel disease in British Columbia, Canada."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:31663154",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": null,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "A novel approach to support implementation of biosimilars within a UK tertiary hospital."
+            },
+            {
+              "rank": 5,
+              "id": "NCT:NCT04990258",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 5,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "A 24-month Real Life PErsistence Efficacy and Safety Study in IBD Patients in REMission Switched From Intravenous Infliximab to Subcutaneous"
+            }
+          ]
+        },
+        {
+          "question": "Non-inferiority of switching to biosimilar infliximab across Crohn disease, ulcerative colitis, spondyloarthritis and psoriasis",
+          "targeted": true,
+          "nor_switch_rank": 4,
+          "known_studies_top10": [
+            "NOR-SWITCH (Lancet 2017)",
+            "NOR-SWITCH extension (JIM 2019)"
+          ],
+          "flagged_top5": [
+            {
+              "rank": 5,
+              "id": "PMID:39788134",
+              "check": "mixed",
+              "title": "Maintenance treatment with vedolizumab in paediatric inflammatory bowel disease (VEDOKIDS): 54-week outcomes of a multicentre, prospective, "
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:32103457",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Effectiveness of Switching from Reference Product Infliximab to Infliximab-Dyyb in Patients with Inflammatory Bowel Disease in an Integrated"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:30929895",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 3,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and safety of biosimilar CT-P13 compared with originator infliximab in patients with active Crohn's disease: an international, rand"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:28502609",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching from originator infliximab to biosimilar CT-P13 compared with maintained treatment with originator infliximab (NOR-SWITCH): a 52-w"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:39788134",
+              "section": "abstract",
+              "check": "mixed",
+              "sem_rank": null,
+              "kw_rank": 5,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Maintenance treatment with vedolizumab in paediatric inflammatory bowel disease (VEDOKIDS): 54-week outcomes of a multicentre, prospective, "
+            }
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "nor_switch_top5_targeted": 1,
+      "nor_switch_top5_all": 1,
+      "nor_switch_mean_rank_targeted": 9.0,
+      "wrong_drug_top5": 2,
+      "mixed_drug_top5": 2,
+      "label_top5": 6,
+      "top5_results": 50,
+      "known_recall": 1.0,
+      "known_found": [
+        "NOR-SWITCH (Lancet 2017)",
+        "NOR-SWITCH IBD analyses (BioDrugs 2020)",
+        "NOR-SWITCH extension (JIM 2019)",
+        "PLANETAS extension (ARD 2017)",
+        "PLANETRA extension (ARD 2017)",
+        "SB2 transition study (ARD 2018)"
+      ],
+      "known_missed": [],
+      "seconds": 4.1,
+      "questions": [
+        {
+          "question": "Is it safe to switch stable patients from Remicade to a biosimilar infliximab?",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 8,
+              "kw_rank": 10,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:37582298",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 30,
+              "kw_rank": 11,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Uptake of Biosimilar Among Privately Insured Patients Undergoing Infliximab Treatment."
+            },
+            {
+              "rank": 3,
+              "id": "NCT:NCT04990258",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": 45,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "A 24-month Real Life PErsistence Efficacy and Safety Study in IBD Patients in REMission Switched From Intravenous Infliximab to Subcutaneous"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:39139221",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 39,
+              "kw_rank": 9,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Outcomes of a mandatory non-medical switch of infliximab to a biosimilar for inflammatory bowel disease in British Columbia, Canada."
+            },
+            {
+              "rank": 5,
+              "id": "PMID:33070332",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 15,
+              "kw_rank": 31,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching Australian patients with moderate to severe inflammatory bowel disease from originator to biosimilar infliximab: a multicentre, pa"
+            }
+          ]
+        },
+        {
+          "question": "Randomized trial of switching from originator infliximab to CT-P13",
+          "targeted": true,
+          "nor_switch_rank": 1,
+          "known_studies_top10": [
+            "NOR-SWITCH (Lancet 2017)",
+            "NOR-SWITCH extension (JIM 2019)",
+            "NOR-SWITCH IBD analyses (BioDrugs 2020)"
+          ],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:28502609",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching from originator infliximab to biosimilar CT-P13 compared with maintained treatment with originator infliximab (NOR-SWITCH): a 52-w"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:32965617",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": 5,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and Safety of CT-P13 in Inflammatory Bowel Disease after Switching from Originator Infliximab: Exploratory Analyses from the NOR-SW"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 5,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:30929895",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 8,
+              "kw_rank": 3,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and safety of biosimilar CT-P13 compared with originator infliximab in patients with active Crohn's disease: an international, rand"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:30762274",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 7,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Long-term efficacy and safety of biosimilar infliximab (CT-P13) after switching from originator infliximab: open-label extension of the NOR-"
+            }
+          ]
+        },
+        {
+          "question": "Does a non-medical switch to biosimilar infliximab cause disease worsening?",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:39139221",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 8,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Outcomes of a mandatory non-medical switch of infliximab to a biosimilar for inflammatory bowel disease in British Columbia, Canada."
+            },
+            {
+              "rank": 2,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 15,
+              "kw_rank": 3,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:29368188",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": 23,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "The nocebo effect challenges the non-medical infliximab switch in practice."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:33070332",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 21,
+              "kw_rank": 12,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching Australian patients with moderate to severe inflammatory bowel disease from originator to biosimilar infliximab: a multicentre, pa"
+            },
+            {
+              "rank": 5,
+              "id": "NCT:NCT04990258",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": 37,
+              "kw_rank": 5,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "A 24-month Real Life PErsistence Efficacy and Safety Study in IBD Patients in REMission Switched From Intravenous Infliximab to Subcutaneous"
+            }
+          ]
+        },
+        {
+          "question": "Do anti-drug antibodies increase after switching to an infliximab biosimilar?",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:32268935",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": 23,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Effects of successive switches to different biosimilars infliximab on immunogenicity in chronic inflammatory diseases in daily clinical prac"
+            },
+            {
+              "rank": 2,
+              "id": "LABEL:a0a046c1-056d-45a9-bfd9-13b47c24f257",
+              "section": "adverse_reactions",
+              "check": "ok",
+              "sem_rank": 19,
+              "kw_rank": 6,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "REMICADE (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": 24,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 4,
+              "id": "LABEL:37eaca10-d812-48bc-8b8e-b836bfa9968f",
+              "section": "adverse_reactions",
+              "check": "ok",
+              "sem_rank": 27,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "INFLECTRA (INFLIXIMAB-DYYB) prescribing information"
+            },
+            {
+              "rank": 5,
+              "id": "LABEL:de34bcb7-b524-45c8-9181-61c6f48d540e",
+              "section": "adverse_reactions",
+              "check": "ok",
+              "sem_rank": 31,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "AVSOLA (INFLIXIMAB-AXXQ) prescribing information"
+            }
+          ]
+        },
+        {
+          "question": "Long-term outcomes after switching from reference infliximab to biosimilar in inflammatory bowel disease",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 8,
+              "kw_rank": 3,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 2,
+              "id": "NCT:NCT04990258",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": 10,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "A 24-month Real Life PErsistence Efficacy and Safety Study in IBD Patients in REMission Switched From Intravenous Infliximab to Subcutaneous"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:37168460",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 17,
+              "kw_rank": 6,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy of Infliximab Biosimilar for Maintenance Therapy in Pediatric Inflammatory Bowel Disease Following Infliximab Originator."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:33070332",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 13,
+              "kw_rank": 12,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching Australian patients with moderate to severe inflammatory bowel disease from originator to biosimilar infliximab: a multicentre, pa"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:26721942",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 15,
+              "kw_rank": 11,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching Between Infliximab Originator and Biosimilar in Paediatric Patients with Inflammatory Bowel Disease. Preliminary Observations."
+            }
+          ]
+        },
+        {
+          "question": "Switching infliximab to CT-P13 in rheumatoid arthritis and ankylosing spondylitis extension studies",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [
+            "PLANETAS extension (ARD 2017)",
+            "PLANETRA extension (ARD 2017)"
+          ],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:27117698",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and safety of switching from reference infliximab to CT-P13 compared with maintenance of CT-P13 in ankylosing spondylitis: 102-week"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:27130908",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 6,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with rheumatoid arthritis: comparison between switching from reference inf"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:40720061",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 10,
+              "kw_rank": 14,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Real-World Effectiveness and Safety of Infliximab Biosimilar CT-P13 for Rheumatic Diseases: A National Observational Cohort Study (ReFLECT)."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 11,
+              "kw_rank": 13,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:29390113",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 20,
+              "kw_rank": 19,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflammatory Bowel Disease: A Single-Center Prospective Observational Study."
+            }
+          ]
+        },
+        {
+          "question": "Outcomes when patients transition from Remicade to Inflectra",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:32223602",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 10,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Process and Clinical Outcomes of a Biosimilar Adoption Program with Infliximab-Dyyb."
+            },
+            {
+              "rank": 2,
+              "id": "LABEL:a0a046c1-056d-45a9-bfd9-13b47c24f257",
+              "section": "clinical_studies",
+              "check": "ok",
+              "sem_rank": 6,
+              "kw_rank": 12,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "REMICADE (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:30767391",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 4,
+              "kw_rank": 17,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Efficacious transition from reference infliximab to biosimilar infliximab in clinical practice."
+            },
+            {
+              "rank": 4,
+              "id": "NCT:NCT03801928",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": 22,
+              "kw_rank": 29,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "OBSERVATIONAL, REAL WORLD STUDY OF INFLECTRA IN PATIENTS WITH INFLAMMATORY BOWEL DISEASE (IBD) IN THE UNITED STATES AND CANADA"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:29368188",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": null,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "The nocebo effect challenges the non-medical infliximab switch in practice."
+            }
+          ]
+        },
+        {
+          "question": "Switching from Remicade to SB2 (Renflexis) in rheumatoid arthritis",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [
+            "SB2 transition study (ARD 2018)"
+          ],
+          "flagged_top5": [
+            {
+              "rank": 2,
+              "id": "NCT:NCT01936181",
+              "check": "mixed",
+              "title": "A Randomised, Double-blind, Parallel Group, Multicentre Clinical Study to Evaluate the Efficacy, Safety, Pharmacokinetics and Immunogenicity"
+            },
+            {
+              "rank": 3,
+              "id": "NCT:NCT02762838",
+              "check": "mixed",
+              "title": "International Multi-center Comparative Double-blind Randomized Clinical Trial of Efficacy and Safety of BCD-055 (JSC \"BIOCAD\", Russia) and R"
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "LABEL:a0a046c1-056d-45a9-bfd9-13b47c24f257",
+              "section": "warnings_and_cautions",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": 13,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "REMICADE (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 2,
+              "id": "NCT:NCT01936181",
+              "section": "summary",
+              "check": "mixed",
+              "sem_rank": 9,
+              "kw_rank": 9,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "A Randomised, Double-blind, Parallel Group, Multicentre Clinical Study to Evaluate the Efficacy, Safety, Pharmacokinetics and Immunogenicity"
+            },
+            {
+              "rank": 3,
+              "id": "NCT:NCT02762838",
+              "section": "outcomes",
+              "check": "mixed",
+              "sem_rank": 25,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "International Multi-center Comparative Double-blind Randomized Clinical Trial of Efficacy and Safety of BCD-055 (JSC \"BIOCAD\", Russia) and R"
+            },
+            {
+              "rank": 4,
+              "id": "LABEL:dbf738c4-3fac-4422-a9d8-51d9c83a8789",
+              "section": "indications_and_usage",
+              "check": "ok",
+              "sem_rank": 6,
+              "kw_rank": 19,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Renflexis (INFLIXIMAB) prescribing information"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:33495387",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 27,
+              "kw_rank": 12,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Multidisciplinary team intervention to reduce the nocebo effect when switching from the originator infliximab to a biosimilar."
+            }
+          ]
+        },
+        {
+          "question": "Nationwide mandatory switch to biosimilar infliximab registry retention",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [
+            {
+              "rank": 4,
+              "id": "PMID:31663154",
+              "check": "wrong",
+              "title": "A novel approach to support implementation of biosimilars within a UK tertiary hospital."
+            },
+            {
+              "rank": 5,
+              "id": "PMID:42157439",
+              "check": "wrong",
+              "title": "The Longer-Term Impact of Biosimilar Switching Policies in Patients With Inflammatory Bowel Disease in British Columbia, Canada: A Retrospec"
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:37582298",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Uptake of Biosimilar Among Privately Insured Patients Undergoing Infliximab Treatment."
+            },
+            {
+              "rank": 2,
+              "id": "PMID:39618177",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Drivers of infliximab biosimilar uptake: A comparative analysis of new biosimilar initiations versus switching in a national rheumatology re"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:36418087",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": 7,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Infliximab biosimilar-to-biosimilar switching in patients with inflammatory rheumatic disease: clinical outcomes in real-world patients from"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:31663154",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": 16,
+              "kw_rank": 4,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "A novel approach to support implementation of biosimilars within a UK tertiary hospital."
+            },
+            {
+              "rank": 5,
+              "id": "PMID:42157439",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": 17,
+              "kw_rank": 6,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "The Longer-Term Impact of Biosimilar Switching Policies in Patients With Inflammatory Bowel Disease in British Columbia, Canada: A Retrospec"
+            }
+          ]
+        },
+        {
+          "question": "Non-inferiority of switching to biosimilar infliximab across Crohn disease, ulcerative colitis, spondyloarthritis and psoriasis",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": 1,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:33070332",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": 12,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching Australian patients with moderate to severe inflammatory bowel disease from originator to biosimilar infliximab: a multicentre, pa"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:26721942",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 5,
+              "kw_rank": 10,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Switching Between Infliximab Originator and Biosimilar in Paediatric Patients with Inflammatory Bowel Disease. Preliminary Observations."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:39139221",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 9,
+              "kw_rank": 8,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Outcomes of a mandatory non-medical switch of infliximab to a biosimilar for inflammatory bowel disease in British Columbia, Canada."
+            },
+            {
+              "rank": 5,
+              "id": "PMID:32103457",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 30,
+              "kw_rank": 2,
+              "pre_rank": null,
+              "rerank_score": null,
+              "title": "Effectiveness of Switching from Reference Product Infliximab to Infliximab-Dyyb in Patients with Inflammatory Bowel Disease in an Integrated"
+            }
+          ]
+        }
+      ]
+    },
+    "rerank": {
+      "nor_switch_top5_targeted": 2,
+      "nor_switch_top5_all": 2,
+      "nor_switch_mean_rank_targeted": 7.2,
+      "wrong_drug_top5": 1,
+      "mixed_drug_top5": 3,
+      "label_top5": 1,
+      "top5_results": 50,
+      "known_recall": 1.0,
+      "known_found": [
+        "NOR-SWITCH (Lancet 2017)",
+        "NOR-SWITCH IBD analyses (BioDrugs 2020)",
+        "NOR-SWITCH extension (JIM 2019)",
+        "PLANETAS extension (ARD 2017)",
+        "PLANETRA extension (ARD 2017)",
+        "SB2 transition study (ARD 2018)"
+      ],
+      "known_missed": [],
+      "seconds": 27.9,
+      "questions": [
+        {
+          "question": "Is it safe to switch stable patients from Remicade to a biosimilar infliximab?",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:39139221",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 39,
+              "kw_rank": 9,
+              "pre_rank": 4,
+              "rerank_score": 1.0,
+              "title": "Outcomes of a mandatory non-medical switch of infliximab to a biosimilar for inflammatory bowel disease in British Columbia, Canada."
+            },
+            {
+              "rank": 2,
+              "id": "PMID:33070332",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 15,
+              "kw_rank": 31,
+              "pre_rank": 5,
+              "rerank_score": 1.0,
+              "title": "Switching Australian patients with moderate to severe inflammatory bowel disease from originator to biosimilar infliximab: a multicentre, pa"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:30767391",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": null,
+              "pre_rank": 7,
+              "rerank_score": 1.0,
+              "title": "Efficacious transition from reference infliximab to biosimilar infliximab in clinical practice."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:29753532",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 7,
+              "kw_rank": null,
+              "pre_rank": 17,
+              "rerank_score": 1.0,
+              "title": "Switching from an originator anti-TNF to a biosimilar in patients with inflammatory bowel disease: Can it be recommended? A systematic revie"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:30411382",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 4,
+              "kw_rank": null,
+              "pre_rank": 13,
+              "rerank_score": 1.0,
+              "title": "Systematic review: efficacy and safety of switching patients between reference and biosimilar infliximab."
+            }
+          ]
+        },
+        {
+          "question": "Randomized trial of switching from originator infliximab to CT-P13",
+          "targeted": true,
+          "nor_switch_rank": 1,
+          "known_studies_top10": [
+            "NOR-SWITCH (Lancet 2017)",
+            "NOR-SWITCH extension (JIM 2019)",
+            "NOR-SWITCH IBD analyses (BioDrugs 2020)",
+            "PLANETRA extension (ARD 2017)"
+          ],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:28502609",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": 1,
+              "pre_rank": 1,
+              "rerank_score": 1.0,
+              "title": "Switching from originator infliximab to biosimilar CT-P13 compared with maintained treatment with originator infliximab (NOR-SWITCH): a 52-w"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:32965617",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": 5,
+              "pre_rank": 2,
+              "rerank_score": 1.0,
+              "title": "Efficacy and Safety of CT-P13 in Inflammatory Bowel Disease after Switching from Originator Infliximab: Exploratory Analyses from the NOR-SW"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 5,
+              "kw_rank": 2,
+              "pre_rank": 3,
+              "rerank_score": 1.0,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:30929895",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 8,
+              "kw_rank": 3,
+              "pre_rank": 4,
+              "rerank_score": 1.0,
+              "title": "Efficacy and safety of biosimilar CT-P13 compared with originator infliximab in patients with active Crohn's disease: an international, rand"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:30762274",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 7,
+              "kw_rank": 4,
+              "pre_rank": 5,
+              "rerank_score": 1.0,
+              "title": "Long-term efficacy and safety of biosimilar infliximab (CT-P13) after switching from originator infliximab: open-label extension of the NOR-"
+            }
+          ]
+        },
+        {
+          "question": "Does a non-medical switch to biosimilar infliximab cause disease worsening?",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [
+            {
+              "rank": 4,
+              "id": "PMID:37161387",
+              "check": "mixed",
+              "title": "Self-reported efficacy and safety of infliximab and adalimumab biosimilars after non-medical switch in patients with inflammatory bowel dise"
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:33070332",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 21,
+              "kw_rank": 12,
+              "pre_rank": 4,
+              "rerank_score": 1.0,
+              "title": "Switching Australian patients with moderate to severe inflammatory bowel disease from originator to biosimilar infliximab: a multicentre, pa"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:29368188",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": 23,
+              "pre_rank": 3,
+              "rerank_score": 1.0,
+              "title": "The nocebo effect challenges the non-medical infliximab switch in practice."
+            },
+            {
+              "rank": 3,
+              "id": "PMID:30411382",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 25,
+              "kw_rank": 35,
+              "pre_rank": 14,
+              "rerank_score": 1.0,
+              "title": "Systematic review: efficacy and safety of switching patients between reference and biosimilar infliximab."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:37161387",
+              "section": "abstract",
+              "check": "mixed",
+              "sem_rank": 50,
+              "kw_rank": 40,
+              "pre_rank": 18,
+              "rerank_score": 1.0,
+              "title": "Self-reported efficacy and safety of infliximab and adalimumab biosimilars after non-medical switch in patients with inflammatory bowel dise"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:39139221",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 8,
+              "kw_rank": 2,
+              "pre_rank": 1,
+              "rerank_score": 1.0,
+              "title": "Outcomes of a mandatory non-medical switch of infliximab to a biosimilar for inflammatory bowel disease in British Columbia, Canada."
+            }
+          ]
+        },
+        {
+          "question": "Do anti-drug antibodies increase after switching to an infliximab biosimilar?",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [
+            {
+              "rank": 1,
+              "id": "PMID:30551802",
+              "check": "wrong",
+              "title": "Drug Discontinuation in Studies Including a Switch From an Originator to a Biosimilar Monoclonal Antibody: A Systematic Literature Review."
+            },
+            {
+              "rank": 5,
+              "id": "PMID:25069030",
+              "check": "mixed",
+              "title": "Antibodies against infliximab are associated with de novo development of antibodies to adalimumab and therapeutic failure in infliximab-to-a"
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:30551802",
+              "section": "abstract",
+              "check": "wrong",
+              "sem_rank": 34,
+              "kw_rank": 12,
+              "pre_rank": 8,
+              "rerank_score": 1.0,
+              "title": "Drug Discontinuation in Studies Including a Switch From an Originator to a Biosimilar Monoclonal Antibody: A Systematic Literature Review."
+            },
+            {
+              "rank": 2,
+              "id": "PMID:32268935",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": 23,
+              "pre_rank": 1,
+              "rerank_score": 1.0,
+              "title": "Effects of successive switches to different biosimilars infliximab on immunogenicity in chronic inflammatory diseases in daily clinical prac"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:30411382",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 8,
+              "kw_rank": 31,
+              "pre_rank": 7,
+              "rerank_score": 1.0,
+              "title": "Systematic review: efficacy and safety of switching patients between reference and biosimilar infliximab."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": 24,
+              "pre_rank": 3,
+              "rerank_score": 1.0,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:25069030",
+              "section": "abstract",
+              "check": "mixed",
+              "sem_rank": 4,
+              "kw_rank": null,
+              "pre_rank": 19,
+              "rerank_score": 0.999,
+              "title": "Antibodies against infliximab are associated with de novo development of antibodies to adalimumab and therapeutic failure in infliximab-to-a"
+            }
+          ]
+        },
+        {
+          "question": "Long-term outcomes after switching from reference infliximab to biosimilar in inflammatory bowel disease",
+          "targeted": true,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:29390113",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 40,
+              "kw_rank": 13,
+              "pre_rank": 14,
+              "rerank_score": 1.0,
+              "title": "Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflammatory Bowel Disease: A Single-Center Prospective Observational Study."
+            },
+            {
+              "rank": 2,
+              "id": "PMID:29688797",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 23,
+              "kw_rank": 29,
+              "pre_rank": 15,
+              "rerank_score": 1.0,
+              "title": "Progress with infliximab biosimilars for inflammatory bowel disease."
+            },
+            {
+              "rank": 3,
+              "id": "PMID:28667429",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": 40,
+              "pre_rank": 10,
+              "rerank_score": 1.0,
+              "title": "Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimilar CT-P13 in Inflammatory Bowel Disease."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:38979696",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 31,
+              "kw_rank": 23,
+              "pre_rank": 16,
+              "rerank_score": 1.0,
+              "title": "Systematic review: effectiveness and safety of switching between originator infliximab and biosimilar infliximab in patients with inflammato"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:30411382",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 35,
+              "kw_rank": 15,
+              "pre_rank": 13,
+              "rerank_score": 1.0,
+              "title": "Systematic review: efficacy and safety of switching patients between reference and biosimilar infliximab."
+            }
+          ]
+        },
+        {
+          "question": "Switching infliximab to CT-P13 in rheumatoid arthritis and ankylosing spondylitis extension studies",
+          "targeted": false,
+          "nor_switch_rank": 6,
+          "known_studies_top10": [
+            "NOR-SWITCH (Lancet 2017)",
+            "NOR-SWITCH extension (JIM 2019)",
+            "PLANETAS extension (ARD 2017)",
+            "PLANETRA extension (ARD 2017)"
+          ],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:27117698",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 1,
+              "kw_rank": 2,
+              "pre_rank": 1,
+              "rerank_score": 1.0,
+              "title": "Efficacy and safety of switching from reference infliximab to CT-P13 compared with maintenance of CT-P13 in ankylosing spondylitis: 102-week"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:27130908",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 6,
+              "kw_rank": 4,
+              "pre_rank": 2,
+              "rerank_score": 1.0,
+              "title": "Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with rheumatoid arthritis: comparison between switching from reference inf"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:40720061",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 10,
+              "kw_rank": 14,
+              "pre_rank": 3,
+              "rerank_score": 1.0,
+              "title": "Real-World Effectiveness and Safety of Infliximab Biosimilar CT-P13 for Rheumatic Diseases: A National Observational Cohort Study (ReFLECT)."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:30929895",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 1,
+              "pre_rank": 10,
+              "rerank_score": 1.0,
+              "title": "Efficacy and safety of biosimilar CT-P13 compared with originator infliximab in patients with active Crohn's disease: an international, rand"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:30762274",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 6,
+              "pre_rank": 14,
+              "rerank_score": 1.0,
+              "title": "Long-term efficacy and safety of biosimilar infliximab (CT-P13) after switching from originator infliximab: open-label extension of the NOR-"
+            }
+          ]
+        },
+        {
+          "question": "Outcomes when patients transition from Remicade to Inflectra",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "NCT:NCT02998398",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": null,
+              "pre_rank": 6,
+              "rerank_score": 1.0,
+              "title": "Evaluation of the Switch From the Original Infliximab ( REMICADE\u00ae) to Its Biosimilar (INFLECTRA\u00ae) in Daily Practice at Cochin Hospital"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:38153865",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 14,
+              "kw_rank": null,
+              "pre_rank": 13,
+              "rerank_score": 1.0,
+              "title": "Outcomes of the use of infliximab biosimilars in rheumatology and gastroenterology clinics."
+            },
+            {
+              "rank": 3,
+              "id": "PMID:30767391",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 4,
+              "kw_rank": 17,
+              "pre_rank": 3,
+              "rerank_score": 1.0,
+              "title": "Efficacious transition from reference infliximab to biosimilar infliximab in clinical practice."
+            },
+            {
+              "rank": 4,
+              "id": "NCT:NCT03801928",
+              "section": "outcomes",
+              "check": "ok",
+              "sem_rank": 22,
+              "kw_rank": 29,
+              "pre_rank": 4,
+              "rerank_score": 0.996,
+              "title": "OBSERVATIONAL, REAL WORLD STUDY OF INFLECTRA IN PATIENTS WITH INFLAMMATORY BOWEL DISEASE (IBD) IN THE UNITED STATES AND CANADA"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:31648920",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 7,
+              "kw_rank": null,
+              "pre_rank": 9,
+              "rerank_score": 0.947,
+              "title": "Impact of a medical interview on the decision to switch from originator infliximab to its biosimilar in patients with inflammatory bowel dis"
+            }
+          ]
+        },
+        {
+          "question": "Switching from Remicade to SB2 (Renflexis) in rheumatoid arthritis",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [
+            "SB2 transition study (ARD 2018)"
+          ],
+          "flagged_top5": [
+            {
+              "rank": 2,
+              "id": "NCT:NCT01936181",
+              "check": "mixed",
+              "title": "A Randomised, Double-blind, Parallel Group, Multicentre Clinical Study to Evaluate the Efficacy, Safety, Pharmacokinetics and Immunogenicity"
+            }
+          ],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:29042358",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 4,
+              "pre_rank": 9,
+              "rerank_score": 1.0,
+              "title": "Safety, immunogenicity and efficacy after switching from reference infliximab to biosimilar SB2 compared with continuing reference inflixima"
+            },
+            {
+              "rank": 2,
+              "id": "NCT:NCT01936181",
+              "section": "summary",
+              "check": "mixed",
+              "sem_rank": 9,
+              "kw_rank": 9,
+              "pre_rank": 2,
+              "rerank_score": 1.0,
+              "title": "A Randomised, Double-blind, Parallel Group, Multicentre Clinical Study to Evaluate the Efficacy, Safety, Pharmacokinetics and Immunogenicity"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:33495387",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 27,
+              "kw_rank": 12,
+              "pre_rank": 5,
+              "rerank_score": 1.0,
+              "title": "Multidisciplinary team intervention to reduce the nocebo effect when switching from the originator infliximab to a biosimilar."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:30767391",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 29,
+              "kw_rank": 30,
+              "pre_rank": 7,
+              "rerank_score": 1.0,
+              "title": "Efficacious transition from reference infliximab to biosimilar infliximab in clinical practice."
+            },
+            {
+              "rank": 5,
+              "id": "LABEL:a0a046c1-056d-45a9-bfd9-13b47c24f257",
+              "section": "warnings_and_cautions",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": 13,
+              "pre_rank": 1,
+              "rerank_score": 0.982,
+              "title": "REMICADE (INFLIXIMAB) prescribing information"
+            }
+          ]
+        },
+        {
+          "question": "Nationwide mandatory switch to biosimilar infliximab registry retention",
+          "targeted": false,
+          "nor_switch_rank": null,
+          "known_studies_top10": [],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:36418087",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 3,
+              "kw_rank": 7,
+              "pre_rank": 3,
+              "rerank_score": 1.0,
+              "title": "Infliximab biosimilar-to-biosimilar switching in patients with inflammatory rheumatic disease: clinical outcomes in real-world patients from"
+            },
+            {
+              "rank": 2,
+              "id": "PMID:39618177",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": 1,
+              "pre_rank": 2,
+              "rerank_score": 1.0,
+              "title": "Drivers of infliximab biosimilar uptake: A comparative analysis of new biosimilar initiations versus switching in a national rheumatology re"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:29154920",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 14,
+              "kw_rank": 44,
+              "pre_rank": 18,
+              "rerank_score": 0.996,
+              "title": "Switching from originator infliximab to biosimilar CT-P13 in real-life: The weight of patient acceptance."
+            },
+            {
+              "rank": 4,
+              "id": "PMID:29633865",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 4,
+              "kw_rank": 41,
+              "pre_rank": 12,
+              "rerank_score": 0.995,
+              "title": "Uptake of rheumatology biosimilars in the absence of forced switching."
+            },
+            {
+              "rank": 5,
+              "id": "PMID:39139221",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 37,
+              "kw_rank": 3,
+              "pre_rank": 8,
+              "rerank_score": 0.994,
+              "title": "Outcomes of a mandatory non-medical switch of infliximab to a biosimilar for inflammatory bowel disease in British Columbia, Canada."
+            }
+          ]
+        },
+        {
+          "question": "Non-inferiority of switching to biosimilar infliximab across Crohn disease, ulcerative colitis, spondyloarthritis and psoriasis",
+          "targeted": true,
+          "nor_switch_rank": 2,
+          "known_studies_top10": [
+            "NOR-SWITCH (Lancet 2017)"
+          ],
+          "flagged_top5": [],
+          "top5": [
+            {
+              "rank": 1,
+              "id": "PMID:30411382",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 27,
+              "kw_rank": 20,
+              "pre_rank": 10,
+              "rerank_score": 1.0,
+              "title": "Systematic review: efficacy and safety of switching patients between reference and biosimilar infliximab."
+            },
+            {
+              "rank": 2,
+              "id": "PMID:28502609",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": null,
+              "kw_rank": 4,
+              "pre_rank": 18,
+              "rerank_score": 1.0,
+              "title": "Switching from originator infliximab to biosimilar CT-P13 compared with maintained treatment with originator infliximab (NOR-SWITCH): a 52-w"
+            },
+            {
+              "rank": 3,
+              "id": "PMID:30929895",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 38,
+              "kw_rank": 3,
+              "pre_rank": 7,
+              "rerank_score": 1.0,
+              "title": "Efficacy and safety of biosimilar CT-P13 compared with originator infliximab in patients with active Crohn's disease: an international, rand"
+            },
+            {
+              "rank": 4,
+              "id": "PMID:29606564",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 2,
+              "kw_rank": 1,
+              "pre_rank": 1,
+              "rerank_score": 1.0,
+              "title": "Serum concentrations after switching from originator infliximab to the biosimilar CT-P13 in patients with quiescent inflammatory bowel disea"
+            },
+            {
+              "rank": 5,
+              "id": "PMID:29368188",
+              "section": "abstract",
+              "check": "ok",
+              "sem_rank": 34,
+              "kw_rank": 32,
+              "pre_rank": 14,
+              "rerank_score": 1.0,
+              "title": "The nocebo effect challenges the non-medical infliximab switch in practice."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

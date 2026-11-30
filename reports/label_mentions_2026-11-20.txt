@@ -1,0 +1,250 @@
+Label mentions — 2026-11-20 (keywords: latex, rubber, polysorbate, sorbitol, fructose)
+
+==== biologic:infliximab: 5 labels
+
+-- BLA103772: REMICADE (set a0a046c1, 2025-06-03); INFLIXIMAB (set b05c174f, 2026-02-11)
+   [a0a046c1 dosage_and_administration] Insert the syringe needle into the vial through the center of the rubber stopper and direct the stream of Sterile Water for Injection, USP, to the glass wall of the vial.
+   [a0a046c1 description] Each single-dose vial contains 100 mg infliximab, dibasic sodium phosphate, dihydrate (6.1 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).
+   [b05c174f dosage_and_administration] Insert the syringe needle into the vial through the center of the rubber stopper and direct the stream of Sterile Water for Injection, USP, to the glass wall of the vial.
+   [b05c174f description] Each single-dose vial contains 100 mg infliximab, dibasic sodium phosphate, dihydrate (6.1 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).
+
+-- BLA125544: INFLECTRA (set 37eaca10, 2026-10-29)
+   [37eaca10 dosage_and_administration] • Insert the syringe needle into the vial through the center of the rubber stopper and direct the stream of Sterile Water for Injection, USP, to the glass wall of the vial.
+   [37eaca10 description] Each single-dose vial contains 100 mg infliximab-dyyb, dibasic sodium phosphate, dihydrate (6.1 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).
+   [37eaca10 how_supplied] Not made with natural rubber latex.
+   [37eaca10 storage_and_handling] Not made with natural rubber latex.
+
+-- BLA761054: Renflexis (set dbf738c4, 2026-08-28)
+   [dbf738c4 dosage_and_administration] Insert the syringe needle into the vial through the center of the rubber stopper and direct the stream of Sterile Water for Injection, USP, to the glass wall of the vial.
+   [dbf738c4 description] Each single-dose vial contains 100 mg infliximab-abda, dibasic sodium phosphate heptahydrate (1.2 mg), monobasic sodium phosphate monohydrate (6.3 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).
+
+-- BLA761086: AVSOLA (set de34bcb7, 2026-07-22)
+   [de34bcb7 dosage_and_administration] Insert the syringe needle into the vial through the center of the rubber stopper and direct the stream of Sterile Water for Injection, USP, to the glass wall of the vial.
+   [de34bcb7 description] Each single-dose vial contains 100 mg infliximab-axxq, dibasic sodium phosphate, anhydrous (4.9 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).
+
+==== biologic:adalimumab: 32 labels
+
+-- BLA125057: HUMIRA (set a06a9aec, 2024-05-16); Humira (set 608d4f0d, 2025-12-23); Humira (set 4977567e, 2025-12-23)
+   [a06a9aec dosage_and_administration] NOTE: Instruct patients sensitive to latex not to handle the needle cover of the HUMIRA 40 mg/0.8 mL Pen and 40 mg/0.8 mL, 20 mg/0.4 mL and 10 mg/0.2 mL prefilled syringe because it may contain natural rubber latex [see How Supplied/Storage and Handling ( 16 ) ] .
+   [a06a9aec description] Each 0.8 mL of HUMIRA contains adalimumab (80 mg), mannitol (33.6 mg), polysorbate 80 (0.8 mg), and Water for Injection, USP.
+   [a06a9aec description] Each 0.4 mL of HUMIRA contains adalimumab (40 mg), mannitol (16.8 mg), polysorbate 80 (0.4 mg), and Water for Injection, USP.
+   [a06a9aec description] Each 0.8 mL of HUMIRA contains adalimumab (40 mg), citric acid monohydrate (1.04 mg), dibasic sodium phosphate dihydrate (1.22 mg), mannitol (9.6 mg), monobasic sodium phosphate dihydrate (0.69 mg), polysorbate 80 (0.8 mg), sodium chloride (4.93 mg), sodium citrate (0.24 mg) and Water for Injection, USP.
+   [a06a9aec description] Each 0.2 mL of HUMIRA contains adalimumab (20 mg), mannitol (8.4 mg), polysorbate 80 (0.2 mg), and Water for Injection, USP.
+   [a06a9aec description] Each 0.4 mL of HUMIRA contains adalimumab (20 mg), citric acid monohydrate (0.52 mg), dibasic sodium phosphate dihydrate (0.61 mg), mannitol (4.8 mg), monobasic sodium phosphate dihydrate (0.34 mg), polysorbate 80 (0.4 mg), sodium chloride (2.47 mg), sodium citrate (0.12 mg) and Water for Injection, USP.
+   [a06a9aec description] Each 0.1 mL of HUMIRA contains adalimumab (10 mg), mannitol (4.2 mg), polysorbate 80 (0.1 mg), and Water for Injection, USP.
+   [a06a9aec description] Each 0.2 mL of HUMIRA contains adalimumab (10 mg), citric acid monohydrate (0.26 mg), dibasic sodium phosphate dihydrate (0.31 mg), mannitol (2.4 mg), monobasic sodium phosphate dihydrate (0.17 mg), polysorbate 80 (0.2 mg), sodium chloride (1.23 mg), sodium citrate (0.06 mg) and Water for Injection, USP.
+   [a06a9aec how_supplied] The needle cover may contain natural rubber latex.
+   [a06a9aec how_supplied] The black needle cover is not made with natural rubber latex.
+   [a06a9aec how_supplied] The vial stopper is not made with natural rubber latex.
+   [608d4f0d dosage_and_administration] NOTE: Instruct patients sensitive to latex not to handle the needle cover of the HUMIRA 40 mg/0.8 mL Pen and 40 mg/0.8 mL prefilled syringe because it may contain natural rubber latex [see How Supplied/Storage and Handling ( 16 ) ] .
+   [608d4f0d description] Each 0.8 mL of HUMIRA contains adalimumab (80 mg), mannitol (33.6 mg), polysorbate 80 (0.8 mg), and Water for Injection, USP.
+   [608d4f0d description] Each 0.4 mL of HUMIRA contains adalimumab (40 mg), mannitol (16.8 mg), polysorbate 80 (0.4 mg), and Water for Injection, USP.
+   [608d4f0d description] Each 0.8 mL of HUMIRA contains adalimumab (40 mg), citric acid monohydrate (1.04 mg), dibasic sodium phosphate dihydrate (1.22 mg), mannitol (9.6 mg), monobasic sodium phosphate dihydrate (0.69 mg), polysorbate 80 (0.8 mg), sodium chloride (4.93 mg), sodium citrate (0.24 mg) and Water for Injection, USP.
+   [608d4f0d description] Each 0.2 mL of HUMIRA contains adalimumab (20 mg), mannitol (8.4 mg), polysorbate 80 (0.2 mg), and Water for Injection, USP.
+   [608d4f0d description] Each 0.1 mL of HUMIRA contains adalimumab (10 mg), mannitol (4.2 mg), polysorbate 80 (0.1 mg), and Water for Injection, USP.
+   [608d4f0d how_supplied] The needle cover may contain natural rubber latex.
+   [608d4f0d how_supplied] The black needle cover is not made with natural rubber latex.
+   [4977567e dosage_and_administration] NOTE: Instruct patients sensitive to latex not to handle the needle cover of the HUMIRA 40 mg/0.8 mL Pen and 40 mg/0.8 mL prefilled syringe because it may contain natural rubber latex [see How Supplied/Storage and Handling ( 16 ) ] .
+   [4977567e description] Each 0.8 mL of HUMIRA contains adalimumab (80 mg), mannitol (33.6 mg), polysorbate 80 (0.8 mg), and Water for Injection, USP.
+   [4977567e description] Each 0.4 mL of HUMIRA contains adalimumab (40 mg), mannitol (16.8 mg), polysorbate 80 (0.4 mg), and Water for Injection, USP.
+   [4977567e description] Each 0.8 mL of HUMIRA contains adalimumab (40 mg), citric acid monohydrate (1.04 mg), dibasic sodium phosphate dihydrate (1.22 mg), mannitol (9.6 mg), monobasic sodium phosphate dihydrate (0.69 mg), polysorbate 80 (0.8 mg), sodium chloride (4.93 mg), sodium citrate (0.24 mg) and Water for Injection, USP.
+   [4977567e description] Each 0.2 mL of HUMIRA contains adalimumab (20 mg), mannitol (8.4 mg), polysorbate 80 (0.2 mg), and Water for Injection, USP.
+   [4977567e description] Each 0.1 mL of HUMIRA contains adalimumab (10 mg), mannitol (4.2 mg), polysorbate 80 (0.1 mg), and Water for Injection, USP.
+   [4977567e how_supplied] The black needle cover is not made with natural rubber latex.
+
+-- BLA761024: AMJEVITA (set 9c44bd5b, 2026-06-25); AMJEVITA (set d7862491, 2026-06-25); AMJEVITA (set b7178e36, 2026-07-13)
+   [9c44bd5b description] Each 0.8 mL of AMJEVITA is formulated with L-lactic acid (1.7 mg), polysorbate 80 (0.8 mg), sodium hydroxide for pH adjustment, sucrose (67 mg), and Water for Injection, USP, pH 5.2.
+   [9c44bd5b description] Each 0.8 mL of AMJEVITA is formulated with glacial acetic acid (0.48 mg), polysorbate 80 (0.8 mg), sodium hydroxide for pH adjustment, sucrose (72 mg), and Water for Injection, USP, pH 5.2.
+   [9c44bd5b description] Each 0.4 mL of AMJEVITA is formulated with L-lactic acid (0.9 mg), polysorbate 80 (0.4 mg), sodium hydroxide for pH adjustment, sucrose (34 mg), and Water for Injection, USP, pH 5.2.
+   [9c44bd5b description] Each 0.4 mL of AMJEVITA is formulated with glacial acetic acid (0.24 mg), polysorbate 80 (0.4 mg), sodium hydroxide for pH adjustment, sucrose (36 mg), and Water for Injection, USP, pH 5.2.
+   [9c44bd5b description] Each 0.2 mL of AMJEVITA is formulated with L-lactic acid (0.4 mg), polysorbate 80 (0.2 mg), sodium hydroxide for pH adjustment, sucrose (17 mg), and Water for Injection, USP, pH 5.2.
+   [9c44bd5b description] Each 0.2 mL of AMJEVITA is formulated with glacial acetic acid (0.12 mg), polysorbate 80 (0.2 mg), sodium hydroxide for pH adjustment, sucrose (18 mg), and Water for Injection, USP, pH 5.2.
+   [9c44bd5b how_supplied] The AMJEVITA prefilled syringe and prefilled SureClick autoinjector are not made with natural rubber latex.
+   [d7862491 description] Each 0.8 mL of AMJEVITA is formulated with L-lactic acid (1.7 mg), polysorbate 80 (0.8 mg), sodium hydroxide for pH adjustment, sucrose (67 mg), and Water for Injection, USP, pH 5.2.
+   [d7862491 description] Each 0.4 mL of AMJEVITA is formulated with L-lactic acid (0.9 mg), polysorbate 80 (0.4 mg), sodium hydroxide for pH adjustment, sucrose (34 mg), and Water for Injection, USP, pH 5.2.
+   [d7862491 description] Each 0.2 mL of AMJEVITA is formulated with L-lactic acid (0.4 mg), polysorbate 80 (0.2 mg), sodium hydroxide for pH adjustment, sucrose (17 mg), and Water for Injection, USP, pH 5.2.
+   [d7862491 how_supplied] The AMJEVITA prefilled syringe and prefilled SureClick autoinjector are not made with natural rubber latex.
+   [b7178e36 description] Each 0.8 mL of AMJEVITA is formulated with L-lactic acid (1.7 mg), polysorbate 80 (0.8 mg), sodium hydroxide for pH adjustment, sucrose (67 mg), and Water for Injection, USP, pH 5.2.
+   [b7178e36 description] Each 0.8 mL of AMJEVITA is formulated with glacial acetic acid (0.48 mg), polysorbate 80 (0.8 mg), sodium hydroxide for pH adjustment, sucrose (72 mg), and Water for Injection, USP, pH 5.2.
+   [b7178e36 description] Each 0.4 mL of AMJEVITA is formulated with L-lactic acid (0.9 mg), polysorbate 80 (0.4 mg), sodium hydroxide for pH adjustment, sucrose (34 mg), and Water for Injection, USP, pH 5.2.
+   [b7178e36 description] Each 0.4 mL of AMJEVITA is formulated with glacial acetic acid (0.24 mg), polysorbate 80 (0.4 mg), sodium hydroxide for pH adjustment, sucrose (36 mg), and Water for Injection, USP, pH 5.2.
+   [b7178e36 description] Each 0.2 mL of AMJEVITA is formulated with L-lactic acid (0.4 mg), polysorbate 80 (0.2 mg), sodium hydroxide for pH adjustment, sucrose (17 mg), and Water for Injection, USP, pH 5.2.
+   [b7178e36 description] Each 0.2 mL of AMJEVITA is formulated with glacial acetic acid (0.12 mg), polysorbate 80 (0.2 mg), sodium hydroxide for pH adjustment, sucrose (18 mg), and Water for Injection, USP, pH 5.2.
+   [b7178e36 how_supplied] The AMJEVITA prefilled syringe and prefilled SureClick autoinjector are not made with natural rubber latex.
+
+-- BLA761058: Adalimumab-adbm (set f9986706, 2024-11-12); Adalimumab-adbm (set 62f39a7c, 2025-11-12); Cyltezo (set 115ea79b, 2026-05-22)
+   [f9986706 dosage_and_administration] NOTE: Instruct patients sensitive to latex not to handle the needle cap of the Adalimumab-adbm 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0.4 mL, and 10 mg/0.2 mL prefilled syringe because they contain natural rubber latex [see How Supplied/Storage and Handling (16) ] .
+   [f9986706 description] Each 0.4 mL of Adalimumab-adbm contains adalimumab-adbm (40 mg), glacial acetic acid (0.03 mg), polysorbate 80 (0.2 mg), sodium acetate trihydrate (0.47 mg), trehalose dihydrate (30.3 mg), and Water for Injection, USP.
+   [f9986706 description] Each 0.8 mL of Adalimumab-adbm contains adalimumab-adbm (40 mg), glacial acetic acid (0.13 mg), polysorbate 80 (0.8 mg), sodium acetate trihydrate (2.4 mg), trehalose dihydrate (65.0 mg), and Water for Injection, USP.
+   [f9986706 description] Each 0.4 mL of Adalimumab-adbm contains adalimumab-adbm (20 mg), glacial acetic acid (0.06 mg), polysorbate 80 (0.4 mg), sodium acetate trihydrate (1.21 mg), trehalose dihydrate (32.5 mg), and Water for Injection, USP.
+   [f9986706 description] Each 0.2 mL of Adalimumab-adbm contains adalimumab-adbm (10 mg), glacial acetic acid (0.03 mg), polysorbate 80 (0.2 mg), sodium acetate trihydrate (0.61 mg), trehalose dihydrate (16.3 mg), and Water for Injection, USP.
+   [f9986706 how_supplied] The needle cap contains natural rubber latex.
+   [62f39a7c dosage_and_administration] NOTE: Instruct patients sensitive to latex not to handle the needle cap of the Adalimumab-adbm 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0.4 mL, and 10 mg/0.2 mL prefilled syringe because they contain natural rubber latex [see How Supplied/Storage and Handling (16) ] .
+   [62f39a7c description] Each 0.4 mL of Adalimumab-adbm contains adalimumab-adbm (40 mg), glacial acetic acid (0.03 mg), polysorbate 80 (0.2 mg), sodium acetate trihydrate (0.47 mg), trehalose dihydrate (30.3 mg), and Water for Injection, USP.
+   [62f39a7c description] Each 0.8 mL of Adalimumab-adbm contains adalimumab-adbm (40 mg), glacial acetic acid (0.13 mg), polysorbate 80 (0.8 mg), sodium acetate trihydrate (2.4 mg), trehalose dihydrate (65.0 mg), and Water for Injection, USP.
+   [62f39a7c description] Each 0.4 mL of Adalimumab-adbm contains adalimumab-adbm (20 mg), glacial acetic acid (0.06 mg), polysorbate 80 (0.4 mg), sodium acetate trihydrate (1.21 mg), trehalose dihydrate (32.5 mg), and Water for Injection, USP.
+   [62f39a7c description] Each 0.2 mL of Adalimumab-adbm contains adalimumab-adbm (10 mg), glacial acetic acid (0.03 mg), polysorbate 80 (0.2 mg), sodium acetate trihydrate (0.61 mg), trehalose dihydrate (16.3 mg), and Water for Injection, USP.
+   [62f39a7c how_supplied] The needle cap contains natural rubber latex.
+   [115ea79b dosage_and_administration] NOTE: Instruct patients sensitive to latex not to handle the needle cap of the CYLTEZO 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0.4 mL, and 10 mg/0.2 mL prefilled syringe because they contain natural rubber latex [see How Supplied/Storage and Handling (16) ] .
+   [115ea79b description] Each 0.4 mL of CYLTEZO contains adalimumab-adbm (40 mg), glacial acetic acid (0.03 mg), polysorbate 80 (0.2 mg), sodium acetate trihydrate (0.47 mg), trehalose dihydrate (30.3 mg), and Water for Injection, USP.
+   [115ea79b description] Each 0.8 mL of CYLTEZO contains adalimumab-adbm (40 mg), glacial acetic acid (0.13 mg), polysorbate 80 (0.8 mg), sodium acetate trihydrate (2.4 mg), trehalose dihydrate (65.0 mg), and Water for Injection, USP.
+   [115ea79b description] Each 0.4 mL of CYLTEZO contains adalimumab-adbm (20 mg), glacial acetic acid (0.06 mg), polysorbate 80 (0.4 mg), sodium acetate trihydrate (1.21 mg), trehalose dihydrate (32.5 mg), and Water for Injection, USP.
+   [115ea79b description] Each 0.2 mL of CYLTEZO contains adalimumab-adbm (10 mg), glacial acetic acid (0.03 mg), polysorbate 80 (0.2 mg), sodium acetate trihydrate (0.61 mg), trehalose dihydrate (16.3 mg), and Water for Injection, USP.
+   [115ea79b how_supplied] The needle cap contains natural rubber latex.
+
+-- BLA761059: HADLIMA (set 7345f276, 2023-10-23); Adalimumab-bwwd (set c24655e5, 2025-10-17); HADLIMA (set c361dd60, 2026-05-14); HADLIMA (set f7f9da92, 2026-10-27); HADLIMA (set ef25af7e, 2026-10-28)
+   [7345f276 description] Each 0.8 mL of HADLIMA contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L‑histidine (0.96 mg), L‑histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.
+   [7345f276 description] Each 0.4 mL of HADLIMA contains adalimumab-bwwd (40 mg), L‑histidine (0.376 mg), L‑histidine hydrochloride monohydrate (4.436 mg), mannitol (12.00 mg), polysorbate 20 (0.32 mg), sodium phosphate dibasic heptahydrate (0.008 mg), sodium phosphate monobasic monohydrate (0.14 mg), sodium succinate dibasic (0.196 mg), succinic acid (0.096 mg), and Water for Injection, USP.
+   [c24655e5 description] Each 0.8 mL of Adalimumab-bwwd contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L‑histidine (0.96 mg), L‑histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.
+   [c24655e5 description] Each 0.4 mL of Adalimumab-bwwd contains adalimumab-bwwd (40 mg), L‑histidine (0.376 mg), L‑histidine hydrochloride monohydrate (4.436 mg), mannitol (12.00 mg), polysorbate 20 (0.32 mg), sodium phosphate dibasic heptahydrate (0.008 mg), sodium phosphate monobasic monohydrate (0.14 mg), sodium succinate dibasic (0.196 mg), succinic acid (0.096 mg), and Water for Injection, USP.
+   [c361dd60 description] Each 0.8 mL of HADLIMA contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L‑histidine (0.96 mg), L‑histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.
+   [c361dd60 description] Each 0.4 mL of HADLIMA contains adalimumab-bwwd (40 mg), L‑histidine (0.376 mg), L‑histidine hydrochloride monohydrate (4.436 mg), mannitol (12.00 mg), polysorbate 20 (0.32 mg), sodium phosphate dibasic heptahydrate (0.008 mg), sodium phosphate monobasic monohydrate (0.14 mg), sodium succinate dibasic (0.196 mg), succinic acid (0.096 mg), and Water for Injection, USP.
+   [f7f9da92 description] Each 0.8 mL of HADLIMA contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L‑histidine (0.96 mg), L‑histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.
+   [f7f9da92 description] Each 0.4 mL of HADLIMA contains adalimumab-bwwd (40 mg), L‑histidine (0.376 mg), L‑histidine hydrochloride monohydrate (4.436 mg), mannitol (12.00 mg), polysorbate 20 (0.32 mg), sodium phosphate dibasic heptahydrate (0.008 mg), sodium phosphate monobasic monohydrate (0.14 mg), sodium succinate dibasic (0.196 mg), succinic acid (0.096 mg), and Water for Injection, USP.
+   [ef25af7e description] Each 0.8 mL of HADLIMA contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L‑histidine (0.96 mg), L‑histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.
+   [ef25af7e description] Each 0.4 mL of HADLIMA contains adalimumab-bwwd (40 mg), L‑histidine (0.376 mg), L‑histidine hydrochloride monohydrate (4.436 mg), mannitol (12.00 mg), polysorbate 20 (0.32 mg), sodium phosphate dibasic heptahydrate (0.008 mg), sodium phosphate monobasic monohydrate (0.14 mg), sodium succinate dibasic (0.196 mg), succinic acid (0.096 mg), and Water for Injection, USP.
+
+-- BLA761071: HYRIMOZ (set 1ac7d061, 2025-10-17); HYRIMOZ (set 3e303a4a, 2025-10-17); Adalimumab (set 3468792f, 2025-10-21)
+   [1ac7d061 description] Each 0.8 mL of HYRIMOZ contains adalimumab-adaz (80 mg), adipic acid (1.75 mg), mannitol (33.6 mg), polysorbate 80 (0.32 mg), and Water for Injection, USP.
+   [1ac7d061 description] Each 0.4 mL of HYRIMOZ contains adalimumab-adaz (40 mg), adipic acid (0.88 mg), mannitol (16.8 mg), polysorbate 80 (0.16 mg) and Water for Injection, USP.
+   [1ac7d061 description] Each 0.8 mL of HYRIMOZ contains adalimumab-adaz (40 mg), adipic acid (2.69 mg), citric acid monohydrate (0.206 mg), mannitol (9.6 mg), polysorbate 80 (0.8 mg), sodium chloride (4.93 mg), and Water for Injection, USP.
+   [1ac7d061 description] Each 0.4 mL of HYRIMOZ contains adalimumab-adaz (20 mg), adipic acid (1.34 mg), citric acid monohydrate (0.103 mg), mannitol (4.8 mg), polysorbate 80 (0.4 mg), sodium chloride (2.46 mg), and Water for Injection, USP.
+   [1ac7d061 description] Each 0.2 mL of HYRIMOZ contains adalimumab-adaz (20 mg), adipic acid (0.44 mg), mannitol (8.4 mg), polysorbate 80 (0.08 mg) and Water for Injection, USP.
+   [1ac7d061 description] Each 0.1 mL of HYRIMOZ contains adalimumab-adaz (10 mg), adipic acid (0.22 mg), mannitol (4.2 mg), polysorbate 80 (0.04 mg) and Water for Injection, USP.
+   [1ac7d061 how_supplied] 80 mg/0.8 mL single-dose prefilled Sensoready Pen with a fixed 29 gauge, ½ inch needle Carton of 2 NDC 61314-454-20 80 mg/0.8 mL single-dose prefilled Sensoready Pen with a fixed 29 gauge, ½ inch needle Crohn’s disease and Ulcerative Colitis or Hidradenitis Suppurativa Starter Package Carton of 3 NDC 61314-454-36 80 mg/0.8 mL and 40 mg/0.4 mL single-dose prefilled Sensoready Pens with fixed 29 gau
+   [3e303a4a description] Each 0.8 mL of HYRIMOZ contains adalimumab-adaz (80 mg), adipic acid (1.75 mg), mannitol (33.6 mg), polysorbate 80 (0.32 mg), and Water for Injection, USP.
+   [3e303a4a description] Each 0.4 mL of HYRIMOZ contains adalimumab-adaz (40 mg), adipic acid (0.88 mg), mannitol (16.8 mg), polysorbate 80 (0.16 mg) and Water for Injection, USP.
+   [3e303a4a description] Each 0.8 mL of HYRIMOZ contains adalimumab-adaz (40 mg), adipic acid (2.69 mg), citric acid monohydrate (0.206 mg), mannitol (9.6 mg), polysorbate 80 (0.8 mg), sodium chloride (4.93 mg), and Water for Injection, USP.
+   [3e303a4a description] Each 0.4 mL of HYRIMOZ contains adalimumab-adaz (20 mg), adipic acid (1.34 mg), citric acid monohydrate (0.103 mg), mannitol (4.8 mg), polysorbate 80 (0.4 mg), sodium chloride (2.46 mg), and Water for Injection, USP.
+   [3e303a4a description] Each 0.2 mL of HYRIMOZ contains adalimumab-adaz (20 mg), adipic acid (0.44 mg), mannitol (8.4 mg), polysorbate 80 (0.08 mg) and Water for Injection, USP.
+   [3e303a4a description] Each 0.1 mL of HYRIMOZ contains adalimumab-adaz (10 mg), adipic acid (0.22 mg), mannitol (4.2 mg), polysorbate 80 (0.04 mg) and Water for Injection, USP.
+   [3e303a4a how_supplied] 80 mg/0.8 mL single-dose prefilled Sensoready Pen with a fixed 29 gauge, ½ inch needle Carton of 2 NDC 83457-107-01 80 mg/0.8 mL single-dose prefilled Sensoready Pen with a fixed 29 gauge, ½ inch needle Crohn’s disease and Ulcerative Colitis or Hidradenitis Suppurativa Starter Package Carton of 3 NDC 83457-113-01 80 mg/0.8 mL and 40 mg/0.4 mL single-dose prefilled Sensoready Pens with fixed 29 gau
+   [3468792f description] Each 0.8 mL of Adalimumab-adaz contains adalimumab-adaz (80 mg), adipic acid (1.75 mg), mannitol (33.6 mg), polysorbate 80 (0.32 mg), and Water for Injection, USP.
+   [3468792f description] Each 0.4 mL of Adalimumab-adaz contains adalimumab-adaz (40 mg), adipic acid (0.88 mg), mannitol (16.8 mg), polysorbate 80 (0.16 mg) and Water for Injection, USP.
+   [3468792f description] Each 0.2 mL of Adalimumab-adaz contains adalimumab-adaz (20 mg), adipic acid (0.44 mg), mannitol (8.4 mg), polysorbate 80 (0.08 mg) and Water for Injection, USP.
+   [3468792f description] Each 0.1 mL of Adalimumab-adaz contains adalimumab-adaz (10 mg), adipic acid (0.22 mg), mannitol (4.2 mg), polysorbate 80 (0.04 mg) and Water for Injection, USP.
+   [3468792f how_supplied] 80 mg/0.8 mL single-dose prefilled Sensoready Pen with a fixed 29 gauge, ½ inch needle Carton of 2 NDC 61314-325-20 80 mg/0.8 mL single-dose prefilled Sensoready Pen with a fixed 29 gauge, ½ inch needle Crohn’s disease and Ulcerative Colitis or Hidradenitis Suppurativa Starter Package Carton of 3 NDC 61314-349-36 80 mg/0.8 mL and 40 mg/0.4 mL single-dose prefilled Sensoready Pens with fixed 29 gau
+
+-- BLA761118: ABRILADA (set 5ef1c7cf, 2026-05-06); ABRILADA (set 79943fe6, 2026-06-18); ABRILADA (set 1602cfaf, 2026-08-07)
+   [5ef1c7cf description] Each 0.8 mL of ABRILADA contains adalimumab-afzb (40 mg), edetate disodium dihydrate (0.04 mg), L-histidine (0.63mg), L-histidine hydrochloride monohydrate (2.51 mg), L-methionine (0.16 mg), polysorbate 80 (0.16 mg), sucrose (68 mg), and Water for Injection, USP.
+   [5ef1c7cf description] Each 0.4 mL of ABRILADA contains adalimumab-afzb (20 mg), edetate disodium dihydrate (0.02 mg), L-histidine (0.314 mg), L-histidine hydrochloride monohydrate (1.253 mg), L-methionine (0.08 mg), polysorbate 80 (0.08 mg), sucrose (34 mg), and Water for Injection, USP.
+   [5ef1c7cf description] Each 0.2 mL of ABRILADA contains adalimumab-afzb (10 mg), edetate disodium dihydrate (0.01 mg), L-histidine (0.157 mg), L-histidine hydrochloride monohydrate (0.626 mg), L-methionine (0.04 mg), polysorbate 80 (0.04 mg), sucrose (17 mg), and Water for Injection, USP.
+   [5ef1c7cf how_supplied] The ABRILADA prefilled syringe and prefilled pen are not made with natural rubber latex.
+   [5ef1c7cf how_supplied] The vial stopper is not made with natural rubber latex.
+   [79943fe6 description] Each 0.8 mL of ABRILADA contains adalimumab-afzb (40 mg), edetate disodium dihydrate (0.04 mg), L-histidine (0.63mg), L-histidine hydrochloride monohydrate (2.51 mg), L-methionine (0.16 mg), polysorbate 80 (0.16 mg), sucrose (68 mg), and Water for Injection, USP.
+   [79943fe6 description] Each 0.4 mL of ABRILADA contains adalimumab-afzb (20 mg), edetate disodium dihydrate (0.02 mg), L-histidine (0.314 mg), L-histidine hydrochloride monohydrate (1.253 mg), L-methionine (0.08 mg), polysorbate 80 (0.08 mg), sucrose (34 mg), and Water for Injection, USP.
+   [79943fe6 description] Each 0.2 mL of ABRILADA contains adalimumab-afzb (10 mg), edetate disodium dihydrate (0.01 mg), L-histidine (0.157 mg), L-histidine hydrochloride monohydrate (0.626 mg), L-methionine (0.04 mg), polysorbate 80 (0.04 mg), sucrose (17 mg), and Water for Injection, USP.
+   [79943fe6 how_supplied] The ABRILADA prefilled syringe and prefilled pen are not made with natural rubber latex.
+   [79943fe6 how_supplied] The vial stopper is not made with natural rubber latex.
+   [1602cfaf description] Each 0.8 mL of ABRILADA contains adalimumab-afzb (40 mg), edetate disodium dihydrate (0.04 mg), L-histidine (0.63mg), L-histidine hydrochloride monohydrate (2.51 mg), L-methionine (0.16 mg), polysorbate 80 (0.16 mg), sucrose (68 mg), and Water for Injection, USP.
+   [1602cfaf description] Each 0.4 mL of ABRILADA contains adalimumab-afzb (20 mg), edetate disodium dihydrate (0.02 mg), L-histidine (0.314 mg), L-histidine hydrochloride monohydrate (1.253 mg), L-methionine (0.08 mg), polysorbate 80 (0.08 mg), sucrose (34 mg), and Water for Injection, USP.
+   [1602cfaf description] Each 0.2 mL of ABRILADA contains adalimumab-afzb (10 mg), edetate disodium dihydrate (0.01 mg), L-histidine (0.157 mg), L-histidine hydrochloride monohydrate (0.626 mg), L-methionine (0.04 mg), polysorbate 80 (0.04 mg), sucrose (17 mg), and Water for Injection, USP.
+   [1602cfaf how_supplied] The ABRILADA prefilled syringe and prefilled pen are not made with natural rubber latex.
+   [1602cfaf how_supplied] The vial stopper is not made with natural rubber latex.
+
+-- BLA761154: Adalimumab (set 5cde907d, 2026-01-12)
+   [5cde907d description] Each 0.8 mL of Adalimumab-fkjp contains adalimumab-fkjp (40 mg), methionine (0.60 mg), monosodium glutamate (1.50 mg), polysorbate 80 (0.80 mg), sorbitol (38.2 mg) and Water for Injection, USP.
+   [5cde907d description] Each 0.4 mL of Adalimumab-fkjp contains adalimumab-fkjp (20 mg), methionine (0.30 mg), monosodium glutamate (0.75 mg), polysorbate 80 (0.40 mg), sorbitol (19.1 mg) and Water for Injection, USP.
+
+-- BLA761216: YUSIMRY (set cd0e7af2, 2025-05-16); YUSIMRY (set 4cab600d, 2026-10-12)
+   [cd0e7af2 description] Each 0.8 mL of YUSIMRY contains adalimumab-aqvh (40 mg), glycine (9.61 mg), L-histidine (0.51 mg), L-histidine hydrochloride monohydrate (4.34 mg), polysorbate 80 (0.80 mg), sodium chloride (2.06 mg) and Water for Injection, USP.
+   [cd0e7af2 how_supplied] The needle cover is not manufactured from natural rubber latex.
+   [4cab600d description] Each 0.8 mL of YUSIMRY contains adalimumab-aqvh (40 mg), glycine (9.61 mg), L-histidine (0.51 mg), L-histidine hydrochloride monohydrate (4.34 mg), polysorbate 80 (0.80 mg), sodium chloride (2.06 mg) and Water for Injection, USP.
+   [4cab600d description] Each 0.4 mL of YUSIMRY contains adalimumab-aqvh (40 mg), mannitol (16.8 mg), polysorbate 80 (0.40 mg), and Water for Injection, USP.
+   [4cab600d description] Each 0.8 mL of YUSIMRY contains adalimumab-aqvh (80 mg), mannitol (33.6 mg), polysorbate 80 (0.80 mg), and Water for Injection, USP.
+   [4cab600d how_supplied] The needle cover is not manufactured from natural rubber latex.
+
+-- BLA761219: Adalimumab (set c44365e9, 2026-07-08); Yuflyma (set 526d626f, 2026-07-15)
+   [c44365e9 description] Each 0.8 mL of Adalimumab-aaty contains adalimumab-aaty (80 mg), acetic acid (0.13 mg), glycine (15.02 mg), polysorbate 80 (0.8 mg), sodium acetate (0.48 mg) and Water for Injection, USP.
+   [c44365e9 description] Each 0.4 mL of Adalimumab-aaty contains adalimumab-aaty (40 mg), acetic acid (0.06 mg), glycine (7.51 mg), polysorbate 80 (0.4 mg), sodium acetate (0.24 mg) and Water for Injection, USP.
+   [c44365e9 description] Each 0.2 mL of Adalimumab-aaty contains adalimumab-aaty (20 mg), acetic acid (0.03 mg), glycine (3.75 mg), polysorbate 80 (0.2 mg), sodium acetate (0.12 mg) and Water for Injection, USP.
+   [526d626f description] Each 0.8 mL of YUFLYMA contains adalimumab-aaty (80 mg), acetic acid (0.13 mg), glycine (15.02 mg), polysorbate 80 (0.8 mg), sodium acetate (0.48 mg) and Water for Injection, USP.
+   [526d626f description] Each 0.4 mL of YUFLYMA contains adalimumab-aaty (40 mg), acetic acid (0.06 mg), glycine (7.51 mg), polysorbate 80 (0.4 mg), sodium acetate (0.24 mg) and Water for Injection, USP.
+   [526d626f description] Each 0.2 mL of YUFLYMA contains adalimumab-aaty (20 mg), acetic acid (0.03 mg), glycine (3.75 mg), polysorbate 80 (0.2 mg), sodium acetate (0.12 mg) and Water for Injection, USP.
+   [526d626f description] Each 0.1 mL of YUFLYMA contains adalimumab-aaty (10 mg), acetic acid (0.02 mg), glycine (1.88 mg), polysorbate 80 (0.1 mg), sodium acetate (0.06 mg) and Water for Injection, USP.
+
+-- BLA761255: IDACIO (set 08dbaffe, 2024-10-15); Adalimumab-aacf (set 2488b0bc, 2026-01-08); Idacio (set 43de75ac, 2026-01-30)
+   [08dbaffe dosage_and_administration] The IDACIO syringe plunger stopper and needle cover are not made with natural rubber latex.
+   [08dbaffe dosage_and_administration] The IDACIO vial and syringe stopper are not made with natural rubber latex.
+   [08dbaffe dosage_and_administration] Step 1: Prepare Vial and Vial Adapter 1.1 Remove plastic flip off cap from vial and disinfect the rubber stopper.
+   [08dbaffe description] Each 0.8 mL of IDACIO contains adalimumab-aacf (40 mg) and glacial acetic acid (0.5 mg), trehalose (54.8 mg), polysorbate 80 (0.8 mg), sodium chloride (2.3 mg), and Water for Injection.
+   [08dbaffe how_supplied] The syringe plunger stopper and needle cover are not made with natural rubber latex.
+   [08dbaffe how_supplied] The vial stopper is not made with natural rubber latex.
+   [2488b0bc dosage_and_administration] The Adalimumab-aacf syringe plunger stopper and needle cover are not made with natural rubber latex.
+   [2488b0bc dosage_and_administration] The Adalimumab-aacf vial and syringe stopper are not made with natural rubber latex.
+   [2488b0bc dosage_and_administration] Prepare Vial and Vial Adapter 1.1 Remove plastic flip off cap from vial and disinfect the rubber stopper.
+   [2488b0bc description] Each 0.8 mL of Adalimumab-aacf contains adalimumab-aacf (40 mg) and glacial acetic acid (0.5 mg), trehalose (54.8 mg), polysorbate 80 (0.8 mg), sodium chloride (2.3 mg), and Water for Injection.
+   [2488b0bc how_supplied] The syringe plunger stopper and needle cover are not made with natural rubber latex.
+   [2488b0bc how_supplied] The vial stopper is not made with natural rubber latex.
+   [43de75ac dosage_and_administration] The IDACIO syringe plunger stopper and needle cover are not made with natural rubber latex.
+   [43de75ac dosage_and_administration] The IDACIO vial and syringe stopper are not made with natural rubber latex.
+   [43de75ac dosage_and_administration] Prepare Vial and Vial Adapter 1.1 Remove plastic flip off cap from vial and disinfect the rubber stopper.
+   [43de75ac description] Each 0.8 mL of IDACIO contains adalimumab-aacf (40 mg) and glacial acetic acid (0.5 mg), trehalose (54.8 mg), polysorbate 80 (0.8 mg), sodium chloride (2.3 mg), and Water for Injection.
+   [43de75ac how_supplied] The syringe plunger stopper and needle cover are not made with natural rubber latex.
+   [43de75ac how_supplied] The vial stopper is not made with natural rubber latex.
+
+-- BLA761299: Simlandi (set ba9dd71c, 2025-10-16); Adalimumab-ryvk (set f8c0d3c2, 2026-11-11); Adalimumab-ryvk (set dce1590f, 2026-11-11); Simlandi (set 12f609c9, 2026-11-11)
+   [ba9dd71c description] Each 0.8 mL of SIMLANDI contains adalimumab-ryvk (80 mg), polysorbate 80 (0.80 mg), sodium chloride (0.47 mg), sucrose (69.83 mg), and Water for Injection, USP.
+   [ba9dd71c description] Each 0.4 mL of SIMLANDI contains adalimumab-ryvk (40 mg), polysorbate 80 (0.40 mg), sodium chloride (0.23 mg), sucrose (34.9 mg), and Water for Injection, USP.
+   [ba9dd71c description] Each 0.2 mL of SIMLANDI contains adalimumab-ryvk (20 mg), polysorbate 80 (0.20 mg), sodium chloride (0.12 mg), sucrose (17.46 mg), and Water for Injection, USP.
+   [ba9dd71c how_supplied] The SIMLANDI autoinjector is not made with natural rubber latex.
+   [ba9dd71c how_supplied] The gray needle cover is not made with natural rubber latex.
+   [f8c0d3c2 description] Each 0.8 mL of Adalimumab-ryvk contains adalimumab-ryvk (80 mg), polysorbate 80 (0.80 mg), sodium chloride (0.47 mg), sucrose (69.83 mg), and Water for Injection, USP.
+   [f8c0d3c2 description] Each 0.4 mL of Adalimumab-ryvk contains adalimumab-ryvk (40 mg), polysorbate 80 (0.40 mg), sodium chloride (0.23 mg), sucrose (34.9 mg), and Water for Injection, USP.
+   [f8c0d3c2 description] Each 0.2 mL of Adalimumab-ryvk contains adalimumab-ryvk (20 mg), polysorbate 80 (0.20 mg), sodium chloride (0.12 mg), sucrose (17.46 mg), and Water for Injection, USP.
+   [f8c0d3c2 how_supplied] The Adalimumab-ryvk autoinjector is not made with natural rubber latex.
+   [f8c0d3c2 how_supplied] The gray needle cover is not made with natural rubber latex.
+   [dce1590f description] Each 0.8 mL of Adalimumab-ryvk contains adalimumab-ryvk (80 mg), polysorbate 80 (0.80 mg), sodium chloride (0.47 mg), sucrose (69.83 mg), and Water for Injection, USP.
+   [dce1590f description] Each 0.4 mL of Adalimumab-ryvk contains adalimumab-ryvk (40 mg), polysorbate 80 (0.40 mg), sodium chloride (0.23 mg), sucrose (34.9 mg), and Water for Injection, USP.
+   [dce1590f description] Each 0.2 mL of Adalimumab-ryvk contains adalimumab-ryvk (20 mg), polysorbate 80 (0.20 mg), sodium chloride (0.12 mg), sucrose (17.46 mg), and Water for Injection, USP.
+   [dce1590f how_supplied] The Adalimumab-ryvk autoinjector is not made with natural rubber latex.
+   [dce1590f how_supplied] The gray needle cover is not made with natural rubber latex.
+   [12f609c9 description] Each 0.8 mL of SIMLANDI contains adalimumab-ryvk (80 mg), polysorbate 80 (0.80 mg), sodium chloride (0.47 mg), sucrose (69.83 mg), and Water for Injection, USP.
+   [12f609c9 description] Each 0.4 mL of SIMLANDI contains adalimumab-ryvk (40 mg), polysorbate 80 (0.40 mg), sodium chloride (0.23 mg), sucrose (34.9 mg), and Water for Injection, USP.
+   [12f609c9 description] Each 0.2 mL of SIMLANDI contains adalimumab-ryvk (20 mg), polysorbate 80 (0.20 mg), sodium chloride (0.12 mg), sucrose (17.46 mg), and Water for Injection, USP.
+   [12f609c9 how_supplied] The SIMLANDI autoinjector is not made with natural rubber latex.
+   [12f609c9 how_supplied] The gray needle cover is not made with natural rubber latex.
+
+==== small_molecule:atorvastatin: 2 labels
+
+-- NDA020702: Lipitor (set a60cc18b, 2024-04-15)
+   [a60cc18b description] polysorbate 80, NF;
+
+-- NDA213260: ATORVALIQ (set 41fca2d8, 2024-04-27)
+   (no sentence mentions any keyword)
+
+==== biologic:insulin glargine: 17 labels
+
+-- BLA021081: Lantus (set ae27bb66, 2023-02-04); Lantus Solostar (set 632d9f68, 2023-06-06); LANTUS SOLOSTAR (set 3a97c40f, 2023-07-22); Lantus Solostar (set d5e07a0c, 2025-06-02)
+   [ae27bb66 description] The vial also contains polysorbate 20 (20 mcg).
+   [632d9f68 description] The vial also contains polysorbate 20 (20 mcg).
+   [3a97c40f description] The vial also contains polysorbate 20 (20 mcg).
+   [d5e07a0c description] The vial also contains polysorbate 20 (20 mcg).
+
+-- BLA205692: BASAGLAR KwikPen (set 0ad21db3, 2026-06-16)
+   (no sentence mentions any keyword)
+
+-- BLA206538: TOUJEO (set 257ca17b, 2023-04-27); TOUJEO Max (set 620b9a3d, 2023-07-12); TOUJEO (set c9561d96, 2025-05-30); Insulin glargine U-300 Max (set 99ea856d, 2025-05-30)
+   (no sentence mentions any keyword)
+
+-- BLA761201: SEMGLEE (set 8cf5544f, 2025-03-03); INSULIN GLARGINE (set 216f2167, 2025-07-03); INSULIN GLARGINE (set 72cfe377, 2025-07-24); Insulin Glargine (set 3ac85ebb, 2026-01-23)
+   [8cf5544f description] The vial also contains polysorbate 20 (20 mcg).
+   [216f2167 description] The vial also contains polysorbate 20 (20 mcg).
+   [72cfe377 description] The vial also contains polysorbate 20 (20 mcg).
+   [3ac85ebb description] The vial also contains polysorbate 20 (20 mcg).
+
+-- BLA761215: REZVOGLAR KWIKPEN (set 78888c87, 2023-05-02); Rezvoglar KwikPen (set f6af8706, 2024-08-09)
+   (no sentence mentions any keyword)
+
+-- BLA761412: Insulin Glargine-aldy (set 536a4b0a, 2026-07-20); LANGLARA (set 5328761e, 2026-10-15)
+   (no sentence mentions any keyword)
+
+==== biologic:insulin lispro: 8 labels
+
+-- BLA020563: Humalog KwikPen (set 51d3dc11, 2024-01-24); HUMALOG (set 6ee01d2e, 2024-02-15); HUMALOG (set c6b8ff07, 2025-04-01); Insulin Lispro (set 97d5e596, 2025-06-17); Humalog (set c8ecbd7a, 2026-06-16); Insulin Lispro (set 2be14cbb, 2026-09-18)
+   (no sentence mentions any keyword)
+
+-- BLA209196: ADMELOG (set 0691def8, 2025-06-04); ADMELOG (set 12ec9e3f, 2026-09-03)
+   [0691def8 description] ADMELOG is latex free.
+   [12ec9e3f description] ADMELOG is latex free.
+

@@ -1,0 +1,75 @@
+Savings scenarios — 2026-11-20
+
+== Remicade (infliximab)  source: Medicare Part B payment limit (ASP-based), not acquisition cost, as of October 2026 (2026-10-01 to 2026-12-31)
+   compared per mg; 100 patients; conversion [0.5, 0.75, 0.9]; discounts [0.0, 0.1, 0.2, 0.3] (alternative (biosimilar or generic) benchmark price; the reference is priced at its benchmark)
+   annual quantity per patient: 2275 mg — maintenance 5 mg/kg every 8 weeks for a 70 kg adult (350 mg x 6.5 infusions); vial waste ignored; lower in rheumatoid arthritis (3 mg/kg)
+   defaults: v1, unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)
+   Avsola                                   ref 2.9856 vs alt 3.4686 (alt range 3.4686-3.4686, 2 NDCs)
+      per patient-year at benchmark -$1,099; 100 patients: -$98,894 to $114,165; costs more unless discount >= 13.9%
+   Inflectra                                ref 2.9856 vs alt 2.8456 (alt range 2.8456-2.8456, 1 NDCs)
+      per patient-year at benchmark $318; 100 patients: $15,925 to $203,456
+   Renflexis                                ref 2.9856 vs alt 2.5649 (alt range 2.5649-2.5649, 1 NDCs)
+      per patient-year at benchmark $957; 100 patients: $47,855 to $243,687
+   gap: Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies.
+
+== Humira (adalimumab)  source: NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts, as of 2026-11-18
+   compared per mg; 100 patients; conversion [0.5, 0.75, 0.9]; discounts [0.0, 0.1, 0.2, 0.3] (alternative (biosimilar or generic) benchmark price; the reference is priced at its benchmark)
+   annual quantity per patient: 1040 mg — 40 mg every other week (26 doses)
+   defaults: v1, unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)
+   Cyltezo (unbranded adalimumab-adbm, Boehringer Ingelheim Pharmaceuticals) ref 84.1945 vs alt 15.9774 (alt range 15.9708-15.9826, 3 NDCs)
+      per patient-year at benchmark $70,946; 100 patients: $3,544,807 to $14,707,049
+   Cyltezo (unbranded adalimumab-adbm, QUALLENT PHARMACEUTICALS HEALTH LLC) ref 84.1945 vs alt 15.9774 (alt range 15.9708-15.9826, 3 NDCs)
+      per patient-year at benchmark $70,946; 100 patients: $3,544,807 to $14,707,049
+   Hadlima                                  ref 84.1945 vs alt 12.5887 (alt range 12.5716-12.6346, 4 NDCs)
+      per patient-year at benchmark $74,470; 100 patients: $3,718,905 to $14,929,766
+   Hyrimoz (unbranded adalimumab, Sandoz Inc) ref 84.1945 vs alt 15.9130 (alt range 15.9130-15.9130, 1 NDCs)
+      per patient-year at benchmark $71,013; 100 patients: $3,548,429 to $14,710,839
+   Idacio (unbranded adalimumab-aacf, Fresenius Kabi USA) ref 84.1945 vs alt 21.8232 (alt range 21.8232-21.8232, 1 NDCs)
+      per patient-year at benchmark $64,866; 100 patients: $3,241,094 to $14,323,596
+   Simlandi                                 ref 84.1945 vs alt 12.4636 (alt range 11.9662-12.4636, 3 NDCs)
+      per patient-year at benchmark $74,600; 100 patients: $3,727,794 to $14,969,429
+   Yuflyma                                  ref 84.1945 vs alt 22.6091 (alt range 22.4128-22.8054, 2 NDCs)
+      per patient-year at benchmark $64,049; 100 patients: $3,190,025 to $14,284,967
+   Yuflyma (unbranded adalimumab, CELLTRION USA) ref 84.1945 vs alt 12.2830 (alt range 12.2273-12.4726, 3 NDCs)
+      per patient-year at benchmark $74,788; 100 patients: $3,727,326 to $14,952,321
+   Yusimry                                  ref 84.1945 vs alt 12.0589 (alt range 12.0589-12.0589, 1 NDCs)
+      per patient-year at benchmark $75,021; 100 patients: $3,748,840 to $14,963,357
+   gap: No nadac benchmark price for Abrilada.
+   gap: No nadac benchmark price for Amjevita.
+   gap: No nadac benchmark price for Hulio.
+   gap: Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies.
+
+== LIPITOR (atorvastatin)  source: NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts, as of 2026-11-18
+   compared per tablet of the same strength; 100 patients; conversion [0.5, 0.75, 0.9]; discounts [0.0, 0.1, 0.2, 0.3] (alternative (biosimilar or generic) benchmark price; the reference is priced at its benchmark)
+   annual quantity per patient: 365 tablet — one tablet a day at the compared strength
+   defaults: v1, unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)
+   generic 10 mg                            ref 13.3830 vs alt 0.0228 (alt range 0.0228-0.0228, 60 NDCs)
+      per patient-year at benchmark $4,876; 100 patients: $243,824 to $439,108
+   generic 20 mg                            ref 19.0583 vs alt 0.0284 (alt range 0.0284-0.0284, 58 NDCs)
+      per patient-year at benchmark $6,946; 100 patients: $347,295 to $625,411
+   generic 40 mg                            ref 19.1228 vs alt 0.0367 (alt range 0.0367-0.0367, 59 NDCs)
+      per patient-year at benchmark $6,966; 100 patients: $348,322 to $627,341
+   generic 80 mg                            ref 19.0447 vs alt 0.0669 (alt range 0.0669-0.0669, 57 NDCs)
+      per patient-year at benchmark $6,927; 100 patients: $346,344 to $624,079
+   gap: Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies.
+
+== Humalog (insulin lispro)  source: NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts, as of 2026-11-18
+   compared per unit; 100 patients; conversion [0.5, 0.75, 0.9]; discounts [0.0, 0.1, 0.2, 0.3] (alternative (biosimilar or generic) benchmark price; the reference is priced at its benchmark)
+   annual quantity per patient: 10950 unit — 30 units a day; insulin needs vary widely
+   defaults: v1, unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)
+   gap: Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies.
+
+== Lantus (insulin glargine)  source: NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts, as of 2026-11-18
+   compared per unit; 100 patients; conversion [0.5, 0.75, 0.9]; discounts [0.0, 0.1, 0.2, 0.3] (alternative (biosimilar or generic) benchmark price; the reference is priced at its benchmark)
+   annual quantity per patient: 10950 unit — 30 units a day; insulin needs vary widely
+   defaults: v1, unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)
+   Rezvoglar                                ref 0.0616 vs alt 0.0592 (alt range 0.0592-0.0592, 1 NDCs)
+      per patient-year at benchmark $26; 100 patients: $1,242 to $19,897
+   Semglee                                  ref 0.0616 vs alt 0.2587 (alt range 0.2567-0.2607, 2 NDCs)
+      per patient-year at benchmark -$2,159; 100 patients: -$196,315 to -$116,346; costs more unless discount >= 76.2%
+   Semglee (unbranded insulin glargine, Biocon Biologics Inc.) ref 0.0616 vs alt 0.0601 (alt range 0.0593-0.0609, 2 NDCs)
+      per patient-year at benchmark $16; 100 patients: $296 to $19,843
+   Semglee (unbranded insulin glargine, Civica) ref 0.0616 vs alt 0.0290 (alt range 0.0290-0.0290, 2 NDCs)
+      per patient-year at benchmark $356; 100 patients: $17,780 to $40,735
+   gap: No nadac benchmark price for Langlara.
+   gap: Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies.

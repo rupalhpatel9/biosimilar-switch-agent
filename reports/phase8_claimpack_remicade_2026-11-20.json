@@ -1,0 +1,4682 @@
+{
+ "pack": {
+  "drug": {
+   "family": "infliximab",
+   "path": "biologic",
+   "route": "purple_book",
+   "reference": "Remicade",
+   "alternatives": [
+    {
+     "brand": "Avsola",
+     "generic_name": "infliximab-axxq",
+     "active": true,
+     "interchangeable": false
+    },
+    {
+     "brand": "Inflectra",
+     "generic_name": "infliximab-dyyb",
+     "active": true,
+     "interchangeable": false
+    },
+    {
+     "brand": "Renflexis",
+     "generic_name": "infliximab-abda",
+     "active": true,
+     "interchangeable": false
+    },
+    {
+     "brand": "Ixifi",
+     "generic_name": "infliximab-qbtx",
+     "active": false,
+     "interchangeable": false
+    }
+   ],
+   "data_as_of": {
+    "purple_book": "2026-10",
+    "orange_book": "2026-10"
+   }
+  },
+  "claims": [
+   {
+    "id": "C1",
+    "kind": "regulatory",
+    "text": "Avsola is a licensed biosimilar of infliximab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Avsola",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C2",
+    "kind": "regulatory",
+    "text": "Avsola is a biosimilar but not designated interchangeable.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Avsola",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": false
+   },
+   {
+    "id": "C3",
+    "kind": "regulatory",
+    "text": "Inflectra is a licensed biosimilar of infliximab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Inflectra",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C4",
+    "kind": "regulatory",
+    "text": "Inflectra is a biosimilar but not designated interchangeable.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Inflectra",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": false
+   },
+   {
+    "id": "C5",
+    "kind": "regulatory",
+    "text": "Renflexis is a licensed biosimilar of infliximab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Renflexis",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C6",
+    "kind": "regulatory",
+    "text": "Renflexis is a biosimilar but not designated interchangeable.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Renflexis",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": false
+   },
+   {
+    "id": "C7",
+    "kind": "study_design",
+    "text": "PMID:39480210 (Comparison of Reference and Biosimilar Medications for Pediatric Nonin): design counted as observational",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:39480210",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39480210/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "observational",
+    "tier": 1,
+    "design_conflict": false,
+    "study_id": "PMID:39480210",
+    "origin": "new"
+   },
+   {
+    "id": "C8",
+    "kind": "study_field",
+    "text": "PMID:39480210 (Comparison of Reference and Biosimilar Medications for Pediatric Nonin): 19 patients were randomised or enrolled in the switching comparison.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:39480210",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39480210/",
+    "quote": "47.4% (9/19) were female",
+    "as_of": "2024-10-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 19,
+    "study_id": "PMID:39480210",
+    "qualifier": "The quoted 9/19 is the female subset, not the enrolled number. The abstract does state that nineteen patients met inclusion criteria, so the total of 19 is supported, but the claim's quote does not contain the number as the enrolled total. The claim's value of 19 is correct for the switched/enrolled group, but the extractor quote points to a subset; the value itself matches the abstract's total.",
+    "origin": "new"
+   },
+   {
+    "id": "C9",
+    "kind": "study_field",
+    "text": "PMID:39480210 (Comparison of Reference and Biosimilar Medications for Pediatric Nonin): The authors' conclusion about the switch was mixed or not definitive.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39480210",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39480210/",
+    "quote": "they were also on the biosimilar for a shorter duration of time compared with the reference which may confound an accurate assessment.",
+    "as_of": "2024-10-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "INCONCLUSIVE",
+    "study_id": "PMID:39480210",
+    "origin": "new"
+   },
+   {
+    "id": "C10",
+    "kind": "study_design",
+    "text": "PMID:31970610 (Systematic Review: Non-medical Switching of Infliximab to CT-P13 in In): design counted as systematic",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:31970610",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31970610/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "systematic",
+    "tier": 2,
+    "design_conflict": false,
+    "study_id": "PMID:31970610",
+    "origin": "stored"
+   },
+   {
+    "id": "C11",
+    "kind": "study_field",
+    "text": "PMID:31970610 (Systematic Review: Non-medical Switching of Infliximab to CT-P13 in In): Patients were switched from infliximab.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:31970610",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31970610/",
+    "quote": "assess the potential impact of switching stable CD/UC patients from infliximab to CT-P13",
+    "as_of": "2020-08-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "infliximab",
+    "study_id": "PMID:31970610",
+    "origin": "stored"
+   },
+   {
+    "id": "C12",
+    "kind": "study_field",
+    "text": "PMID:31970610 (Systematic Review: Non-medical Switching of Infliximab to CT-P13 in In): Patients were switched to CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:31970610",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31970610/",
+    "quote": "assess the potential impact of switching stable CD/UC patients from infliximab to CT-P13",
+    "as_of": "2020-08-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P13",
+    "study_id": "PMID:31970610",
+    "origin": "stored"
+   },
+   {
+    "id": "C13",
+    "kind": "study_field",
+    "text": "PMID:31970610 (Systematic Review: Non-medical Switching of Infliximab to CT-P13 in In): The study included patients with Crohn's disease, ulcerative colitis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:31970610",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31970610/",
+    "quote": "assess the potential impact of switching stable CD/UC patients from infliximab to CT-P13",
+    "as_of": "2020-08-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "cd",
+     "uc"
+    ],
+    "study_id": "PMID:31970610",
+    "origin": "stored"
+   },
+   {
+    "id": "C14",
+    "kind": "study_field",
+    "text": "PMID:31970610 (Systematic Review: Non-medical Switching of Infliximab to CT-P13 in In): The authors' conclusion about the switch was mixed or not definitive.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:31970610",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31970610/",
+    "quote": "However, clinicians and regulatory bodies should be aware of differences and limitations in study designs when making inferences about the risks and benefits of switching stable IBD patients to biosimilars.",
+    "as_of": "2020-08-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "INCONCLUSIVE",
+    "study_id": "PMID:31970610",
+    "origin": "stored"
+   },
+   {
+    "id": "C15",
+    "kind": "study_design",
+    "text": "PMID:36418087 (Infliximab biosimilar-to-biosimilar switching in patients with inflamm): design counted as observational",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:36418087",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36418087/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "observational",
+    "tier": 1,
+    "design_conflict": false,
+    "study_id": "PMID:36418087",
+    "origin": "stored"
+   },
+   {
+    "id": "C16",
+    "kind": "study_field",
+    "text": "PMID:36418087 (Infliximab biosimilar-to-biosimilar switching in patients with inflamm): Patients were switched from CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:36418087",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36418087/",
+    "quote": "infliximab biosimilars CT-P13-to-GP1111 switching",
+    "as_of": "2022-11-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "CT-P13",
+    "study_id": "PMID:36418087",
+    "origin": "stored"
+   },
+   {
+    "id": "C17",
+    "kind": "study_field",
+    "text": "PMID:36418087 (Infliximab biosimilar-to-biosimilar switching in patients with inflamm): Patients were switched to GP1111.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:36418087",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36418087/",
+    "quote": "infliximab biosimilars CT-P13-to-GP1111 switching",
+    "as_of": "2022-11-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "GP1111",
+    "study_id": "PMID:36418087",
+    "origin": "stored"
+   },
+   {
+    "id": "C18",
+    "kind": "study_field",
+    "text": "PMID:36418087 (Infliximab biosimilar-to-biosimilar switching in patients with inflamm): The study included patients with ankylosing spondylitis / axial spondyloarthritis, psoriatic arthritis, rheumatoid arthritis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:36418087",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36418087/",
+    "quote": "patients with rheumatoid arthritis (RA), psoriatic arthritis (PsA) and axial spondyloarthritis (AxSpA)",
+    "as_of": "2022-11-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "axspa",
+     "psa",
+     "ra"
+    ],
+    "study_id": "PMID:36418087",
+    "origin": "stored"
+   },
+   {
+    "id": "C19",
+    "kind": "study_field",
+    "text": "PMID:36418087 (Infliximab biosimilar-to-biosimilar switching in patients with inflamm): 1605 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:36418087",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36418087/",
+    "quote": "Of 1605 patients (685 RA, 314 PsA and 606 AxSpA",
+    "as_of": "2022-11-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 1605,
+    "study_id": "PMID:36418087",
+    "origin": "stored"
+   },
+   {
+    "id": "C20",
+    "kind": "study_field",
+    "text": "PMID:36418087 (Infliximab biosimilar-to-biosimilar switching in patients with inflamm): The study period was about 52 weeks.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:36418087",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36418087/",
+    "quote": "Retention rates of 1-year GP1111 treatment were explored (Kaplan-Meier).",
+    "as_of": "2022-11-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 52.0,
+    "study_id": "PMID:36418087",
+    "qualifier": "The study period is not stated as 52 weeks. The abstract gives 1-year retention (a treatment-retention outcome) and 4-month pre/post disease activity windows. The 1-year value is a follow-up/retention measure rather than the overall study period, and the quote cited is about retention analysis, so the study period value is not clearly stated as the study period.",
+    "origin": "stored"
+   },
+   {
+    "id": "C21",
+    "kind": "study_field",
+    "text": "PMID:36418087 (Infliximab biosimilar-to-biosimilar switching in patients with inflamm): The authors' conclusion about the switch was mixed or not definitive.",
+    "status": "CONTRADICTED",
+    "citable": false,
+    "subject": "PMID:36418087",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36418087/",
+    "quote": "showed high 1-year retention following a nationwide infliximab biosimilar-to-biosimilar switch.",
+    "as_of": "2022-11-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "INCONCLUSIVE",
+    "study_id": "PMID:36418087",
+    "origin": "stored"
+   },
+   {
+    "id": "C22",
+    "kind": "study_design",
+    "text": "PMID:29753532 (Switching from an originator anti-TNF to a biosimilar in patients with): design counted as systematic",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:29753532",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29753532/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "systematic",
+    "tier": 2,
+    "design_conflict": false,
+    "study_id": "PMID:29753532",
+    "origin": "stored"
+   },
+   {
+    "id": "C23",
+    "kind": "study_field",
+    "text": "PMID:29753532 (Switching from an originator anti-TNF to a biosimilar in patients with): Patients were switched from Remicade\u00ae.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29753532",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29753532/",
+    "quote": "switching from an originator anti-TNF (Remicade\u00ae) to a biosimilar (CT-P13)",
+    "as_of": "2018-01-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "Remicade\u00ae",
+    "study_id": "PMID:29753532",
+    "origin": "stored"
+   },
+   {
+    "id": "C24",
+    "kind": "study_field",
+    "text": "PMID:29753532 (Switching from an originator anti-TNF to a biosimilar in patients with): Patients were switched to CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29753532",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29753532/",
+    "quote": "switching from an originator anti-TNF (Remicade\u00ae) to a biosimilar (CT-P13)",
+    "as_of": "2018-01-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P13",
+    "study_id": "PMID:29753532",
+    "origin": "stored"
+   },
+   {
+    "id": "C25",
+    "kind": "study_field",
+    "text": "PMID:29753532 (Switching from an originator anti-TNF to a biosimilar in patients with): The study included patients with inflammatory bowel disease.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29753532",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29753532/",
+    "quote": "patients with inflammatory bowel disease (IBD)",
+    "as_of": "2018-01-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "ibd"
+    ],
+    "study_id": "PMID:29753532",
+    "origin": "stored"
+   },
+   {
+    "id": "C26",
+    "kind": "study_field",
+    "text": "PMID:29753532 (Switching from an originator anti-TNF to a biosimilar in patients with): 1326 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29753532",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29753532/",
+    "quote": "We identified 24 studies evaluating switching between Remicade\u00ae and CT-P13 in 1326 patients.",
+    "as_of": "2018-01-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 1326,
+    "study_id": "PMID:29753532",
+    "origin": "stored"
+   },
+   {
+    "id": "C27",
+    "kind": "study_field",
+    "text": "PMID:29753532 (Switching from an originator anti-TNF to a biosimilar in patients with): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:29753532",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29753532/",
+    "quote": "there seem to be no safety or efficacy concerns about switching. Therefore, switching from originator to biosimilar infliximab in patients with IBD may be considered acceptable.",
+    "as_of": "2018-01-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:29753532",
+    "qualifier": "The conclusion says there seem to be no safety or efficacy concerns and switching may be considered acceptable, which is a no-negative-impact conclusion. However, it is hedged ('seem to be', 'may be considered') and the abstract notes limited real-world evidence, and it is a review with no formal non-inferiority test. The definition requires a PASS conclusion with nothing against it; the hedging a",
+    "origin": "stored"
+   },
+   {
+    "id": "C28",
+    "kind": "study_design",
+    "text": "PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): design counted as observational",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:29154920",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29154920/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "observational",
+    "tier": 1,
+    "design_conflict": false,
+    "study_id": "PMID:29154920",
+    "origin": "stored"
+   },
+   {
+    "id": "C29",
+    "kind": "study_field",
+    "text": "PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): Patients were switched from originator infliximab (OI).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29154920",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29154920/",
+    "quote": "switching from originator infliximab (OI)",
+    "as_of": "2018-10-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "originator infliximab (OI)",
+    "study_id": "PMID:29154920",
+    "origin": "stored"
+   },
+   {
+    "id": "C30",
+    "kind": "study_field",
+    "text": "PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): Patients were switched to CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29154920",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29154920/",
+    "quote": "were proposed to switch to CT-P13 at the same regimen",
+    "as_of": "2018-10-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P13",
+    "study_id": "PMID:29154920",
+    "origin": "stored"
+   },
+   {
+    "id": "C31",
+    "kind": "study_field",
+    "text": "PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): The study included patients with ankylosing spondylitis / axial spondyloarthritis, psoriatic arthritis, rheumatoid arthritis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29154920",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29154920/",
+    "quote": "stable rheumatoid arthritis (RA), ankylosing spondylitis (AS) or psoriatic arthritis (PsA)",
+    "as_of": "2018-10-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "axspa",
+     "psa",
+     "ra"
+    ],
+    "study_id": "PMID:29154920",
+    "origin": "stored"
+   },
+   {
+    "id": "C32",
+    "kind": "study_field",
+    "text": "PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): 89 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29154920",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29154920/",
+    "quote": "accepted by 89 of them (63 AS, 12 PsA and 14 RA)",
+    "as_of": "2018-10-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 89,
+    "study_id": "PMID:29154920",
+    "origin": "stored"
+   },
+   {
+    "id": "C33",
+    "kind": "study_field",
+    "text": "PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): The study period was about 33 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29154920",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29154920/",
+    "quote": "After a median follow-up of 33 weeks",
+    "as_of": "2018-10-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 33.0,
+    "study_id": "PMID:29154920",
+    "origin": "stored"
+   },
+   {
+    "id": "C34",
+    "kind": "study_field",
+    "text": "PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): The primary endpoint was The primary outcome was to evaluate the retention rate of CT-P13..",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29154920",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29154920/",
+    "quote": "The primary outcome was to evaluate the retention rate of CT-P13.",
+    "as_of": "2018-10-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "The primary outcome was to evaluate the retention rate of CT-P13.",
+    "study_id": "PMID:29154920",
+    "origin": "stored"
+   },
+   {
+    "id": "C35",
+    "kind": "study_field",
+    "text": "PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): The authors' conclusion about the switch was mixed or not definitive.",
+    "status": "CONTRADICTED",
+    "citable": false,
+    "subject": "PMID:29154920",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29154920/",
+    "quote": "Retention rate was lower after switching from OI to CT-P13 compared to our control cohorts.",
+    "as_of": "2018-10-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "INCONCLUSIVE",
+    "study_id": "PMID:29154920",
+    "origin": "stored"
+   },
+   {
+    "id": "C36",
+    "kind": "study_field",
+    "text": "PMID:29154920 (Switching from originator infliximab to biosimilar CT-P13 in real-life): 28% of the switched patients discontinued.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29154920",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29154920/",
+    "quote": "After a median follow-up of 33 weeks, 72% of patients were still treated with CT-P13.",
+    "as_of": "2018-10-01",
+    "time_sensitive": false,
+    "field": "discontinuation_rate",
+    "value": 28.0,
+    "study_id": "PMID:29154920",
+    "origin": "stored"
+   },
+   {
+    "id": "C37",
+    "kind": "study_design",
+    "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): design counted as observational",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:28667429",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "observational",
+    "tier": 1,
+    "design_conflict": false,
+    "study_id": "PMID:28667429",
+    "origin": "stored"
+   },
+   {
+    "id": "C38",
+    "kind": "study_field",
+    "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): Patients were switched from Remicade\u00ae.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28667429",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+    "quote": "an elective switch from Remicade\u00ae to CT-P13 in IBD patients",
+    "as_of": "2017-11-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "Remicade\u00ae",
+    "study_id": "PMID:28667429",
+    "origin": "stored"
+   },
+   {
+    "id": "C39",
+    "kind": "study_field",
+    "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): Patients were switched to CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28667429",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+    "quote": "an elective switch from Remicade\u00ae to CT-P13 in IBD patients",
+    "as_of": "2017-11-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P13",
+    "study_id": "PMID:28667429",
+    "origin": "stored"
+   },
+   {
+    "id": "C40",
+    "kind": "study_field",
+    "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): The study included patients with Crohn's disease, ulcerative colitis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28667429",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+    "quote": "57 Crohn's disease, 24 ulcerative colitis, and 2 IBD unclassified",
+    "as_of": "2017-11-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "cd",
+     "uc"
+    ],
+    "study_id": "PMID:28667429",
+    "origin": "stored"
+   },
+   {
+    "id": "C41",
+    "kind": "study_field",
+    "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): 83 patients were randomised or enrolled in the switching comparison.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:28667429",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+    "quote": "7 out of 83 patients (8%) demonstrated detectable antidrug antibodies during follow-up",
+    "as_of": "2017-11-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 83,
+    "study_id": "PMID:28667429",
+    "qualifier": "The quoted 7 of 83 is the number with detectable antidrug antibodies, not the enrolled population. The enrolled/switched total of 83 is stated in the results ('Eighty-three patients were included'), but the quote given does not contain that statement and the claimed value's quote is the wrong number. The value 83 is correct as the enrolled total, though the quote supports a different figure.",
+    "origin": "stored"
+   },
+   {
+    "id": "C42",
+    "kind": "study_field",
+    "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): The study period was about 52 weeks.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:28667429",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+    "quote": "did not change significantly during the 1-year follow-up",
+    "as_of": "2017-11-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 52.0,
+    "study_id": "PMID:28667429",
+    "qualifier": "Abstract states 1-year follow-up, which is about 52 weeks (1 x 52.18). The quoted sentence is negated ('did not change'), but the duration itself is stated as 1-year follow-up. Quote does not contain the converted number, so support is only via 'one-year'.",
+    "origin": "stored"
+   },
+   {
+    "id": "C43",
+    "kind": "study_field",
+    "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28667429",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+    "quote": "These 1-year data suggest that switching to CT-P13 in Remicade\u00ae-treated IBD patients is safe and feasible.",
+    "as_of": "2017-11-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:28667429",
+    "origin": "stored"
+   },
+   {
+    "id": "C44",
+    "kind": "study_field",
+    "text": "PMID:28667429 (Long-Term Clinical Outcomes After Switching from Remicade\u00ae to Biosimil): 18% of the switched patients discontinued.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:28667429",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28667429/",
+    "quote": "82% of IBD patients continued treatment through 1 year",
+    "as_of": "2017-11-01",
+    "time_sensitive": false,
+    "field": "discontinuation_rate",
+    "value": 18.0,
+    "study_id": "PMID:28667429",
+    "qualifier": "The abstract gives 82% continued through 1 year, so 18% discontinued by retention arithmetic (100 minus 82). The 'If only retention is given, 100 minus it' rule applies, so 18% is supported; but the quote shows 82%, not 18%, and the stated percentage 18 is not written in the abstract.",
+    "origin": "stored"
+   },
+   {
+    "id": "C45",
+    "kind": "study_design",
+    "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): design counted as other",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:30767391",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "other",
+    "tier": 0,
+    "design_conflict": false,
+    "study_id": "PMID:30767391",
+    "origin": "stored"
+   },
+   {
+    "id": "C46",
+    "kind": "study_field",
+    "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): Patients were switched from Remicade.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30767391",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+    "quote": "45 patients switched from Remicade to Remsima",
+    "as_of": "2019-05-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "Remicade",
+    "study_id": "PMID:30767391",
+    "origin": "stored"
+   },
+   {
+    "id": "C47",
+    "kind": "study_field",
+    "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): Patients were switched to Remsima.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30767391",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+    "quote": "45 patients switched from Remicade to Remsima",
+    "as_of": "2019-05-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "Remsima",
+    "study_id": "PMID:30767391",
+    "origin": "stored"
+   },
+   {
+    "id": "C48",
+    "kind": "study_field",
+    "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): The study included patients with psoriatic arthritis, rheumatoid arthritis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30767391",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+    "quote": "patients with rheumatoid arthritis (RA) or psoriatic arthritis (PsA)",
+    "as_of": "2019-05-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "psa",
+     "ra"
+    ],
+    "study_id": "PMID:30767391",
+    "origin": "stored"
+   },
+   {
+    "id": "C49",
+    "kind": "study_field",
+    "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): 45 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30767391",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+    "quote": "45 patients switched from Remicade to Remsima",
+    "as_of": "2019-05-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 45,
+    "study_id": "PMID:30767391",
+    "origin": "stored"
+   },
+   {
+    "id": "C50",
+    "kind": "study_field",
+    "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): The study period was about 104.36 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30767391",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+    "quote": "follow-up period of 2 years",
+    "as_of": "2019-05-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 104.36,
+    "study_id": "PMID:30767391",
+    "origin": "stored"
+   },
+   {
+    "id": "C51",
+    "kind": "study_field",
+    "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): The primary endpoint was percentage of patients continuing treatment with Remsima.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30767391",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+    "quote": "The primary outcome was the percentage of patients continuing treatment with Remsima",
+    "as_of": "2019-05-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "percentage of patients continuing treatment with Remsima",
+    "study_id": "PMID:30767391",
+    "origin": "stored"
+   },
+   {
+    "id": "C52",
+    "kind": "study_field",
+    "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): The authors' conclusion about the switch was mixed or not definitive.",
+    "status": "CONTRADICTED",
+    "citable": false,
+    "subject": "PMID:30767391",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+    "quote": "Three patients restarted Remicade, while retaining stable DAS28-ESR.",
+    "as_of": "2019-05-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "INCONCLUSIVE",
+    "study_id": "PMID:30767391",
+    "origin": "stored"
+   },
+   {
+    "id": "C53",
+    "kind": "study_field",
+    "text": "PMID:30767391 (Efficacious transition from reference infliximab to biosimilar inflixi): 13% of the switched patients discontinued.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30767391",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30767391/",
+    "quote": "39 patients (87%) continued with Remsima",
+    "as_of": "2019-05-01",
+    "time_sensitive": false,
+    "field": "discontinuation_rate",
+    "value": 13.0,
+    "study_id": "PMID:30767391",
+    "origin": "stored"
+   },
+   {
+    "id": "C54",
+    "kind": "study_design",
+    "text": "PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): design counted as observational",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:36802176",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36802176/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "observational",
+    "tier": 1,
+    "design_conflict": false,
+    "study_id": "PMID:36802176",
+    "origin": "stored"
+   },
+   {
+    "id": "C55",
+    "kind": "study_field",
+    "text": "PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): Patients were switched from SB2.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:36802176",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36802176/",
+    "quote": "All adult IBD patients on IFX biosimilar SB2 underwent an elective switch to CT-P13.",
+    "as_of": "2023-03-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "SB2",
+    "study_id": "PMID:36802176",
+    "origin": "stored"
+   },
+   {
+    "id": "C56",
+    "kind": "study_field",
+    "text": "PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): Patients were switched to CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:36802176",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36802176/",
+    "quote": "All adult IBD patients on IFX biosimilar SB2 underwent an elective switch to CT-P13.",
+    "as_of": "2023-03-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P13",
+    "study_id": "PMID:36802176",
+    "origin": "stored"
+   },
+   {
+    "id": "C57",
+    "kind": "study_field",
+    "text": "PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): The study included patients with Crohn's disease, ulcerative colitis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:36802176",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36802176/",
+    "quote": "CD n = 196 [66%], ulcerative colitis/inflammatory bowel disease unclassified n = 101",
+    "as_of": "2023-03-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "cd",
+     "uc"
+    ],
+    "study_id": "PMID:36802176",
+    "origin": "stored"
+   },
+   {
+    "id": "C58",
+    "kind": "study_field",
+    "text": "PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): 297 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:36802176",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36802176/",
+    "quote": "297 patients (CD n = 196 [66%]",
+    "as_of": "2023-03-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 297,
+    "study_id": "PMID:36802176",
+    "origin": "stored"
+   },
+   {
+    "id": "C59",
+    "kind": "study_field",
+    "text": "PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): The primary endpoint was to assess CT-P13 persistence following switch from SB2.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:36802176",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36802176/",
+    "quote": "The primary endpoint of this study was to assess CT-P13 persistence following switch from SB2.",
+    "as_of": "2023-03-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "to assess CT-P13 persistence following switch from SB2",
+    "study_id": "PMID:36802176",
+    "origin": "stored"
+   },
+   {
+    "id": "C60",
+    "kind": "study_field",
+    "text": "PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:36802176",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36802176/",
+    "quote": "Multiple successive switches from IFX originator to biosimilars are effective and safe in patients with IBD, irrespective of the number of IFX switches.",
+    "as_of": "2023-03-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:36802176",
+    "qualifier": "The authors conclude multiple successive switches are effective and safe irrespective of the number of switches, and nothing in the conclusion argues against switching. The abstract does not use non-inferiority or equivalence wording, and its comparisons are p-values for remission at baseline, week 12 and week 24 without a formal non-inferiority test. Under the field definition this is INCONCLUSIV",
+    "origin": "stored"
+   },
+   {
+    "id": "C61",
+    "kind": "study_field",
+    "text": "PMID:36802176 (Multiple infliximab biosimilar switches appear to be safe and effectiv): 9.4% of the switched patients discontinued.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:36802176",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36802176/",
+    "quote": "90.6% of patients remained on IFX during follow-up.",
+    "as_of": "2023-03-01",
+    "time_sensitive": false,
+    "field": "discontinuation_rate",
+    "value": 9.4,
+    "study_id": "PMID:36802176",
+    "origin": "stored"
+   },
+   {
+    "id": "C62",
+    "kind": "study_design",
+    "text": "PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): design counted as observational",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:29390113",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29390113/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "observational",
+    "tier": 1,
+    "design_conflict": false,
+    "study_id": "PMID:29390113",
+    "origin": "stored"
+   },
+   {
+    "id": "C63",
+    "kind": "study_field",
+    "text": "PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): Patients were switched from infliximab RP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29390113",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29390113/",
+    "quote": "CT-P13 after switching from infliximab RP in pediatric-onset IBD patients",
+    "as_of": "2018-02-15",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "infliximab RP",
+    "study_id": "PMID:29390113",
+    "origin": "stored"
+   },
+   {
+    "id": "C64",
+    "kind": "study_field",
+    "text": "PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): Patients were switched to CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29390113",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29390113/",
+    "quote": "CT-P13 after switching from infliximab RP in pediatric-onset IBD patients",
+    "as_of": "2018-02-15",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P13",
+    "study_id": "PMID:29390113",
+    "origin": "stored"
+   },
+   {
+    "id": "C65",
+    "kind": "study_field",
+    "text": "PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): The study included patients with inflammatory bowel disease.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29390113",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29390113/",
+    "quote": "patients with pediatric-onset IBD receiving maintenance infliximab RP",
+    "as_of": "2018-02-15",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "ibd"
+    ],
+    "study_id": "PMID:29390113",
+    "origin": "stored"
+   },
+   {
+    "id": "C66",
+    "kind": "study_field",
+    "text": "PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): 38 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29390113",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29390113/",
+    "quote": "Thirty-six patients were recruited to the RP maintenance group and 38 to the CT-P13 switch group.",
+    "as_of": "2018-02-15",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 38,
+    "study_id": "PMID:29390113",
+    "origin": "stored"
+   },
+   {
+    "id": "C67",
+    "kind": "study_field",
+    "text": "PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): The study period was about 52.18 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29390113",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29390113/",
+    "quote": "were followed for 1 year after continuing infliximab RP",
+    "as_of": "2018-02-15",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 52.18,
+    "study_id": "PMID:29390113",
+    "origin": "stored"
+   },
+   {
+    "id": "C68",
+    "kind": "study_field",
+    "text": "PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): The primary endpoint was Proportion of patients continuously receiving infliximab and the proportion achieving persistent remission (corticosteroid-free sustained clinical remission without dose intensification) at 1 year.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29390113",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29390113/",
+    "quote": "Primary end points were the proportion of patients continuously receiving infliximab and the proportion achieving persistent remission-corticosteroid-free sustained clinical remission without dose intensification-at 1 year.",
+    "as_of": "2018-02-15",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "Proportion of patients continuously receiving infliximab and the proportion achieving persistent remission (corticosteroid-free sustained clinical remission without dose intensification) at 1 year",
+    "study_id": "PMID:29390113",
+    "origin": "stored"
+   },
+   {
+    "id": "C69",
+    "kind": "study_field",
+    "text": "PMID:29390113 (Long-term Outcomes After Switching to CT-P13 in Pediatric-Onset Inflam): The authors' conclusion about the switch was mixed or not definitive.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29390113",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29390113/",
+    "quote": "Switching from maintenance infliximab RP to CT-P13 did not result in any significant differences in efficacy, pharmacokinetics, or immunogenicity",
+    "as_of": "2018-02-15",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "INCONCLUSIVE",
+    "study_id": "PMID:29390113",
+    "origin": "stored"
+   },
+   {
+    "id": "C70",
+    "kind": "study_design",
+    "text": "PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): design counted as observational",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:39139221",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "observational",
+    "tier": 1,
+    "design_conflict": false,
+    "study_id": "PMID:39139221",
+    "origin": "stored"
+   },
+   {
+    "id": "C71",
+    "kind": "study_field",
+    "text": "PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): Patients were switched from Remicade.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39139221",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+    "quote": "from Remicade to an approved biosimilar (CT-P13 or SB2)",
+    "as_of": "2024-08-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "Remicade",
+    "study_id": "PMID:39139221",
+    "origin": "stored"
+   },
+   {
+    "id": "C72",
+    "kind": "study_field",
+    "text": "PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): Patients were switched to approved biosimilar (CT-P13 or SB2).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39139221",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+    "quote": "from Remicade to an approved biosimilar (CT-P13 or SB2)",
+    "as_of": "2024-08-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "approved biosimilar (CT-P13 or SB2)",
+    "study_id": "PMID:39139221",
+    "origin": "stored"
+   },
+   {
+    "id": "C73",
+    "kind": "study_field",
+    "text": "PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): The study included patients with inflammatory bowel disease.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39139221",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+    "quote": "stable IBD patients from the IBD Centre of BC",
+    "as_of": "2024-08-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "ibd"
+    ],
+    "study_id": "PMID:39139221",
+    "origin": "stored"
+   },
+   {
+    "id": "C74",
+    "kind": "study_field",
+    "text": "PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): 264 patients were randomised or enrolled in the switching comparison.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:39139221",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+    "quote": "biosimilar switch group (n = 264)",
+    "as_of": "2024-08-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 264,
+    "study_id": "PMID:39139221",
+    "qualifier": "The biosimilar switch group is stated as n = 264; the claim describes it as randomised or enrolled in the switching comparison. The study is non-randomised, so 'randomised' is wrong wording, but the number 264 is the switched group count, which the field definition accepts as the enrolled switched group.",
+    "origin": "stored"
+   },
+   {
+    "id": "C75",
+    "kind": "study_field",
+    "text": "PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): The study period was about 52.14 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39139221",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+    "quote": "treatment continuation at 12 \u00b1 2 months post-switch",
+    "as_of": "2024-08-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 52.14,
+    "study_id": "PMID:39139221",
+    "origin": "stored"
+   },
+   {
+    "id": "C76",
+    "kind": "study_field",
+    "text": "PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): The primary endpoint was treatment continuation at 12 \u00b1 2 months post-switch.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39139221",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+    "quote": "The primary outcome is treatment continuation at 12 \u00b1 2 months post-switch.",
+    "as_of": "2024-08-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "treatment continuation at 12 \u00b1 2 months post-switch",
+    "study_id": "PMID:39139221",
+    "origin": "stored"
+   },
+   {
+    "id": "C77",
+    "kind": "study_field",
+    "text": "PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "UNSUPPORTED",
+    "citable": false,
+    "subject": "PMID:39139221",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+    "quote": "Non-medical biosimilar switch of infliximab demonstrates similar clinical outcomes compared to originator molecule continuation for therapy of IBD.",
+    "as_of": "2024-08-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:39139221",
+    "origin": "stored"
+   },
+   {
+    "id": "C78",
+    "kind": "study_field",
+    "text": "PMID:39139221 (Outcomes of a mandatory non-medical switch of infliximab to a biosimil): 5.1% of the switched patients discontinued.",
+    "status": "UNSUPPORTED",
+    "citable": false,
+    "subject": "PMID:39139221",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39139221/",
+    "quote": "no difference in infliximab continuation between the biosimilar group (94.9%) and the originator group (90.1%)",
+    "as_of": "2024-08-01",
+    "time_sensitive": false,
+    "field": "discontinuation_rate",
+    "value": 5.1,
+    "study_id": "PMID:39139221",
+    "origin": "stored"
+   },
+   {
+    "id": "C79",
+    "kind": "study_design",
+    "text": "PMID:41247367 (Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 1): design counted as systematic",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:41247367",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41247367/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "systematic",
+    "tier": 2,
+    "design_conflict": false,
+    "study_id": "PMID:41247367",
+    "origin": "stored"
+   },
+   {
+    "id": "C80",
+    "kind": "study_field",
+    "text": "PMID:41247367 (Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 1): Patients were switched from originators.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41247367",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41247367/",
+    "quote": "outcomes after transitioning from originators to biosimilars",
+    "as_of": "2025-11-17",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "originators",
+    "study_id": "PMID:41247367",
+    "origin": "stored"
+   },
+   {
+    "id": "C81",
+    "kind": "study_field",
+    "text": "PMID:41247367 (Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 1): Patients were switched to biosimilars.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41247367",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41247367/",
+    "quote": "outcomes after transitioning from originators to biosimilars",
+    "as_of": "2025-11-17",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "biosimilars",
+    "study_id": "PMID:41247367",
+    "origin": "stored"
+   },
+   {
+    "id": "C82",
+    "kind": "study_field",
+    "text": "PMID:41247367 (Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 1): The study included patients with Crohn's disease, ulcerative colitis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41247367",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41247367/",
+    "quote": "in Crohn's disease (CD) (OR = 0.87, 95% CI: 0.74-0.96) and ulcerative colitis (UC)",
+    "as_of": "2025-11-17",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "cd",
+     "uc"
+    ],
+    "study_id": "PMID:41247367",
+    "origin": "stored"
+   },
+   {
+    "id": "C83",
+    "kind": "study_field",
+    "text": "PMID:41247367 (Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 1): 10812 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41247367",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41247367/",
+    "quote": "Among 37 studies (36 observational, 1 RCTs) encompassing 10812 IBD patients",
+    "as_of": "2025-11-17",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 10812,
+    "study_id": "PMID:41247367",
+    "origin": "stored"
+   },
+   {
+    "id": "C84",
+    "kind": "study_field",
+    "text": "PMID:41247367 (Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 1): The primary endpoint was clinical remission, discontinuation rate, adverse events (AEs), C-reactive protein (CRP), and fecal calprotectin (FCAL), and anti-drug antibody (ADA) incidence.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41247367",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41247367/",
+    "quote": "Primary outcomes included clinical remission, discontinuation rate, adverse events (AEs), C-reactive protein (CRP), and fecal calprotectin (FCAL), and anti-drug antibody (ADA) incidence",
+    "as_of": "2025-11-17",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "clinical remission, discontinuation rate, adverse events (AEs), C-reactive protein (CRP), and fecal calprotectin (FCAL), and anti-drug antibody (ADA) incidence",
+    "study_id": "PMID:41247367",
+    "origin": "stored"
+   },
+   {
+    "id": "C85",
+    "kind": "study_field",
+    "text": "PMID:41247367 (Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 1): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:41247367",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41247367/",
+    "quote": "Biosimilars maintain comparable efficacy, safety, and immunogenicity to originators in IBD",
+    "as_of": "2025-11-17",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:41247367",
+    "qualifier": "The conclusion states biosimilars maintain comparable efficacy, safety and immunogenicity. The abstract gives no formal non-inferiority or equivalence test, and the results are mixed (CD OR 0.87 with CI upper bound 0.96, UC CI spanning 1, a non-significant ADA CI) with heterogeneity noted and standardised reporting called critical. Under the definition, 'no significant difference' without a formal",
+    "origin": "stored"
+   },
+   {
+    "id": "C86",
+    "kind": "study_field",
+    "text": "PMID:41247367 (Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 1): 13% of the switched patients discontinued.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41247367",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41247367/",
+    "quote": "Pooled discontinuation rates were 13% (range: 2-36%) after switching.",
+    "as_of": "2025-11-17",
+    "time_sensitive": false,
+    "field": "discontinuation_rate",
+    "value": 13.0,
+    "study_id": "PMID:41247367",
+    "origin": "stored"
+   },
+   {
+    "id": "C87",
+    "kind": "study_design",
+    "text": "PMID:31019554 (Switching from infliximab to biosimilar in inflammatory bowel disease:): design counted as systematic",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:31019554",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31019554/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "systematic",
+    "tier": 2,
+    "design_conflict": false,
+    "study_id": "PMID:31019554",
+    "origin": "stored"
+   },
+   {
+    "id": "C88",
+    "kind": "study_field",
+    "text": "PMID:31019554 (Switching from infliximab to biosimilar in inflammatory bowel disease:): Patients were switched from originator infliximab.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:31019554",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31019554/",
+    "quote": "switching from originator infliximab (IFX-O) to biosimilar infliximab (IXF-B) in IBD",
+    "as_of": "2019-01-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "originator infliximab",
+    "study_id": "PMID:31019554",
+    "origin": "stored"
+   },
+   {
+    "id": "C89",
+    "kind": "study_field",
+    "text": "PMID:31019554 (Switching from infliximab to biosimilar in inflammatory bowel disease:): Patients were switched to biosimilar infliximab.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:31019554",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31019554/",
+    "quote": "switching from originator infliximab (IFX-O) to biosimilar infliximab (IXF-B) in IBD",
+    "as_of": "2019-01-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "biosimilar infliximab",
+    "study_id": "PMID:31019554",
+    "origin": "stored"
+   },
+   {
+    "id": "C90",
+    "kind": "study_field",
+    "text": "PMID:31019554 (Switching from infliximab to biosimilar in inflammatory bowel disease:): The study included patients with inflammatory bowel disease.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:31019554",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31019554/",
+    "quote": "switching from originator infliximab (IFX-O) to biosimilar infliximab (IXF-B) in IBD",
+    "as_of": "2019-01-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "ibd"
+    ],
+    "study_id": "PMID:31019554",
+    "origin": "stored"
+   },
+   {
+    "id": "C91",
+    "kind": "study_field",
+    "text": "PMID:31019554 (Switching from infliximab to biosimilar in inflammatory bowel disease:): The authors' conclusion about the switch was mixed or not definitive.",
+    "status": "UNSUPPORTED",
+    "citable": false,
+    "subject": "PMID:31019554",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/31019554/",
+    "quote": "scientific and clinical evidence is lacking regarding reverse switching, multiple switching and cross-switching among biosimilars in IBD patients.",
+    "as_of": "2019-01-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "INCONCLUSIVE",
+    "study_id": "PMID:31019554",
+    "origin": "stored"
+   },
+   {
+    "id": "C92",
+    "kind": "study_design",
+    "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): design counted as rct",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:28502609",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "rct",
+    "tier": 3,
+    "design_conflict": false,
+    "study_id": "PMID:28502609",
+    "origin": "stored"
+   },
+   {
+    "id": "C93",
+    "kind": "study_field",
+    "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): Patients were switched from originator infliximab.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28502609",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+    "quote": "examine switching from originator infliximab to the less expensive biosimilar CT-P13",
+    "as_of": "2017-06-10",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "originator infliximab",
+    "study_id": "PMID:28502609",
+    "origin": "stored"
+   },
+   {
+    "id": "C94",
+    "kind": "study_field",
+    "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): Patients were switched to CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28502609",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+    "quote": "examine switching from originator infliximab to the less expensive biosimilar CT-P13",
+    "as_of": "2017-06-10",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P13",
+    "study_id": "PMID:28502609",
+    "origin": "stored"
+   },
+   {
+    "id": "C95",
+    "kind": "study_field",
+    "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): The study included patients with ankylosing spondylitis / axial spondyloarthritis, Crohn's disease, psoriatic arthritis, plaque psoriasis, rheumatoid arthritis, ulcerative colitis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28502609",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+    "quote": "155 (32%) patients in the full analysis set had Crohn's disease, 93 (19%) had ulcerative colitis, 91 (19%) had spondyloarthritis, 77 (16%) had rheumatoid arthritis, 30 (6%) had psoriatic arthritis, and 35 (7%) had chronic plaque psoriasis.",
+    "as_of": "2017-06-10",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "axspa",
+     "cd",
+     "psa",
+     "pso",
+     "ra",
+     "uc"
+    ],
+    "study_id": "PMID:28502609",
+    "origin": "stored"
+   },
+   {
+    "id": "C96",
+    "kind": "study_field",
+    "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): 482 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28502609",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+    "quote": "482 patients were enrolled and randomised (241 to infliximab originator, 241 to CT-P13 group",
+    "as_of": "2017-06-10",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 482,
+    "study_id": "PMID:28502609",
+    "origin": "stored"
+   },
+   {
+    "id": "C97",
+    "kind": "study_field",
+    "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): The study period was about 52 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28502609",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+    "quote": "phase 4 trial with 52 weeks of follow-up",
+    "as_of": "2017-06-10",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 52.0,
+    "study_id": "PMID:28502609",
+    "origin": "stored"
+   },
+   {
+    "id": "C98",
+    "kind": "study_field",
+    "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): The primary endpoint was disease worsening during 52-week follow-up.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28502609",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+    "quote": "The primary endpoint was disease worsening during 52-week follow-up.",
+    "as_of": "2017-06-10",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "disease worsening during 52-week follow-up",
+    "study_id": "PMID:28502609",
+    "origin": "stored"
+   },
+   {
+    "id": "C99",
+    "kind": "study_field",
+    "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28502609",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+    "quote": "switching from infliximab originator to CT-P13 was not inferior to continued treatment with infliximab originator according to a prespecified non-inferiority margin of 15%.",
+    "as_of": "2017-06-10",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:28502609",
+    "origin": "stored"
+   },
+   {
+    "id": "C100",
+    "kind": "study_field",
+    "text": "PMID:28502609 (Switching from originator infliximab to biosimilar CT-P13 compared wit): The study was funded by Norwegian Ministry of Health and Care Services.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28502609",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28502609/",
+    "quote": "FUNDING: Norwegian Ministry of Health and Care Services.",
+    "as_of": "2017-06-10",
+    "time_sensitive": false,
+    "field": "funding_source",
+    "value": "Norwegian Ministry of Health and Care Services",
+    "study_id": "PMID:28502609",
+    "origin": "stored"
+   },
+   {
+    "id": "C101",
+    "kind": "study_design",
+    "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): design counted as extension (PubMed lists rct; the abstract-based design is extension, VERIFIED)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:30762274",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "extension",
+    "tier": 2,
+    "design_conflict": true,
+    "study_id": "PMID:30762274",
+    "origin": "stored"
+   },
+   {
+    "id": "C102",
+    "kind": "study_field",
+    "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): Patients were switched from originator infliximab.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30762274",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+    "quote": "patients who switched from originator infliximab to CT-P13",
+    "as_of": "2019-06-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "originator infliximab",
+    "study_id": "PMID:30762274",
+    "origin": "stored"
+   },
+   {
+    "id": "C103",
+    "kind": "study_field",
+    "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): Patients were switched to CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30762274",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+    "quote": "patients who switched from originator infliximab to CT-P13",
+    "as_of": "2019-06-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P13",
+    "study_id": "PMID:30762274",
+    "origin": "stored"
+   },
+   {
+    "id": "C104",
+    "kind": "study_field",
+    "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): The study included patients with ankylosing spondylitis / axial spondyloarthritis, Crohn's disease, psoriatic arthritis, plaque psoriasis, rheumatoid arthritis, ulcerative colitis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30762274",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+    "quote": "127 (33%) had Crohn's disease, 80 (21%) ulcerative colitis, 67 (18%) spondyloarthritis, 55 (15%) rheumatoid arthritis, 20 (5%) psoriatic arthritis and 31 (8%) chronic plaque psoriasis",
+    "as_of": "2019-06-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "axspa",
+     "cd",
+     "psa",
+     "pso",
+     "ra",
+     "uc"
+    ],
+    "study_id": "PMID:30762274",
+    "origin": "stored"
+   },
+   {
+    "id": "C105",
+    "kind": "study_field",
+    "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): 380 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30762274",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+    "quote": "380 of 438 patients who completed the main study: 197 in the maintenance group and 183 in the switch group",
+    "as_of": "2019-06-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 380,
+    "study_id": "PMID:30762274",
+    "origin": "stored"
+   },
+   {
+    "id": "C106",
+    "kind": "study_field",
+    "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): The study period was about 78 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30762274",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+    "quote": "throughout the 78-week study period",
+    "as_of": "2019-06-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 78.0,
+    "study_id": "PMID:30762274",
+    "origin": "stored"
+   },
+   {
+    "id": "C107",
+    "kind": "study_field",
+    "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): The primary endpoint was disease worsening during follow-up based on disease-specific composite measures.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30762274",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+    "quote": "The primary outcome was disease worsening during follow-up based on disease-specific composite measures.",
+    "as_of": "2019-06-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "disease worsening during follow-up based on disease-specific composite measures",
+    "study_id": "PMID:30762274",
+    "origin": "stored"
+   },
+   {
+    "id": "C108",
+    "kind": "study_field",
+    "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:30762274",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+    "quote": "supporting that switching from originator infliximab to CT-P13 is safe and efficacious",
+    "as_of": "2019-06-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:30762274",
+    "origin": "stored"
+   },
+   {
+    "id": "C109",
+    "kind": "study_field",
+    "text": "PMID:30762274 (Long-term efficacy and safety of biosimilar infliximab (CT-P13) after ): The study was funded by government-funded.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:30762274",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30762274/",
+    "quote": "The 52-week, randomized, double-blind, noninferiority, government-funded NOR-SWITCH trial",
+    "as_of": "2019-06-01",
+    "time_sensitive": false,
+    "field": "funding_source",
+    "value": "government-funded",
+    "study_id": "PMID:30762274",
+    "qualifier": "Abstract describes the main NOR-SWITCH trial as government-funded, but this refers to the parent trial's funding, not explicitly the extension study's funder. The claim names the funder as 'government-funded', which is a descriptor rather than a funding source. The abstract does say government-funded, so the value is partly supported with a qualifier about the main trial.",
+    "origin": "stored"
+   },
+   {
+    "id": "C110",
+    "kind": "study_design",
+    "text": "PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): design counted as rct",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:29042358",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29042358/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "rct",
+    "tier": 3,
+    "design_conflict": false,
+    "study_id": "PMID:29042358",
+    "origin": "stored"
+   },
+   {
+    "id": "C111",
+    "kind": "study_field",
+    "text": "PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): Patients were switched from reference infliximab (INF).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29042358",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29042358/",
+    "quote": "patients with rheumatoid arthritis (RA) who switched from INF to SB2",
+    "as_of": "2018-02-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "reference infliximab (INF)",
+    "study_id": "PMID:29042358",
+    "origin": "stored"
+   },
+   {
+    "id": "C112",
+    "kind": "study_field",
+    "text": "PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): Patients were switched to SB2.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29042358",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29042358/",
+    "quote": "patients with rheumatoid arthritis (RA) who switched from INF to SB2",
+    "as_of": "2018-02-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "SB2",
+    "study_id": "PMID:29042358",
+    "origin": "stored"
+   },
+   {
+    "id": "C113",
+    "kind": "study_field",
+    "text": "PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): The study included patients with rheumatoid arthritis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29042358",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29042358/",
+    "quote": "patients with rheumatoid arthritis (RA) who switched from INF to SB2",
+    "as_of": "2018-02-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "ra"
+    ],
+    "study_id": "PMID:29042358",
+    "origin": "stored"
+   },
+   {
+    "id": "C114",
+    "kind": "study_field",
+    "text": "PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): 94 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29042358",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29042358/",
+    "quote": "to switch to SB2 (INF/SB2 (n=94))",
+    "as_of": "2018-02-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 94,
+    "study_id": "PMID:29042358",
+    "origin": "stored"
+   },
+   {
+    "id": "C115",
+    "kind": "study_field",
+    "text": "PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): The study period was about 78 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29042358",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29042358/",
+    "quote": "Efficacy, safety and immunogenicity were assessed up to week 78.",
+    "as_of": "2018-02-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 78.0,
+    "study_id": "PMID:29042358",
+    "origin": "stored"
+   },
+   {
+    "id": "C116",
+    "kind": "study_field",
+    "text": "PMID:29042358 (Safety, immunogenicity and efficacy after switching from reference inf): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29042358",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29042358/",
+    "quote": "with no treatment-emergent issues or clinically relevant immunogenicity after switching from INF to SB2",
+    "as_of": "2018-02-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:29042358",
+    "origin": "stored"
+   },
+   {
+    "id": "C117",
+    "kind": "study_design",
+    "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): design counted as observational (PubMed lists rct; the abstract-based design is observational, VERIFIED)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:33070332",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "observational",
+    "tier": 1,
+    "design_conflict": true,
+    "study_id": "PMID:33070332",
+    "origin": "stored"
+   },
+   {
+    "id": "C118",
+    "kind": "study_field",
+    "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): Patients were switched from originator infliximab.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:33070332",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+    "quote": "Managed program for switching patients in four hospitals from originator to biosimilar infliximab (CT-P13)",
+    "as_of": "2021-02-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "originator infliximab",
+    "study_id": "PMID:33070332",
+    "origin": "stored"
+   },
+   {
+    "id": "C119",
+    "kind": "study_field",
+    "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): Patients were switched to CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:33070332",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+    "quote": "Managed program for switching patients in four hospitals from originator to biosimilar infliximab (CT-P13)",
+    "as_of": "2021-02-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P13",
+    "study_id": "PMID:33070332",
+    "origin": "stored"
+   },
+   {
+    "id": "C120",
+    "kind": "study_field",
+    "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): The study included patients with inflammatory bowel disease.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:33070332",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+    "quote": "non-medical switching of patients with inflammatory bowel disease (IBD) from originator infliximab",
+    "as_of": "2021-02-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "ibd"
+    ],
+    "study_id": "PMID:33070332",
+    "origin": "stored"
+   },
+   {
+    "id": "C121",
+    "kind": "study_field",
+    "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): 204 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:33070332",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+    "quote": "The switch group included 204 patients",
+    "as_of": "2021-02-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 204,
+    "study_id": "PMID:33070332",
+    "origin": "stored"
+   },
+   {
+    "id": "C122",
+    "kind": "study_field",
+    "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): The study period was about 48 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:33070332",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+    "quote": "Prospective, open label, multicentre, parallel cohort, non-inferiority study in seven Australian hospitals over 48 weeks",
+    "as_of": "2021-02-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 48.0,
+    "study_id": "PMID:33070332",
+    "origin": "stored"
+   },
+   {
+    "id": "C123",
+    "kind": "study_field",
+    "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): The primary endpoint was Clinical disease worsening requiring infliximab dose escalation or change in therapy..",
+    "status": "UNSUPPORTED",
+    "citable": false,
+    "subject": "PMID:33070332",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+    "quote": "Clinical disease worsening requiring infliximab dose escalation or change in therapy.",
+    "as_of": "2021-02-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "Clinical disease worsening requiring infliximab dose escalation or change in therapy.",
+    "study_id": "PMID:33070332",
+    "origin": "stored"
+   },
+   {
+    "id": "C124",
+    "kind": "study_field",
+    "text": "PMID:33070332 (Switching Australian patients with moderate to severe inflammatory bow): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:33070332",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33070332/",
+    "quote": "Switching patients with IBD from originator to biosimilar infliximab is safe and non-inferior to continuing treatment with originator infliximab.",
+    "as_of": "2021-02-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:33070332",
+    "origin": "stored"
+   },
+   {
+    "id": "C125",
+    "kind": "study_design",
+    "text": "PMID:27130908 (Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with): design counted as extension (PubMed lists rct; the abstract-based design is extension, VERIFIED)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:27130908",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "extension",
+    "tier": 2,
+    "design_conflict": true,
+    "study_id": "PMID:27130908",
+    "origin": "stored"
+   },
+   {
+    "id": "C126",
+    "kind": "study_field",
+    "text": "PMID:27130908 (Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with): Patients were switched from infliximab reference product (RP; Remicade).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:27130908",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+    "quote": "switching from the infliximab reference product (RP; Remicade) to its biosimilar CT-P13",
+    "as_of": "2017-02-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "infliximab reference product (RP; Remicade)",
+    "study_id": "PMID:27130908",
+    "origin": "stored"
+   },
+   {
+    "id": "C127",
+    "kind": "study_field",
+    "text": "PMID:27130908 (Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with): Patients were switched to CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:27130908",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+    "quote": "switching from the infliximab reference product (RP; Remicade) to its biosimilar CT-P13",
+    "as_of": "2017-02-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P13",
+    "study_id": "PMID:27130908",
+    "origin": "stored"
+   },
+   {
+    "id": "C128",
+    "kind": "study_field",
+    "text": "PMID:27130908 (Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with): The study included patients with rheumatoid arthritis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:27130908",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+    "quote": "patients with rheumatoid arthritis (RA)",
+    "as_of": "2017-02-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "ra"
+    ],
+    "study_id": "PMID:27130908",
+    "origin": "stored"
+   },
+   {
+    "id": "C129",
+    "kind": "study_field",
+    "text": "PMID:27130908 (Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with): 302 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:27130908",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+    "quote": "Overall, 302 of 455 patients who completed the PLANETRA study enrolled into the extension.",
+    "as_of": "2017-02-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 302,
+    "study_id": "PMID:27130908",
+    "origin": "stored"
+   },
+   {
+    "id": "C130",
+    "kind": "study_field",
+    "text": "PMID:27130908 (Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with): The study period was about 102 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:27130908",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+    "quote": "CT-P13 (3 mg/kg) was administered intravenously every 8 weeks from weeks 62 to 102.",
+    "as_of": "2017-02-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 102.0,
+    "study_id": "PMID:27130908",
+    "origin": "stored"
+   },
+   {
+    "id": "C131",
+    "kind": "study_field",
+    "text": "PMID:27130908 (Efficacy and safety of CT-P13 (biosimilar infliximab) in patients with): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:27130908",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27130908/",
+    "quote": "Comparable efficacy and tolerability were observed in patients who switched from RP to its biosimilar CT-P13 for an additional year",
+    "as_of": "2017-02-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:27130908",
+    "qualifier": "The conclusion states comparable efficacy and tolerability between switch and maintenance groups, which supports no negative impact. However, the abstract does not describe a formal non-inferiority or equivalence test; 'comparable' without a stated formal test falls under INCONCLUSIVE per the definition.",
+    "origin": "stored"
+   },
+   {
+    "id": "C132",
+    "kind": "study_design",
+    "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): design counted as other (PubMed lists trial; the abstract-based design is other, PARTIAL)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:29606564",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "other",
+    "tier": 0,
+    "design_conflict": true,
+    "study_id": "PMID:29606564",
+    "origin": "stored"
+   },
+   {
+    "id": "C133",
+    "kind": "study_field",
+    "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): Patients were switched from originator infliximab.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29606564",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+    "quote": "Patients were switched from originator infliximab to CT-P13 at a dose and infusion duration identical to those of originator infliximab",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "originator infliximab",
+    "study_id": "PMID:29606564",
+    "origin": "stored"
+   },
+   {
+    "id": "C134",
+    "kind": "study_field",
+    "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): Patients were switched to CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29606564",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+    "quote": "Patients were switched from originator infliximab to CT-P13 at a dose and infusion duration identical to those of originator infliximab",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P13",
+    "study_id": "PMID:29606564",
+    "origin": "stored"
+   },
+   {
+    "id": "C135",
+    "kind": "study_field",
+    "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): The study included patients with Crohn's disease, ulcerative colitis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29606564",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+    "quote": "had ulcerative colitis or Crohn's disease",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "cd",
+     "uc"
+    ],
+    "study_id": "PMID:29606564",
+    "origin": "stored"
+   },
+   {
+    "id": "C136",
+    "kind": "study_field",
+    "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): 120 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29606564",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+    "quote": "120 consecutive patients with inflammatory bowel disease were recruited",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 120,
+    "study_id": "PMID:29606564",
+    "origin": "stored"
+   },
+   {
+    "id": "C137",
+    "kind": "study_field",
+    "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): The study period was about 16 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29606564",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+    "quote": "Patients were followed up for 16 weeks after switching",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 16.0,
+    "study_id": "PMID:29606564",
+    "origin": "stored"
+   },
+   {
+    "id": "C138",
+    "kind": "study_field",
+    "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): The primary endpoint was serum concentrations of infliximab 16 weeks after switching.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29606564",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+    "quote": "The primary endpoint was serum concentrations of infliximab 16 weeks after switching",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "serum concentrations of infliximab 16 weeks after switching",
+    "study_id": "PMID:29606564",
+    "origin": "stored"
+   },
+   {
+    "id": "C139",
+    "kind": "study_field",
+    "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:29606564",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+    "quote": "In both cases, the lower bound of the 90% CI was higher than the prespecified non-inferiority margin of 85%.",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:29606564",
+    "qualifier": "The quoted sentence is a results statement about CI bounds, not the authors' conclusion. The conclusion states switching to CT-P13 is safe and well tolerated in remission; it does not explicitly state non-inferiority conclusion. The claim's 'no negative impact' is a PASS-like conclusion from the non-inferiority result, but the decisive conclusion sentence is about safety and tolerability, and the ",
+    "origin": "stored"
+   },
+   {
+    "id": "C140",
+    "kind": "study_field",
+    "text": "PMID:29606564 (Serum concentrations after switching from originator infliximab to the): The study was funded by Mundipharma.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29606564",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29606564/",
+    "quote": "FUNDING: Mundipharma.",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "funding_source",
+    "value": "Mundipharma",
+    "study_id": "PMID:29606564",
+    "origin": "stored"
+   },
+   {
+    "id": "C141",
+    "kind": "study_design",
+    "text": "PMID:39533176 (The efficacy of CT-P13, a biosimilar of infliximab, in inflammatory bo): design counted as systematic",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:39533176",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39533176/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "systematic",
+    "tier": 2,
+    "design_conflict": false,
+    "study_id": "PMID:39533176",
+    "origin": "stored"
+   },
+   {
+    "id": "C142",
+    "kind": "study_field",
+    "text": "PMID:39533176 (The efficacy of CT-P13, a biosimilar of infliximab, in inflammatory bo): Patients were switched from original agent.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39533176",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39533176/",
+    "quote": "who were transitioned from the original agent at 24-32 weeks",
+    "as_of": "2024-11-12",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "original agent",
+    "study_id": "PMID:39533176",
+    "origin": "stored"
+   },
+   {
+    "id": "C143",
+    "kind": "study_field",
+    "text": "PMID:39533176 (The efficacy of CT-P13, a biosimilar of infliximab, in inflammatory bo): The study included patients with Crohn's disease, ulcerative colitis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39533176",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39533176/",
+    "quote": "patients with Crohn's disease and ulcerative colitis who were na\u00efve to biologics",
+    "as_of": "2024-11-12",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "cd",
+     "uc"
+    ],
+    "study_id": "PMID:39533176",
+    "origin": "stored"
+   },
+   {
+    "id": "C144",
+    "kind": "study_field",
+    "text": "PMID:39533176 (The efficacy of CT-P13, a biosimilar of infliximab, in inflammatory bo): The authors' conclusion about the switch was mixed or not definitive.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39533176",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39533176/",
+    "quote": "RCT studies showed no significant change in efficacy after switching, whether Crohn's disease or ulcerative colitis.",
+    "as_of": "2024-11-12",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "INCONCLUSIVE",
+    "study_id": "PMID:39533176",
+    "origin": "stored"
+   },
+   {
+    "id": "C145",
+    "kind": "study_design",
+    "text": "PMID:32935741 (DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMI): design counted as systematic",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:32935741",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32935741/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "systematic",
+    "tier": 2,
+    "design_conflict": false,
+    "study_id": "PMID:32935741",
+    "origin": "stored"
+   },
+   {
+    "id": "C146",
+    "kind": "study_field",
+    "text": "PMID:32935741 (DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMI): Patients were switched from infliximab.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:32935741",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32935741/",
+    "quote": "Twenty-six studies reported a switch from infliximab to CT-P13",
+    "as_of": "2020-01-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "infliximab",
+    "study_id": "PMID:32935741",
+    "origin": "stored"
+   },
+   {
+    "id": "C147",
+    "kind": "study_field",
+    "text": "PMID:32935741 (DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMI): Patients were switched to CT-P13.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:32935741",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32935741/",
+    "quote": "Twenty-six studies reported a switch from infliximab to CT-P13",
+    "as_of": "2020-01-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P13",
+    "study_id": "PMID:32935741",
+    "origin": "stored"
+   },
+   {
+    "id": "C148",
+    "kind": "study_field",
+    "text": "PMID:32935741 (DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMI): The study included patients with inflammatory bowel disease.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:32935741",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32935741/",
+    "quote": "involving 3,594 patients with IBD",
+    "as_of": "2020-01-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "ibd"
+    ],
+    "study_id": "PMID:32935741",
+    "origin": "stored"
+   },
+   {
+    "id": "C149",
+    "kind": "study_field",
+    "text": "PMID:32935741 (DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMI): 3594 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:32935741",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32935741/",
+    "quote": "A total of 30 observational studies were included, involving 3,594 patients with IBD.",
+    "as_of": "2020-01-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 3594,
+    "study_id": "PMID:32935741",
+    "origin": "stored"
+   },
+   {
+    "id": "C150",
+    "kind": "study_field",
+    "text": "PMID:32935741 (DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMI): The authors' conclusion about the switch was mixed or not definitive.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:32935741",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32935741/",
+    "quote": "However, it was not possible to confirm the nocebo effect as a reason for discontinuation.",
+    "as_of": "2020-01-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "INCONCLUSIVE",
+    "study_id": "PMID:32935741",
+    "origin": "stored"
+   },
+   {
+    "id": "C151",
+    "kind": "study_design",
+    "text": "PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): design counted as observational (PubMed lists systematic; the abstract-based design is observational, VERIFIED)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:33495387",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33495387/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "observational",
+    "tier": 1,
+    "design_conflict": true,
+    "study_id": "PMID:33495387",
+    "origin": "stored"
+   },
+   {
+    "id": "C152",
+    "kind": "study_field",
+    "text": "PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): Patients were switched from originator infliximab.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:33495387",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33495387/",
+    "quote": "switching from the originator infliximab (OI) to the infliximab biosimilar SB2",
+    "as_of": "2021-01-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "originator infliximab",
+    "study_id": "PMID:33495387",
+    "origin": "stored"
+   },
+   {
+    "id": "C153",
+    "kind": "study_field",
+    "text": "PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): Patients were switched to SB2.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:33495387",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33495387/",
+    "quote": "switching from the originator infliximab (OI) to the infliximab biosimilar SB2",
+    "as_of": "2021-01-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "SB2",
+    "study_id": "PMID:33495387",
+    "origin": "stored"
+   },
+   {
+    "id": "C154",
+    "kind": "study_field",
+    "text": "PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): The study included patients with ankylosing spondylitis / axial spondyloarthritis, rheumatoid arthritis.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:33495387",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33495387/",
+    "quote": "rheumatoid arthritis, n=17, spondylarthritis, n=28",
+    "as_of": "2021-01-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "axspa",
+     "ra"
+    ],
+    "study_id": "PMID:33495387",
+    "qualifier": "The abstract lists rheumatoid arthritis (n=17) and spondylarthritis (n=28). Spondylarthritis is the axial spondyloarthritis/ankylosing spondylitis category in the key set (axspa); the abstract does not specify ankylosing spondylitis or axial disease, so the mapping to axspa is reasonable but the claim's wording adds 'ankylosing spondylitis / axial' which the abstract does not state explicitly. Key",
+    "origin": "stored"
+   },
+   {
+    "id": "C155",
+    "kind": "study_field",
+    "text": "PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): 45 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:33495387",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33495387/",
+    "quote": "45 patients were included from March 2018",
+    "as_of": "2021-01-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 45,
+    "study_id": "PMID:33495387",
+    "origin": "stored"
+   },
+   {
+    "id": "C156",
+    "kind": "study_field",
+    "text": "PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): The study period was about 34 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:33495387",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33495387/",
+    "quote": "The primary outcome was the SB2 retention rate (RR) at 34 weeks.",
+    "as_of": "2021-01-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 34.0,
+    "study_id": "PMID:33495387",
+    "origin": "stored"
+   },
+   {
+    "id": "C157",
+    "kind": "study_field",
+    "text": "PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): The primary endpoint was SB2 retention rate (RR) at 34 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:33495387",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33495387/",
+    "quote": "The primary outcome was the SB2 retention rate (RR) at 34 weeks.",
+    "as_of": "2021-01-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "SB2 retention rate (RR) at 34 weeks",
+    "study_id": "PMID:33495387",
+    "origin": "stored"
+   },
+   {
+    "id": "C158",
+    "kind": "study_field",
+    "text": "PMID:33495387 (Multidisciplinary team intervention to reduce the nocebo effect when s): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "UNSUPPORTED",
+    "citable": false,
+    "subject": "PMID:33495387",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33495387/",
+    "quote": "A tailored communication with a prominent role of nurses reduced the NE in non-medical switches from the OI to SB2 as compared to published results.",
+    "as_of": "2021-01-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:33495387",
+    "origin": "stored"
+   },
+   {
+    "id": "C159",
+    "kind": "study_design",
+    "text": "PMID:34314284 (A Systematic Review on Infliximab Biosimilar SB2: From Pre-Clinical Da): design counted as systematic",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:34314284",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34314284/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "systematic",
+    "tier": 2,
+    "design_conflict": false,
+    "study_id": "PMID:34314284",
+    "origin": "stored"
+   },
+   {
+    "id": "C160",
+    "kind": "study_field",
+    "text": "PMID:34314284 (A Systematic Review on Infliximab Biosimilar SB2: From Pre-Clinical Da): Patients were switched from originator or biosimilar infliximab.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:34314284",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34314284/",
+    "quote": "Switching from originator or biosimilar infliximab to SB2 including both single and multiple switches",
+    "as_of": "2022-02-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "originator or biosimilar infliximab",
+    "study_id": "PMID:34314284",
+    "origin": "stored"
+   },
+   {
+    "id": "C161",
+    "kind": "study_field",
+    "text": "PMID:34314284 (A Systematic Review on Infliximab Biosimilar SB2: From Pre-Clinical Da): Patients were switched to SB2.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:34314284",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34314284/",
+    "quote": "Switching from originator or biosimilar infliximab to SB2 including both single and multiple switches",
+    "as_of": "2022-02-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "SB2",
+    "study_id": "PMID:34314284",
+    "origin": "stored"
+   },
+   {
+    "id": "C162",
+    "kind": "study_field",
+    "text": "PMID:34314284 (A Systematic Review on Infliximab Biosimilar SB2: From Pre-Clinical Da): The study included patients with inflammatory bowel disease.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:34314284",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34314284/",
+    "quote": "extrapolated indications such as inflammatory bowel disease for both infliximab-na\u00efve patients",
+    "as_of": "2022-02-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "ibd"
+    ],
+    "study_id": "PMID:34314284",
+    "origin": "stored"
+   },
+   {
+    "id": "C163",
+    "kind": "study_field",
+    "text": "PMID:34314284 (A Systematic Review on Infliximab Biosimilar SB2: From Pre-Clinical Da): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:34314284",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34314284/",
+    "quote": "Switching from originator or biosimilar infliximab to SB2 including both single and multiple switches was not associated with an increased risk of loss of treatment response",
+    "as_of": "2022-02-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:34314284",
+    "origin": "stored"
+   },
+   {
+    "id": "C164",
+    "kind": "study_design",
+    "text": "PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): design counted as registry",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:28473425",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28473425/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "registry",
+    "tier": 1,
+    "design_conflict": false,
+    "study_id": "PMID:28473425",
+    "origin": "stored"
+   },
+   {
+    "id": "C165",
+    "kind": "study_field",
+    "text": "PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): Patients were switched from originator (INX, Remicade).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28473425",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28473425/",
+    "quote": "a nationwide non-medical switch from originator (INX, Remicade) to biosimilar infliximab (Remsima, CT-P13)",
+    "as_of": "2017-08-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "originator (INX, Remicade)",
+    "study_id": "PMID:28473425",
+    "origin": "stored"
+   },
+   {
+    "id": "C166",
+    "kind": "study_field",
+    "text": "PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): Patients were switched to biosimilar infliximab (Remsima, CT-P13).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28473425",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28473425/",
+    "quote": "a nationwide non-medical switch from originator (INX, Remicade) to biosimilar infliximab (Remsima, CT-P13)",
+    "as_of": "2017-08-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "biosimilar infliximab (Remsima, CT-P13)",
+    "study_id": "PMID:28473425",
+    "origin": "stored"
+   },
+   {
+    "id": "C167",
+    "kind": "study_field",
+    "text": "PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): The study included patients with ankylosing spondylitis / axial spondyloarthritis, psoriatic arthritis, rheumatoid arthritis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28473425",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28473425/",
+    "quote": "Danish patients with rheumatoid arthritis (RA), psoriatic arthritis (PsA) and axial spondyloarthritis (AxSpA)",
+    "as_of": "2017-08-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "axspa",
+     "psa",
+     "ra"
+    ],
+    "study_id": "PMID:28473425",
+    "origin": "stored"
+   },
+   {
+    "id": "C168",
+    "kind": "study_field",
+    "text": "PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): 802 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28473425",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28473425/",
+    "quote": "Eight hundred and two patients switched (403 RA/120 PsA/279 AxSpA",
+    "as_of": "2017-08-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 802,
+    "study_id": "PMID:28473425",
+    "origin": "stored"
+   },
+   {
+    "id": "C169",
+    "kind": "study_field",
+    "text": "PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): The study period was about 52 weeks.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:28473425",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28473425/",
+    "quote": "Crude 1-year CT-P13 retention rate (84.1 (95% CI 81.3 to 86.5))",
+    "as_of": "2017-08-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 52.0,
+    "study_id": "PMID:28473425",
+    "qualifier": "The claim's value is about 52 weeks, from the '1-year' retention endpoint. However, the quote given is only the retention rate result and does not contain the study period number; the abstract gives follow-up as 413 (339-442) days, i.e. about 59 weeks median, and '1-year' as the endpoint. The study period as stated is ambiguous, and the quote does not contain the number converted.",
+    "origin": "stored"
+   },
+   {
+    "id": "C170",
+    "kind": "study_field",
+    "text": "PMID:28473425 (A nationwide non-medical switch from originator infliximab to biosimil): The authors' conclusion about the switch was mixed or not definitive.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:28473425",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28473425/",
+    "quote": "Adjusted 1-year CT-P13 retention rate was slightly lower than for INX in a historic cohort.",
+    "as_of": "2017-08-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "INCONCLUSIVE",
+    "study_id": "PMID:28473425",
+    "origin": "stored"
+   },
+   {
+    "id": "C171",
+    "kind": "savings",
+    "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Avsola costs $7,891 per patient-year against $6,792 for Remicade: a saving of -$1,099 per patient-year before contract discounts; 100 patients, all scenarios: -$98,894 to $114,165 (unvalidated default assumptions); costs more unless the discount is at least 13.9%",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Avsola",
+    "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+    "time_sensitive": true,
+    "figures": {
+     "reference_price": 2.9856,
+     "alternative_price": 3.4686,
+     "per_patient_year_at_benchmark": -1098.82,
+     "reference_cost_per_patient_year": 6792.24,
+     "alternative_cost_per_patient_year": 7891.06,
+     "per_patient_year_by_discount": [
+      {
+       "discount": 0.0,
+       "savings": -1098.82
+      },
+      {
+       "discount": 0.1,
+       "savings": -309.72
+      },
+      {
+       "discount": 0.2,
+       "savings": 479.39
+      },
+      {
+       "discount": 0.3,
+       "savings": 1268.49
+      }
+     ],
+     "range": {
+      "low": -98894.25,
+      "high": 114164.51
+     },
+     "break_even_discount": 0.1392
+    },
+    "ndcs": 2,
+    "defaults_status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)"
+   },
+   {
+    "id": "C172",
+    "kind": "savings",
+    "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Inflectra costs $6,474 per patient-year against $6,792 for Remicade: a saving of $318 per patient-year before contract discounts; 100 patients, all scenarios: $15,925 to $203,456 (unvalidated default assumptions)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Inflectra",
+    "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+    "time_sensitive": true,
+    "figures": {
+     "reference_price": 2.9856,
+     "alternative_price": 2.8456,
+     "per_patient_year_at_benchmark": 318.5,
+     "reference_cost_per_patient_year": 6792.24,
+     "alternative_cost_per_patient_year": 6473.74,
+     "per_patient_year_by_discount": [
+      {
+       "discount": 0.0,
+       "savings": 318.5
+      },
+      {
+       "discount": 0.1,
+       "savings": 965.87
+      },
+      {
+       "discount": 0.2,
+       "savings": 1613.25
+      },
+      {
+       "discount": 0.3,
+       "savings": 2260.62
+      }
+     ],
+     "range": {
+      "low": 15925.0,
+      "high": 203455.98
+     },
+     "break_even_discount": null
+    },
+    "ndcs": 1,
+    "defaults_status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)"
+   },
+   {
+    "id": "C173",
+    "kind": "savings",
+    "text": "At the part_b benchmark as of October 2026 (2026-10-01 to 2026-12-31), Renflexis costs $5,835 per patient-year against $6,792 for Remicade: a saving of $957 per patient-year before contract discounts; 100 patients, all scenarios: $47,855 to $243,687 (unvalidated default assumptions)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Renflexis",
+    "source": "part_b (Medicare Part B payment limit (ASP-based), not acquisition cost)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "October 2026 (2026-10-01 to 2026-12-31)",
+    "time_sensitive": true,
+    "figures": {
+     "reference_price": 2.9856,
+     "alternative_price": 2.5649,
+     "per_patient_year_at_benchmark": 957.09,
+     "reference_cost_per_patient_year": 6792.24,
+     "alternative_cost_per_patient_year": 5835.15,
+     "per_patient_year_by_discount": [
+      {
+       "discount": 0.0,
+       "savings": 957.09
+      },
+      {
+       "discount": 0.1,
+       "savings": 1540.61
+      },
+      {
+       "discount": 0.2,
+       "savings": 2124.12
+      },
+      {
+       "discount": 0.3,
+       "savings": 2707.64
+      }
+     ],
+     "range": {
+      "low": 47854.63,
+      "high": 243687.31
+     },
+     "break_even_discount": null
+    },
+    "ndcs": 1,
+    "defaults_status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)"
+   },
+   {
+    "id": "C174",
+    "kind": "entry_timing",
+    "text": "3 of 3 active biosimilars are currently listed in the FDA NDC Directory (earliest listing date 2016-11-21, Inflectra).",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Remicade",
+    "source": "purple_book, fda_ndc_directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "caveats": [
+     "Biosimilar patent expiry dates are not in the loaded data (the Purple Book only says whether a patent list was provided); patent litigation and settlements often set the real launch date.",
+     "Licensure is not launch: a licensed biosimilar may not be on the market yet.",
+     "\"Listed since\" is the start-marketing date in the FDA NDC Directory, not a launch date: labelers can list a product at approval before launch, and a relabeled product shows its newer date.",
+     "Reference exclusivity was computed from the first licensure date; the Purple Book gives no date."
+    ]
+   },
+   {
+    "id": "C175",
+    "kind": "availability",
+    "text": "Inflectra is listed in the FDA NDC Directory (listing since 2016-11-21; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Inflectra",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2016-11-21"
+   },
+   {
+    "id": "C176",
+    "kind": "availability",
+    "text": "Renflexis is listed in the FDA NDC Directory (listing since 2017-04-21; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Renflexis",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2017-04-21"
+   },
+   {
+    "id": "C177",
+    "kind": "availability",
+    "text": "Avsola is listed in the FDA NDC Directory (listing since 2019-12-12; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Avsola",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2019-12-12"
+   },
+   {
+    "id": "C178",
+    "kind": "state_rule",
+    "text": "CA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026 (Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545))",
+    "status": "AUTHOR_APPROVED",
+    "citable": true,
+    "subject": "CA",
+    "source": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "rule": {
+     "state": "CA",
+     "substitution": "permitted",
+     "prescriber_can_block": true,
+     "patient_can_refuse": null,
+     "prescriber_notice": "Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026",
+     "notice_days": 5,
+     "citation": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+     "as_of": "2026-11-20"
+    },
+    "applies_to": "interchangeable_biologic"
+   },
+   {
+    "id": "C179",
+    "kind": "state_rule",
+    "text": "FL: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: None in the current text found (Fla. Stat. \u00a7 465.0252 (ch. 2013-102))",
+    "status": "AUTHOR_APPROVED",
+    "citable": true,
+    "subject": "FL",
+    "source": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "rule": {
+     "state": "FL",
+     "substitution": "permitted",
+     "prescriber_can_block": true,
+     "patient_can_refuse": true,
+     "prescriber_notice": "None in the current text found",
+     "notice_days": null,
+     "citation": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+     "as_of": "2026-11-20"
+    },
+    "applies_to": "interchangeable_biologic"
+   },
+   {
+    "id": "C180",
+    "kind": "state_rule",
+    "text": "NY: substitution of interchangeable_biologic is mandatory; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026 (N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19))",
+    "status": "AUTHOR_APPROVED",
+    "citable": true,
+    "subject": "NY",
+    "source": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "rule": {
+     "state": "NY",
+     "substitution": "mandatory",
+     "prescriber_can_block": true,
+     "patient_can_refuse": null,
+     "prescriber_notice": "Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026",
+     "notice_days": 5,
+     "citation": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+     "as_of": "2026-11-20"
+    },
+    "applies_to": "interchangeable_biologic"
+   },
+   {
+    "id": "C181",
+    "kind": "state_rule",
+    "text": "PA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026 (35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18))",
+    "status": "AUTHOR_APPROVED",
+    "citable": true,
+    "subject": "PA",
+    "source": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "rule": {
+     "state": "PA",
+     "substitution": "permitted",
+     "prescriber_can_block": true,
+     "patient_can_refuse": true,
+     "prescriber_notice": "Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026",
+     "notice_days": 3,
+     "citation": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+     "as_of": "2026-11-20"
+    },
+    "applies_to": "interchangeable_biologic"
+   },
+   {
+    "id": "C182",
+    "kind": "state_rule",
+    "text": "TX: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026 (Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019))",
+    "status": "AUTHOR_APPROVED",
+    "citable": true,
+    "subject": "TX",
+    "source": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "rule": {
+     "state": "TX",
+     "substitution": "permitted",
+     "prescriber_can_block": true,
+     "patient_can_refuse": true,
+     "prescriber_notice": "No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026",
+     "notice_days": 3,
+     "citation": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+     "as_of": "2026-11-20"
+    },
+    "applies_to": "interchangeable_biologic"
+   },
+   {
+    "id": "C183",
+    "kind": "label_fact",
+    "text": "Remicade label does not mention latex: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Remicade",
+    "source": "FDA label BLA103772",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C184",
+    "kind": "label_fact",
+    "text": "Remicade label (description): Each single-dose vial contains 100 mg infliximab, dibasic sodium phosphate, dihydrate (6.1 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Remicade",
+    "source": "FDA label BLA103772",
+    "source_url": null,
+    "quote": "Each single-dose vial contains 100 mg infliximab, dibasic sodium phosphate, dihydrate (6.1 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C185",
+    "kind": "label_fact",
+    "text": "Remicade label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Remicade",
+    "source": "FDA label BLA103772",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C186",
+    "kind": "label_fact",
+    "text": "Remicade label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Remicade",
+    "source": "FDA label BLA103772",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C187",
+    "kind": "label_fact",
+    "text": "Avsola label does not mention latex: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Avsola",
+    "source": "FDA label BLA761086",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C188",
+    "kind": "label_fact",
+    "text": "Avsola label (description): Each single-dose vial contains 100 mg infliximab-axxq, dibasic sodium phosphate, anhydrous (4.9 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Avsola",
+    "source": "FDA label BLA761086",
+    "source_url": null,
+    "quote": "Each single-dose vial contains 100 mg infliximab-axxq, dibasic sodium phosphate, anhydrous (4.9 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C189",
+    "kind": "label_fact",
+    "text": "Avsola label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Avsola",
+    "source": "FDA label BLA761086",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C190",
+    "kind": "label_fact",
+    "text": "Avsola label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Avsola",
+    "source": "FDA label BLA761086",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C191",
+    "kind": "label_fact",
+    "text": "Inflectra label (how_supplied): Not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Inflectra",
+    "source": "FDA label BLA125544",
+    "source_url": null,
+    "quote": "Not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C192",
+    "kind": "label_fact",
+    "text": "Inflectra label (storage_and_handling): Not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Inflectra",
+    "source": "FDA label BLA125544",
+    "source_url": null,
+    "quote": "Not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C193",
+    "kind": "label_fact",
+    "text": "Inflectra label (description): Each single-dose vial contains 100 mg infliximab-dyyb, dibasic sodium phosphate, dihydrate (6.1 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Inflectra",
+    "source": "FDA label BLA125544",
+    "source_url": null,
+    "quote": "Each single-dose vial contains 100 mg infliximab-dyyb, dibasic sodium phosphate, dihydrate (6.1 mg), monobasic sodium phosphate, monohydrate (2.2 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C194",
+    "kind": "label_fact",
+    "text": "Inflectra label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Inflectra",
+    "source": "FDA label BLA125544",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C195",
+    "kind": "label_fact",
+    "text": "Inflectra label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Inflectra",
+    "source": "FDA label BLA125544",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C196",
+    "kind": "label_fact",
+    "text": "Renflexis label does not mention latex: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Renflexis",
+    "source": "FDA label BLA761054",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C197",
+    "kind": "label_fact",
+    "text": "Renflexis label (description): Each single-dose vial contains 100 mg infliximab-abda, dibasic sodium phosphate heptahydrate (1.2 mg), monobasic sodium phosphate monohydrate (6.3 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Renflexis",
+    "source": "FDA label BLA761054",
+    "source_url": null,
+    "quote": "Each single-dose vial contains 100 mg infliximab-abda, dibasic sodium phosphate heptahydrate (1.2 mg), monobasic sodium phosphate monohydrate (6.3 mg), polysorbate 80 (0.5 mg), and sucrose (500 mg).",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C198",
+    "kind": "label_fact",
+    "text": "Renflexis label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Renflexis",
+    "source": "FDA label BLA761054",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C199",
+    "kind": "label_fact",
+    "text": "Renflexis label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Renflexis",
+    "source": "FDA label BLA761054",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C200",
+    "kind": "product_mentions",
+    "text": "2 PubMed abstract(s) in the evidence store name Avsola (as Avsola, ABP 710, infliximab-axxq)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Avsola",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 2,
+    "study_ids": [
+     "PMID:39480210",
+     "PMID:38153865"
+    ]
+   },
+   {
+    "id": "C201",
+    "kind": "product_mentions",
+    "text": "74 PubMed abstract(s) in the evidence store name Inflectra (as Inflectra, CT-P13, Remsima, infliximab-dyyb)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Inflectra",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 74,
+    "study_ids": [
+     "PMID:38365502",
+     "PMID:37004656",
+     "PMID:33676969",
+     "PMID:33230526",
+     "PMID:33070332",
+     "PMID:32965617",
+     "PMID:30929895",
+     "PMID:30762274",
+     "PMID:28502609",
+     "PMID:27130908"
+    ]
+   },
+   {
+    "id": "C202",
+    "kind": "product_mentions",
+    "text": "16 PubMed abstract(s) in the evidence store name Renflexis (as Renflexis, SB2, Flixabi, infliximab-abda)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Renflexis",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 16,
+    "study_ids": [
+     "PMID:29042358",
+     "PMID:34314284",
+     "PMID:33495387",
+     "PMID:32935741",
+     "PMID:32268935",
+     "PMID:31798442",
+     "PMID:41247367",
+     "PMID:39287304",
+     "PMID:39139221",
+     "PMID:38153865"
+    ]
+   }
+  ],
+  "gaps": [
+   {
+    "section": "patient_fit",
+    "reason": "No patient factors given: population-level ranking only."
+   },
+   {
+    "section": "switch_strategy",
+    "reason": "The Tree of Thought synthesizer is Phase 8; this run gathers and verifies the evidence only."
+   },
+   {
+    "section": "cost_inputs",
+    "reason": "Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies."
+   }
+  ],
+  "studies": [
+   "PMID:27130908",
+   "PMID:28473425",
+   "PMID:28502609",
+   "PMID:28667429",
+   "PMID:29042358",
+   "PMID:29154920",
+   "PMID:29390113",
+   "PMID:29606564",
+   "PMID:29753532",
+   "PMID:30762274",
+   "PMID:30767391",
+   "PMID:31019554",
+   "PMID:31970610",
+   "PMID:32935741",
+   "PMID:33070332",
+   "PMID:33495387",
+   "PMID:34314284",
+   "PMID:36418087",
+   "PMID:36802176",
+   "PMID:39139221",
+   "PMID:39480210",
+   "PMID:39533176",
+   "PMID:41247367"
+  ],
+  "products": {
+   "Avsola": {
+    "names": [
+     "Avsola",
+     "ABP 710",
+     "infliximab-axxq"
+    ],
+    "n_studies": 2,
+    "studies": [
+     {
+      "study_id": "PMID:39480210",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "infliximab-axxq"
+      ]
+     },
+     {
+      "study_id": "PMID:38153865",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "Avsola",
+       "infliximab-axxq"
+      ]
+     }
+    ],
+    "flag": null
+   },
+   "Inflectra": {
+    "names": [
+     "Inflectra",
+     "CT-P13",
+     "Remsima",
+     "infliximab-dyyb"
+    ],
+    "n_studies": 74,
+    "studies": [
+     {
+      "study_id": "PMID:38365502",
+      "design": "rct",
+      "year": "2024",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:37004656",
+      "design": "rct",
+      "year": "2023",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:33676969",
+      "design": "rct",
+      "year": "2021",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:33230526",
+      "design": "rct",
+      "year": "2021",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:33070332",
+      "design": "rct",
+      "year": "2021",
+      "matched": [
+       "CT-P13",
+       "Inflectra"
+      ]
+     },
+     {
+      "study_id": "PMID:32965617",
+      "design": "rct",
+      "year": "2020",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:30929895",
+      "design": "rct",
+      "year": "2019",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:30762274",
+      "design": "rct",
+      "year": "2019",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:28502609",
+      "design": "rct",
+      "year": "2017",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:27130908",
+      "design": "rct",
+      "year": "2017",
+      "matched": [
+       "CT-P13",
+       "Inflectra",
+       "Remsima"
+      ]
+     },
+     {
+      "study_id": "PMID:27117698",
+      "design": "rct",
+      "year": "2017",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:26721942",
+      "design": "rct",
+      "year": "2016",
+      "matched": [
+       "Remsima"
+      ]
+     },
+     {
+      "study_id": "PMID:42891908",
+      "design": "systematic",
+      "year": "2026",
+      "matched": [
+       "CT-P13",
+       "Remsima",
+       "infliximab-dyyb"
+      ]
+     },
+     {
+      "study_id": "PMID:39533176",
+      "design": "systematic",
+      "year": "2024",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:31970610",
+      "design": "systematic",
+      "year": "2020",
+      "matched": [
+       "CT-P13",
+       "Inflectra"
+      ]
+     },
+     {
+      "study_id": "PMID:32935741",
+      "design": "systematic",
+      "year": "2020",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:32268935",
+      "design": "systematic",
+      "year": "2020",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:27758715",
+      "design": "systematic",
+      "year": "2019",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:31798442",
+      "design": "systematic",
+      "year": "2019",
+      "matched": [
+       "CTP13"
+      ]
+     },
+     {
+      "study_id": "PMID:31492986",
+      "design": "systematic",
+      "year": "2019",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:30551802",
+      "design": "systematic",
+      "year": "2019",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:29753532",
+      "design": "systematic",
+      "year": "2018",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:28035633",
+      "design": "systematic",
+      "year": "2017",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:28239873",
+      "design": "systematic",
+      "year": "2017",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:40850756",
+      "design": "trial",
+      "year": "2025",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:40875539",
+      "design": "trial",
+      "year": "2025",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:29606564",
+      "design": "trial",
+      "year": "2018",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:26395533",
+      "design": "trial",
+      "year": "2015",
+      "matched": [
+       "CT-P13",
+       "Remsima"
+      ]
+     },
+     {
+      "study_id": "PMID:40908737",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:40720061",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:40304888",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:41247367",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:40711738",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:37582248",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "Infliximab-Dyyb",
+       "Infliximab-dyyb",
+       "infliximab-dyyb"
+      ]
+     },
+     {
+      "study_id": "PMID:38922614",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:39287304",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "Inflectra",
+       "infliximab-dyyb"
+      ]
+     },
+     {
+      "study_id": "PMID:39480210",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "infliximab-dyyb"
+      ]
+     },
+     {
+      "study_id": "PMID:39139221",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:38153865",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "Inflectra",
+       "infliximab-dyyb"
+      ]
+     },
+     {
+      "study_id": "PMID:38507187",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "CT-P13",
+       "Inflectra"
+      ]
+     },
+     {
+      "study_id": "PMID:36802176",
+      "design": "other",
+      "year": "2023",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:34517718",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:35296993",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "Infliximab-dyyb",
+       "infliximab-dyyb"
+      ]
+     },
+     {
+      "study_id": "PMID:37168460",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "Inflectra"
+      ]
+     },
+     {
+      "study_id": "PMID:36418087",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:36777418",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:35590047",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:33635217",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:31805797",
+      "design": "other",
+      "year": "2020",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:32223602",
+      "design": "other",
+      "year": "2020",
+      "matched": [
+       "Infliximab-Dyyb",
+       "infliximab-dyyb"
+      ]
+     },
+     {
+      "study_id": "PMID:32103457",
+      "design": "other",
+      "year": "2020",
+      "matched": [
+       "Infliximab-Dyyb",
+       "Infliximab-dyyb",
+       "infliximab-dyyb"
+      ]
+     },
+     {
+      "study_id": "PMID:33051546",
+      "design": "other",
+      "year": "2020",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:33321025",
+      "design": "other",
+      "year": "2020",
+      "matched": [
+       "Remsima"
+      ]
+     },
+     {
+      "study_id": "PMID:31648920",
+      "design": "other",
+      "year": "2020",
+      "matched": [
+       "CT-P13",
+       "Inflectra"
+      ]
+     },
+     {
+      "study_id": "PMID:31568820",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:30381062",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "CT-P13",
+       "Inflectra",
+       "Remsima"
+      ]
+     },
+     {
+      "study_id": "PMID:29756565",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:30767391",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "Remsima"
+      ]
+     },
+     {
+      "study_id": "PMID:30574813",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:29998827",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:31019554",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:29633865",
+      "design": "other",
+      "year": "2018",
+      "matched": [
+       "Inflectra",
+       "Remsima"
+      ]
+     },
+     {
+      "study_id": "PMID:29154920",
+      "design": "other",
+      "year": "2018",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:29390113",
+      "design": "other",
+      "year": "2018",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:29688797",
+      "design": "other",
+      "year": "2018",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:28176515",
+      "design": "other",
+      "year": "2017",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:28164249",
+      "design": "other",
+      "year": "2017",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:28667429",
+      "design": "other",
+      "year": "2017",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:28903543",
+      "design": "other",
+      "year": "2017",
+      "matched": [
+       "CT-P13",
+       "Inflectra",
+       "Remsima"
+      ]
+     },
+     {
+      "study_id": "PMID:28571501",
+      "design": "other",
+      "year": "2017",
+      "matched": [
+       "CT-P13",
+       "infliximab-dyyb"
+      ]
+     },
+     {
+      "study_id": "PMID:28473425",
+      "design": "other",
+      "year": "2017",
+      "matched": [
+       "CT-P13",
+       "Remsima"
+      ]
+     },
+     {
+      "study_id": "PMID:26884730",
+      "design": "other",
+      "year": "2016",
+      "matched": [
+       "CT-P13",
+       "Remsima"
+      ]
+     },
+     {
+      "study_id": "PMID:26365281",
+      "design": "other",
+      "year": "2015",
+      "matched": [
+       "CT-P13"
+      ]
+     },
+     {
+      "study_id": "PMID:25531357",
+      "design": "other",
+      "year": "2014",
+      "matched": [
+       "Inflectra",
+       "Remsima"
+      ]
+     }
+    ],
+    "flag": null
+   },
+   "Renflexis": {
+    "names": [
+     "Renflexis",
+     "SB2",
+     "Flixabi",
+     "infliximab-abda"
+    ],
+    "n_studies": 16,
+    "studies": [
+     {
+      "study_id": "PMID:29042358",
+      "design": "rct",
+      "year": "2018",
+      "matched": [
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:34314284",
+      "design": "systematic",
+      "year": "2022",
+      "matched": [
+       "Flixabi",
+       "Renflexis",
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:33495387",
+      "design": "systematic",
+      "year": "2021",
+      "matched": [
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:32935741",
+      "design": "systematic",
+      "year": "2020",
+      "matched": [
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:32268935",
+      "design": "systematic",
+      "year": "2020",
+      "matched": [
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:31798442",
+      "design": "systematic",
+      "year": "2019",
+      "matched": [
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:41247367",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:39287304",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "Renflexis"
+      ]
+     },
+     {
+      "study_id": "PMID:39139221",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:38153865",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "Renflexis",
+       "infliximab-abda"
+      ]
+     },
+     {
+      "study_id": "PMID:36802176",
+      "design": "other",
+      "year": "2023",
+      "matched": [
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:36729422",
+      "design": "other",
+      "year": "2023",
+      "matched": [
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:34355846",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:31019554",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "Flixabi",
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:28176515",
+      "design": "other",
+      "year": "2017",
+      "matched": [
+       "SB2"
+      ]
+     },
+     {
+      "study_id": "PMID:28903543",
+      "design": "other",
+      "year": "2017",
+      "matched": [
+       "Flixabi",
+       "SB2"
+      ]
+     }
+    ],
+    "flag": null
+   }
+  }
+ },
+ "scores": [
+  {
+   "product": "Inflectra",
+   "score": 64.3,
+   "components": {
+    "evidence": 35.0,
+    "regulatory": 15.0,
+    "cost": 2.3,
+    "availability": 12.0
+   },
+   "reasons": {
+    "evidence": "12 verified switching studies; best PMID:28502609 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Remicade, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 4.7% of the reference's annual cost at the benchmark (Inflectra)",
+    "availability": "NDC Directory listing since 2016-11-21; benchmark price exists"
+   },
+   "labels": [
+    "not interchangeable"
+   ],
+   "credited_studies": [
+    "PMID:28502609",
+    "PMID:30762274",
+    "PMID:29753532",
+    "PMID:27130908",
+    "PMID:28667429",
+    "PMID:33070332",
+    "PMID:31970610",
+    "PMID:32935741",
+    "PMID:36802176",
+    "PMID:29390113",
+    "PMID:28473425",
+    "PMID:29606564"
+   ],
+   "saving_share": 0.0469,
+   "claim_ids": [
+    "C3",
+    "C4",
+    "C10",
+    "C12",
+    "C14",
+    "C22",
+    "C24",
+    "C27",
+    "C37",
+    "C39",
+    "C43",
+    "C54",
+    "C56",
+    "C60",
+    "C62",
+    "C64",
+    "C69",
+    "C92",
+    "C94",
+    "C99",
+    "C101",
+    "C103",
+    "C108",
+    "C117",
+    "C119",
+    "C124",
+    "C125",
+    "C127",
+    "C131",
+    "C132",
+    "C134",
+    "C139",
+    "C145",
+    "C147",
+    "C150",
+    "C164",
+    "C166",
+    "C170",
+    "C172",
+    "C175"
+   ],
+   "rank": 1,
+   "to_strategy_tree": true,
+   "tied_with": []
+  },
+  {
+   "product": "Renflexis",
+   "score": 59.0,
+   "components": {
+    "evidence": 25.0,
+    "regulatory": 15.0,
+    "cost": 7.0,
+    "availability": 12.0
+   },
+   "reasons": {
+    "evidence": "2 verified switching studies; best PMID:29042358 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Remicade, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 14.1% of the reference's annual cost at the benchmark (Renflexis)",
+    "availability": "NDC Directory listing since 2017-04-21; benchmark price exists"
+   },
+   "labels": [
+    "not interchangeable"
+   ],
+   "credited_studies": [
+    "PMID:29042358",
+    "PMID:34314284"
+   ],
+   "saving_share": 0.1409,
+   "claim_ids": [
+    "C5",
+    "C6",
+    "C110",
+    "C112",
+    "C116",
+    "C159",
+    "C161",
+    "C163",
+    "C173",
+    "C176"
+   ],
+   "rank": 2,
+   "to_strategy_tree": true,
+   "tied_with": []
+  },
+  {
+   "product": "Avsola",
+   "score": 30.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 0.0,
+    "availability": 15.0
+   },
+   "reasons": {
+    "evidence": "no verified switching study names it in this run (2 abstract(s) in the store name it but none was extracted and verified)",
+    "regulatory": "licensed biosimilar of Remicade, not designated interchangeable (prescriber-led switch only)",
+    "cost": "costs more than the reference at the benchmark unless the discount is at least 13.9%",
+    "availability": "NDC Directory listing since 2019-12-12; benchmark price exists; two or more NDCs priced"
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable",
+    "costs more at benchmark"
+   ],
+   "credited_studies": [],
+   "saving_share": -0.1618,
+   "claim_ids": [
+    "C1",
+    "C2",
+    "C171",
+    "C177",
+    "C200"
+   ],
+   "rank": 3,
+   "to_strategy_tree": true,
+   "tied_with": []
+  }
+ ],
+ "class_evidence": [
+  {
+   "study_id": "PMID:41247367",
+   "design": "systematic",
+   "tier": 2,
+   "outcome": "PASS",
+   "claim_ids": [
+    "C79",
+    "C81",
+    "C85"
+   ]
+  }
+ ]
+}

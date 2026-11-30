@@ -1,0 +1,134 @@
+Phase 8.1/8.2 check — 2026-11-20 (code only, no model, $0)
+
+== Remicade (infliximab, biologic): EXACT
+   claims 199 (191 citable): availability 3, entry_timing 1, label_fact 17, product_mentions 3, regulatory 6, savings 3, state_rule 5, study_design 22, study_field 139
+   stored verified studies reused: 22 (PMID:27130908, PMID:28473425, PMID:28502609, PMID:28667429, PMID:29042358, PMID:29154920, PMID:29390113, PMID:29606564, PMID:29753532, PMID:30762274, PMID:30767391, PMID:31019554, PMID:31970610, PMID:32935741, PMID:33070332, PMID:33495387, PMID:34314284, PMID:36418087, PMID:36802176, PMID:39139221, PMID:39533176, PMID:41247367)
+   gaps: ['patient_fit', 'switch_strategy', 'cost_inputs']
+
+   rank product                            score  evid  reg cost avail  labels
+   1    Inflectra                           64.3  35.0 15.0  2.3  12.0  not interchangeable
+   2    Renflexis                           59.0  25.0 15.0  7.0  12.0  not interchangeable
+   3    Avsola                              30.0   0.0 15.0  0.0  15.0  evidence gap, not interchangeable, costs more at benchmark
+
+   Inflectra:
+      evidence     12 verified switching studies; best PMID:28502609 (rct, PASS VERIFIED, 20 points)
+      regulatory   licensed biosimilar of Remicade, not designated interchangeable (prescriber-led switch only)
+      cost         saves 4.7% of the reference's annual cost at the benchmark (Inflectra)
+      availability NDC Directory listing since 2016-11-21; benchmark price exists
+      credited     PMID:28502609, PMID:30762274, PMID:29753532, PMID:27130908, PMID:28667429, PMID:33070332, PMID:31970610, PMID:32935741, PMID:36802176, PMID:29390113, PMID:28473425, PMID:29606564
+      cites        C3, C4, C7, C9, C11, C19, C21, C24, C34, C36, C40, C51, C53, C57, C59, C61, C66, C89, C91, C96, C98, C100, C105, C114, C116, C121, C122, C124, C128, C129, C131, C136, C142, C144, C147, C161, C163, C167, C169, C172
+   Renflexis:
+      evidence     2 verified switching studies; best PMID:29042358 (rct, PASS VERIFIED, 20 points)
+      regulatory   licensed biosimilar of Remicade, not designated interchangeable (prescriber-led switch only)
+      cost         saves 14.1% of the reference's annual cost at the benchmark (Renflexis)
+      availability NDC Directory listing since 2017-04-21; benchmark price exists
+      credited     PMID:29042358, PMID:34314284
+      cites        C5, C6, C107, C109, C113, C156, C158, C160, C170, C173
+   Avsola:
+      evidence     no verified switching study names it in this run (2 abstract(s) in the store name it but none was extracted and verified)
+      regulatory   licensed biosimilar of Remicade, not designated interchangeable (prescriber-led switch only)
+      cost         costs more than the reference at the benchmark unless the discount is at least 13.9%
+      availability NDC Directory listing since 2019-12-12; benchmark price exists; two or more NDCs priced
+      cites        C1, C2, C168, C174, C197
+   class evidence (no single product named): PMID:41247367 systematic PASS
+
+== Humira (adalimumab, biologic): EXACT
+   claims 189 (187 citable): availability 10, entry_timing 1, label_fact 86, product_mentions 10, regulatory 20, savings 9, state_rule 5, study_design 6, study_field 42
+   stored verified studies reused: 6 (PMID:29439289, PMID:35934770, PMID:37204631, PMID:41464721, PMID:41954860, PMID:42891392)
+   gaps: ['patient_fit', 'switch_strategy', 'cost_inputs', 'cost_inputs', 'cost_inputs', 'cost_inputs']
+
+   rank product                            score  evid  reg cost avail  labels
+   1    Cyltezo                             85.0  20.0 25.0 25.0  15.0     (tied with Hadlima, Simlandi)
+   2    Hadlima                             85.0  20.0 25.0 25.0  15.0     (tied with Cyltezo, Simlandi)
+   3    Simlandi                            85.0  20.0 25.0 25.0  15.0     (tied with Cyltezo, Hadlima)
+   4    Yuflyma                             65.0   0.0 25.0 25.0  15.0  evidence gap
+   5    Hyrimoz                             62.0   0.0 25.0 25.0  12.0  evidence gap   (tied with Yusimry)   (not in tree)
+   6    Yusimry                             62.0   0.0 25.0 25.0  12.0  evidence gap   (tied with Hyrimoz)   (not in tree)
+   7    Amjevita                            52.0  20.0 25.0  0.0   7.0  cost gap   (tied with Idacio)   (not in tree)
+   8    Idacio                              52.0   0.0 15.0 25.0  12.0  evidence gap, not interchangeable   (tied with Amjevita)   (not in tree)
+   9    Abrilada                            32.0   0.0 25.0  0.0   7.0  evidence gap, cost gap   (tied with Hulio)   (not in tree)
+   10   Hulio                               32.0   0.0 25.0  0.0   7.0  evidence gap, cost gap   (tied with Abrilada)   (not in tree)
+
+   Cyltezo:
+      evidence     1 verified switching study; best PMID:35934770 (rct, PASS VERIFIED, 20 points)
+      regulatory   licensed biosimilar of Humira, designated interchangeable
+      cost         saves 81.0% of the reference's annual cost at the benchmark (Cyltezo (unbranded adalimumab-adbm, Boehringer Ingelheim Pharmaceuticals)); 2 price rows, best used
+      availability NDC Directory listing since 2023-07-01; benchmark price exists; two or more NDCs priced
+      credited     PMID:35934770
+      cites        C5, C6, C37, C39, C44, C69, C70, C81
+   Hadlima:
+      evidence     1 verified switching study; best PMID:29439289 (rct, PASS VERIFIED, 20 points)
+      regulatory   licensed biosimilar of Humira, designated interchangeable
+      cost         saves 85.0% of the reference's annual cost at the benchmark (Hadlima)
+      availability NDC Directory listing since 2023-07-01; benchmark price exists; two or more NDCs priced
+      credited     PMID:29439289
+      cites        C7, C8, C46, C48, C52, C71, C82
+   Simlandi:
+      evidence     1 verified switching study; best PMID:37204631 (rct, PASS VERIFIED, 20 points)
+      regulatory   licensed biosimilar of Humira, designated interchangeable
+      cost         saves 85.2% of the reference's annual cost at the benchmark (Simlandi)
+      availability NDC Directory listing since 2024-05-20; benchmark price exists; two or more NDCs priced
+      credited     PMID:37204631
+      cites        C15, C16, C29, C31, C36, C74, C88
+   Yuflyma:
+      evidence     no verified switching study names it in this run (3 abstract(s) in the store name it but none was extracted and verified)
+      regulatory   licensed biosimilar of Humira, designated interchangeable
+      cost         saves 85.4% of the reference's annual cost at the benchmark (Yuflyma (unbranded adalimumab, CELLTRION USA)); 2 price rows, best used
+      availability NDC Directory listing since 2023-05-23; benchmark price exists; two or more NDCs priced
+      cites        C17, C18, C75, C76, C80, C188
+   Hyrimoz:
+      evidence     no verified switching study names it in this run (11 abstract(s) in the store name it but none was extracted and verified)
+      regulatory   licensed biosimilar of Humira, designated interchangeable
+      cost         saves 81.1% of the reference's annual cost at the benchmark (Hyrimoz (unbranded adalimumab, Sandoz Inc))
+      availability NDC Directory listing since 2023-07-01; benchmark price exists
+      cites        C11, C12, C72, C83, C185
+   Yusimry:
+      evidence     no verified switching study names it in this run (no abstract in the store names it)
+      regulatory   licensed biosimilar of Humira, designated interchangeable
+      cost         saves 85.7% of the reference's annual cost at the benchmark (Yusimry)
+      availability NDC Directory listing since 2023-07-01; benchmark price exists
+      cites        C19, C20, C77, C85, C189
+   Amjevita:
+      evidence     1 verified switching study; best PMID:41954860 (rct, PASS VERIFIED, 20 points)
+      regulatory   licensed biosimilar of Humira, designated interchangeable
+      cost         no benchmark price
+      availability NDC Directory listing since 2023-01-31
+      credited     PMID:41954860
+      cites        C3, C4, C21, C23, C28, C79
+   Idacio:
+      evidence     no verified switching study names it in this run (4 abstract(s) in the store name it but none was extracted and verified)
+      regulatory   licensed biosimilar of Humira, not designated interchangeable (prescriber-led switch only)
+      cost         saves 74.1% of the reference's annual cost at the benchmark (Idacio (unbranded adalimumab-aacf, Fresenius Kabi USA))
+      availability NDC Directory listing since 2023-07-01; benchmark price exists
+      cites        C13, C14, C73, C84, C186
+   Abrilada:
+      evidence     no verified switching study names it in this run (6 abstract(s) in the store name it but none was extracted and verified)
+      regulatory   licensed biosimilar of Humira, designated interchangeable
+      cost         no benchmark price
+      availability NDC Directory listing since 2023-12-14
+      cites        C1, C2, C86, C180
+   Hulio:
+      evidence     no verified switching study names it in this run (6 abstract(s) in the store name it but none was extracted and verified)
+      regulatory   licensed biosimilar of Humira, designated interchangeable
+      cost         no benchmark price
+      availability NDC Directory listing since 2024-04-15
+      cites        C9, C10, C87, C184
+   class evidence (no single product named): PMID:41464721 observational PASS
+
+== Lipitor (atorvastatin, small_molecule): EXACT
+   claims 60 (57 citable): availability 1, entry_timing 1, label_fact 8, regulatory 1, savings 4, state_rule 5, study_design 7, study_field 33
+   stored verified studies reused: 7 (PMID:21095484, PMID:22840301, PMID:27098970, PMID:28716156, PMID:33707972, PMID:40349283, PMID:40696368)
+   gaps: ['patient_fit', 'switch_strategy', 'cost_inputs']
+
+   rank product                            score  evid  reg cost avail  labels
+   1    AB-rated generic atorvastatin       81.0  16.0 25.0 25.0  15.0  
+
+   AB-rated generic atorvastatin:
+      evidence     3 verified switching studies; best PMID:28716156 (observational, PASS PARTIAL, 6 points)
+      regulatory   AB-rated generics available (FDA Orange Book)
+      cost         saves 99.6% of the reference's annual cost at the benchmark (generic 80 mg); 4 price rows, smallest saving used
+      availability 24 active A-rated ANDAs; benchmark price exists; several A-rated sources
+      credited     PMID:28716156, PMID:22840301, PMID:33707972
+      cites        C1, C8, C10, C13, C21, C23, C26, C27, C29, C33, C42, C43, C44, C45, C47
+   class evidence (no single product named): PMID:40349283 observational INCONCLUSIVE
+

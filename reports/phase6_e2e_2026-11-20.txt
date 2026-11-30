@@ -1,0 +1,194 @@
+Phase 6.7 end-to-end runs — 2026-11-20
+
+== remicade: PASS  session 58f1db9e-8b99-45da-b2d8-37a5d14a90e6  status done  88.4 s  $0.12153
+   C1_done=Y  C2_calculators=Y  C3_price_source=Y  C4_unvalidated=Y  C5_states=Y
+   calculators: entry_timing=biosimilar_on_market, savings_scenarios=OK, state_rules=OK
+
+**Drug and route**
+Remicade (infliximab) is a biologic, assessed through the Purple Book route. The biosimilars checked were Avsola (infliximab-axxq), Inflectra (infliximab-dyyb) and Renflexis (infliximab-abda). Ixifi (infliximab-qbtx) is inactive.
+
+**Regulatory status (FDA Purple Book, October 2026)**
+- Avsola, Inflectra and Renflexis are each VERIFIED as licensed biosimilars of infliximab.
+- The claim that each is interchangeable with Remicade is CONTRADICTED for all three. None is designated interchangeable.
+- Confirm in the live Purple Book before acting.
+
+**Market entry**
+- All 3 active biosimilars are on the market. NDC Directory listing dates are Inflectra 2016-11-21, Renflexis 2017-04-21 and Avsola 2019-12-12.
+- No entry barriers are running.
+- Caveat: a listing date is not a launch date. Patent expiry dates are not in the loaded data.
+
+**Clinical switching evidence**
+- **PMID:28502609 (NOR-SWITCH):** RCT, n=482, 52 weeks, switch to CT-P13. The primary endpoint was disease worsening. Outcome PASS, VERIFIED. It covered several indications: axial spondyloarthritis, Crohn's disease, psoriatic arthritis, psoriasis, rheumatoid arthritis and ulcerative colitis.
+- **PMID:30762274 (NOR-SWITCH extension):** n=380, 78 weeks, outcome PASS, VERIFIED. The funder field is PARTIAL: "government-funded" describes the parent trial, not necessarily the extension.
+- **PMID:33070332 (Australian IBD):** n=204, 48 weeks, switch to CT-P13. The extraction labelled it observational, although the search index lists it as an RCT. Outcome PASS, VERIFIED. The primary endpoint is UNSUPPORTED because the abstract never calls it primary. A targeted search found nothing new, so I left that field out.
+- **PMID:27130908 (rheumatoid arthritis, CT-P13):** extension study, n=302, 102 weeks. Outcome PASS is PARTIAL. The abstract says efficacy was "comparable" but gives no formal non-inferiority or equivalence test.
+- **PMID:36802176 (real-world IBD, multiple switches):** observational, n=297. Patients switched from SB2 to CT-P13, which is a switch between biosimilars, not from Remicade. The discontinuation rate of 9.4% is VERIFIED. Outcome PASS is PARTIAL because the abstract has no formal equivalence test.
+- Several other studies were retrieved but not extracted, including systematic reviews (PMID:30411382, 31970610, 29753532) and a 2026 switch-back review (PMID:42690624).
+
+**Cost scenarios**
+- Source: Medicare Part B payment limit (ASP-based), October 2026. It is not acquisition cost.
+- The reference price is Remicade at $2.9856/mg. The annual quantity is 2,275 mg per patient, based on 5 mg/kg every 8 weeks for a 70 kg adult. Vial waste is ignored.
+- Savings per 100 patients, at 50–90% conversion and 0–30% contract discount:
+  - Avsola ($3.4686/mg): −$98,894 to +$114,165. It costs more at list price, with a break-even discount of 13.9%.
+  - Inflectra ($2.8456/mg): $15,925 to $203,456.
+  - Renflexis ($2.5649/mg): $47,855 to $243,687.
+- These scenarios use unvalidated default assumptions. No switch-back rate has been applied.
+
+**State substitution rules** (these apply to interchangeable biologics; none of these products is interchangeable)
+- CA: permitted, and the prescriber can block it. Notice is due within 5 days. Cal. Bus. & Prof. Code §4073.5.
+- FL: permitted, and the prescriber can block it. The patient can refuse. No prescriber notice was found. Fla. Stat. §465.0252.
+- NY: mandatory, and the prescriber can block it. Notice is due within 5 business days. N.Y. Educ. Law §6816-a.
+- PA: permitted, and the prescriber can block it. The patient can refuse. Notice is due within 72 hours. 35 P.S. §960.3.
+- TX: permitted, and the prescriber can block it. The patient can refuse. Notice is due by the 3rd business day. Tex. Occ. Code §§562.008–.009.
+- All rows are as of 2026-11-20.
+
+**Flags for the pharmacist**
+- The Australian study's primary endpoint is UNSUPPORTED and was dropped. Its design label conflicts between the index (RCT) and the extraction (observational).
+- Three outcome or funder fields are PARTIAL. Two have no formal equivalence test (PMID:27130908, 36802176). One has an unclear extension funder (PMID:30762274).
+- The 9.4% discontinuation rate comes from an SB2→CT-P13 switch, so I did not use it as a Remicade switch-back rate.
+- Avsola costs more than Remicade at the benchmark price.
+
+**Gaps**
+- Patient fit, switch strategy and cost analysis are still open.
+- The extracted studies mainly cover CT-P13 (Inflectra). I did not extract switching data specific to Avsola or Renflexis.
+- Switch-back rates are not applied to the savings figures.
+- Hospital acquisition costs are not available.
+- I have not made a switch recommendation. That is a later phase.
+
+== humira: PASS  session 5baa5c61-c04a-49b3-8a25-5083e10cec40  status done  100.1 s  $0.17646
+   C1_done=Y  C2_calculators=Y  C3_price_source=Y  C4_unvalidated=Y  C5_states=Y
+   calculators: entry_timing=biosimilar_on_market, savings_scenarios=OK, state_rules=OK
+
+**Drug and route:** Humira (adalimumab), a biologic. Regulatory data come from the Purple Book. Your question asks for a recommendation, but that comes in a later phase, so this is evidence only.
+
+**Regulatory status (FDA Purple Book, Oct 2026)**
+- Ten adalimumab biosimilars are licensed (VERIFIED): Abrilada, Amjevita, Cyltezo, Hadlima, Hulio, Hyrimoz, Idacio, Simlandi, Yuflyma and Yusimry.
+- Nine are designated interchangeable (VERIFIED).
+- **Idacio is not interchangeable.** The interchangeable claim was CONTRADICTED.
+- Confirm all of this in the live Purple Book before acting.
+
+**Market entry (Purple Book Oct 2026; NDC Directory Nov 2026)**
+- All 10 biosimilars are listed in the NDC Directory. The earliest listing is Amjevita on 2023-01-31 and the latest is Simlandi on 2024-05-20.
+- The one running barrier is orphan exclusivity (to 2028-02-24), which applies to the orphan indication only.
+- Caveats:
+  - Patent expiry dates are not in the data.
+  - A listing date is not a launch date.
+  - Licensure does not mean the product is available.
+
+**Clinical switching evidence**
+
+| Study | Design, size, duration | Outcome | Verdicts |
+|---|---|---|---|
+| PMID:35934770 (VOLTAIRE-X, BI 695501, psoriasis) | RCT, n=238 | PASS on pharmacokinetics | Outcome VERIFIED. Duration of 48 weeks UNSUPPORTED, so omitted. Discontinuation of 0.8% is PARTIAL: switching arm only, and only for adverse-event discontinuations. |
+| PMID:29439289 (SB5, RA) | Phase III RCT with re-randomization, n=542, 52 weeks | PASS | Design PARTIAL (open-label re-randomization at week 24). Other fields VERIFIED. |
+| PMID:41954860 (ABP 501 multiple switches, psoriasis) | RCT, n=425 | PASS on pharmacokinetics | Duration of 28 weeks PARTIAL (the abstract gives week ranges, not a total). Other fields VERIFIED. |
+| PMID:42891392 (Amgevita, real-world, Saudi Arabia) | Observational, n=265, 12 months | Discontinuation 9.8% (VERIFIED) | A "PASS" outcome is UNSUPPORTED: single-arm, no equivalence test. Indications PARTIAL: the abstract lists only the three most common. |
+| PMID:41464721 (SUSTAIN, IBD, multi-switch) | Observational, n=237 | Discontinuation 0.0% (VERIFIED) | Outcome PARTIAL: descriptive only, no formal test. The product is not named ("any biosimilar"). |
+
+**Cost scenarios**
+- **Price source:** NADAC, an average of retail pharmacy acquisition costs before rebates and contracts, dated 2026-11-18. It is not your contract price.
+- **Reference price:** Humira is $84.19 per mg, about $87.6k per patient-year at 1,040 mg (26 doses of 40 mg every other week). This is my calculation from the NADAC price.
+- **Scenario:** 100 patients, 50–90% converting, contract discounts of 0–30%.
+- **Savings with switch-back applied** (rates 0% and 9.8%, from PMID:41464721 and PMID:42891392; the switch-back inputs are limited to those two studies):
+  - Yusimry: $3.38M–$14.96M
+  - Simlandi: $3.36M–$14.97M
+  - Yuflyma (unbranded, Celltrion): $3.36M–$14.95M
+  - Hadlima: $3.35M–$14.93M
+  - Hyrimoz (unbranded, Sandoz): $3.20M–$14.71M
+  - Cyltezo (unbranded; two labelers): $3.20M–$14.71M
+  - Idacio (unbranded): $2.92M–$14.32M
+  - Yuflyma (branded): $2.88M–$14.28M
+- No alternative costs more than Humira, so no break-even discount applies.
+- The savings assumptions (conversion rates, discounts, annual quantity) are **unvalidated defaults**, accepted by the author on 2026-11-20 and not yet checked by a pharmacist.
+
+**State substitution rules (as of 2026-11-20)**
+- CA: permitted. The prescriber can block it and must be notified within 5 days (Cal. Bus. & Prof. Code §4073.5).
+- FL: permitted. The prescriber can block it and the patient can refuse. No notice requirement was found (Fla. Stat. §465.0252).
+- NY: mandatory. The prescriber can block it and must be notified within 5 business days (N.Y. Educ. Law §6816-a).
+- PA: permitted. The prescriber can block it and the patient can refuse. Notice is due within 72 hours (35 P.S. §960.3).
+- TX: permitted. The prescriber can block it and the patient can refuse. Notice is due by the 3rd business day (Tex. Occ. Code §§562.008–.009, 562.0051).
+
+**Flags for the pharmacist**
+- Idacio's interchangeability is CONTRADICTED.
+- PARTIAL items are reported with their qualifiers above.
+- Two UNSUPPORTED values (VOLTAIRE-X duration, Amgevita "PASS") were left out. I did not run a follow-up search for either.
+- The 9.8% and 0.0% switch-back inputs come from observational studies with different populations and no common definition.
+
+**Gaps**
+- No NADAC price exists for Abrilada, Amjevita or Hulio, so they are not costed.
+- Prices exclude rebates, contracts and the Part D/medical benefit split.
+- Patient fit, switch strategy and a full cost analysis are not yet done.
+- I extracted only 5 of the 15 retrieved studies. The Crohn's disease and psoriatic arthritis evidence and the systematic reviews were not extracted.
+- Patent and launch dates are unavailable.
+
+== lipitor: PASS  session 87981dcb-3b3a-467b-a092-456678ce272d  status done  59.1 s  $0.08679
+   C1_done=Y  C2_calculators=Y  C3_price_source=Y  C4_unvalidated=Y  C5_states=Y
+   calculators: entry_timing=generic_available, savings_scenarios=OK, state_rules=OK
+
+**Drug and route**
+- Lipitor (atorvastatin calcium), oral tablet, small molecule. The FDA Orange Book is the relevant source.
+
+**Regulatory status**
+- Lipitor has an AB-rated (therapeutically equivalent) generic: VERIFIED (FDA Orange Book 2026-10).
+- There are 92 A-rated active generic products.
+
+**Market entry**
+- Generics are available now: 24 active A-rated ANDAs, with the earliest approval on 2012-05-29 (FDA Orange Book 2026-10; NDC Directory 2026-11).
+- Main caveat: litigation and settlements are not in the data, and only patents listed in the Orange Book are counted.
+
+**Clinical switching evidence**
+Most of these are observational and none is a formal non-inferiority study.
+- **PMID:21095484:** RCT, 244 patients, 8 weeks, generic vs brand atorvastatin 20 mg in Korean adults. The primary endpoint was % change in LDL-C. The outcome was inconclusive. All fields VERIFIED.
+- **PMID:22840301:** Observational study, 85 lipid-clinic patients. Substitution was not associated with significant changes in efficacy, adverse events or patient management. Outcome PARTIAL: no formal equivalence test.
+- **PMID:28716156:** Retrospective cohort, 266 patients, Lipitor to Ranbaxy generic. Outcome was "pass", but PARTIAL. It used Wilcoxon tests without an equivalence test, and HDL was significantly different, favouring the brand.
+- **PMID:33707972:** Real-world observational study, 488 patients, about 26 weeks. The outcome was inconclusive (VERIFIED). The indication field is UNSUPPORTED, so I left it out.
+- **PMID:27098970:** Observational study in acute coronary syndrome, about 1 year. The endpoint was death or recurrent ACS hospitalization. The authors found no significant difference. Outcome PARTIAL (inconclusive). The population-size field is UNSUPPORTED and excluded. The abstract says 15,726 patients (7,863 matched pairs), not 15.
+
+**Cost scenarios**
+- Source: NADAC, the retail pharmacy acquisition cost survey average, before rebates and contracts. It is not your contract price. As of 2026-11-18, compared per tablet of the same strength.
+- Brand vs generic price per tablet:
+
+| Strength | Lipitor | Generic |
+|---|---|---|
+| 10 mg | $13.38 | $0.0228 |
+| 20 mg | $19.06 | $0.0284 |
+| 40 mg | $19.12 | $0.0367 |
+| 80 mg | $19.04 | $0.0669 |
+
+- Savings per 100 patients per year, across 50–90% conversion and 0–30% contract discount:
+
+| Strength | Savings range |
+|---|---|
+| 10 mg | $243,824–$439,108 |
+| 20 mg | $347,295–$625,411 |
+| 40 mg | $348,322–$627,341 |
+| 80 mg | $346,344–$624,079 |
+
+- Per patient-year at the benchmark, savings are about $4,876 (10 mg), $6,946 (20 mg), $6,966 (40 mg) and $6,927 (80 mg).
+- Break-even discount: none applies, because the generic costs less at every strength.
+- Assumptions are unvalidated defaults: 100 patients, one tablet daily for 365 days, and conversion and discount rates as above. They await pharmacist validation.
+- Switch-back or discontinuation after switching is not applied.
+
+**State substitution rules** (as of 2026-11-20)
+- **CA:** Permitted. The prescriber can block. Cal. Bus. & Prof. Code § 4073.
+- **FL:** Mandatory. The prescriber can block and the patient can refuse. Fla. Stat. § 465.025(2), (3).
+- **NY:** Mandatory. The prescriber can block. N.Y. Educ. Law § 6816-a(1); § 6810(6).
+- **PA:** Mandatory. The prescriber can block and the patient can refuse. 35 P.S. § 960.3(a), (b), (d), (e).
+- **TX:** Permitted. The prescriber can block and the patient can refuse. Tex. Occ. Code §§ 562.003, 562.005, 562.008, 562.009; 22 Tex. Admin. Code § 309.3.
+- No prescriber notice is required in any of the five states.
+
+**Flags for the pharmacist**
+- Two send-backs (retrieve_more_or_drop) were not re-searched, and those fields are omitted: population size for PMID:27098970 and indication for PMID:33707972.
+- PARTIAL qualifiers apply to the outcomes of PMID:27098970, PMID:28716156 and PMID:22840301. None used a formal non-inferiority test.
+- PMID:28716156 reported a significant HDL difference favouring the brand.
+- The savings figures use NADAC averages, not your contract prices.
+
+**Gaps**
+- The plan lists patient_fit, switch_strategy and cost_analysis as gaps.
+- Switch-back rates were not extracted from verified studies.
+- There is no outcomes data from a large randomized equivalence trial.
+- Litigation and settlement status is not covered.
+
+I haven't made a switch recommendation. That is a later phase.
+
+Code checks: ALL PASS; total $0.38. Author: read the three answers and record Y/N.

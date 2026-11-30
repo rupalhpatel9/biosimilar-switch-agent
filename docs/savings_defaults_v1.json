@@ -1,0 +1,18 @@
+{
+  "version": "v1",
+  "status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)",
+  "use": "Cost-modelling assumptions for savings scenarios only. They are not dosing guidance and are shown with every result.",
+  "patients": 100,
+  "conversion_rates": [0.5, 0.75, 0.9],
+  "contract_discounts": [0.0, 0.1, 0.2, 0.3],
+  "discount_applies_to": "alternative (biosimilar or generic) benchmark price; the reference is priced at its benchmark",
+  "switch_back": "taken from verified switching studies when the caller passes rates; otherwise not applied and reported as a gap",
+  "annual_quantity_per_patient": {
+    "infliximab": {"amount": 2275, "unit": "mg",
+                   "basis": "maintenance 5 mg/kg every 8 weeks for a 70 kg adult (350 mg x 6.5 infusions); vial waste ignored; lower in rheumatoid arthritis (3 mg/kg)"},
+    "adalimumab": {"amount": 1040, "unit": "mg", "basis": "40 mg every other week (26 doses)"},
+    "atorvastatin": {"amount": 365, "unit": "tablet", "basis": "one tablet a day at the compared strength"},
+    "insulin lispro": {"amount": 10950, "unit": "unit", "basis": "30 units a day; insulin needs vary widely"},
+    "insulin glargine": {"amount": 10950, "unit": "unit", "basis": "30 units a day; insulin needs vary widely"}
+  }
+}

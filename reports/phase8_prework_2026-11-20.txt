@@ -1,0 +1,127 @@
+Phase 8.0 pre-work check — 2026-11-20 (evidence store only, $0)
+
+== D1 product-code synonyms: abstracts naming each product
+
+-- infliximab: 407 abstracts, 3 active alternatives
+   Avsola      names ['Avsola', 'ABP 710', 'infliximab-axxq']  -> 2 studies
+      PMID:39480210  other      2024  matched ['infliximab-axxq']  Comparison of Reference and Biosimilar Medications for Pediatric Noninfectious Uveitis.
+      PMID:38153865  other      2024  matched ['Avsola', 'infliximab-axxq']  Outcomes of the use of infliximab biosimilars in rheumatology and gastroenterology clinics
+   Inflectra   names ['Inflectra', 'CT-P13', 'Remsima', 'infliximab-dyyb']  -> 74 studies
+      PMID:38365502  rct        2024  matched ['CT-P13']  Switching from intravenous to subcutaneous infliximab maintenance therapy in inflammatory 
+      PMID:37004656  rct        2023  matched ['CT-P13']  Subcutaneous Infliximab Monotherapy Versus Combination Therapy with Immunosuppressants in 
+      PMID:33676969  rct        2021  matched ['CT-P13']  Randomized Controlled Trial: Subcutaneous vs Intravenous Infliximab CT-P13 Maintenance in 
+      PMID:33230526  rct        2021  matched ['CT-P13']  Efficacy, pharmacokinetics and safety of subcutaneous versus intravenous CT-P13 in rheumat
+      PMID:33070332  rct        2021  matched ['CT-P13', 'Inflectra']  Switching Australian patients with moderate to severe inflammatory bowel disease from orig
+      PMID:32965617  rct        2020  matched ['CT-P13']  Efficacy and Safety of CT-P13 in Inflammatory Bowel Disease after Switching from Originato
+      PMID:30929895  rct        2019  matched ['CT-P13']  Efficacy and safety of biosimilar CT-P13 compared with originator infliximab in patients w
+      PMID:30762274  rct        2019  matched ['CT-P13']  Long-term efficacy and safety of biosimilar infliximab (CT-P13) after switching from origi
+      … 66 more
+   Renflexis   names ['Renflexis', 'SB2', 'Flixabi', 'infliximab-abda']  -> 16 studies
+      PMID:29042358  rct        2018  matched ['SB2']  Safety, immunogenicity and efficacy after switching from reference infliximab to biosimila
+      PMID:34314284  systematic 2022  matched ['Flixabi', 'Renflexis', 'SB2']  A Systematic Review on Infliximab Biosimilar SB2: From Pre-Clinical Data to Real-World Evi
+      PMID:33495387  systematic 2021  matched ['SB2']  Multidisciplinary team intervention to reduce the nocebo effect when switching from the or
+      PMID:32935741  systematic 2020  matched ['SB2']  DISCONTINUATION RATES FOLLOWING A SWITCH FROM A REFERENCE TO A BIOSIMILAR BIOLOGIC IN PATI
+      PMID:32268935  systematic 2020  matched ['SB2']  Effects of successive switches to different biosimilars infliximab on immunogenicity in ch
+      PMID:31798442  systematic 2019  matched ['SB2']  Efficacy and Safety in the Continued Treatment With a Biosimilar Drug in Patients Receivin
+      PMID:41247367  other      2025  matched ['SB2']  Biosimilar switching in IBD: safety, efficacy, and immunogenicity in 10,812 patients - A s
+      PMID:39287304  other      2024  matched ['Renflexis']  Real-world experience with biosimilar infliximab-adba and infliximab-dyyb among infliximab
+      … 8 more
+
+-- adalimumab: 406 abstracts, 10 active alternatives
+   Abrilada    names ['Abrilada', 'PF-06410293', 'Amsparity', 'adalimumab-afzb']  -> 6 studies
+      PMID:40084239  rct        2024  matched ['PF-06410293']  Antidrug antibodies to adalimumab do not associate with immunologically related adverse ev
+      PMID:38251497  rct        2023  matched ['PF-06410293', 'adalimumab-afzb']  Multiple switching between the biosimilar adalimumab PF-06410293 and reference adalimumab 
+      PMID:34563243  rct        2021  matched ['PF-06410293']  Long-term efficacy, safety, and immunogenicity of the adalimumab biosimilar, PF-06410293, 
+      PMID:33883254  rct        2021  matched ['PF-06410293', 'adalimumab-afzb']  Randomised study of PF-06410293, an adalimumab (ADL) biosimilar, compared with reference A
+      PMID:33263165  other      2021  matched ['PF-06410293']  Adalimumab Biosimilars in the Treatment of Rheumatoid Arthritis: A Systematic Review of th
+      PMID:32949384  other      2020  matched ['Abrilada', 'Amsparity', 'PF-06410293']  PF-06410293: An Adalimumab Biosimilar.
+   Amjevita    names ['Amjevita', 'ABP 501', 'Amgevita', 'adalimumab-atto']  -> 24 studies
+      PMID:41954860  rct        2026  matched ['ABP 501', 'AMGEVITA', 'AMJEVITA', 'adalimumab-atto']  Comparative Study Assessing Multiple Switches Between Biosimilar ABP 501 (adalimumab-atto)
+      PMID:30922373  rct        2019  matched ['ABP 501']  An open-label extension study to demonstrate long-term safety and efficacy of ABP 501 in p
+      PMID:28755394  rct        2017  matched ['ABP 501']  Clinical similarity of the biosimilar ABP 501 compared with adalimumab after single transi
+      PMID:28291552  rct        2017  matched ['ABP 501']  Clinical similarity of biosimilar ABP 501 to adalimumab in the treatment of patients with 
+      PMID:42891392  other      2026  matched ['Adalimumab-Atto', 'Adalimumab-atto', 'Amgevita', 'adalimumab-atto']  Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimilar: Safety, Effecti
+      PMID:40042863  other      2025  matched ['Amjevita']  Effectiveness of Adalimumab Biosimilars and Originator for Psoriasis.
+      PMID:41069165  other      2025  matched ['adalimumab-atto']  Clinical and out-of-pocket cost outcomes after switching to biosimilar adalimumab-atto in 
+      PMID:41464721  other      2025  matched ['adalimumab-atto']  Safety and Effectiveness of Multi-Switch Between Adalimumab Originator and Biosimilars: A 
+      … 16 more
+   Cyltezo     names ['Cyltezo', 'BI 695501', 'adalimumab-adbm']  -> 9 studies
+      PMID:39551590  rct        2024  matched ['Cyltezo', 'adalimumab-adbm']  Immunogenicity of adalimumab reference product and adalimumab-adbm in patients with rheuma
+      PMID:35934770  rct        2022  matched ['BI 695501']  Switching Between Adalimumab Reference Product and BI 695501 in Patients with Chronic Plaq
+      PMID:34388360  rct        2021  matched ['BI 695501']  Safety and efficacy of BI 695501 versus adalimumab reference product in patients with adva
+      PMID:29514803  rct        2018  matched ['BI 695501']  Similar efficacy, safety and immunogenicity of adalimumab biosimilar BI 695501 and Humira 
+      PMID:35392668  other      2022  matched ['Adalimumab-Adbm', 'Adalimumab-adbm', 'BI 695501', 'adalimumab-adbm']  Adalimumab-Adbm: The First Interchangeable Biosimilar for the Treatment of Inflammatory Di
+      PMID:36065786  other      2022  matched ['BI 695501']  Plain language summary of the VOLTAIRE-RA in patients with moderate-to-severe rheumatoid a
+      PMID:33263165  other      2021  matched ['BI 695501']  Adalimumab Biosimilars in the Treatment of Rheumatoid Arthritis: A Systematic Review of th
+      PMID:32363771  other      2020  matched ['Adalimumab-adbm', 'adalimumab-adbm']  Population pharmacokinetics of adalimumab biosimilar adalimumab-adbm and reference product
+      … 1 more
+   Hadlima     names ['Hadlima', 'SB5', 'Imraldi', 'adalimumab-bwwd']  -> 21 studies
+      PMID:38734866  rct        2024  matched ['SB5']  A randomised, crossover trial exploring the patient perspective and effectiveness of biosi
+      PMID:29439289  rct        2018  matched ['SB5']  Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in Patients With Rheuma
+      PMID:37632666  trial      2023  matched ['SB5']  The PROPER Study: A 48-Week, Pan-European, Real-World Study of Biosimilar SB5 Following Tr
+      PMID:36566364  trial      2022  matched ['SB5']  Evaluation of the safety and effectiveness after switch from adalimumab originator to bios
+      PMID:40042863  other      2025  matched ['Imraldi']  Effectiveness of Adalimumab Biosimilars and Originator for Psoriasis.
+      PMID:40023750  other      2025  matched ['SB5']  Nonmedical switch of anti-TNF-α biosimilars has no major clinical, pharmacokinetic and psy
+      PMID:39626886  other      2024  matched ['SB5', 'adalimumab-bwwd']  Long-term real-world evidence of SB5 (adalimumab biosimilar) treatment in patients with mo
+      PMID:38194436  other      2024  matched ['SB5']  Efficacy and Safety of Switching from Adalimumab Originator to SB5, Adalimumab Biosimilar 
+      … 13 more
+   Hulio       names ['Hulio', 'FKB327', 'adalimumab-fkjp']  -> 6 studies
+      PMID:40493334  rct        2025  matched ['Adalimumab-fkjp', 'adalimumab-fkjp']  Multiple Switches Between Adalimumab-fkjp and Reference Adalimumab in Moderate-to-Severe C
+      PMID:32852139  rct        2020  matched ['FKB327']  Immunogenicity of an adalimumab biosimilar, FKB327, and its reference product in patients 
+      PMID:32371430  rct        2020  matched ['FKB327']  Long-term safety, immunogenicity and efficacy comparing FKB327 with the adalimumab referen
+      PMID:31831079  rct        2019  matched ['FKB327']  FKB327, an adalimumab biosimilar, versus the reference product: results of a randomized, P
+      PMID:33263165  other      2021  matched ['FKB327']  Adalimumab Biosimilars in the Treatment of Rheumatoid Arthritis: A Systematic Review of th
+      PMID:30712241  other      2019  matched ['FKB327', 'Hulio']  FKB327: An Adalimumab Biosimilar.
+   Hyrimoz     names ['Hyrimoz', 'GP2017', 'adalimumab-adaz']  -> 11 studies
+      PMID:39545451  rct        2024  matched ['GP2017']  Comparing anti-drug antibody signal-to-noise ratios to assess immunogenicity and interchan
+      PMID:36341778  rct        2022  matched ['GP2017']  Patient knowledge about biosimilars and satisfaction with the education provided by rheuma
+      PMID:33651341  rct        2021  matched ['GP2017']  Treatment with SDZ-ADL, an Adalimumab Biosimilar, in Patients with Rheumatoid Arthritis, P
+      PMID:29917226  rct        2018  matched ['GP2017']  Phase III randomized study of the proposed adalimumab biosimilar GP2017 in psoriasis: impa
+      PMID:40610896  other      2025  matched ['Hyrimoz']  Impact of switching from the originator adalimumab to a biosimilar: a retrospective cohort
+      PMID:41464721  other      2025  matched ['adalimumab-adaz']  Safety and Effectiveness of Multi-Switch Between Adalimumab Originator and Biosimilars: A 
+      PMID:37161387  other      2023  matched ['GP2017']  Self-reported efficacy and safety of infliximab and adalimumab biosimilars after non-medic
+      PMID:34919663  other      2022  matched ['Hyrimoz']  Comparison of treatment retention of originator vs biosimilar products in clinical rheumat
+      … 3 more
+   Idacio      names ['Idacio', 'MSB11022', 'adalimumab-aacf']  -> 4 studies
+      PMID:31206593  rct        2020  matched ['MSB11022']  AURIEL-PsO: a randomized, double-blind phase III equivalence trial to demonstrate the clin
+      PMID:38932718  other      2024  matched ['MSB11022']  Clinical outcomes of switching to adalimumab biosimilar (MSB11022) in patients with rheuma
+      PMID:36535057  other      2022  matched ['MSB11022']  Replacement of Adalimumab Originator to Adalimumab Biosimilar for a Non-Medical Reason in 
+      PMID:33263165  other      2021  matched ['MSB11022']  Adalimumab Biosimilars in the Treatment of Rheumatoid Arthritis: A Systematic Review of th
+   Simlandi    names ['Simlandi', 'AVT02', 'Hukyndra', 'adalimumab-ryvk']  -> 3 studies
+      PMID:37204631  rct        2023  matched ['AVT02']  Assessing the Interchangeability of AVT02 and Humira® in Participants with Moderate‑to‑Sev
+      PMID:34657274  rct        2021  matched ['AVT02']  Efficacy, Safety and Immunogenicity of AVT02 Versus Originator Adalimumab in Subjects with
+      PMID:38268817  other      2024  matched ['AVT02']  Ex vivo comparative immunogenicity assessment (EVCIA) to determine relative immunogenicity
+   Yuflyma     names ['Yuflyma', 'CT-P17', 'adalimumab-aaty']  -> 3 studies
+      PMID:39932677  rct        2025  matched ['CT-P17']  Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patients with Moderate-to
+      PMID:34142111  rct        2022  matched ['CT-P17']  Efficacy and safety of switching from reference adalimumab to CT-P17 (100 mg/ml): 52-week 
+      PMID:39322802  other      2024  matched ['CT-P17']  Patient Satisfaction and Experience with CT-P17 Following Transition from Reference Adalim
+   Yusimry     names ['Yusimry', 'CHS-1420', 'adalimumab-aqvh']  -> 0 studies  [LOW_RELEVANCE]
+
+-- insulin glargine: 268 abstracts, 3 active alternatives
+   Langlara    names ['Langlara', 'insulin glargine-aldy']  -> 0 studies  [LOW_RELEVANCE]
+   Rezvoglar   names ['Rezvoglar', 'insulin glargine-aglr']  -> 0 studies  [LOW_RELEVANCE]
+   Semglee     names ['Semglee', 'MYL-1501D', 'insulin glargine-yfgn']  -> 13 studies
+      PMID:31691472  rct        2020  matched ['MYL-1501D']  Efficacy and safety of MYL-1501D versus insulin glargine in people with type 1 diabetes me
+      PMID:30112792  rct        2019  matched ['MYL-1501D']  Efficacy and safety of MYL-1501D versus insulin glargine in patients with type 2 diabetes 
+      PMID:42044400  other      2026  matched ['Insulin glargine-yfgn', 'Semglee', 'insulin glargine-yfgn']  Initiation of the interchangeable biosimilar insulin glargine-yfgn among older adults.
+      PMID:41183503  other      2026  matched ['Semglee']  Assessing the Value of Biosimilars: A Cost-Effectiveness Approach for Managed Care Organiz
+      PMID:40013436  other      2025  matched ['Semglee']  What do the guidelines say about use of biosimilar insulin therapy? Simple practical consi
+      PMID:40184059  other      2025  matched ['Semglee', 'insulin glargine-yfgn']  State Substitution Laws and Uptake of an Interchangeable Insulin Biosimilar.
+      PMID:40437951  other      2025  matched ['Semglee', 'insulin glargine-yfgn']  Post-marketing safety of Lantus and its interchangeable biosimilar Semglee in the United S
+      PMID:41183233  other      2025  matched ['Semglee']  Improved Insurance Coverage Increased Biosimilar Semglee's Market Share After The FDA's In
+      … 5 more
+
+== D9 one design per study (extractions p4/claude-sonnet-5-5, verification v3.1/claude-haiku-5-5)
+
+-- infliximab: 30 extracted studies; designs {'systematic': 9, 'observational': 10, 'other': 3, 'registry': 2, 'rct': 4, 'extension': 2}; chosen from {'extractor': 25, 'pubmed_type': 2, 'none': 2, 'extractor_unverified': 1}
+   CONFLICT PMID:30762274  PubMed rct        extractor extension (VERIFIED) -> extension
+   CONFLICT PMID:33070332  PubMed rct        extractor observational (VERIFIED) -> observational
+   CONFLICT PMID:27130908  PubMed rct        extractor extension (VERIFIED) -> extension
+   CONFLICT PMID:27117698  PubMed rct        extractor extension (None) -> rct
+   CONFLICT PMID:29606564  PubMed trial      extractor other (PARTIAL) -> other
+   CONFLICT PMID:33495387  PubMed systematic extractor observational (VERIFIED) -> observational
+
+-- adalimumab: 6 extracted studies; designs {'rct': 4, 'observational': 2}; chosen from {'extractor': 6}
+
+-- atorvastatin: 10 extracted studies; designs {'rct': 2, 'observational': 7, 'other': 1}; chosen from {'extractor': 7, 'pubmed_type': 1, 'extractor_unverified': 2}
+

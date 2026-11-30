@@ -1,0 +1,1671 @@
+{
+ "schema": "dossier/v1",
+ "session_id": "fee510f9-11d3-4d43-abd8-8271c1b8dbd3",
+ "question": "Is Atorvastatin approverd as switch?",
+ "drug": {
+  "family": "atorvastatin",
+  "path": "small_molecule",
+  "route": "orange_book",
+  "reference": "LIPITOR",
+  "alternatives": [
+   {
+    "dosage_form": "TABLET",
+    "route": "ORAL",
+    "anda_products_active": 92,
+    "a_rated_active_products": 92
+   }
+  ],
+  "data_as_of": {
+   "purple_book": "2026-10",
+   "orange_book": "2026-10"
+  }
+ },
+ "recommendation": {
+  "level": "RECOMMEND",
+  "level_reasons": [],
+  "outcome": "SELECTED",
+  "best_overall": {
+   "node_id": "L3-1.1.3",
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 AB-rated generic atorvastatin (pharmacy-level substitution where state law allows) \u2192 Cautious phasing with extended lipid follow-up",
+   "product": "AB-rated generic atorvastatin",
+   "scope": "switch_all",
+   "weighted": 3.95,
+   "tied_with": []
+  },
+  "best_conditions": {
+   "timing": "Switch new patients immediately and stable patients after a baseline lipid result, in small cohorts spaced over several months.",
+   "phasing": "Start with lower-risk primary-prevention patients and move to higher-risk patients only after cohort lipid review, reflecting the observational and mixed evidence.",
+   "exclusions": [
+    "Patients with a prior failed switch",
+    "Patients with a recent acute coronary syndrome until the committee has reviewed early cohort results",
+    "Patients with unstable or uncontrolled lipid levels at baseline"
+   ],
+   "monitoring": "Check LDL-C at about 8 weeks and again at about 6 months, matching the follow-up in the cited studies, and review cardiovascular events at committee.",
+   "switch_back": "If LDL-C rises meaningfully above baseline after a confirmed adherence check, return the patient to the prior product or block substitution on the prescription, and report the case."
+  },
+  "operational_conditions": [
+   {
+    "what": "same_product",
+    "text": "Substitute only AB-rated generics of the same strength and dosage form, and honour dispense-as-written (brand medically necessary) prescriptions.",
+    "claims": [
+     "C1"
+    ]
+   },
+   {
+    "what": "state_rules",
+    "text": "Follow each state's generic substitution rule: CA: substitution permitted, prescriber notice required, prescriber can block; FL: substitution mandatory, prescriber notice required, prescriber can block, patient can refuse; NY: substitution mandatory, prescriber notice required, prescriber can block; PA: substitution mandatory, prescriber notice required, prescriber can block, patient can refuse; TX: substitution permitted, prescriber notice required, prescriber can block, patient can refuse.",
+    "claims": [
+     "C48",
+     "C49",
+     "C50",
+     "C51",
+     "C52"
+    ]
+   },
+   {
+    "what": "net_cost",
+    "text": "Prices are benchmarks (nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)), before rebates and contract prices: confirm the net cost with purchasing before switching.",
+    "claims": [
+     "C42",
+     "C43",
+     "C44"
+    ]
+   }
+  ],
+  "lowest_risk": null,
+  "sensitivity": {
+   "weights": {
+    "evidence": 0.225,
+    "regulatory": 0.15,
+    "savings": 0.15,
+    "risk": 0.4,
+    "gaps": 0.075
+   },
+   "winner": "L3-1.1.3",
+   "winner_decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 AB-rated generic atorvastatin (pharmacy-level substitution where state law allows) \u2192 Cautious phasing with extended lipid follow-up",
+   "winner_score": 3.838,
+   "flips": false,
+   "ranking": [
+    {
+     "node_id": "L3-1.1.3",
+     "score": 3.838
+    },
+    {
+     "node_id": "L3-1.1.1",
+     "score": 3.75
+    },
+    {
+     "node_id": "L3-2.1.1",
+     "score": 3.463
+    },
+    {
+     "node_id": "L3-2.1.3",
+     "score": 3.463
+    }
+   ]
+  },
+  "defer_reasons": [],
+  "population_only": true
+ },
+ "sections": {
+  "executive_summary": {
+   "text": "Question: should the committee move LIPITOR patients to AB-rated generic atorvastatin? Recommendation level: RECOMMEND. The generic is AB-rated [C1], 24 active A-rated ANDAs exist [C47], and benchmark prices show a large gap [C44]. The selected strategy is a phased switch of stable and new patients, with cautious cohorts and extended lipid follow-up. Main limits: one 8-week RCT with a mixed conclusion [C2, C7], mostly observational support, and benchmark-only prices whose savings defaults are unvalidated.",
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C7",
+    "C44",
+    "C47"
+   ],
+   "flags": []
+  },
+  "regulatory_status": {
+   "text": "LIPITOR has an AB-rated (therapeutically equivalent) generic [C1]. There are 24 active A-rated ANDAs, and the earliest approval among them is 2012-05-29 [C46, C47]. Generic entry is therefore long established, and several sources exist. The loaded claims do not give the licensure details of any single generic, its labeled indications, or its listing status beyond this. Those are not established here. The switching mode in the selected strategy is pharmacy-level substitution where state law allows. That mode rests on the AB rating [C1] and on the state rules in the state_rules section.",
+   "cited_claims": [
+    "C1",
+    "C46",
+    "C47"
+   ],
+   "flags": []
+  },
+  "product_comparison": {
+   "text": "Only one alternative was scored: AB-rated generic atorvastatin. Its overall product score is 81.0 out of 100. Patient fit is never part of the score. The regulatory and cost components scored highest. The AB rating [C1] and the benchmark price gap [C42, C43, C44, C45] support those two. Availability scored well, with 24 active A-rated ANDAs [C47]. The evidence component scored lowest. That reflects a single RCT with a mixed conclusion [C2, C7] and an otherwise observational base [C8, C14, C19, C25, C33, C35]. This is an evidence gap, not a risk signal. No claim shows harm from switching. Several studies report no significant difference or no negative impact [C13, C24], and one is tagged mixed although its qualifier says the authors found no significant difference [C18]. No risk signal is established, but the evidence is thinner than the regulatory and cost case.",
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C7",
+    "C8",
+    "C13",
+    "C14",
+    "C18",
+    "C19",
+    "C24",
+    "C25",
+    "C33",
+    "C35",
+    "C42",
+    "C43",
+    "C44",
+    "C45",
+    "C47"
+   ],
+   "flags": []
+  },
+  "switch_strategy": {
+   "text": "Selected strategy (weighted 3.95 of 5): switch stable current patients and start new patients on AB-rated generic atorvastatin, phased, with cautious phasing and extended lipid follow-up. The recommendation level is RECOMMEND. Conditions set by code:\n- Timing: switch new patients immediately. Switch stable patients after a baseline lipid result, in small cohorts spaced over several months.\n- Phasing: start with lower-risk primary-prevention patients. Move to higher-risk patients only after cohort lipid review. This reflects the observational and mixed evidence.\n- Exclusions: patients with a prior failed switch; patients with a recent acute coronary syndrome until the committee has reviewed early cohort results; patients with unstable or uncontrolled baseline lipids.\n- Monitoring: LDL-C at about 8 weeks and about 6 months, matching follow-up in the cited studies [C5, C30]. Review cardiovascular events at committee.\n- Switch-back: if LDL-C rises meaningfully above baseline after a confirmed adherence check, return the patient to the prior product or block substitution on the prescription, and report the case.\nThe code's rationale is that mixed conclusions in the RCT and several observational studies, plus a mostly observational base, argue for closer follow-up [C7, C32, C41]. It also notes that follow-up of about 26 to 52 weeks found no definite harm in some studies [C16, C30].\nRunner-up and tie: the node 'phased by site and prescriber, stable patients first' (L3-1.1.1) shows a weighted score of 4.0. That is slightly above the selected 3.95. The tree result does not say why the selected node won, so the committee should ask for the selection logic. The tree reports no separate lowest-risk strategy. The selected strategy is the one built around extra caution.\nSensitivity check: when risk is given extra weight in the scoring, the winner does not change.\nPruned: 'phased by dose strength and state substitution rules' (3.65, rank 5 of 6) and 'phased by state substitution rules' under the opt-in branch (3.25, rank 6 of 6) were outside the beam. The option of keeping the reference product was kept only as a fallback and not expanded.",
+   "cited_claims": [
+    "C5",
+    "C7",
+    "C16",
+    "C30",
+    "C32",
+    "C41"
+   ],
+   "flags": []
+  },
+  "clinical_evidence": {
+   "text": "Results are listed per study. They are not pooled or averaged.\n- PMID:21095484: an RCT [C2] in patients with hypercholesterolemia or dyslipidemia [C3]. It had 244 patients [C4] and ran about 8 weeks [C5]. The primary endpoint was percentage change in LDL-C from baseline to 8 weeks [C6]. The authors' conclusion about the switch was mixed or not definitive [C7].\n- PMID:28716156: observational [C8]. Patients moved from Lipitor [C9] to generic atorvastatin from Ranbaxy [C10]. It had 266 patients [C12]. The authors concluded that switching had no negative impact. This claim is partial [C13]. The population claim is also partial [C11].\n- PMID:27098970: observational [C14], about 52.18 weeks [C16]. The primary endpoint was 1-year death or recurrent ACS hospitalization [C17]. The claim is tagged mixed or not definitive, but its qualifier says the authors found no significant difference [C18]. The tag and the qualifier point in different directions, so this conflict is not resolved here. Patient numbers are not in the claims.\n- PMID:22840301: observational [C19]. Patients moved from proprietary to generic atorvastatin [C20, C21]. It had 85 patients [C23]. The authors found no significant changes in efficacy or adverse events (partial claim) [C24].\n- PMID:40349283: observational [C25]. It is a switch from original atorvastatin (Xarator) or a generic to a second generic brand, Lipostat [C26, C27]. It is not a plain brand-to-generic switch. It had 1727 patients [C29] and ran about 26 weeks [C30]. The primary endpoint was LDL change at 6 months [C31]. The conclusion was mixed or not definitive [C32].\n- PMID:33707972: observational [C35]. Patients moved from brand-name to generic atorvastatin [C36, C37]. It had 488 patients [C39] and ran about 26.07 weeks [C40]. The conclusion was mixed or not definitive [C41].\n- PMID:40696368: observational by design count [C33]. No other fields are in the claims, so its findings are not established here.\nConflict summary: three studies are tagged mixed [C7, C32, C41], while others report no negative impact [C13, C24]. A mixed conclusion is not evidence of harm. The base is mostly observational and has only one RCT.",
+   "cited_claims": [
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C29",
+    "C30",
+    "C31",
+    "C32",
+    "C33",
+    "C35",
+    "C36",
+    "C37",
+    "C39",
+    "C40",
+    "C41"
+   ],
+   "flags": []
+  },
+  "cost_analysis": {
+   "text": "All prices are benchmarks from the NADAC benchmark, as of 2026-11-18. They are not contract prices. The savings defaults are unvalidated. Per patient-year, before any contract discount:\n- 10 mg: generic $8 against LIPITOR $4,885, a saving of $4,876 [C42].\n- 20 mg: generic $10 against $6,956, a saving of $6,946 [C43].\n- 40 mg: generic $13 against $6,980, a saving of $6,966 [C44].\n- 80 mg: generic $24 against $6,951, a saving of $6,927 [C45].\nThe unit saving share is n/a at 40 mg, as one example [C44]. The break-even discount, meaning the contract discount on LIPITOR needed to match the generic, is none (it costs less) at 40 mg [C44]. These figures do not include monitoring costs. The extended LDL-C follow-up in the selected strategy adds some, and those costs are not established in the claims. Realized savings depend on the hospital's own contracts and dose mix.",
+   "cited_claims": [
+    "C42",
+    "C43",
+    "C44",
+    "C45"
+   ],
+   "flags": []
+  },
+  "state_rules": {
+   "text": "Five state rules are loaded. Each covers substitution of an AB-rated generic.\n- CA: substitution is permitted. The prescriber can block it [C48].\n- FL: substitution is mandatory. The prescriber can block it and the patient can refuse [C49].\n- NY: substitution is mandatory. The prescriber can block it [C50]. Patient refusal is not established.\n- PA: substitution is mandatory. The prescriber can block it and the patient can refuse [C51].\n- TX: substitution is permitted. The prescriber can block it and the patient can refuse [C52].\nIn all five, the prescriber can block substitution, which fits the switch-back option of blocking substitution on the prescription. Prescriber-notice requirements are not established in the claims for any state. For CA, patient refusal is also not established. States not listed have no loaded rule. If the switch is a prescriber-led or formulary-led change inside the hospital, these pharmacy substitution rules may not be the governing mechanism. The claims do not settle that, so the pharmacist should confirm it.",
+   "cited_claims": [
+    "C48",
+    "C49",
+    "C50",
+    "C51",
+    "C52"
+   ],
+   "flags": []
+  },
+  "limitations": {
+   "text": "- Evidence is thin on design: one RCT of about 8 weeks with a mixed conclusion [C2, C5, C7], and the rest observational. None of the claims is a long-term randomized outcome trial.\n- Several study claims are partial [C11, C13, C18, C24, C28]. One study's mixed tag conflicts with its own qualifier [C18].\n- One study is a switch between two generic brands [C26, C27], so it applies only indirectly.\n- PMID:40696368 has only a design claim [C33], so its results are not established here. Patient numbers for PMID:27098970 are not in the claims.\n- The tree's selected node (3.95) scored slightly below another kept node (4.0). The reason for the selection is not given in the tree result.\n- Prices are NADAC benchmarks as of 2026-11-18, not contract prices. The savings defaults are unvalidated.\n- Patient fit is not scored. Pharmacists must check each patient against the exclusions, confirm the current state rule and any prescriber-notice duty, verify which generic manufacturer is stocked, and check baseline LDL-C and adherence before switching.",
+   "cited_claims": [
+    "C2",
+    "C5",
+    "C7",
+    "C11",
+    "C13",
+    "C18",
+    "C24",
+    "C26",
+    "C27",
+    "C28",
+    "C33"
+   ],
+   "flags": []
+  }
+ },
+ "products": [
+  {
+   "rank": 1,
+   "product": "AB-rated generic atorvastatin",
+   "score": 81.0,
+   "components": {
+    "evidence": 16.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "labels": [],
+   "reasons": {
+    "evidence": "3 verified switching studies; best PMID:28716156 (observational, PASS PARTIAL, 6 points)",
+    "regulatory": "AB-rated generics available (FDA Orange Book)",
+    "cost": "saves 99.6% of the reference's annual cost at the benchmark (generic 80 mg); 4 price rows, smallest saving used",
+    "availability": "24 active A-rated ANDAs; benchmark price exists; several A-rated sources"
+   },
+   "credited_studies": [
+    "PMID:28716156",
+    "PMID:22840301",
+    "PMID:33707972"
+   ],
+   "tied_with": [],
+   "to_strategy_tree": true
+  }
+ ],
+ "class_evidence": [
+  {
+   "study_id": "PMID:40349283",
+   "design": "observational",
+   "tier": 1,
+   "outcome": "INCONCLUSIVE",
+   "claim_ids": [
+    "C25",
+    "C27",
+    "C32"
+   ]
+  }
+ ],
+ "strategy_tree": [
+  {
+   "node_id": "L1-1",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased",
+   "scope": "switch_all",
+   "product": null,
+   "mode": null,
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.65,
+   "score_runs": [
+    3.8,
+    3.5
+   ],
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 2.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "An AB-rated generic exists with many active approvals, and the benchmark shows a much larger saving at every strength, so moving stable current patients captures the most of it. The switching evidence is mostly observational and several authors' conclusions were mixed or not definitive; the one RCT was small and short, and the cohort studies cover different settings. Switch-back and discontinuation rates after switching are not in the cost figures, so the saving is not net of them. Substitution is mandatory in some listed states and permitted in others, and prescribers can block it in all of them.",
+   "conditions": null,
+   "cited_claims": [
+    "C1",
+    "C7",
+    "C13",
+    "C32",
+    "C41",
+    "C42",
+    "C44",
+    "C48"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L1-2",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Start new patients on the alternative; current patients opt in, phased",
+   "scope": "new_starts",
+   "product": null,
+   "mode": null,
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.35,
+   "score_runs": [
+    3.5,
+    3.2
+   ],
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Starting new patients on the generic captures part of the saving without changing anyone who is already stable, and it avoids the question of a switch altogether. The saving is smaller than a full switch because current patients stay on the reference product. Current patients who opt in rely on the same switching evidence, which is largely observational, with some mixed conclusions and one small, short RCT. State rules differ on whether substitution is mandatory or permitted, and patients can refuse in some states.",
+   "conditions": null,
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C4",
+    "C5",
+    "C7",
+    "C42",
+    "C45",
+    "C49"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L1-3",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Defer: keep the reference product for now and revisit",
+   "scope": "defer",
+   "product": null,
+   "mode": null,
+   "status": "fallback",
+   "reason": "defer is reported as the fallback, not expanded",
+   "note": "defer is the fallback, not scored (8.5)",
+   "weighted": null,
+   "score_runs": null,
+   "scores": null,
+   "flags": [],
+   "rationale": "Deferring leaves current patients unchanged and gives time to resolve the gaps in the evidence: mixed conclusions in several studies, mostly observational designs, and no switch-back rate to apply to the cost estimate. The cost is that the benchmark saving is forgone while an AB-rated generic is already available, with many active approvals. Some listed states make substitution mandatory unless the prescriber blocks it, so a deferral would need prescribers to act to keep the reference product.",
+   "conditions": null,
+   "cited_claims": [
+    "C1",
+    "C7",
+    "C32",
+    "C41",
+    "C43",
+    "C46",
+    "C47",
+    "C49",
+    "C50"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-1.1",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 AB-rated generic atorvastatin (pharmacy-level substitution where state law allows)",
+   "scope": "switch_all",
+   "product": "AB-rated generic atorvastatin",
+   "mode": "pharmacy_substitution",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.5,
+   "score_runs": [
+    3.5,
+    3.5
+   ],
+   "scores": {
+    "evidence": 2.0,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 2.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "LIPITOR has an AB-rated generic with many active approvals, and the switching mode is pharmacy substitution, which state rules permit or mandate in the listed states with prescriber block rights (and patient refusal in some). Switching evidence is mostly observational (small to large cohorts, some reporting no negative impact), with one RCT whose conclusion was mixed and one large 6-month study of a second generic switch that was also not definitive. The benchmark saving per patient-year is large at every strength, but no switch-back or discontinuation rate was applied, and the evidence is silent on patient factors.",
+   "conditions": null,
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C7",
+    "C13",
+    "C24",
+    "C32",
+    "C42",
+    "C48"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-2.1",
+   "parent": "L1-2",
+   "level": 2,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 AB-rated generic atorvastatin (pharmacy-level substitution where state law allows)",
+   "scope": "new_starts",
+   "product": "AB-rated generic atorvastatin",
+   "mode": "pharmacy_substitution",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.2,
+   "score_runs": [
+    3.2,
+    3.2
+   ],
+   "scores": {
+    "evidence": 2.0,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Starting new patients on the AB-rated generic and letting current patients opt in rests on the same regulatory basis: an AB-rated generic exists, and the switching mode is pharmacy substitution under state rules that permit or mandate it, with prescriber blocking and in some states patient refusal. Evidence on switching is mostly observational with mixed or not definitive conclusions in several studies, so the opt-in route limits exposure to those uncertainties but gives a smaller benchmark saving than switching all stable patients. No switch-back rate was applied to the cost figures, so the saving is an upper-bound view at the benchmark.",
+   "conditions": null,
+   "cited_claims": [
+    "C1",
+    "C8",
+    "C18",
+    "C41",
+    "C44",
+    "C47",
+    "C49",
+    "C52"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-1.1.1",
+   "parent": "L2-1.1",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 AB-rated generic atorvastatin (pharmacy-level substitution where state law allows) \u2192 Phased by site and prescriber, stable patients first",
+   "scope": "switch_all",
+   "product": "AB-rated generic atorvastatin",
+   "mode": "pharmacy_substitution",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 4.0,
+   "score_runs": [
+    4.0,
+    4.0
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "AB-rated generics exist and several observational switching studies and one RCT looked at brand-to-generic atorvastatin, though the RCT's conclusion was mixed and most evidence is observational. Phasing lets the committee watch lipid results in early waves before widening, and the benchmark saving is much larger for the generic.",
+   "conditions": {
+    "timing": "Start new patients on the AB-rated generic atorvastatin at once, and move stable current patients in waves over several months, with the first wave at a few pilot sites.",
+    "phasing": "Move one wave of stable patients, then review early lipid results before the next wave, and keep each patient on one generic product where possible.",
+    "exclusions": [
+     "Patients with a prior failed or poorly tolerated switch to generic atorvastatin",
+     "Patients with unstable disease or a recent acute coronary event, since the evidence in that group is observational only"
+    ],
+    "monitoring": "Check LDL-C and adverse effects at about 8 weeks after each switch, the interval used in the randomised study, and review wave-level results at committee.",
+    "switch_back": "If LDL-C worsens or a new adverse effect appears that is attributed to the switch, the prescriber can restore the prior product or block substitution on the prescription, then log the case for the committee."
+   },
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C7",
+    "C9",
+    "C10",
+    "C13",
+    "C24",
+    "C42"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-1.1.2",
+   "parent": "L2-1.1",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 AB-rated generic atorvastatin (pharmacy-level substitution where state law allows) \u2192 Phased by dose strength and state substitution rules",
+   "scope": "switch_all",
+   "product": "AB-rated generic atorvastatin",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 5 of 6)",
+   "note": null,
+   "weighted": 3.65,
+   "score_runs": [
+    3.8,
+    3.5
+   ],
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 2.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "State rules differ: substitution is mandatory in FL, NY and PA and permitted in CA and TX, and prescribers can block it in all five. The benchmark saving is larger at the higher strengths, which may suit sequencing by strength, but the claims give no strength-specific efficacy data.",
+   "conditions": {
+    "timing": "Begin with strengths and sites where pharmacy substitution is mandatory under state law, then extend to sites where it is only permitted once the first stage is reviewed.",
+    "phasing": "Sequence by strength (the 20, 40 and 80 mg strengths carry larger benchmark savings than 10 mg) and by state, and apply pharmacy-level substitution only where state law allows.",
+    "exclusions": [
+     "Prescriptions where the prescriber has blocked substitution",
+     "Patients who refuse substitution where state law gives them that right (FL, PA, TX)"
+    ],
+    "monitoring": "Track the share of prescriptions substituted, prescriber blocks and patient refusals by state, and check LDL-C after the switch at the next routine lipid test.",
+    "switch_back": "Allow prescribers to restore the brand with a documented reason, and record how many patients return so the committee can see the real switch-back rate, which the run did not include."
+   },
+   "cited_claims": [
+    "C43",
+    "C44",
+    "C45",
+    "C48",
+    "C49",
+    "C50",
+    "C51",
+    "C52"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-1.1.3",
+   "parent": "L2-1.1",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 AB-rated generic atorvastatin (pharmacy-level substitution where state law allows) \u2192 Cautious phasing with extended lipid follow-up",
+   "scope": "switch_all",
+   "product": "AB-rated generic atorvastatin",
+   "mode": "pharmacy_substitution",
+   "status": "selected",
+   "reason": null,
+   "note": null,
+   "weighted": 3.95,
+   "score_runs": [
+    4.2,
+    3.7
+   ],
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Mixed conclusions in the RCT and in several observational studies, plus a mostly observational evidence base, argue for closer follow-up. Longer observational follow-up (about 26 to 52 weeks) found no definite harm in some studies, and the secondary-prevention study reported no significant difference.",
+   "conditions": {
+    "timing": "Switch new patients immediately and stable patients after a baseline lipid result, in small cohorts spaced over several months.",
+    "phasing": "Start with lower-risk primary-prevention patients and move to higher-risk patients only after cohort lipid review, reflecting the observational and mixed evidence.",
+    "exclusions": [
+     "Patients with a prior failed switch",
+     "Patients with a recent acute coronary syndrome until the committee has reviewed early cohort results",
+     "Patients with unstable or uncontrolled lipid levels at baseline"
+    ],
+    "monitoring": "Check LDL-C at about 8 weeks and again at about 6 months, matching the follow-up in the cited studies, and review cardiovascular events at committee.",
+    "switch_back": "If LDL-C rises meaningfully above baseline after a confirmed adherence check, return the patient to the prior product or block substitution on the prescription, and report the case."
+   },
+   "cited_claims": [
+    "C7",
+    "C13",
+    "C16",
+    "C18",
+    "C30",
+    "C32",
+    "C40",
+    "C41"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-2.1.1",
+   "parent": "L2-2.1",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 AB-rated generic atorvastatin (pharmacy-level substitution where state law allows) \u2192 New starts first, then opt-in for current patients",
+   "scope": "new_starts",
+   "product": "AB-rated generic atorvastatin",
+   "mode": "pharmacy_substitution",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.45,
+   "score_runs": [
+    3.7,
+    3.2
+   ],
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "An AB-rated generic exists with many active approvals, so new starts can begin on the generic at once while current patients move only if they opt in. Switching studies are mostly observational and several authors' conclusions were mixed, so the opt-in step limits exposure while the evidence is weak.",
+   "conditions": {
+    "timing": "Begin new starts on the generic at the next formulary update, and open the opt-in for current patients after the first review of new-start results.",
+    "phasing": "Phase 1 is new starts only; phase 2 is voluntary opt-in for current patients, offered at routine refill or follow-up visits.",
+    "exclusions": [
+     "Patients with a prior failed or poorly tolerated switch between atorvastatin products",
+     "Patients with unstable disease or a recent acute coronary event, since the evidence in this group is limited to one observational study (C14, C17, C18)",
+     "Patients whose prescriber has blocked substitution"
+    ],
+    "monitoring": "Check LDL-C about 8 weeks after a switch, as in the randomised study, and review again at about 6 months, the length of the larger observational studies.",
+    "switch_back": "If LDL-C worsens or a tolerability problem appears after the switch, the prescriber returns the patient to the prior product and records the reason for the P&T review."
+   },
+   "cited_claims": [
+    "C1",
+    "C8",
+    "C13",
+    "C24",
+    "C32",
+    "C41",
+    "C46",
+    "C47"
+   ],
+   "tie_with": [
+    "L3-2.1.3"
+   ]
+  },
+  {
+   "node_id": "L3-2.1.2",
+   "parent": "L2-2.1",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 AB-rated generic atorvastatin (pharmacy-level substitution where state law allows) \u2192 Phased by state substitution rules",
+   "scope": "new_starts",
+   "product": "AB-rated generic atorvastatin",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 6 of 6)",
+   "note": null,
+   "weighted": 3.25,
+   "score_runs": [
+    3.5,
+    3.0
+   ],
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 2.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "State rules differ: substitution is mandatory in FL, NY and PA and permitted in CA and TX, and prescribers can block it in all five. Patient refusal rights are recorded for FL, PA and TX but not for CA or NY, so the rollout can be staged by site rules. The switching evidence is mixed in places and mostly observational.",
+   "conditions": {
+    "timing": "Start at sites in mandatory-substitution states (FL, NY, PA), where the generic is dispensed unless blocked, and add permissive-state sites (CA, TX) after the first review.",
+    "phasing": "Stage sites by state rule, and in each site start with new starts before current patients, who opt in.",
+    "exclusions": [
+     "Prescriptions marked to block substitution",
+     "Patients who refuse substitution where that right is recorded (FL, PA, TX)",
+     "Patients with a prior failed switch"
+    ],
+    "monitoring": "Track the share of prescriptions where substitution was blocked or refused for each state, and track LDL-C follow-up after a switch.",
+    "switch_back": "If a patient or prescriber reports a problem, the prescriber writes a no-substitution order for the prior product, and the pharmacy logs the order for the committee."
+   },
+   "cited_claims": [
+    "C1",
+    "C32",
+    "C41",
+    "C48",
+    "C49",
+    "C50",
+    "C51",
+    "C52"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-2.1.3",
+   "parent": "L2-2.1",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 AB-rated generic atorvastatin (pharmacy-level substitution where state law allows) \u2192 Opt-in with added monitoring for higher-risk patients",
+   "scope": "new_starts",
+   "product": "AB-rated generic atorvastatin",
+   "mode": "pharmacy_substitution",
+   "status": "kept",
+   "reason": null,
+   "note": "tie at the beam edge: kept",
+   "weighted": 3.45,
+   "score_runs": [
+    3.7,
+    3.2
+   ],
+   "scores": {
+    "evidence": 2.5,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Evidence for switching in people with recent acute coronary syndrome comes from a single observational study with an inconclusive reading, and the other observational and randomised studies cover lipid-lowering populations. Higher-risk patients can opt in later and be followed more closely.",
+   "conditions": {
+    "timing": "Move lower-risk lipid patients first, and offer higher-risk patients the opt-in only after the first review of results.",
+    "phasing": "Phase 1 is stable hypercholesterolemia patients who opt in; phase 2 is higher-risk patients, only with prescriber agreement.",
+    "exclusions": [
+     "Patients with a recent acute coronary event until prescriber review",
+     "Patients with a prior failed switch",
+     "Patients with an indication not covered by the cited studies"
+    ],
+    "monitoring": "Check LDL-C at about 8 weeks and again at about 6 months, and have prescribers review cardiovascular events in higher-risk patients.",
+    "switch_back": "If LDL-C rises meaningfully or an event occurs, the prescriber reviews the case and returns the patient to the prior product if judged appropriate."
+   },
+   "cited_claims": [
+    "C3",
+    "C6",
+    "C13",
+    "C14",
+    "C17",
+    "C18",
+    "C24",
+    "C31"
+   ],
+   "tie_with": [
+    "L3-2.1.1"
+   ]
+  }
+ ],
+ "cost_table": [
+  {
+   "alternative": "generic 10 mg",
+   "reference_price": 13.383,
+   "alternative_price": 0.0228,
+   "per_patient_year_at_benchmark": 4876.48,
+   "reference_cost_per_patient_year": 4884.81,
+   "alternative_cost_per_patient_year": 8.33,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 4876.48
+    },
+    {
+     "discount": 0.1,
+     "savings": 4877.31
+    },
+    {
+     "discount": 0.2,
+     "savings": 4878.14
+    },
+    {
+     "discount": 0.3,
+     "savings": 4878.98
+    }
+   ],
+   "range": {
+    "low": 243823.83,
+    "high": 439107.89
+   },
+   "break_even_discount": null,
+   "claim": "C42",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  },
+  {
+   "alternative": "generic 20 mg",
+   "reference_price": 19.0583,
+   "alternative_price": 0.0284,
+   "per_patient_year_at_benchmark": 6945.9,
+   "reference_cost_per_patient_year": 6956.27,
+   "alternative_cost_per_patient_year": 10.37,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 6945.9
+    },
+    {
+     "discount": 0.1,
+     "savings": 6946.94
+    },
+    {
+     "discount": 0.2,
+     "savings": 6947.98
+    },
+    {
+     "discount": 0.3,
+     "savings": 6949.01
+    }
+   ],
+   "range": {
+    "low": 347295.13,
+    "high": 625411.21
+   },
+   "break_even_discount": null,
+   "claim": "C43",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  },
+  {
+   "alternative": "generic 40 mg",
+   "reference_price": 19.1228,
+   "alternative_price": 0.0367,
+   "per_patient_year_at_benchmark": 6966.43,
+   "reference_cost_per_patient_year": 6979.82,
+   "alternative_cost_per_patient_year": 13.39,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 6966.43
+    },
+    {
+     "discount": 0.1,
+     "savings": 6967.77
+    },
+    {
+     "discount": 0.2,
+     "savings": 6969.11
+    },
+    {
+     "discount": 0.3,
+     "savings": 6970.45
+    }
+   ],
+   "range": {
+    "low": 348321.69,
+    "high": 627340.52
+   },
+   "break_even_discount": null,
+   "claim": "C44",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  },
+  {
+   "alternative": "generic 80 mg",
+   "reference_price": 19.0447,
+   "alternative_price": 0.0669,
+   "per_patient_year_at_benchmark": 6926.89,
+   "reference_cost_per_patient_year": 6951.31,
+   "alternative_cost_per_patient_year": 24.43,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 6926.89
+    },
+    {
+     "discount": 0.1,
+     "savings": 6929.33
+    },
+    {
+     "discount": 0.2,
+     "savings": 6931.77
+    },
+    {
+     "discount": 0.3,
+     "savings": 6934.21
+    }
+   ],
+   "range": {
+    "low": 346344.3,
+    "high": 624079.24
+   },
+   "break_even_discount": null,
+   "claim": "C45",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  }
+ ],
+ "state_rules": [
+  {
+   "state": "CA",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": null,
+   "prescriber_notice": "None",
+   "notice_days": null,
+   "citation": "Cal. Bus. & Prof. Code \u00a7 4073",
+   "as_of": "2026-11-20",
+   "claim": "C48"
+  },
+  {
+   "state": "FL",
+   "substitution": "mandatory",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "None",
+   "notice_days": null,
+   "citation": "Fla. Stat. \u00a7 465.025(2), (3)",
+   "as_of": "2026-11-20",
+   "claim": "C49"
+  },
+  {
+   "state": "NY",
+   "substitution": "mandatory",
+   "prescriber_can_block": true,
+   "patient_can_refuse": null,
+   "prescriber_notice": "None",
+   "notice_days": null,
+   "citation": "N.Y. Educ. Law \u00a7 6816-a(1); \u00a7 6810(6)",
+   "as_of": "2026-11-20",
+   "claim": "C50"
+  },
+  {
+   "state": "PA",
+   "substitution": "mandatory",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "None",
+   "notice_days": null,
+   "citation": "35 P.S. \u00a7 960.3(a), (b), (d), (e) (Generic Equivalent Drug Law, Act 259 of 1976, as amended 2016)",
+   "as_of": "2026-11-20",
+   "claim": "C51"
+  },
+  {
+   "state": "TX",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "None",
+   "notice_days": null,
+   "citation": "Tex. Occ. Code \u00a7\u00a7 562.003, 562.005, 562.008, 562.009; 22 Tex. Admin. Code \u00a7 309.3",
+   "as_of": "2026-11-20",
+   "claim": "C52"
+  }
+ ],
+ "citations": [
+  {
+   "id": "C1",
+   "kind": "regulatory",
+   "text": "LIPITOR has an AB-rated (therapeutically equivalent) generic.",
+   "status": "FDA_TABLE",
+   "source": "FDA Orange Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C2",
+   "kind": "study_design",
+   "text": "PMID:21095484 (Efficacy and tolerability of a generic and a branded formulation of at): design counted as rct",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/21095484/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C3",
+   "kind": "study_field",
+   "text": "PMID:21095484 (Efficacy and tolerability of a generic and a branded formulation of at): The study included patients with hypercholesterolemia / dyslipidemia.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/21095484/",
+   "quote": "hypercholesterolemic Korean adults at high risk for cardiovascular events",
+   "qualifier": null,
+   "as_of": "2010-10-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C4",
+   "kind": "study_field",
+   "text": "PMID:21095484 (Efficacy and tolerability of a generic and a branded formulation of at): 244 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/21095484/",
+   "quote": "A total of 244 patients were randomized to treatment",
+   "qualifier": null,
+   "as_of": "2010-10-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C5",
+   "kind": "study_field",
+   "text": "PMID:21095484 (Efficacy and tolerability of a generic and a branded formulation of at): The study period was about 8 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/21095484/",
+   "quote": "This 8-week, multicenter, randomized, double-blind, double-dummy study",
+   "qualifier": null,
+   "as_of": "2010-10-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C6",
+   "kind": "study_field",
+   "text": "PMID:21095484 (Efficacy and tolerability of a generic and a branded formulation of at): The primary endpoint was percentage change from baseline to 8 weeks in LDL-C concentration.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/21095484/",
+   "quote": "The primary end point was the percentage change from baseline to 8 weeks in LDL-C concentration.",
+   "qualifier": null,
+   "as_of": "2010-10-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C7",
+   "kind": "study_field",
+   "text": "PMID:21095484 (Efficacy and tolerability of a generic and a branded formulation of at): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/21095484/",
+   "quote": "the differences in the LDL-C-lowering effects between the generic and branded formulations of atorvastatin 20 mg/d did not reach statistical significance",
+   "qualifier": null,
+   "as_of": "2010-10-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C8",
+   "kind": "study_design",
+   "text": "PMID:28716156 (Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae)): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28716156/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C9",
+   "kind": "study_field",
+   "text": "PMID:28716156 (Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae)): Patients were switched from proprietary atorvastatin (Lipitor\u00ae).",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28716156/",
+   "quote": "switching them from proprietary atorvastatin (Lipitor\u00ae) to generic atorvastatin",
+   "qualifier": null,
+   "as_of": "2017-07-17",
+   "time_sensitive": false
+  },
+  {
+   "id": "C10",
+   "kind": "study_field",
+   "text": "PMID:28716156 (Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae)): Patients were switched to generic atorvastatin (atorvastatin calcium from Ranbaxy Laboratories, Inc.).",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28716156/",
+   "quote": "switching them from proprietary atorvastatin (Lipitor\u00ae) to generic atorvastatin (atorvastatin calcium from Ranbaxy Laboratories, Inc.)",
+   "qualifier": null,
+   "as_of": "2017-07-17",
+   "time_sensitive": false
+  },
+  {
+   "id": "C11",
+   "kind": "study_field",
+   "text": "PMID:28716156 (Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae)): The study included patients with hypercholesterolemia / dyslipidemia.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28716156/",
+   "quote": "does not result in a less effective management of hyperlipidemia",
+   "qualifier": "The abstract refers to hyperlipidemia only in the conclusion's negated sentence; the value 'lipids' is the correct key for hyperlipidemia patients. The quote itself is negated, but the disease being studied is hyperlipidemia, which the abstract names as the condition managed. The abstract does not explicitly state the patients had hypercholesterolemia or dyslipidemia as an inclusion criterion, onl",
+   "as_of": "2017-07-17",
+   "time_sensitive": false
+  },
+  {
+   "id": "C12",
+   "kind": "study_field",
+   "text": "PMID:28716156 (Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae)): 266 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28716156/",
+   "quote": "266 patients were included in this study.",
+   "qualifier": null,
+   "as_of": "2017-07-17",
+   "time_sensitive": false
+  },
+  {
+   "id": "C13",
+   "kind": "study_field",
+   "text": "PMID:28716156 (Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae)): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/28716156/",
+   "quote": "Substituting proprietary atorvastatin for its generic formulation atorvastatin calcium does not result in a less effective management of hyperlipidemia.",
+   "qualifier": "The conclusion states substitution does not result in less effective management of hyperlipidemia, supporting no negative impact. However, the study uses Wilcoxon tests without a formal non-inferiority or equivalence test, and HDL was significantly different favouring proprietary atorvastatin, so per the definition this is INCONCLUSIVE rather than PASS.",
+   "as_of": "2017-07-17",
+   "time_sensitive": false
+  },
+  {
+   "id": "C14",
+   "kind": "study_design",
+   "text": "PMID:27098970 (Comparative Effectiveness of Generic Atorvastatin and Lipitor\u00ae in Pati): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27098970/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C16",
+   "kind": "study_field",
+   "text": "PMID:27098970 (Comparative Effectiveness of Generic Atorvastatin and Lipitor\u00ae in Pati): The study period was about 52.18 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27098970/",
+   "quote": "The primary outcome was 1-year death/recurrent ACS hospitalization.",
+   "qualifier": null,
+   "as_of": "2016-04-19",
+   "time_sensitive": false
+  },
+  {
+   "id": "C17",
+   "kind": "study_field",
+   "text": "PMID:27098970 (Comparative Effectiveness of Generic Atorvastatin and Lipitor\u00ae in Pati): The primary endpoint was 1-year death/recurrent ACS hospitalization.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27098970/",
+   "quote": "The primary outcome was 1-year death/recurrent ACS hospitalization.",
+   "qualifier": null,
+   "as_of": "2016-04-19",
+   "time_sensitive": false
+  },
+  {
+   "id": "C18",
+   "kind": "study_field",
+   "text": "PMID:27098970 (Comparative Effectiveness of Generic Atorvastatin and Lipitor\u00ae in Pati): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/27098970/",
+   "quote": "we found no significant difference in cardiovascular outcomes or serious, infrequent side effects",
+   "qualifier": "The claim asserts a mixed or inconclusive conclusion. The authors conclude no significant difference in outcomes and state that findings support use of generic atorvastatin without diminishing effectiveness. No formal non-inferiority test is mentioned, so by the definition this is INCONCLUSIVE rather than PASS. The claim's 'mixed or not definitive' wording is not what the abstract concludes, thoug",
+   "as_of": "2016-04-19",
+   "time_sensitive": false
+  },
+  {
+   "id": "C19",
+   "kind": "study_design",
+   "text": "PMID:22840301 (Clinical equivalence of proprietary and generic atorvastatin in lipid ): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22840301/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C20",
+   "kind": "study_field",
+   "text": "PMID:22840301 (Clinical equivalence of proprietary and generic atorvastatin in lipid ): Patients were switched from proprietary atorvastatin.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22840301/",
+   "quote": "substitution of generic for proprietary atorvastatin",
+   "qualifier": null,
+   "as_of": "2013-04-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C21",
+   "kind": "study_field",
+   "text": "PMID:22840301 (Clinical equivalence of proprietary and generic atorvastatin in lipid ): Patients were switched to generic atorvastatin.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22840301/",
+   "quote": "substitution of generic for proprietary atorvastatin",
+   "qualifier": null,
+   "as_of": "2013-04-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C23",
+   "kind": "study_field",
+   "text": "PMID:22840301 (Clinical equivalence of proprietary and generic atorvastatin in lipid ): 85 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22840301/",
+   "quote": "generic atorvastatin substitution on relevant biochemical parameters in 85 dyslipidemic patients",
+   "qualifier": null,
+   "as_of": "2013-04-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C24",
+   "kind": "study_field",
+   "text": "PMID:22840301 (Clinical equivalence of proprietary and generic atorvastatin in lipid ): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/22840301/",
+   "quote": "Substituting generic for proprietary atorvastatin in lipid clinic patients was not associated with significant changes in efficacy, adverse events, or patient management.",
+   "qualifier": "The authors conclude substitution was not associated with significant changes in efficacy, adverse events, or patient management, with no negative impact reported. The rubric's INCONCLUSIVE category applies to 'no significant difference' without a formal non-inferiority or equivalence test, and the abstract reports no such test. The allowed statuses here have no INCONCLUSIVE option, so the closest",
+   "as_of": "2013-04-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C25",
+   "kind": "study_design",
+   "text": "PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40349283/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C26",
+   "kind": "study_field",
+   "text": "PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): Patients were switched from original atorvastatin (Xarator\u00ae) or generic atorvastatin (Atorvastatin Sandoz\u00ae).",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40349283/",
+   "quote": "There were 683 patients who switched therapy from the original atorvastatin (Xarator\u00ae), and 1044 patients who switched therapy from generic atorvastatin (Atorvastatin Sandoz\u00ae)",
+   "qualifier": null,
+   "as_of": "2025-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C27",
+   "kind": "study_field",
+   "text": "PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): Patients were switched to Lipostat\u00ae.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40349283/",
+   "quote": "for at least 3 months prior to switching therapy to the second brand: Lipostat\u00ae",
+   "qualifier": null,
+   "as_of": "2025-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C28",
+   "kind": "study_field",
+   "text": "PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): The study included patients with hypercholesterolemia / dyslipidemia.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40349283/",
+   "quote": "High levels of low-density lipoprotein-cholesterol (LDL) is a major risk factor for cardiovascular diseases.",
+   "qualifier": "The abstract gives LDL-cholesterol as a risk factor and treats patients with atorvastatin, implying hypercholesterolemia/lipid disorder. The population is adults on atorvastatin for high LDL; the quote describes a risk factor in general, not the enrolled patients' diagnosis explicitly. Lipids key is supported by the high-LDL context of treated patients, though the abstract does not state the diagn",
+   "as_of": "2025-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C29",
+   "kind": "study_field",
+   "text": "PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): 1727 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40349283/",
+   "quote": "for a total of 1727 patients",
+   "qualifier": null,
+   "as_of": "2025-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C30",
+   "kind": "study_field",
+   "text": "PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): The study period was about 26 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40349283/",
+   "quote": "The primary outcome of this study was a change in LDL 6 months after switching therapy",
+   "qualifier": null,
+   "as_of": "2025-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C31",
+   "kind": "study_field",
+   "text": "PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): The primary endpoint was change in LDL 6 months after switching therapy from either the original (Xarator\u00ae) or generic atorvastatin (Atorvastatin Sandoz\u00ae).",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40349283/",
+   "quote": "The primary outcome of this study was a change in LDL 6 months after switching therapy from either the original (Xarator\u00ae) or generic atorvastatin (Atorvastatin Sandoz\u00ae).",
+   "qualifier": null,
+   "as_of": "2025-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C32",
+   "kind": "study_field",
+   "text": "PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40349283/",
+   "quote": "but significantly lower LDL levels than another generic atorvastatin (Atorvastatin Sandoz\u00ae) 6 months after switching therapy. However, renal function should be closely monitored.",
+   "qualifier": null,
+   "as_of": "2025-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C33",
+   "kind": "study_design",
+   "text": "PMID:40696368 (Comparison of treatment patterns, efficacy and safety between generic ): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/40696368/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C35",
+   "kind": "study_design",
+   "text": "PMID:33707972 (Efficacy of Generic Atorvastatin in a Real-World Setting.): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33707972/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C36",
+   "kind": "study_field",
+   "text": "PMID:33707972 (Efficacy of Generic Atorvastatin in a Real-World Setting.): Patients were switched from brand-name atorvastatin.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33707972/",
+   "quote": "had received brand-name atorvastatin for at least three months and then had switched to generic atorvastatin for at least six months",
+   "qualifier": null,
+   "as_of": "2021-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C37",
+   "kind": "study_field",
+   "text": "PMID:33707972 (Efficacy of Generic Atorvastatin in a Real-World Setting.): Patients were switched to generic atorvastatin.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33707972/",
+   "quote": "had received brand-name atorvastatin for at least three months and then had switched to generic atorvastatin for at least six months",
+   "qualifier": null,
+   "as_of": "2021-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C39",
+   "kind": "study_field",
+   "text": "PMID:33707972 (Efficacy of Generic Atorvastatin in a Real-World Setting.): 488 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33707972/",
+   "quote": "there were 488 patients who met the study criteria",
+   "qualifier": null,
+   "as_of": "2021-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C40",
+   "kind": "study_field",
+   "text": "PMID:33707972 (Efficacy of Generic Atorvastatin in a Real-World Setting.): The study period was about 26.07 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33707972/",
+   "quote": "Lipid and safety profiles were evaluated at six months after switching.",
+   "qualifier": null,
+   "as_of": "2021-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C41",
+   "kind": "study_field",
+   "text": "PMID:33707972 (Efficacy of Generic Atorvastatin in a Real-World Setting.): The authors' conclusion about the switch was mixed or not definitive.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/33707972/",
+   "quote": "Generic atorvastatin resulted in significantly lower LDL-c than name-brand atorvastatin but less of an increase in HDL-c.",
+   "qualifier": null,
+   "as_of": "2021-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C42",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, generic 10 mg costs $8 per patient-year against $4,885 for LIPITOR: a saving of $4,876 per patient-year before contract discounts; 100 patients, all scenarios: $243,824 to $439,108 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C43",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, generic 20 mg costs $10 per patient-year against $6,956 for LIPITOR: a saving of $6,946 per patient-year before contract discounts; 100 patients, all scenarios: $347,295 to $625,411 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C44",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, generic 40 mg costs $13 per patient-year against $6,980 for LIPITOR: a saving of $6,966 per patient-year before contract discounts; 100 patients, all scenarios: $348,322 to $627,341 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C45",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, generic 80 mg costs $24 per patient-year against $6,951 for LIPITOR: a saving of $6,927 per patient-year before contract discounts; 100 patients, all scenarios: $346,344 to $624,079 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C46",
+   "kind": "entry_timing",
+   "text": "A-rated generics of LIPITOR are approved and active (24 active ANDAs; earliest approval among them 2012-05-29).",
+   "status": "COMPUTED",
+   "source": "orange_book, fda_ndc_directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-22",
+   "time_sensitive": true
+  },
+  {
+   "id": "C47",
+   "kind": "availability",
+   "text": "24 active A-rated ANDAs for LIPITOR (earliest approval among them 2012-05-29)",
+   "status": "COMPUTED",
+   "source": "FDA Orange Book",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-22",
+   "time_sensitive": true
+  },
+  {
+   "id": "C48",
+   "kind": "state_rule",
+   "text": "CA: substitution of ab_rated_generic is permitted; prescriber can block: True; patient can refuse: None; prescriber notice: None (Cal. Bus. & Prof. Code \u00a7 4073)",
+   "status": "AUTHOR_APPROVED",
+   "source": "Cal. Bus. & Prof. Code \u00a7 4073",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C49",
+   "kind": "state_rule",
+   "text": "FL: substitution of ab_rated_generic is mandatory; prescriber can block: True; patient can refuse: True; prescriber notice: None (Fla. Stat. \u00a7 465.025(2), (3))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Fla. Stat. \u00a7 465.025(2), (3)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C50",
+   "kind": "state_rule",
+   "text": "NY: substitution of ab_rated_generic is mandatory; prescriber can block: True; patient can refuse: None; prescriber notice: None (N.Y. Educ. Law \u00a7 6816-a(1); \u00a7 6810(6))",
+   "status": "AUTHOR_APPROVED",
+   "source": "N.Y. Educ. Law \u00a7 6816-a(1); \u00a7 6810(6)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C51",
+   "kind": "state_rule",
+   "text": "PA: substitution of ab_rated_generic is mandatory; prescriber can block: True; patient can refuse: True; prescriber notice: None (35 P.S. \u00a7 960.3(a), (b), (d), (e) (Generic Equivalent Drug Law, Act 259 of 1976, as amended 2016))",
+   "status": "AUTHOR_APPROVED",
+   "source": "35 P.S. \u00a7 960.3(a), (b), (d), (e) (Generic Equivalent Drug Law, Act 259 of 1976, as amended 2016)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C52",
+   "kind": "state_rule",
+   "text": "TX: substitution of ab_rated_generic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: None (Tex. Occ. Code \u00a7\u00a7 562.003, 562.005, 562.008, 562.009; 22 Tex. Admin. Code \u00a7 309.3)",
+   "status": "AUTHOR_APPROVED",
+   "source": "Tex. Occ. Code \u00a7\u00a7 562.003, 562.005, 562.008, 562.009; 22 Tex. Admin. Code \u00a7 309.3",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  }
+ ],
+ "gaps": [
+  {
+   "section": "patient_fit",
+   "reason": "No patient factors given: population-level ranking only."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies."
+  }
+ ],
+ "labels": {
+  "prices": "benchmark prices (source and date per row), not acquisition cost; savings defaults unvalidated (pharmacist check pending)",
+  "use": "professional decision support for a P&T committee; pharmacist review and sign-off required"
+ },
+ "run": {
+  "engine": "langgraph",
+  "tree_seconds": 41.0,
+  "synthesizer_seconds": 82.5,
+  "synthesizer_cost_usd": 0.18856,
+  "calls": {
+   "generator": 5,
+   "critic": 6,
+   "writer": 2
+  },
+  "retries": {
+   "generator": 1,
+   "critic": 0,
+   "writer": 1
+  },
+  "errors": [],
+  "unresolved": [],
+  "topup": [],
+  "limits": {
+   "width": 3,
+   "depth": 3,
+   "min_score": 2.5,
+   "tie": 0.2,
+   "max_seconds": 150,
+   "max_cost_usd": 0.6
+  }
+ },
+ "tot_input": {
+  "digest": "C1 (regulatory, FDA_TABLE): LIPITOR has an AB-rated (therapeutically equivalent) generic.\nC2 (study_design, COMPUTED): PMID:21095484 (Efficacy and tolerability of a generic and a branded formulation of at): design counted as rct\nC3 (study_field, VERIFIED): PMID:21095484 (Efficacy and tolerability of a generic and a branded formulation of at): The study included patients with hypercholesterolemia / dyslipidemia.\nC4 (study_field, VERIFIED): PMID:21095484 (Efficacy and tolerability of a generic and a branded formulation of at): 244 patients were randomised or enrolled in the switching comparison.\nC5 (study_field, VERIFIED): PMID:21095484 (Efficacy and tolerability of a generic and a branded formulation of at): The study period was about 8 weeks.\nC6 (study_field, VERIFIED): PMID:21095484 (Efficacy and tolerability of a generic and a branded formulation of at): The primary endpoint was percentage change from baseline to 8 weeks in LDL-C conc\u2026\nC7 (study_field, VERIFIED): PMID:21095484 (Efficacy and tolerability of a generic and a branded formulation of at): The authors' conclusion about the switch was mixed or not definitive.\nC8 (study_design, COMPUTED): PMID:28716156 (Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae)): design counted as observational\nC9 (study_field, VERIFIED): PMID:28716156 (Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae)): Patients were switched from proprietary atorvastatin (Lipitor\u00ae).\nC10 (study_field, VERIFIED): PMID:28716156 (Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae)): Patients were switched to generic atorvastatin (atorvastatin calcium from Ranbaxy\u2026\nC11 (study_field, PARTIAL): PMID:28716156 (Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae)): The study included patients with hypercholesterolemia / dyslipidemia. [qualifier: The abstract refers to hyperlipidemia only in the conclusion's negated sentence; the value 'lipids' ]\nC12 (study_field, VERIFIED): PMID:28716156 (Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae)): 266 patients were randomised or enrolled in the switching comparison.\nC13 (study_field, PARTIAL): PMID:28716156 (Generic atorvastatin is as effective as the brand-name drug (LIPITOR\u00ae)): The authors concluded that switching had no negative impact (non-inferior, equiva\u2026 [qualifier: The conclusion states substitution does not result in less effective management of hyperlipidemia, s]\nC14 (study_design, COMPUTED): PMID:27098970 (Comparative Effectiveness of Generic Atorvastatin and Lipitor\u00ae in Pati): design counted as observational\nC16 (study_field, VERIFIED): PMID:27098970 (Comparative Effectiveness of Generic Atorvastatin and Lipitor\u00ae in Pati): The study period was about 52.18 weeks.\nC17 (study_field, VERIFIED): PMID:27098970 (Comparative Effectiveness of Generic Atorvastatin and Lipitor\u00ae in Pati): The primary endpoint was 1-year death/recurrent ACS hospitalization.\nC18 (study_field, PARTIAL): PMID:27098970 (Comparative Effectiveness of Generic Atorvastatin and Lipitor\u00ae in Pati): The authors' conclusion about the switch was mixed or not definitive. [qualifier: The claim asserts a mixed or inconclusive conclusion. The authors conclude no significant difference]\nC19 (study_design, COMPUTED): PMID:22840301 (Clinical equivalence of proprietary and generic atorvastatin in lipid ): design counted as observational\nC20 (study_field, VERIFIED): PMID:22840301 (Clinical equivalence of proprietary and generic atorvastatin in lipid ): Patients were switched from proprietary atorvastatin.\nC21 (study_field, VERIFIED): PMID:22840301 (Clinical equivalence of proprietary and generic atorvastatin in lipid ): Patients were switched to generic atorvastatin.\nC22 (study_field, VERIFIED): PMID:22840301 (Clinical equivalence of proprietary and generic atorvastatin in lipid ): The study included patients with hypercholesterolemia / dyslipidemia.\nC23 (study_field, VERIFIED): PMID:22840301 (Clinical equivalence of proprietary and generic atorvastatin in lipid ): 85 patients were randomised or enrolled in the switching comparison.\nC24 (study_field, PARTIAL): PMID:22840301 (Clinical equivalence of proprietary and generic atorvastatin in lipid ): The authors concluded that switching had no negative impact (non-inferior, equiva\u2026 [qualifier: The authors conclude substitution was not associated with significant changes in efficacy, adverse e]\nC25 (study_design, COMPUTED): PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): design counted as observational\nC26 (study_field, VERIFIED): PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): Patients were switched from original atorvastatin (Xarator\u00ae) or generic atorvasta\u2026\nC27 (study_field, VERIFIED): PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): Patients were switched to Lipostat\u00ae.\nC28 (study_field, PARTIAL): PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): The study included patients with hypercholesterolemia / dyslipidemia. [qualifier: The abstract gives LDL-cholesterol as a risk factor and treats patients with atorvastatin, implying ]\nC29 (study_field, VERIFIED): PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): 1727 patients were randomised or enrolled in the switching comparison.\nC30 (study_field, VERIFIED): PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): The study period was about 26 weeks.\nC31 (study_field, VERIFIED): PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): The primary endpoint was change in LDL 6 months after switching therapy from eith\u2026\nC32 (study_field, VERIFIED): PMID:40349283 (Switching Therapy to the Second Brand of Generic Atorvastatin: A 6-Mon): The authors' conclusion about the switch was mixed or not definitive.\nC33 (study_design, COMPUTED): PMID:40696368 (Comparison of treatment patterns, efficacy and safety between generic ): design counted as observational\nC35 (study_design, COMPUTED): PMID:33707972 (Efficacy of Generic Atorvastatin in a Real-World Setting.): design counted as observational\nC36 (study_field, VERIFIED): PMID:33707972 (Efficacy of Generic Atorvastatin in a Real-World Setting.): Patients were switched from brand-name atorvastatin.\nC37 (study_field, VERIFIED): PMID:33707972 (Efficacy of Generic Atorvastatin in a Real-World Setting.): Patients were switched to generic atorvastatin.\nC39 (study_field, VERIFIED): PMID:33707972 (Efficacy of Generic Atorvastatin in a Real-World Setting.): 488 patients were randomised or enrolled in the switching comparison.\nC40 (study_field, VERIFIED): PMID:33707972 (Efficacy of Generic Atorvastatin in a Real-World Setting.): The study period was about 26.07 weeks.\nC41 (study_field, VERIFIED): PMID:33707972 (Efficacy of Generic Atorvastatin in a Real-World Setting.): The authors' conclusion about the switch was mixed or not definitive.\nC42 (savings, COMPUTED): At the nadac benchmark as of 2026-11-18, generic 10 mg costs $8 per patient-year against $4,885 for LIPITOR: a saving of $4,876 per patient-year before contract discount\u2026\nC43 (savings, COMPUTED): At the nadac benchmark as of 2026-11-18, generic 20 mg costs $10 per patient-year against $6,956 for LIPITOR: a saving of $6,946 per patient-year before contract discoun\u2026\nC44 (savings, COMPUTED): At the nadac benchmark as of 2026-11-18, generic 40 mg costs $13 per patient-year against $6,980 for LIPITOR: a saving of $6,966 per patient-year before contract discoun\u2026\nC45 (savings, COMPUTED): At the nadac benchmark as of 2026-11-18, generic 80 mg costs $24 per patient-year against $6,951 for LIPITOR: a saving of $6,927 per patient-year before contract discoun\u2026\nC46 (entry_timing, COMPUTED): A-rated generics of LIPITOR are approved and active (24 active ANDAs; earliest approval among them 2012-05-29).\nC47 (availability, COMPUTED): 24 active A-rated ANDAs for LIPITOR (earliest approval among them 2012-05-29)\nC48 (state_rule, AUTHOR_APPROVED): CA: substitution of ab_rated_generic is permitted; prescriber can block: True; patient can refuse: None; prescriber notice: None (Cal. Bus. & Prof. Code \u00a7 4073)\nC49 (state_rule, AUTHOR_APPROVED): FL: substitution of ab_rated_generic is mandatory; prescriber can block: True; patient can refuse: True; prescriber notice: None (Fla. Stat. \u00a7 465.025(2), (3))\nC50 (state_rule, AUTHOR_APPROVED): NY: substitution of ab_rated_generic is mandatory; prescriber can block: True; patient can refuse: None; prescriber notice: None (N.Y. Educ. Law \u00a7 6816-a(1); \u00a7 6810(6))\nC51 (state_rule, AUTHOR_APPROVED): PA: substitution of ab_rated_generic is mandatory; prescriber can block: True; patient can refuse: True; prescriber notice: None (35 P.S. \u00a7 960.3(a), (b), (d), (e) (Gene\u2026\nC52 (state_rule, AUTHOR_APPROVED): TX: substitution of ab_rated_generic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: None (Tex. Occ. Code \u00a7\u00a7 562.003, 562.005, 562\u2026",
+  "products": [
+   {
+    "product": "AB-rated generic atorvastatin",
+    "score": 81.0,
+    "labels": [],
+    "tied_with": [],
+    "claim_ids": [
+     "C1",
+     "C8",
+     "C10",
+     "C13",
+     "C19",
+     "C21",
+     "C24",
+     "C35",
+     "C37",
+     "C41",
+     "C42",
+     "C43",
+     "C44",
+     "C45",
+     "C47"
+    ],
+    "mode": "pharmacy_substitution",
+    "components": {
+     "evidence": 16.0,
+     "regulatory": 25.0,
+     "cost": 25.0,
+     "availability": 15.0
+    },
+    "saving_share": 0.9965,
+    "reasons": {
+     "evidence": "3 verified switching studies; best PMID:28716156 (observational, PASS PARTIAL, 6 points)",
+     "regulatory": "AB-rated generics available (FDA Orange Book)",
+     "cost": "saves 99.6% of the reference's annual cost at the benchmark (generic 80 mg); 4 price rows, smallest saving used",
+     "availability": "24 active A-rated ANDAs; benchmark price exists; several A-rated sources"
+    },
+    "credited_studies": [
+     "PMID:28716156",
+     "PMID:22840301",
+     "PMID:33707972"
+    ]
+   }
+  ],
+  "drug": {
+   "family": "atorvastatin",
+   "path": "small_molecule",
+   "route": "orange_book",
+   "reference": "LIPITOR",
+   "alternatives": [
+    {
+     "dosage_form": "TABLET",
+     "route": "ORAL",
+     "anda_products_active": 92,
+     "a_rated_active_products": 92
+    }
+   ],
+   "data_as_of": {
+    "purple_book": "2026-10",
+    "orange_book": "2026-10"
+   }
+  }
+ },
+ "research_notes": "**Is atorvastatin approved as a switch?** Yes, at the regulatory level. FDA lists AB-rated generics of LIPITOR. This is decision support, not a switch recommendation.\n\n**Drug and route**\n- Atorvastatin, a small molecule (oral tablet). The reference brand is LIPITOR.\n- The Orange Book route applies. The FDA tables list 92 A-rated active generic products.\n\n**Regulatory status**\n- LIPITOR has an AB-rated (therapeutically equivalent) generic: VERIFIED (FDA Orange Book 2026-10).\n\n**Market entry**\n- Generics are available now. There are 24 active A-rated ANDAs, and the earliest approval among them is 2012-05-29 (FDA Orange Book 2026-10; FDA NDC Directory 2026-11).\n- Caveat: litigation, settlements and unlisted patents are not in the data. Generic counts cover currently active ANDAs only.\n\n**Clinical switching evidence**\n\n| PMID | Design | Size | Duration | Outcome | Verdict |\n|---|---|---|---|---|---|\n| 21095484 | RCT (generic vs brand 20 mg, Korean high-risk adults) | 244 | 8 weeks | Inconclusive on LDL-C change | VERIFIED |\n| 28716156 | Observational, retrospective (Lipitor to Ranbaxy generic) | 266 | Not extracted | Authors report no less effective lipid control | Design and size VERIFIED; outcome PARTIAL |\n| 22840301 | Observational (lipid clinic) | 85 | Not extracted | No significant change in efficacy or adverse events | Design and size VERIFIED; outcome PARTIAL |\n| 40349283 | Observational cohort (switch to a second generic brand, Lipostat) | 1,727 | 26 weeks | Inconclusive on LDL change | VERIFIED |\n| 27098970 | Observational (acute coronary syndrome, generic vs Lipitor) | See flag | 1 year | Authors report no significant difference in death or ACS rehospitalization | Outcome PARTIAL |\n\n- PMID 28716156 (PARTIAL): it used no formal equivalence test, and HDL was significantly different, favouring the brand.\n- PMID 22840301 (PARTIAL): no formal equivalence test was reported. Treat \"no significant difference\" as not proven equivalence.\n- PMID 40349283 is a generic-to-generic switch, not a switch from the brand.\n\n**Cost scenarios**\n- Source: NADAC (retail acquisition cost survey average, before rebates and contracts), 2026-11-18. It is compared per tablet of the same strength, for 100 patients with 50/75/90% conversion and 0\u201330% discounts.\n- The generic costs less than LIPITOR at every strength, so there is no break-even discount.\n\n| Strength | Savings range, 100 patients | Savings per patient-year (0\u201330% discount) |\n|---|---|---|\n| 10 mg | 243,823.83 to 439,107.89 | 4,876.48 to 4,878.98 |\n| 20 mg | 347,295.13 to 625,411.21 | 6,945.90 to 6,949.01 |\n| 40 mg | 348,321.69 to 627,340.52 | 6,966.43 to 6,970.45 |\n| 80 mg | 346,344.30 to 624,079.24 | 6,926.89 to 6,934.21 |\n\n- Cost per patient-year is 4,884.81 (brand) versus 8.33 (generic) at 10 mg. At 20 mg it is 6,956.27 versus 10.37.\n- At 40 mg it is 6,979.82 versus 13.39. At 80 mg it is 6,951.31 versus 24.43.\n- The conversion, discount and quantity defaults (365 tablets a year) are unvalidated assumptions.\n- No switch-back rate was applied. The extracted studies gave no verified discontinuation rate to use as a proxy.\n\n**State substitution rules** (as of 2026-11-20)\n- CA: permitted; prescriber can block (Cal. Bus. & Prof. Code \u00a7 4073).\n- FL: mandatory; prescriber can block; patient can refuse (Fla. Stat. \u00a7 465.025(2), (3)).\n- NY: mandatory; prescriber can block (N.Y. Educ. Law \u00a7 6816-a(1); \u00a7 6810(6)).\n- PA: mandatory; prescriber can block; patient can refuse (35 P.S. \u00a7 960.3(a), (b), (d), (e)).\n- TX: permitted; prescriber can block; patient can refuse (Tex. Occ. Code \u00a7\u00a7 562.003, 562.005, 562.008, 562.009; 22 Tex. Admin. Code \u00a7 309.3).\n\n**Flags for the pharmacist**\n- PMID 27098970: the population size (15) was UNSUPPORTED and has been dropped. The size needs checking against the source.\n- PMID 28716156, 22840301 and 27098970: the PARTIAL outcomes carry the qualifiers above.\n- No formal non-inferiority test was found in the extracted studies.\n\n**Gaps**\n- Patient fit, switch strategy and cost inputs (planned gaps).\n- Hospital contract prices.\n- Switch-back rates.\n- The evidence is mostly observational, with one RCT of 8 weeks.",
+ "memory": {
+  "previous": {
+   "dossier_id": "75dd9fd6-75a2-4588-be82-6d9de3f62996",
+   "created_at": "2026-11-21 19:01:28.281425+00:00",
+   "level": "RECOMMEND",
+   "best_product": "AB-rated generic atorvastatin",
+   "age_days": 0
+  },
+  "changes": [
+   {
+    "kind": "products",
+    "what": "None is a new alternative",
+    "old": null,
+    "new": {
+     "active": false,
+     "interchangeable": false
+    }
+   },
+   {
+    "kind": "products",
+    "what": "null is no longer listed as an alternative",
+    "old": {
+     "active": false,
+     "interchangeable": false
+    },
+    "new": null
+   }
+  ],
+  "notes": [],
+  "stored": true
+ }
+}

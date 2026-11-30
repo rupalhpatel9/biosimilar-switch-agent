@@ -1,0 +1,4960 @@
+{
+ "pack": {
+  "drug": {
+   "family": "adalimumab",
+   "path": "biologic",
+   "route": "purple_book",
+   "reference": "Humira",
+   "alternatives": [
+    {
+     "brand": "Abrilada",
+     "generic_name": "adalimumab-afzb",
+     "active": true,
+     "interchangeable": true
+    },
+    {
+     "brand": "Amjevita",
+     "generic_name": "adalimumab-atto",
+     "active": true,
+     "interchangeable": true
+    },
+    {
+     "brand": "Cyltezo",
+     "generic_name": "adalimumab-adbm",
+     "active": true,
+     "interchangeable": true
+    },
+    {
+     "brand": "Hadlima",
+     "generic_name": "adalimumab-bwwd",
+     "active": true,
+     "interchangeable": true
+    },
+    {
+     "brand": "Hulio",
+     "generic_name": "adalimumab-fkjp",
+     "active": true,
+     "interchangeable": true
+    },
+    {
+     "brand": "Hyrimoz",
+     "generic_name": "adalimumab-adaz",
+     "active": true,
+     "interchangeable": true
+    },
+    {
+     "brand": "Idacio",
+     "generic_name": "adalimumab-aacf",
+     "active": true,
+     "interchangeable": false
+    },
+    {
+     "brand": "Simlandi",
+     "generic_name": "adalimumab-ryvk",
+     "active": true,
+     "interchangeable": true
+    },
+    {
+     "brand": "Yuflyma",
+     "generic_name": "adalimumab-aaty",
+     "active": true,
+     "interchangeable": true
+    },
+    {
+     "brand": "Yusimry",
+     "generic_name": "adalimumab-aqvh",
+     "active": true,
+     "interchangeable": true
+    }
+   ],
+   "data_as_of": {
+    "purple_book": "2026-10",
+    "orange_book": "2026-10"
+   }
+  },
+  "claims": [
+   {
+    "id": "C1",
+    "kind": "regulatory",
+    "text": "Abrilada is a licensed biosimilar of adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Abrilada",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C2",
+    "kind": "regulatory",
+    "text": "Abrilada is designated interchangeable with adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Abrilada",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": true
+   },
+   {
+    "id": "C3",
+    "kind": "regulatory",
+    "text": "Amjevita is a licensed biosimilar of adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Amjevita",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C4",
+    "kind": "regulatory",
+    "text": "Amjevita is designated interchangeable with adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Amjevita",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": true
+   },
+   {
+    "id": "C5",
+    "kind": "regulatory",
+    "text": "Cyltezo is a licensed biosimilar of adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C6",
+    "kind": "regulatory",
+    "text": "Cyltezo is designated interchangeable with adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": true
+   },
+   {
+    "id": "C7",
+    "kind": "regulatory",
+    "text": "Hadlima is a licensed biosimilar of adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C8",
+    "kind": "regulatory",
+    "text": "Hadlima is designated interchangeable with adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": true
+   },
+   {
+    "id": "C9",
+    "kind": "regulatory",
+    "text": "Hulio is a licensed biosimilar of adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Hulio",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C10",
+    "kind": "regulatory",
+    "text": "Hulio is designated interchangeable with adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Hulio",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": true
+   },
+   {
+    "id": "C11",
+    "kind": "regulatory",
+    "text": "Hyrimoz is a licensed biosimilar of adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C12",
+    "kind": "regulatory",
+    "text": "Hyrimoz is designated interchangeable with adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": true
+   },
+   {
+    "id": "C13",
+    "kind": "regulatory",
+    "text": "Idacio is a licensed biosimilar of adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Idacio",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C14",
+    "kind": "regulatory",
+    "text": "Idacio is a biosimilar but not designated interchangeable.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Idacio",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": false
+   },
+   {
+    "id": "C15",
+    "kind": "regulatory",
+    "text": "Simlandi is a licensed biosimilar of adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C16",
+    "kind": "regulatory",
+    "text": "Simlandi is designated interchangeable with adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": true
+   },
+   {
+    "id": "C17",
+    "kind": "regulatory",
+    "text": "Yuflyma is a licensed biosimilar of adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Yuflyma",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C18",
+    "kind": "regulatory",
+    "text": "Yuflyma is designated interchangeable with adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Yuflyma",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": true
+   },
+   {
+    "id": "C19",
+    "kind": "regulatory",
+    "text": "Yusimry is a licensed biosimilar of adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Yusimry",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "biosimilar_of",
+    "holds": true
+   },
+   {
+    "id": "C20",
+    "kind": "regulatory",
+    "text": "Yusimry is designated interchangeable with adalimumab.",
+    "status": "FDA_TABLE",
+    "citable": true,
+    "subject": "Yusimry",
+    "source": "FDA Purple Book 2026-10",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-10",
+    "time_sensitive": true,
+    "assertion": "interchangeable",
+    "holds": true
+   },
+   {
+    "id": "C21",
+    "kind": "study_design",
+    "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): design counted as rct",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:39932677",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "rct",
+    "tier": 3,
+    "design_conflict": false,
+    "study_id": "PMID:39932677",
+    "origin": "new"
+   },
+   {
+    "id": "C22",
+    "kind": "study_field",
+    "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): Patients were switched from EU-adalimumab.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:39932677",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+    "quote": "undergo repeated switches between CT-P17 and EU-adalimumab",
+    "as_of": "2025-03-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "EU-adalimumab",
+    "study_id": "PMID:39932677",
+    "qualifier": "Patients were randomised to continue EU-adalimumab or undergo repeated switches between CT-P17 and EU-adalimumab. The switching group switched in both directions, so EU-adalimumab is one of the products switched from, and the quote shows a switch. The claim's 'switched from EU-adalimumab' is a valid reading, but the abstract never names a single product switched from, so this is at best partial.",
+    "origin": "new"
+   },
+   {
+    "id": "C23",
+    "kind": "study_field",
+    "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): Patients were switched to CT-P17.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:39932677",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+    "quote": "undergo repeated switches between CT-P17 and EU-adalimumab",
+    "as_of": "2025-03-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "CT-P17",
+    "study_id": "PMID:39932677",
+    "qualifier": "The switching group alternated between CT-P17 and EU-adalimumab, so patients were switched to CT-P17 at some point. The abstract shows the switch, but the switching is repeated in both directions, so naming CT-P17 alone omits the other direction.",
+    "origin": "new"
+   },
+   {
+    "id": "C24",
+    "kind": "study_field",
+    "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): The study included patients with plaque psoriasis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39932677",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+    "quote": "adults with moderate-to-severe plaque psoriasis received 80 mg EU-adalimumab on day 1",
+    "as_of": "2025-03-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "pso"
+    ],
+    "study_id": "PMID:39932677",
+    "origin": "new"
+   },
+   {
+    "id": "C25",
+    "kind": "study_field",
+    "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): 346 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39932677",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+    "quote": "Of 367 patients enrolled, 346 were randomized",
+    "as_of": "2025-03-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 346,
+    "study_id": "PMID:39932677",
+    "origin": "new"
+   },
+   {
+    "id": "C26",
+    "kind": "study_field",
+    "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): The study period was about 27 weeks.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:39932677",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+    "quote": "Week 27 findings are presented.",
+    "as_of": "2025-03-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 27.0,
+    "study_id": "PMID:39932677",
+    "qualifier": "The claim says the study period was about 27 weeks. The abstract reports week 27 findings and week 27 visits, but does not state the study period as a duration. The value is supported by the week-27 reporting point, but the claim's quote is only 'Week 27 findings are presented', which does not state a study period. The abstract does not explicitly state a study duration.",
+    "origin": "new"
+   },
+   {
+    "id": "C27",
+    "kind": "study_field",
+    "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): The primary endpoint was area under the concentration-time curve and maximum serum concentration between weeks 25 and 27 (AUCtau,W25-27 and Cmax,W25-27, respectively).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39932677",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+    "quote": "The primary endpoints were area under the concentration-time curve and maximum serum concentration between weeks 25 and 27 (AUCtau,W25-27 and Cmax,W25-27, respectively).",
+    "as_of": "2025-03-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "area under the concentration-time curve and maximum serum concentration between weeks 25 and 27 (AUCtau,W25-27 and Cmax,W25-27, respectively)",
+    "study_id": "PMID:39932677",
+    "origin": "new"
+   },
+   {
+    "id": "C28",
+    "kind": "study_field",
+    "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39932677",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+    "quote": "Week 27 primary PK results demonstrated bioequivalence, and the overall study results supported the interchangeability of CT-P17 and EU-adalimumab.",
+    "as_of": "2025-03-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:39932677",
+    "origin": "new"
+   },
+   {
+    "id": "C29",
+    "kind": "study_design",
+    "text": "PMID:39545451 (Comparing anti-drug antibody signal-to-noise ratios to assess immunoge): design counted as rct",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:39545451",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39545451/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "rct",
+    "tier": 3,
+    "design_conflict": false,
+    "study_id": "PMID:39545451",
+    "origin": "new"
+   },
+   {
+    "id": "C30",
+    "kind": "study_field",
+    "text": "PMID:39545451 (Comparing anti-drug antibody signal-to-noise ratios to assess immunoge): Patients were switched from reference adalimumab.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39545451",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39545451/",
+    "quote": "patients who experienced four switches between reference adalimumab and GP2017 (H2H)",
+    "as_of": "2024-12-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "reference adalimumab",
+    "study_id": "PMID:39545451",
+    "origin": "new"
+   },
+   {
+    "id": "C31",
+    "kind": "study_field",
+    "text": "PMID:39545451 (Comparing anti-drug antibody signal-to-noise ratios to assess immunoge): Patients were switched to GP2017.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39545451",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39545451/",
+    "quote": "patients who experienced four switches between reference adalimumab and GP2017 (H2H)",
+    "as_of": "2024-12-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "GP2017",
+    "study_id": "PMID:39545451",
+    "origin": "new"
+   },
+   {
+    "id": "C32",
+    "kind": "study_field",
+    "text": "PMID:39545451 (Comparing anti-drug antibody signal-to-noise ratios to assess immunoge): The study included patients with plaque psoriasis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39545451",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39545451/",
+    "quote": "ADACCESS was a 51-week trial in patients with moderate-to-severe plaque psoriasis",
+    "as_of": "2024-12-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "pso"
+    ],
+    "study_id": "PMID:39545451",
+    "origin": "new"
+   },
+   {
+    "id": "C33",
+    "kind": "study_field",
+    "text": "PMID:39545451 (Comparing anti-drug antibody signal-to-noise ratios to assess immunoge): The study period was about 51 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39545451",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39545451/",
+    "quote": "ADACCESS was a 51-week trial in patients with moderate-to-severe plaque psoriasis",
+    "as_of": "2024-12-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 51.0,
+    "study_id": "PMID:39545451",
+    "origin": "new"
+   },
+   {
+    "id": "C34",
+    "kind": "study_field",
+    "text": "PMID:39545451 (Comparing anti-drug antibody signal-to-noise ratios to assess immunoge): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:39545451",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39545451/",
+    "quote": "Analysis of ADA S/N ratios showed no increase in immunogenicity following up to four switches between reference adalimumab and GP2017.",
+    "as_of": "2024-12-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:39545451",
+    "origin": "new"
+   },
+   {
+    "id": "C35",
+    "kind": "study_design",
+    "text": "PMID:41954860 (Comparative Study Assessing Multiple Switches Between Biosimilar ABP 5): design counted as rct",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:41954860",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41954860/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "rct",
+    "tier": 3,
+    "design_conflict": false,
+    "study_id": "PMID:41954860",
+    "origin": "stored"
+   },
+   {
+    "id": "C36",
+    "kind": "study_field",
+    "text": "PMID:41954860 (Comparative Study Assessing Multiple Switches Between Biosimilar ABP 5): Patients were switched from adalimumab RP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41954860",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41954860/",
+    "quote": "multiple switches between adalimumab RP and ABP 501",
+    "as_of": "2026-06-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "adalimumab RP",
+    "study_id": "PMID:41954860",
+    "origin": "stored"
+   },
+   {
+    "id": "C37",
+    "kind": "study_field",
+    "text": "PMID:41954860 (Comparative Study Assessing Multiple Switches Between Biosimilar ABP 5): Patients were switched to ABP 501.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41954860",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41954860/",
+    "quote": "multiple switches between adalimumab RP and ABP 501",
+    "as_of": "2026-06-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "ABP 501",
+    "study_id": "PMID:41954860",
+    "origin": "stored"
+   },
+   {
+    "id": "C38",
+    "kind": "study_field",
+    "text": "PMID:41954860 (Comparative Study Assessing Multiple Switches Between Biosimilar ABP 5): The study included patients with plaque psoriasis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41954860",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41954860/",
+    "quote": "adults with moderate-to-severe plaque psoriasis received adalimumab RP subcutaneously every 2 weeks",
+    "as_of": "2026-06-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "pso"
+    ],
+    "study_id": "PMID:41954860",
+    "origin": "stored"
+   },
+   {
+    "id": "C39",
+    "kind": "study_field",
+    "text": "PMID:41954860 (Comparative Study Assessing Multiple Switches Between Biosimilar ABP 5): 425 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41954860",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41954860/",
+    "quote": "A total of 425 patients were enrolled across 85 centers.",
+    "as_of": "2026-06-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 425,
+    "study_id": "PMID:41954860",
+    "origin": "stored"
+   },
+   {
+    "id": "C40",
+    "kind": "study_field",
+    "text": "PMID:41954860 (Comparative Study Assessing Multiple Switches Between Biosimilar ABP 5): The study period was about 28 weeks.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:41954860",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41954860/",
+    "quote": "continued-use group (adalimumab RP Q2W, weeks 12-28)",
+    "as_of": "2026-06-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 28.0,
+    "study_id": "PMID:41954860",
+    "qualifier": "The study period runs from week 0 (lead-in start) through week 28 for the randomised period; the abstract gives weeks 12-28 for the continued-use arm and weeks 20-28 for the switching arm, plus week 30 for PK. The abstract does not state an overall study duration of about 28 weeks. The claim's 28 is a time point, and the quote gives the 12-28 interval, not a stated study period of 28 weeks.",
+    "origin": "stored"
+   },
+   {
+    "id": "C41",
+    "kind": "study_field",
+    "text": "PMID:41954860 (Comparative Study Assessing Multiple Switches Between Biosimilar ABP 5): The primary endpoint was area under the serum concentration-time curve (AUCtau) and maximum observed serum concentration (Cmax) between weeks 28 and 30.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41954860",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41954860/",
+    "quote": "The primary pharmacokinetic (PK) endpoints were area under the serum concentration-time curve (AUCtau) and maximum observed serum concentration (Cmax) between weeks 28 and 30.",
+    "as_of": "2026-06-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "area under the serum concentration-time curve (AUCtau) and maximum observed serum concentration (Cmax) between weeks 28 and 30",
+    "study_id": "PMID:41954860",
+    "origin": "stored"
+   },
+   {
+    "id": "C42",
+    "kind": "study_field",
+    "text": "PMID:41954860 (Comparative Study Assessing Multiple Switches Between Biosimilar ABP 5): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41954860",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41954860/",
+    "quote": "Overall, results support the interchangeability designation of ABP 501 with adalimumab RP",
+    "as_of": "2026-06-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:41954860",
+    "origin": "stored"
+   },
+   {
+    "id": "C43",
+    "kind": "study_design",
+    "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): design counted as rct",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:37204631",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "rct",
+    "tier": 3,
+    "design_conflict": false,
+    "study_id": "PMID:37204631",
+    "origin": "stored"
+   },
+   {
+    "id": "C44",
+    "kind": "study_field",
+    "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): Patients were switched from Humira\u00ae.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:37204631",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+    "quote": "participants undergoing repeated switches between Humira\u00ae and AVT02",
+    "as_of": "2023-07-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "Humira\u00ae",
+    "study_id": "PMID:37204631",
+    "origin": "stored"
+   },
+   {
+    "id": "C45",
+    "kind": "study_field",
+    "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): Patients were switched to AVT02.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:37204631",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+    "quote": "participants undergoing repeated switches between Humira\u00ae and AVT02",
+    "as_of": "2023-07-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "AVT02",
+    "study_id": "PMID:37204631",
+    "origin": "stored"
+   },
+   {
+    "id": "C46",
+    "kind": "study_field",
+    "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): The study included patients with plaque psoriasis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:37204631",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+    "quote": "patients with moderate-to-severe plaque psoriasis",
+    "as_of": "2023-07-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "pso"
+    ],
+    "study_id": "PMID:37204631",
+    "origin": "stored"
+   },
+   {
+    "id": "C47",
+    "kind": "study_field",
+    "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): 550 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:37204631",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+    "quote": "In total, 550 participants were randomized to switching (277) and non-switching arms (273).",
+    "as_of": "2023-07-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 550,
+    "study_id": "PMID:37204631",
+    "origin": "stored"
+   },
+   {
+    "id": "C48",
+    "kind": "study_field",
+    "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): The study period was about 52 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:37204631",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+    "quote": "with no impact on the trough levels up to 52 weeks",
+    "as_of": "2023-07-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 52.0,
+    "study_id": "PMID:37204631",
+    "origin": "stored"
+   },
+   {
+    "id": "C49",
+    "kind": "study_field",
+    "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): The primary endpoint was AUCtau, W26-28 and Cmax, W26-28.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:37204631",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+    "quote": "for primary endpoints AUCtau, W26-28 and Cmax, W26-28 were within the prespecified limits of 80-125%",
+    "as_of": "2023-07-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "AUCtau, W26-28 and Cmax, W26-28",
+    "study_id": "PMID:37204631",
+    "origin": "stored"
+   },
+   {
+    "id": "C50",
+    "kind": "study_field",
+    "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:37204631",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+    "quote": "is not greater than the risk of using the reference product alone, as required by the FDA for interchangeability designation",
+    "as_of": "2023-07-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:37204631",
+    "origin": "stored"
+   },
+   {
+    "id": "C51",
+    "kind": "study_design",
+    "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): design counted as rct",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:35934770",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "rct",
+    "tier": 3,
+    "design_conflict": false,
+    "study_id": "PMID:35934770",
+    "origin": "stored"
+   },
+   {
+    "id": "C52",
+    "kind": "study_field",
+    "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): Patients were switched from adalimumab RP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:35934770",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+    "quote": "who switched between adalimumab RP and BI 695501",
+    "as_of": "2022-09-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "adalimumab RP",
+    "study_id": "PMID:35934770",
+    "origin": "stored"
+   },
+   {
+    "id": "C53",
+    "kind": "study_field",
+    "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): Patients were switched to BI 695501.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:35934770",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+    "quote": "who switched between adalimumab RP and BI 695501",
+    "as_of": "2022-09-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "BI 695501",
+    "study_id": "PMID:35934770",
+    "origin": "stored"
+   },
+   {
+    "id": "C54",
+    "kind": "study_field",
+    "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): The study included patients with plaque psoriasis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:35934770",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+    "quote": "moderate-to-severe chronic plaque psoriasis",
+    "as_of": "2022-09-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "pso"
+    ],
+    "study_id": "PMID:35934770",
+    "origin": "stored"
+   },
+   {
+    "id": "C55",
+    "kind": "study_field",
+    "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): 238 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:35934770",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+    "quote": "238 patients (mean [standard deviation] age 44.9 [13.8]; 66.0% male) were treated in the switching (n = 118)",
+    "as_of": "2022-09-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 238,
+    "study_id": "PMID:35934770",
+    "origin": "stored"
+   },
+   {
+    "id": "C56",
+    "kind": "study_field",
+    "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): The study period was about 48 weeks.",
+    "status": "UNSUPPORTED",
+    "citable": false,
+    "subject": "PMID:35934770",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+    "quote": "BI 695501 40 mg EOW Weeks 22 to 48 (switching arm)",
+    "as_of": "2022-09-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 48.0,
+    "study_id": "PMID:35934770",
+    "origin": "stored"
+   },
+   {
+    "id": "C57",
+    "kind": "study_field",
+    "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): The primary endpoint was pharmacokinetics parameters, area under the plasma concentration-time curve (AUC\u03c4,30-32) and maximum observed drug plasma concentration (Cmax,30-32).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:35934770",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+    "quote": "Primary endpoints were pharmacokinetics parameters, area under the plasma concentration-time curve (AUC\u03c4,30-32) and maximum observed drug plasma concentration (Cmax,30-32)",
+    "as_of": "2022-09-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "pharmacokinetics parameters, area under the plasma concentration-time curve (AUC\u03c4,30-32) and maximum observed drug plasma concentration (Cmax,30-32)",
+    "study_id": "PMID:35934770",
+    "origin": "stored"
+   },
+   {
+    "id": "C58",
+    "kind": "study_field",
+    "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:35934770",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+    "quote": "Pharmacokinetic equivalence was demonstrated, with highly similar efficacy and immunogenicity, and comparable safety observed",
+    "as_of": "2022-09-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:35934770",
+    "origin": "stored"
+   },
+   {
+    "id": "C59",
+    "kind": "study_field",
+    "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): 0.8% of the switched patients discontinued.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:35934770",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+    "quote": "Treatment-emergent adverse events led to discontinuation in 0.8% and 1.7% of patients in the switching and continuous treatment arms",
+    "as_of": "2022-09-01",
+    "time_sensitive": false,
+    "field": "discontinuation_rate",
+    "value": 0.8,
+    "study_id": "PMID:35934770",
+    "qualifier": "The 0.8% figure is for the switching arm, and it is for treatment-emergent adverse events leading to discontinuation, not all discontinuation. The claim omits that qualifier, so it is partial.",
+    "origin": "stored"
+   },
+   {
+    "id": "C60",
+    "kind": "study_design",
+    "text": "PMID:29439289 (Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in ): design counted as rct",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:29439289",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29439289/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "rct",
+    "tier": 3,
+    "design_conflict": false,
+    "study_id": "PMID:29439289",
+    "origin": "stored"
+   },
+   {
+    "id": "C61",
+    "kind": "study_field",
+    "text": "PMID:29439289 (Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in ): Patients were switched from ADA.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29439289",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29439289/",
+    "quote": "patients who switched from ADA to SB5 or who continued to receive SB5 or ADA up to 52 weeks",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "ADA",
+    "study_id": "PMID:29439289",
+    "origin": "stored"
+   },
+   {
+    "id": "C62",
+    "kind": "study_field",
+    "text": "PMID:29439289 (Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in ): Patients were switched to SB5.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29439289",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29439289/",
+    "quote": "patients who switched from ADA to SB5 or who continued to receive SB5 or ADA up to 52 weeks",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "SB5",
+    "study_id": "PMID:29439289",
+    "origin": "stored"
+   },
+   {
+    "id": "C63",
+    "kind": "study_field",
+    "text": "PMID:29439289 (Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in ): The study included patients with rheumatoid arthritis.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29439289",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29439289/",
+    "quote": "patients with moderate-to-severe rheumatoid arthritis (RA)",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "ra"
+    ],
+    "study_id": "PMID:29439289",
+    "origin": "stored"
+   },
+   {
+    "id": "C64",
+    "kind": "study_field",
+    "text": "PMID:29439289 (Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in ): 542 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29439289",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29439289/",
+    "quote": "The full analysis set population consisted of 542 patients",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 542,
+    "study_id": "PMID:29439289",
+    "origin": "stored"
+   },
+   {
+    "id": "C65",
+    "kind": "study_field",
+    "text": "PMID:29439289 (Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in ): The study period was about 52 weeks.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29439289",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29439289/",
+    "quote": "At 24 weeks, patients receiving ADA were rerandomized 1:1 to continue with ADA (ADA/ADA group) or to switch to SB5 (ADA/SB5 group) up to week 52",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 52.0,
+    "study_id": "PMID:29439289",
+    "origin": "stored"
+   },
+   {
+    "id": "C66",
+    "kind": "study_field",
+    "text": "PMID:29439289 (Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in ): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:29439289",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29439289/",
+    "quote": "Switching from ADA to SB5 had no treatment-emergent issues such as increased adverse events, increased immunogenicity, or loss of efficacy.",
+    "as_of": "2018-06-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:29439289",
+    "origin": "stored"
+   },
+   {
+    "id": "C67",
+    "kind": "study_design",
+    "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): design counted as observational",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:42891392",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "observational",
+    "tier": 1,
+    "design_conflict": false,
+    "study_id": "PMID:42891392",
+    "origin": "stored"
+   },
+   {
+    "id": "C68",
+    "kind": "study_field",
+    "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): Patients were switched from originator adalimumab (Humira\u00ae).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:42891392",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+    "quote": "patients transitioned from originator adalimumab (Humira\u00ae) to adalimumab-atto biosimilar (Amgevita\u00ae)",
+    "as_of": "2026-01-01",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "originator adalimumab (Humira\u00ae)",
+    "study_id": "PMID:42891392",
+    "origin": "stored"
+   },
+   {
+    "id": "C69",
+    "kind": "study_field",
+    "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): Patients were switched to adalimumab-atto biosimilar (Amgevita\u00ae).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:42891392",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+    "quote": "patients transitioned from originator adalimumab (Humira\u00ae) to adalimumab-atto biosimilar (Amgevita\u00ae)",
+    "as_of": "2026-01-01",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "adalimumab-atto biosimilar (Amgevita\u00ae)",
+    "study_id": "PMID:42891392",
+    "origin": "stored"
+   },
+   {
+    "id": "C70",
+    "kind": "study_field",
+    "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): The study included patients with Crohn's disease, plaque psoriasis, rheumatoid arthritis.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:42891392",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+    "quote": "The most common indications were Crohn's disease (40.4%), rheumatoid arthritis (16.6%), and plaque psoriasis (12.1%)",
+    "as_of": "2026-01-01",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "cd",
+     "pso",
+     "ra"
+    ],
+    "study_id": "PMID:42891392",
+    "qualifier": "The claim lists Crohn's disease, plaque psoriasis and rheumatoid arthritis, which are the three most common indications stated. But the abstract says the cohort had 'diverse' autoimmune conditions and only gives the three most common; the definition asks for all diseases of patients studied. The claim lists the right keys in a subset, so this is partial: the abstract only states the most common in",
+    "origin": "stored"
+   },
+   {
+    "id": "C71",
+    "kind": "study_field",
+    "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): 265 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:42891392",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+    "quote": "The study included 265 adult patients previously treated with originator adalimumab.",
+    "as_of": "2026-01-01",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 265,
+    "study_id": "PMID:42891392",
+    "origin": "stored"
+   },
+   {
+    "id": "C72",
+    "kind": "study_field",
+    "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): The study period was about 52.18 weeks.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:42891392",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+    "quote": "The primary endpoint was treatment persistence at 12 months.",
+    "as_of": "2026-01-01",
+    "time_sensitive": false,
+    "field": "duration_weeks",
+    "value": 52.18,
+    "study_id": "PMID:42891392",
+    "qualifier": "The abstract states the endpoint at 12 months, which is 52.18 weeks when converted (12 x 4.345 = 52.14 weeks, or 1 year x 52.18). The claim's value 52.18 uses the years conversion; the quote contains '12 months' rather than the converted number, and the claim's number is not stated in the abstract. Under the rules the quote must contain the number converted; it does not contain 52.18 or a year fig",
+    "origin": "stored"
+   },
+   {
+    "id": "C73",
+    "kind": "study_field",
+    "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): The primary endpoint was treatment persistence at 12 months.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:42891392",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+    "quote": "The primary endpoint was treatment persistence at 12 months.",
+    "as_of": "2026-01-01",
+    "time_sensitive": false,
+    "field": "primary_endpoint",
+    "value": "treatment persistence at 12 months",
+    "study_id": "PMID:42891392",
+    "origin": "stored"
+   },
+   {
+    "id": "C74",
+    "kind": "study_field",
+    "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "UNSUPPORTED",
+    "citable": false,
+    "subject": "PMID:42891392",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+    "quote": "Adalimumab-atto demonstrated high treatment persistence and favorable safety outcomes in a diverse population of patients with autoimmune diseases.",
+    "as_of": "2026-01-01",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:42891392",
+    "origin": "stored"
+   },
+   {
+    "id": "C75",
+    "kind": "study_field",
+    "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): 9.8% of the switched patients discontinued.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:42891392",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+    "quote": "Twenty-six patients (9.8%) discontinued therapy",
+    "as_of": "2026-01-01",
+    "time_sensitive": false,
+    "field": "discontinuation_rate",
+    "value": 9.8,
+    "study_id": "PMID:42891392",
+    "origin": "stored"
+   },
+   {
+    "id": "C76",
+    "kind": "study_design",
+    "text": "PMID:41464721 (Safety and Effectiveness of Multi-Switch Between Adalimumab Originator): design counted as observational",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "PMID:41464721",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41464721/",
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "design": "observational",
+    "tier": 1,
+    "design_conflict": false,
+    "study_id": "PMID:41464721",
+    "origin": "stored"
+   },
+   {
+    "id": "C77",
+    "kind": "study_field",
+    "text": "PMID:41464721 (Safety and Effectiveness of Multi-Switch Between Adalimumab Originator): Patients were switched from adalimumab originator (Humira\u00ae).",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41464721",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41464721/",
+    "quote": "non-medically switched once from adalimumab originator (Humira\u00ae) to any biosimilar",
+    "as_of": "2025-12-12",
+    "time_sensitive": false,
+    "field": "switch_from",
+    "value": "adalimumab originator (Humira\u00ae)",
+    "study_id": "PMID:41464721",
+    "origin": "stored"
+   },
+   {
+    "id": "C78",
+    "kind": "study_field",
+    "text": "PMID:41464721 (Safety and Effectiveness of Multi-Switch Between Adalimumab Originator): Patients were switched to any biosimilar.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:41464721",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41464721/",
+    "quote": "non-medically switched once from adalimumab originator (Humira\u00ae) to any biosimilar",
+    "as_of": "2025-12-12",
+    "time_sensitive": false,
+    "field": "switch_to",
+    "value": "any biosimilar",
+    "study_id": "PMID:41464721",
+    "qualifier": "The claim says switched to any biosimilar. The abstract shows the switch to biosimilars but does not name a specific product for the switch-to field; it says 'any biosimilar' while the study population is adalimumab-adaz or adalimumab-atto. The field asks for the product named, and 'any biosimilar' is a generic term rather than a named product.",
+    "origin": "stored"
+   },
+   {
+    "id": "C79",
+    "kind": "study_field",
+    "text": "PMID:41464721 (Safety and Effectiveness of Multi-Switch Between Adalimumab Originator): The study included patients with inflammatory bowel disease.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41464721",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41464721/",
+    "quote": "We conducted a retrospective chart review of patients with IBD between 2015 and 2025.",
+    "as_of": "2025-12-12",
+    "time_sensitive": false,
+    "field": "indications",
+    "value": [
+     "ibd"
+    ],
+    "study_id": "PMID:41464721",
+    "origin": "stored"
+   },
+   {
+    "id": "C80",
+    "kind": "study_field",
+    "text": "PMID:41464721 (Safety and Effectiveness of Multi-Switch Between Adalimumab Originator): 237 patients were randomised or enrolled in the switching comparison.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41464721",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41464721/",
+    "quote": "A total of 237 patients were included in the study.",
+    "as_of": "2025-12-12",
+    "time_sensitive": false,
+    "field": "population_size",
+    "value": 237,
+    "study_id": "PMID:41464721",
+    "origin": "stored"
+   },
+   {
+    "id": "C81",
+    "kind": "study_field",
+    "text": "PMID:41464721 (Safety and Effectiveness of Multi-Switch Between Adalimumab Originator): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+    "status": "PARTIAL",
+    "citable": true,
+    "subject": "PMID:41464721",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41464721/",
+    "quote": "Multiple switches of adalimumab biosimilars can be safely undertaken without increasing the risk of adverse reactions or treatment failure.",
+    "as_of": "2025-12-12",
+    "time_sensitive": false,
+    "field": "outcome",
+    "value": "PASS",
+    "study_id": "PMID:41464721",
+    "qualifier": "The conclusion states multiple switches can be safely undertaken without increasing risk of adverse reactions or treatment failure, which is a no-negative-impact conclusion. However, the study has no formal non-inferiority or equivalence test in the abstract; the comparison is descriptive ('comparable') with no stated test, so under the definition this is INCONCLUSIVE rather than PASS.",
+    "origin": "stored"
+   },
+   {
+    "id": "C82",
+    "kind": "study_field",
+    "text": "PMID:41464721 (Safety and Effectiveness of Multi-Switch Between Adalimumab Originator): 0% of the switched patients discontinued.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "PMID:41464721",
+    "source": "PubMed abstract",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/41464721/",
+    "quote": "No treatment-emergent AEs, infections, or treatment discontinuations were reported in either group (0%).",
+    "as_of": "2025-12-12",
+    "time_sensitive": false,
+    "field": "discontinuation_rate",
+    "value": 0.0,
+    "study_id": "PMID:41464721",
+    "origin": "stored"
+   },
+   {
+    "id": "C83",
+    "kind": "savings",
+    "text": "At the nadac benchmark as of 2026-11-18, Cyltezo (unbranded adalimumab-adbm, Boehringer Ingelheim Pharmaceuticals) costs $16,617 per patient-year against $87,562 for Humira: a saving of $70,946 per patient-year before contract discounts; 100 patients, all scenarios: $3,544,807 to $14,707,049 (unvalidated default assumptions)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Cyltezo (unbranded adalimumab-adbm, Boehringer Ingelheim Pharmaceuticals)",
+    "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-18",
+    "time_sensitive": true,
+    "figures": {
+     "reference_price": 84.1945,
+     "alternative_price": 15.9774,
+     "per_patient_year_at_benchmark": 70945.79,
+     "reference_cost_per_patient_year": 87562.31,
+     "alternative_cost_per_patient_year": 16616.53,
+     "per_patient_year_by_discount": [
+      {
+       "discount": 0.0,
+       "savings": 70945.79
+      },
+      {
+       "discount": 0.1,
+       "savings": 72607.44
+      },
+      {
+       "discount": 0.2,
+       "savings": 74269.09
+      },
+      {
+       "discount": 0.3,
+       "savings": 75930.75
+      }
+     ],
+     "range": {
+      "low": 3544807.46,
+      "high": 14707048.69
+     },
+     "break_even_discount": null
+    },
+    "ndcs": 3,
+    "defaults_status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)"
+   },
+   {
+    "id": "C84",
+    "kind": "savings",
+    "text": "At the nadac benchmark as of 2026-11-18, Cyltezo (unbranded adalimumab-adbm, QUALLENT PHARMACEUTICALS HEALTH LLC) costs $16,617 per patient-year against $87,562 for Humira: a saving of $70,946 per patient-year before contract discounts; 100 patients, all scenarios: $3,544,807 to $14,707,049 (unvalidated default assumptions)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Cyltezo (unbranded adalimumab-adbm, QUALLENT PHARMACEUTICALS HEALTH LLC)",
+    "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-18",
+    "time_sensitive": true,
+    "figures": {
+     "reference_price": 84.1945,
+     "alternative_price": 15.9774,
+     "per_patient_year_at_benchmark": 70945.79,
+     "reference_cost_per_patient_year": 87562.31,
+     "alternative_cost_per_patient_year": 16616.53,
+     "per_patient_year_by_discount": [
+      {
+       "discount": 0.0,
+       "savings": 70945.79
+      },
+      {
+       "discount": 0.1,
+       "savings": 72607.44
+      },
+      {
+       "discount": 0.2,
+       "savings": 74269.09
+      },
+      {
+       "discount": 0.3,
+       "savings": 75930.75
+      }
+     ],
+     "range": {
+      "low": 3544807.46,
+      "high": 14707048.69
+     },
+     "break_even_discount": null
+    },
+    "ndcs": 3,
+    "defaults_status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)"
+   },
+   {
+    "id": "C85",
+    "kind": "savings",
+    "text": "At the nadac benchmark as of 2026-11-18, Hadlima costs $13,092 per patient-year against $87,562 for Humira: a saving of $74,470 per patient-year before contract discounts; 100 patients, all scenarios: $3,718,905 to $14,929,766 (unvalidated default assumptions)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-18",
+    "time_sensitive": true,
+    "figures": {
+     "reference_price": 84.1945,
+     "alternative_price": 12.5887,
+     "per_patient_year_at_benchmark": 74470.06,
+     "reference_cost_per_patient_year": 87562.31,
+     "alternative_cost_per_patient_year": 13092.25,
+     "per_patient_year_by_discount": [
+      {
+       "discount": 0.0,
+       "savings": 74470.06
+      },
+      {
+       "discount": 0.1,
+       "savings": 75779.29
+      },
+      {
+       "discount": 0.2,
+       "savings": 77088.51
+      },
+      {
+       "discount": 0.3,
+       "savings": 78397.74
+      }
+     ],
+     "range": {
+      "low": 3718905.04,
+      "high": 14929765.5
+     },
+     "break_even_discount": null
+    },
+    "ndcs": 4,
+    "defaults_status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)"
+   },
+   {
+    "id": "C86",
+    "kind": "savings",
+    "text": "At the nadac benchmark as of 2026-11-18, Hyrimoz (unbranded adalimumab, Sandoz Inc) costs $16,549 per patient-year against $87,562 for Humira: a saving of $71,013 per patient-year before contract discounts; 100 patients, all scenarios: $3,548,429 to $14,710,839 (unvalidated default assumptions)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hyrimoz (unbranded adalimumab, Sandoz Inc)",
+    "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-18",
+    "time_sensitive": true,
+    "figures": {
+     "reference_price": 84.1945,
+     "alternative_price": 15.913,
+     "per_patient_year_at_benchmark": 71012.84,
+     "reference_cost_per_patient_year": 87562.31,
+     "alternative_cost_per_patient_year": 16549.47,
+     "per_patient_year_by_discount": [
+      {
+       "discount": 0.0,
+       "savings": 71012.84
+      },
+      {
+       "discount": 0.1,
+       "savings": 72667.79
+      },
+      {
+       "discount": 0.2,
+       "savings": 74322.73
+      },
+      {
+       "discount": 0.3,
+       "savings": 75977.68
+      }
+     ],
+     "range": {
+      "low": 3548429.48,
+      "high": 14710838.78
+     },
+     "break_even_discount": null
+    },
+    "ndcs": 1,
+    "defaults_status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)"
+   },
+   {
+    "id": "C87",
+    "kind": "savings",
+    "text": "At the nadac benchmark as of 2026-11-18, Idacio (unbranded adalimumab-aacf, Fresenius Kabi USA) costs $22,696 per patient-year against $87,562 for Humira: a saving of $64,866 per patient-year before contract discounts; 100 patients, all scenarios: $3,241,094 to $14,323,596 (unvalidated default assumptions)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Idacio (unbranded adalimumab-aacf, Fresenius Kabi USA)",
+    "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-18",
+    "time_sensitive": true,
+    "figures": {
+     "reference_price": 84.1945,
+     "alternative_price": 21.8232,
+     "per_patient_year_at_benchmark": 64866.13,
+     "reference_cost_per_patient_year": 87562.31,
+     "alternative_cost_per_patient_year": 22696.18,
+     "per_patient_year_by_discount": [
+      {
+       "discount": 0.0,
+       "savings": 64866.13
+      },
+      {
+       "discount": 0.1,
+       "savings": 67135.75
+      },
+      {
+       "discount": 0.2,
+       "savings": 69405.37
+      },
+      {
+       "discount": 0.3,
+       "savings": 71674.99
+      }
+     ],
+     "range": {
+      "low": 3241094.18,
+      "high": 14323596.3
+     },
+     "break_even_discount": null
+    },
+    "ndcs": 1,
+    "defaults_status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)"
+   },
+   {
+    "id": "C88",
+    "kind": "savings",
+    "text": "At the nadac benchmark as of 2026-11-18, Simlandi costs $12,962 per patient-year against $87,562 for Humira: a saving of $74,600 per patient-year before contract discounts; 100 patients, all scenarios: $3,727,794 to $14,969,429 (unvalidated default assumptions)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-18",
+    "time_sensitive": true,
+    "figures": {
+     "reference_price": 84.1945,
+     "alternative_price": 12.4636,
+     "per_patient_year_at_benchmark": 74600.12,
+     "reference_cost_per_patient_year": 87562.31,
+     "alternative_cost_per_patient_year": 12962.19,
+     "per_patient_year_by_discount": [
+      {
+       "discount": 0.0,
+       "savings": 74600.12
+      },
+      {
+       "discount": 0.1,
+       "savings": 75896.34
+      },
+      {
+       "discount": 0.2,
+       "savings": 77192.56
+      },
+      {
+       "discount": 0.3,
+       "savings": 78488.78
+      }
+     ],
+     "range": {
+      "low": 3727793.63,
+      "high": 14969428.58
+     },
+     "break_even_discount": null
+    },
+    "ndcs": 3,
+    "defaults_status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)"
+   },
+   {
+    "id": "C89",
+    "kind": "savings",
+    "text": "At the nadac benchmark as of 2026-11-18, Yuflyma costs $23,513 per patient-year against $87,562 for Humira: a saving of $64,049 per patient-year before contract discounts; 100 patients, all scenarios: $3,190,025 to $14,284,967 (unvalidated default assumptions)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Yuflyma",
+    "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-18",
+    "time_sensitive": true,
+    "figures": {
+     "reference_price": 84.1945,
+     "alternative_price": 22.6091,
+     "per_patient_year_at_benchmark": 64048.86,
+     "reference_cost_per_patient_year": 87562.31,
+     "alternative_cost_per_patient_year": 23513.46,
+     "per_patient_year_by_discount": [
+      {
+       "discount": 0.0,
+       "savings": 64048.86
+      },
+      {
+       "discount": 0.1,
+       "savings": 66400.2
+      },
+      {
+       "discount": 0.2,
+       "savings": 68751.55
+      },
+      {
+       "discount": 0.3,
+       "savings": 71102.89
+      }
+     ],
+     "range": {
+      "low": 3190024.98,
+      "high": 14284966.81
+     },
+     "break_even_discount": null
+    },
+    "ndcs": 2,
+    "defaults_status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)"
+   },
+   {
+    "id": "C90",
+    "kind": "savings",
+    "text": "At the nadac benchmark as of 2026-11-18, Yuflyma (unbranded adalimumab, CELLTRION USA) costs $12,774 per patient-year against $87,562 for Humira: a saving of $74,788 per patient-year before contract discounts; 100 patients, all scenarios: $3,727,326 to $14,952,321 (unvalidated default assumptions)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Yuflyma (unbranded adalimumab, CELLTRION USA)",
+    "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-18",
+    "time_sensitive": true,
+    "figures": {
+     "reference_price": 84.1945,
+     "alternative_price": 12.283,
+     "per_patient_year_at_benchmark": 74787.95,
+     "reference_cost_per_patient_year": 87562.31,
+     "alternative_cost_per_patient_year": 12774.36,
+     "per_patient_year_by_discount": [
+      {
+       "discount": 0.0,
+       "savings": 74787.95
+      },
+      {
+       "discount": 0.1,
+       "savings": 76065.39
+      },
+      {
+       "discount": 0.2,
+       "savings": 77342.82
+      },
+      {
+       "discount": 0.3,
+       "savings": 78620.26
+      }
+     ],
+     "range": {
+      "low": 3727326.19,
+      "high": 14952321.31
+     },
+     "break_even_discount": null
+    },
+    "ndcs": 3,
+    "defaults_status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)"
+   },
+   {
+    "id": "C91",
+    "kind": "savings",
+    "text": "At the nadac benchmark as of 2026-11-18, Yusimry costs $12,541 per patient-year against $87,562 for Humira: a saving of $75,021 per patient-year before contract discounts; 100 patients, all scenarios: $3,748,840 to $14,963,357 (unvalidated default assumptions)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Yusimry",
+    "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-18",
+    "time_sensitive": true,
+    "figures": {
+     "reference_price": 84.1945,
+     "alternative_price": 12.0589,
+     "per_patient_year_at_benchmark": 75021.06,
+     "reference_cost_per_patient_year": 87562.31,
+     "alternative_cost_per_patient_year": 12541.26,
+     "per_patient_year_by_discount": [
+      {
+       "discount": 0.0,
+       "savings": 75021.06
+      },
+      {
+       "discount": 0.1,
+       "savings": 76275.18
+      },
+      {
+       "discount": 0.2,
+       "savings": 77529.31
+      },
+      {
+       "discount": 0.3,
+       "savings": 78783.43
+      }
+     ],
+     "range": {
+      "low": 3748840.38,
+      "high": 14963356.51
+     },
+     "break_even_discount": null
+    },
+    "ndcs": 1,
+    "defaults_status": "unvalidated: author accepted these as working defaults on 2026-11-20; to be added to or validated by a pharmacist (deferred enhancement D13)"
+   },
+   {
+    "id": "C92",
+    "kind": "entry_timing",
+    "text": "10 of 10 active biosimilars are currently listed in the FDA NDC Directory (earliest listing date 2023-01-31, Amjevita).",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Humira",
+    "source": "purple_book, fda_ndc_directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "caveats": [
+     "Biosimilar patent expiry dates are not in the loaded data (the Purple Book only says whether a patent list was provided); patent litigation and settlements often set the real launch date.",
+     "Licensure is not launch: a licensed biosimilar may not be on the market yet.",
+     "\"Listed since\" is the start-marketing date in the FDA NDC Directory, not a launch date: labelers can list a product at approval before launch, and a relabeled product shows its newer date.",
+     "The reference product sponsor provided a BPCIA patent list (Purple Book); its patents are not dated in the data.",
+     "Reference exclusivity was computed from the first licensure date; the Purple Book gives no date."
+    ]
+   },
+   {
+    "id": "C93",
+    "kind": "availability",
+    "text": "Amjevita is listed in the FDA NDC Directory (listing since 2023-01-31; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Amjevita",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2023-01-31"
+   },
+   {
+    "id": "C94",
+    "kind": "availability",
+    "text": "Yuflyma is listed in the FDA NDC Directory (listing since 2023-05-23; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Yuflyma",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2023-05-23"
+   },
+   {
+    "id": "C95",
+    "kind": "availability",
+    "text": "Cyltezo is listed in the FDA NDC Directory (listing since 2023-07-01; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2023-07-01"
+   },
+   {
+    "id": "C96",
+    "kind": "availability",
+    "text": "Hadlima is listed in the FDA NDC Directory (listing since 2023-07-01; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2023-07-01"
+   },
+   {
+    "id": "C97",
+    "kind": "availability",
+    "text": "Hyrimoz is listed in the FDA NDC Directory (listing since 2023-07-01; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2023-07-01"
+   },
+   {
+    "id": "C98",
+    "kind": "availability",
+    "text": "Idacio is listed in the FDA NDC Directory (listing since 2023-07-01; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Idacio",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2023-07-01"
+   },
+   {
+    "id": "C99",
+    "kind": "availability",
+    "text": "Yusimry is listed in the FDA NDC Directory (listing since 2023-07-01; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Yusimry",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2023-07-01"
+   },
+   {
+    "id": "C100",
+    "kind": "availability",
+    "text": "Abrilada is listed in the FDA NDC Directory (listing since 2023-12-14; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Abrilada",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2023-12-14"
+   },
+   {
+    "id": "C101",
+    "kind": "availability",
+    "text": "Hulio is listed in the FDA NDC Directory (listing since 2024-04-15; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hulio",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2024-04-15"
+   },
+   {
+    "id": "C102",
+    "kind": "availability",
+    "text": "Simlandi is listed in the FDA NDC Directory (listing since 2024-05-20; a listing date is not a launch date)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "FDA NDC Directory",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "listed_since": "2024-05-20"
+   },
+   {
+    "id": "C103",
+    "kind": "state_rule",
+    "text": "CA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026 (Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545))",
+    "status": "AUTHOR_APPROVED",
+    "citable": true,
+    "subject": "CA",
+    "source": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "rule": {
+     "state": "CA",
+     "substitution": "permitted",
+     "prescriber_can_block": true,
+     "patient_can_refuse": null,
+     "prescriber_notice": "Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026",
+     "notice_days": 5,
+     "citation": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+     "as_of": "2026-11-20"
+    },
+    "applies_to": "interchangeable_biologic"
+   },
+   {
+    "id": "C104",
+    "kind": "state_rule",
+    "text": "FL: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: None in the current text found (Fla. Stat. \u00a7 465.0252 (ch. 2013-102))",
+    "status": "AUTHOR_APPROVED",
+    "citable": true,
+    "subject": "FL",
+    "source": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "rule": {
+     "state": "FL",
+     "substitution": "permitted",
+     "prescriber_can_block": true,
+     "patient_can_refuse": true,
+     "prescriber_notice": "None in the current text found",
+     "notice_days": null,
+     "citation": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+     "as_of": "2026-11-20"
+    },
+    "applies_to": "interchangeable_biologic"
+   },
+   {
+    "id": "C105",
+    "kind": "state_rule",
+    "text": "NY: substitution of interchangeable_biologic is mandatory; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026 (N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19))",
+    "status": "AUTHOR_APPROVED",
+    "citable": true,
+    "subject": "NY",
+    "source": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "rule": {
+     "state": "NY",
+     "substitution": "mandatory",
+     "prescriber_can_block": true,
+     "patient_can_refuse": null,
+     "prescriber_notice": "Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026",
+     "notice_days": 5,
+     "citation": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+     "as_of": "2026-11-20"
+    },
+    "applies_to": "interchangeable_biologic"
+   },
+   {
+    "id": "C106",
+    "kind": "state_rule",
+    "text": "PA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026 (35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18))",
+    "status": "AUTHOR_APPROVED",
+    "citable": true,
+    "subject": "PA",
+    "source": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "rule": {
+     "state": "PA",
+     "substitution": "permitted",
+     "prescriber_can_block": true,
+     "patient_can_refuse": true,
+     "prescriber_notice": "Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026",
+     "notice_days": 3,
+     "citation": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+     "as_of": "2026-11-20"
+    },
+    "applies_to": "interchangeable_biologic"
+   },
+   {
+    "id": "C107",
+    "kind": "state_rule",
+    "text": "TX: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026 (Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019))",
+    "status": "AUTHOR_APPROVED",
+    "citable": true,
+    "subject": "TX",
+    "source": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+    "source_url": null,
+    "quote": null,
+    "as_of": "2026-11-20",
+    "time_sensitive": true,
+    "rule": {
+     "state": "TX",
+     "substitution": "permitted",
+     "prescriber_can_block": true,
+     "patient_can_refuse": true,
+     "prescriber_notice": "No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026",
+     "notice_days": 3,
+     "citation": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+     "as_of": "2026-11-20"
+    },
+    "applies_to": "interchangeable_biologic"
+   },
+   {
+    "id": "C108",
+    "kind": "label_fact",
+    "text": "Humira label (dosage_and_administration): NOTE: Instruct patients sensitive to latex not to handle the needle cover of the HUMIRA 40 mg/0.8 mL Pen and 40 mg/0.8 mL prefilled syringe because it may contain natural rubber latex [see How Supplied/Storage and Handling ( 16 ) ] .",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Humira",
+    "source": "FDA label BLA125057",
+    "source_url": null,
+    "quote": "NOTE: Instruct patients sensitive to latex not to handle the needle cover of the HUMIRA 40 mg/0.8 mL Pen and 40 mg/0.8 mL prefilled syringe because it may contain natural rubber latex [see How Supplied/Storage and Handling ( 16 ) ] .",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "MENTIONED",
+    "product_signal": "MIXED"
+   },
+   {
+    "id": "C109",
+    "kind": "label_fact",
+    "text": "Humira label (how_supplied): The black needle cover is not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Humira",
+    "source": "FDA label BLA125057",
+    "source_url": null,
+    "quote": "The black needle cover is not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "MIXED"
+   },
+   {
+    "id": "C110",
+    "kind": "label_fact",
+    "text": "Humira label (how_supplied): The needle cover may contain natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Humira",
+    "source": "FDA label BLA125057",
+    "source_url": null,
+    "quote": "The needle cover may contain natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "MENTIONED",
+    "product_signal": "MIXED"
+   },
+   {
+    "id": "C111",
+    "kind": "label_fact",
+    "text": "Humira label (dosage_and_administration): NOTE: Instruct patients sensitive to latex not to handle the needle cover of the HUMIRA 40 mg/0.8 mL Pen and 40 mg/0.8 mL, 20 mg/0.4 mL and 10 mg/0.2 mL prefilled syringe because it may contain natural rubber latex [see How Supplied/Storage and Handling ( 16 ) ] .",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Humira",
+    "source": "FDA label BLA125057",
+    "source_url": null,
+    "quote": "NOTE: Instruct patients sensitive to latex not to handle the needle cover of the HUMIRA 40 mg/0.8 mL Pen and 40 mg/0.8 mL, 20 mg/0.4 mL and 10 mg/0.2 mL prefilled syringe because it may contain natural rubber latex [see How Supplied/Storage and Handling ( 16 ) ] .",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "MENTIONED",
+    "product_signal": "MIXED"
+   },
+   {
+    "id": "C112",
+    "kind": "label_fact",
+    "text": "Humira label (description): Each 0.8 mL of HUMIRA contains adalimumab (80 mg), mannitol (33.6 mg), polysorbate 80 (0.8 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Humira",
+    "source": "FDA label BLA125057",
+    "source_url": null,
+    "quote": "Each 0.8 mL of HUMIRA contains adalimumab (80 mg), mannitol (33.6 mg), polysorbate 80 (0.8 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C113",
+    "kind": "label_fact",
+    "text": "Humira label (description): Each 0.4 mL of HUMIRA contains adalimumab (40 mg), mannitol (16.8 mg), polysorbate 80 (0.4 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Humira",
+    "source": "FDA label BLA125057",
+    "source_url": null,
+    "quote": "Each 0.4 mL of HUMIRA contains adalimumab (40 mg), mannitol (16.8 mg), polysorbate 80 (0.4 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C114",
+    "kind": "label_fact",
+    "text": "Humira label (description): monohydrate (1.04 mg), dibasic sodium phosphate dihydrate (1.22 mg), mannitol (9.6 mg), monobasic sodium phosphate dihydrate (0.69 mg), polysorbate 80 (0.8 mg), sodium chloride (4.93 mg), sodium citrate (0.24 mg) and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Humira",
+    "source": "FDA label BLA125057",
+    "source_url": null,
+    "quote": "monohydrate (1.04 mg), dibasic sodium phosphate dihydrate (1.22 mg), mannitol (9.6 mg), monobasic sodium phosphate dihydrate (0.69 mg), polysorbate 80 (0.8 mg), sodium chloride (4.93 mg), sodium citrate (0.24 mg) and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C115",
+    "kind": "label_fact",
+    "text": "Humira label (description): Each 0.2 mL of HUMIRA contains adalimumab (20 mg), mannitol (8.4 mg), polysorbate 80 (0.2 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Humira",
+    "source": "FDA label BLA125057",
+    "source_url": null,
+    "quote": "Each 0.2 mL of HUMIRA contains adalimumab (20 mg), mannitol (8.4 mg), polysorbate 80 (0.2 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C116",
+    "kind": "label_fact",
+    "text": "Humira label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Humira",
+    "source": "FDA label BLA125057",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C117",
+    "kind": "label_fact",
+    "text": "Humira label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Humira",
+    "source": "FDA label BLA125057",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C118",
+    "kind": "label_fact",
+    "text": "Abrilada label (how_supplied): The ABRILADA prefilled syringe and prefilled pen are not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Abrilada",
+    "source": "FDA label BLA761118",
+    "source_url": null,
+    "quote": "The ABRILADA prefilled syringe and prefilled pen are not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C119",
+    "kind": "label_fact",
+    "text": "Abrilada label (how_supplied): The vial stopper is not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Abrilada",
+    "source": "FDA label BLA761118",
+    "source_url": null,
+    "quote": "The vial stopper is not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C120",
+    "kind": "label_fact",
+    "text": "Abrilada label (description): Each 0.8 mL of ABRILADA contains adalimumab-afzb (40 mg), edetate disodium dihydrate (0.04 mg), L-histidine (0.63mg), L-histidine hydrochloride monohydrate (2.51 mg), L-methionine (0.16 mg), polysorbate 80 (0.16 mg), sucrose (68 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Abrilada",
+    "source": "FDA label BLA761118",
+    "source_url": null,
+    "quote": "Each 0.8 mL of ABRILADA contains adalimumab-afzb (40 mg), edetate disodium dihydrate (0.04 mg), L-histidine (0.63mg), L-histidine hydrochloride monohydrate (2.51 mg), L-methionine (0.16 mg), polysorbate 80 (0.16 mg), sucrose (68 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C121",
+    "kind": "label_fact",
+    "text": "Abrilada label (description): Each 0.4 mL of ABRILADA contains adalimumab-afzb (20 mg), edetate disodium dihydrate (0.02 mg), L-histidine (0.314 mg), L-histidine hydrochloride monohydrate (1.253 mg), L-methionine (0.08 mg), polysorbate 80 (0.08 mg), sucrose (34 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Abrilada",
+    "source": "FDA label BLA761118",
+    "source_url": null,
+    "quote": "Each 0.4 mL of ABRILADA contains adalimumab-afzb (20 mg), edetate disodium dihydrate (0.02 mg), L-histidine (0.314 mg), L-histidine hydrochloride monohydrate (1.253 mg), L-methionine (0.08 mg), polysorbate 80 (0.08 mg), sucrose (34 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C122",
+    "kind": "label_fact",
+    "text": "Abrilada label (description): Each 0.2 mL of ABRILADA contains adalimumab-afzb (10 mg), edetate disodium dihydrate (0.01 mg), L-histidine (0.157 mg), L-histidine hydrochloride monohydrate (0.626 mg), L-methionine (0.04 mg), polysorbate 80 (0.04 mg), sucrose (17 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Abrilada",
+    "source": "FDA label BLA761118",
+    "source_url": null,
+    "quote": "Each 0.2 mL of ABRILADA contains adalimumab-afzb (10 mg), edetate disodium dihydrate (0.01 mg), L-histidine (0.157 mg), L-histidine hydrochloride monohydrate (0.626 mg), L-methionine (0.04 mg), polysorbate 80 (0.04 mg), sucrose (17 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C123",
+    "kind": "label_fact",
+    "text": "Abrilada label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Abrilada",
+    "source": "FDA label BLA761118",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C124",
+    "kind": "label_fact",
+    "text": "Abrilada label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Abrilada",
+    "source": "FDA label BLA761118",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C125",
+    "kind": "label_fact",
+    "text": "Amjevita label (how_supplied): The AMJEVITA prefilled syringe and prefilled SureClick autoinjector are not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Amjevita",
+    "source": "FDA label BLA761024",
+    "source_url": null,
+    "quote": "The AMJEVITA prefilled syringe and prefilled SureClick autoinjector are not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C126",
+    "kind": "label_fact",
+    "text": "Amjevita label (description): Each 0.8 mL of AMJEVITA is formulated with L-lactic acid (1.7 mg), polysorbate 80 (0.8 mg), sodium hydroxide for pH adjustment, sucrose (67 mg), and Water for Injection, USP, pH 5.2.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Amjevita",
+    "source": "FDA label BLA761024",
+    "source_url": null,
+    "quote": "Each 0.8 mL of AMJEVITA is formulated with L-lactic acid (1.7 mg), polysorbate 80 (0.8 mg), sodium hydroxide for pH adjustment, sucrose (67 mg), and Water for Injection, USP, pH 5.2.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C127",
+    "kind": "label_fact",
+    "text": "Amjevita label (description): Each 0.8 mL of AMJEVITA is formulated with glacial acetic acid (0.48 mg), polysorbate 80 (0.8 mg), sodium hydroxide for pH adjustment, sucrose (72 mg), and Water for Injection, USP, pH 5.2.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Amjevita",
+    "source": "FDA label BLA761024",
+    "source_url": null,
+    "quote": "Each 0.8 mL of AMJEVITA is formulated with glacial acetic acid (0.48 mg), polysorbate 80 (0.8 mg), sodium hydroxide for pH adjustment, sucrose (72 mg), and Water for Injection, USP, pH 5.2.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C128",
+    "kind": "label_fact",
+    "text": "Amjevita label (description): Each 0.4 mL of AMJEVITA is formulated with L-lactic acid (0.9 mg), polysorbate 80 (0.4 mg), sodium hydroxide for pH adjustment, sucrose (34 mg), and Water for Injection, USP, pH 5.2.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Amjevita",
+    "source": "FDA label BLA761024",
+    "source_url": null,
+    "quote": "Each 0.4 mL of AMJEVITA is formulated with L-lactic acid (0.9 mg), polysorbate 80 (0.4 mg), sodium hydroxide for pH adjustment, sucrose (34 mg), and Water for Injection, USP, pH 5.2.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C129",
+    "kind": "label_fact",
+    "text": "Amjevita label (description): Each 0.4 mL of AMJEVITA is formulated with glacial acetic acid (0.24 mg), polysorbate 80 (0.4 mg), sodium hydroxide for pH adjustment, sucrose (36 mg), and Water for Injection, USP, pH 5.2.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Amjevita",
+    "source": "FDA label BLA761024",
+    "source_url": null,
+    "quote": "Each 0.4 mL of AMJEVITA is formulated with glacial acetic acid (0.24 mg), polysorbate 80 (0.4 mg), sodium hydroxide for pH adjustment, sucrose (36 mg), and Water for Injection, USP, pH 5.2.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C130",
+    "kind": "label_fact",
+    "text": "Amjevita label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Amjevita",
+    "source": "FDA label BLA761024",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C131",
+    "kind": "label_fact",
+    "text": "Amjevita label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Amjevita",
+    "source": "FDA label BLA761024",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C132",
+    "kind": "label_fact",
+    "text": "Cyltezo label (dosage_and_administration): NOTE: Instruct patients sensitive to latex not to handle the needle cap of the CYLTEZO 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0.4 mL, and 10 mg/0.2 mL prefilled syringe because they contain natural rubber latex [see How Supplied/Storage and Handling (16) ] .",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "FDA label BLA761058",
+    "source_url": null,
+    "quote": "NOTE: Instruct patients sensitive to latex not to handle the needle cap of the CYLTEZO 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0.4 mL, and 10 mg/0.2 mL prefilled syringe because they contain natural rubber latex [see How Supplied/Storage and Handling (16) ] .",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C133",
+    "kind": "label_fact",
+    "text": "Cyltezo label (how_supplied): The needle cap contains natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "FDA label BLA761058",
+    "source_url": null,
+    "quote": "The needle cap contains natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C134",
+    "kind": "label_fact",
+    "text": "Cyltezo label (dosage_and_administration): NOTE: Instruct patients sensitive to latex not to handle the needle cap of the Adalimumab-adbm 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0.4 mL, and 10 mg/0.2 mL prefilled syringe because they contain natural rubber latex [see How Supplied/Storage and Handling (16) ] .",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "FDA label BLA761058",
+    "source_url": null,
+    "quote": "NOTE: Instruct patients sensitive to latex not to handle the needle cap of the Adalimumab-adbm 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0.4 mL, and 10 mg/0.2 mL prefilled syringe because they contain natural rubber latex [see How Supplied/Storage and Handling (16) ] .",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C135",
+    "kind": "label_fact",
+    "text": "Cyltezo label (description): Each 0.4 mL of CYLTEZO contains adalimumab-adbm (40 mg), glacial acetic acid (0.03 mg), polysorbate 80 (0.2 mg), sodium acetate trihydrate (0.47 mg), trehalose dihydrate (30.3 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "FDA label BLA761058",
+    "source_url": null,
+    "quote": "Each 0.4 mL of CYLTEZO contains adalimumab-adbm (40 mg), glacial acetic acid (0.03 mg), polysorbate 80 (0.2 mg), sodium acetate trihydrate (0.47 mg), trehalose dihydrate (30.3 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C136",
+    "kind": "label_fact",
+    "text": "Cyltezo label (description): Each 0.8 mL of CYLTEZO contains adalimumab-adbm (40 mg), glacial acetic acid (0.13 mg), polysorbate 80 (0.8 mg), sodium acetate trihydrate (2.4 mg), trehalose dihydrate (65.0 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "FDA label BLA761058",
+    "source_url": null,
+    "quote": "Each 0.8 mL of CYLTEZO contains adalimumab-adbm (40 mg), glacial acetic acid (0.13 mg), polysorbate 80 (0.8 mg), sodium acetate trihydrate (2.4 mg), trehalose dihydrate (65.0 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C137",
+    "kind": "label_fact",
+    "text": "Cyltezo label (description): Each 0.4 mL of CYLTEZO contains adalimumab-adbm (20 mg), glacial acetic acid (0.06 mg), polysorbate 80 (0.4 mg), sodium acetate trihydrate (1.21 mg), trehalose dihydrate (32.5 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "FDA label BLA761058",
+    "source_url": null,
+    "quote": "Each 0.4 mL of CYLTEZO contains adalimumab-adbm (20 mg), glacial acetic acid (0.06 mg), polysorbate 80 (0.4 mg), sodium acetate trihydrate (1.21 mg), trehalose dihydrate (32.5 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C138",
+    "kind": "label_fact",
+    "text": "Cyltezo label (description): Each 0.2 mL of CYLTEZO contains adalimumab-adbm (10 mg), glacial acetic acid (0.03 mg), polysorbate 80 (0.2 mg), sodium acetate trihydrate (0.61 mg), trehalose dihydrate (16.3 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "FDA label BLA761058",
+    "source_url": null,
+    "quote": "Each 0.2 mL of CYLTEZO contains adalimumab-adbm (10 mg), glacial acetic acid (0.03 mg), polysorbate 80 (0.2 mg), sodium acetate trihydrate (0.61 mg), trehalose dihydrate (16.3 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C139",
+    "kind": "label_fact",
+    "text": "Cyltezo label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "FDA label BLA761058",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C140",
+    "kind": "label_fact",
+    "text": "Cyltezo label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "FDA label BLA761058",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C141",
+    "kind": "label_fact",
+    "text": "Hadlima label does not mention latex: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "FDA label BLA761059",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C142",
+    "kind": "label_fact",
+    "text": "Hadlima label does not mention polysorbate 80: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "FDA label BLA761059",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C143",
+    "kind": "label_fact",
+    "text": "Hadlima label (description): Each 0.8 mL of HADLIMA contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L\u2011histidine (0.96 mg), L\u2011histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "FDA label BLA761059",
+    "source_url": null,
+    "quote": "Each 0.8 mL of HADLIMA contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L\u2011histidine (0.96 mg), L\u2011histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C144",
+    "kind": "label_fact",
+    "text": "Hadlima label (description): HADLIMA contains adalimumab-bwwd (40 mg), L\u2011histidine (0.376 mg), L\u2011histidine hydrochloride monohydrate (4.436 mg), mannitol (12.00 mg), polysorbate 20 (0.32 mg), sodium phosphate dibasic heptahydrate (0.008 mg), sodium phosphate monobasic monohydrate (0.14 mg), sodium succinate dibasic",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "FDA label BLA761059",
+    "source_url": null,
+    "quote": "HADLIMA contains adalimumab-bwwd (40 mg), L\u2011histidine (0.376 mg), L\u2011histidine hydrochloride monohydrate (4.436 mg), mannitol (12.00 mg), polysorbate 20 (0.32 mg), sodium phosphate dibasic heptahydrate (0.008 mg), sodium phosphate monobasic monohydrate (0.14 mg), sodium succinate dibasic",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C145",
+    "kind": "label_fact",
+    "text": "Hadlima label (description): Each 0.8 mL of Adalimumab-bwwd contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L\u2011histidine (0.96 mg), L\u2011histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "FDA label BLA761059",
+    "source_url": null,
+    "quote": "Each 0.8 mL of Adalimumab-bwwd contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L\u2011histidine (0.96 mg), L\u2011histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C146",
+    "kind": "label_fact",
+    "text": "Hadlima label (description): contains adalimumab-bwwd (40 mg), L\u2011histidine (0.376 mg), L\u2011histidine hydrochloride monohydrate (4.436 mg), mannitol (12.00 mg), polysorbate 20 (0.32 mg), sodium phosphate dibasic heptahydrate (0.008 mg), sodium phosphate monobasic monohydrate (0.14 mg), sodium succinate dibasic",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "FDA label BLA761059",
+    "source_url": null,
+    "quote": "contains adalimumab-bwwd (40 mg), L\u2011histidine (0.376 mg), L\u2011histidine hydrochloride monohydrate (4.436 mg), mannitol (12.00 mg), polysorbate 20 (0.32 mg), sodium phosphate dibasic heptahydrate (0.008 mg), sodium phosphate monobasic monohydrate (0.14 mg), sodium succinate dibasic",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C147",
+    "kind": "label_fact",
+    "text": "Hadlima label (description): Each 0.8 mL of HADLIMA contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L\u2011histidine (0.96 mg), L\u2011histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "FDA label BLA761059",
+    "source_url": null,
+    "quote": "Each 0.8 mL of HADLIMA contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L\u2011histidine (0.96 mg), L\u2011histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C148",
+    "kind": "label_fact",
+    "text": "Hadlima label (description): Each 0.8 mL of Adalimumab-bwwd contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L\u2011histidine (0.96 mg), L\u2011histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "FDA label BLA761059",
+    "source_url": null,
+    "quote": "Each 0.8 mL of Adalimumab-bwwd contains adalimumab-bwwd (40 mg), citric acid monohydrate (0.544 mg), L\u2011histidine (0.96 mg), L\u2011histidine hydrochloride monohydrate (8.64 mg), polysorbate 20 (0.64 mg), sodium citrate dihydrate (1.6 mg), sorbitol (20 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C149",
+    "kind": "label_fact",
+    "text": "Hulio label does not mention latex: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hulio",
+    "source": "FDA label BLA761154",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C150",
+    "kind": "label_fact",
+    "text": "Hulio label (description): Each 0.8 mL of Adalimumab-fkjp contains adalimumab-fkjp (40 mg), methionine (0.60 mg), monosodium glutamate (1.50 mg), polysorbate 80 (0.80 mg), sorbitol (38.2 mg) and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hulio",
+    "source": "FDA label BLA761154",
+    "source_url": null,
+    "quote": "Each 0.8 mL of Adalimumab-fkjp contains adalimumab-fkjp (40 mg), methionine (0.60 mg), monosodium glutamate (1.50 mg), polysorbate 80 (0.80 mg), sorbitol (38.2 mg) and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C151",
+    "kind": "label_fact",
+    "text": "Hulio label (description): Each 0.4 mL of Adalimumab-fkjp contains adalimumab-fkjp (20 mg), methionine (0.30 mg), monosodium glutamate (0.75 mg), polysorbate 80 (0.40 mg), sorbitol (19.1 mg) and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hulio",
+    "source": "FDA label BLA761154",
+    "source_url": null,
+    "quote": "Each 0.4 mL of Adalimumab-fkjp contains adalimumab-fkjp (20 mg), methionine (0.30 mg), monosodium glutamate (0.75 mg), polysorbate 80 (0.40 mg), sorbitol (19.1 mg) and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C152",
+    "kind": "label_fact",
+    "text": "Hulio label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hulio",
+    "source": "FDA label BLA761154",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C153",
+    "kind": "label_fact",
+    "text": "Hulio label (description): Each 0.8 mL of Adalimumab-fkjp contains adalimumab-fkjp (40 mg), methionine (0.60 mg), monosodium glutamate (1.50 mg), polysorbate 80 (0.80 mg), sorbitol (38.2 mg) and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hulio",
+    "source": "FDA label BLA761154",
+    "source_url": null,
+    "quote": "Each 0.8 mL of Adalimumab-fkjp contains adalimumab-fkjp (40 mg), methionine (0.60 mg), monosodium glutamate (1.50 mg), polysorbate 80 (0.80 mg), sorbitol (38.2 mg) and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C154",
+    "kind": "label_fact",
+    "text": "Hulio label (description): Each 0.4 mL of Adalimumab-fkjp contains adalimumab-fkjp (20 mg), methionine (0.30 mg), monosodium glutamate (0.75 mg), polysorbate 80 (0.40 mg), sorbitol (19.1 mg) and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hulio",
+    "source": "FDA label BLA761154",
+    "source_url": null,
+    "quote": "Each 0.4 mL of Adalimumab-fkjp contains adalimumab-fkjp (20 mg), methionine (0.30 mg), monosodium glutamate (0.75 mg), polysorbate 80 (0.40 mg), sorbitol (19.1 mg) and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C155",
+    "kind": "label_fact",
+    "text": "Hyrimoz label (how_supplied): prefilled syringe with a fixed 29 gauge, \u00bd inch needle Carton of 2 NDC 61314-509-64 Prefilled syringes and injection devices are not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "FDA label BLA761071",
+    "source_url": null,
+    "quote": "prefilled syringe with a fixed 29 gauge, \u00bd inch needle Carton of 2 NDC 61314-509-64 Prefilled syringes and injection devices are not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C156",
+    "kind": "label_fact",
+    "text": "Hyrimoz label (how_supplied): prefilled syringe with a fixed 29 gauge, \u00bd inch needle Carton of 2 NDC 61314-391-64 Prefilled syringes and injection devices are not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "FDA label BLA761071",
+    "source_url": null,
+    "quote": "prefilled syringe with a fixed 29 gauge, \u00bd inch needle Carton of 2 NDC 61314-391-64 Prefilled syringes and injection devices are not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C157",
+    "kind": "label_fact",
+    "text": "Hyrimoz label (how_supplied): prefilled syringe with a fixed 29 gauge, \u00bd inch needle Carton of 2 NDC 83457-110-01 Prefilled syringes and injection devices are not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "FDA label BLA761071",
+    "source_url": null,
+    "quote": "prefilled syringe with a fixed 29 gauge, \u00bd inch needle Carton of 2 NDC 83457-110-01 Prefilled syringes and injection devices are not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C158",
+    "kind": "label_fact",
+    "text": "Hyrimoz label (description): Each 0.8 mL of HYRIMOZ contains adalimumab-adaz (80 mg), adipic acid (1.75 mg), mannitol (33.6 mg), polysorbate 80 (0.32 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "FDA label BLA761071",
+    "source_url": null,
+    "quote": "Each 0.8 mL of HYRIMOZ contains adalimumab-adaz (80 mg), adipic acid (1.75 mg), mannitol (33.6 mg), polysorbate 80 (0.32 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C159",
+    "kind": "label_fact",
+    "text": "Hyrimoz label (description): Each 0.4 mL of HYRIMOZ contains adalimumab-adaz (40 mg), adipic acid (0.88 mg), mannitol (16.8 mg), polysorbate 80 (0.16 mg) and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "FDA label BLA761071",
+    "source_url": null,
+    "quote": "Each 0.4 mL of HYRIMOZ contains adalimumab-adaz (40 mg), adipic acid (0.88 mg), mannitol (16.8 mg), polysorbate 80 (0.16 mg) and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C160",
+    "kind": "label_fact",
+    "text": "Hyrimoz label (description): Each 0.8 mL of HYRIMOZ contains adalimumab-adaz (40 mg), adipic acid (2.69 mg), citric acid monohydrate (0.206 mg), mannitol (9.6 mg), polysorbate 80 (0.8 mg), sodium chloride (4.93 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "FDA label BLA761071",
+    "source_url": null,
+    "quote": "Each 0.8 mL of HYRIMOZ contains adalimumab-adaz (40 mg), adipic acid (2.69 mg), citric acid monohydrate (0.206 mg), mannitol (9.6 mg), polysorbate 80 (0.8 mg), sodium chloride (4.93 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C161",
+    "kind": "label_fact",
+    "text": "Hyrimoz label (description): Each 0.4 mL of HYRIMOZ contains adalimumab-adaz (20 mg), adipic acid (1.34 mg), citric acid monohydrate (0.103 mg), mannitol (4.8 mg), polysorbate 80 (0.4 mg), sodium chloride (2.46 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "FDA label BLA761071",
+    "source_url": null,
+    "quote": "Each 0.4 mL of HYRIMOZ contains adalimumab-adaz (20 mg), adipic acid (1.34 mg), citric acid monohydrate (0.103 mg), mannitol (4.8 mg), polysorbate 80 (0.4 mg), sodium chloride (2.46 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C162",
+    "kind": "label_fact",
+    "text": "Hyrimoz label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "FDA label BLA761071",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C163",
+    "kind": "label_fact",
+    "text": "Hyrimoz label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "FDA label BLA761071",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C164",
+    "kind": "label_fact",
+    "text": "Idacio label (dosage_and_administration): The IDACIO syringe plunger stopper and needle cover are not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Idacio",
+    "source": "FDA label BLA761255",
+    "source_url": null,
+    "quote": "The IDACIO syringe plunger stopper and needle cover are not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C165",
+    "kind": "label_fact",
+    "text": "Idacio label (dosage_and_administration): The IDACIO vial and syringe stopper are not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Idacio",
+    "source": "FDA label BLA761255",
+    "source_url": null,
+    "quote": "The IDACIO vial and syringe stopper are not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C166",
+    "kind": "label_fact",
+    "text": "Idacio label (how_supplied): The syringe plunger stopper and needle cover are not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Idacio",
+    "source": "FDA label BLA761255",
+    "source_url": null,
+    "quote": "The syringe plunger stopper and needle cover are not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C167",
+    "kind": "label_fact",
+    "text": "Idacio label (how_supplied): The vial stopper is not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Idacio",
+    "source": "FDA label BLA761255",
+    "source_url": null,
+    "quote": "The vial stopper is not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C168",
+    "kind": "label_fact",
+    "text": "Idacio label (description): Each 0.8 mL of IDACIO contains adalimumab-aacf (40 mg) and glacial acetic acid (0.5 mg), trehalose (54.8 mg), polysorbate 80 (0.8 mg), sodium chloride (2.3 mg), and Water for Injection.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Idacio",
+    "source": "FDA label BLA761255",
+    "source_url": null,
+    "quote": "Each 0.8 mL of IDACIO contains adalimumab-aacf (40 mg) and glacial acetic acid (0.5 mg), trehalose (54.8 mg), polysorbate 80 (0.8 mg), sodium chloride (2.3 mg), and Water for Injection.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C169",
+    "kind": "label_fact",
+    "text": "Idacio label (description): Each 0.8 mL of Adalimumab-aacf contains adalimumab-aacf (40 mg) and glacial acetic acid (0.5 mg), trehalose (54.8 mg), polysorbate 80 (0.8 mg), sodium chloride (2.3 mg), and Water for Injection.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Idacio",
+    "source": "FDA label BLA761255",
+    "source_url": null,
+    "quote": "Each 0.8 mL of Adalimumab-aacf contains adalimumab-aacf (40 mg) and glacial acetic acid (0.5 mg), trehalose (54.8 mg), polysorbate 80 (0.8 mg), sodium chloride (2.3 mg), and Water for Injection.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C170",
+    "kind": "label_fact",
+    "text": "Idacio label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Idacio",
+    "source": "FDA label BLA761255",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C171",
+    "kind": "label_fact",
+    "text": "Idacio label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Idacio",
+    "source": "FDA label BLA761255",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C172",
+    "kind": "label_fact",
+    "text": "Simlandi label (how_supplied): The SIMLANDI autoinjector is not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "FDA label BLA761299",
+    "source_url": null,
+    "quote": "The SIMLANDI autoinjector is not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C173",
+    "kind": "label_fact",
+    "text": "Simlandi label (how_supplied): The gray needle cover is not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "FDA label BLA761299",
+    "source_url": null,
+    "quote": "The gray needle cover is not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C174",
+    "kind": "label_fact",
+    "text": "Simlandi label (how_supplied): The Adalimumab-ryvk autoinjector is not made with natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "FDA label BLA761299",
+    "source_url": null,
+    "quote": "The Adalimumab-ryvk autoinjector is not made with natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C175",
+    "kind": "label_fact",
+    "text": "Simlandi label (description): Each 0.8 mL of SIMLANDI contains adalimumab-ryvk (80 mg), polysorbate 80 (0.80 mg), sodium chloride (0.47 mg), sucrose (69.83 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "FDA label BLA761299",
+    "source_url": null,
+    "quote": "Each 0.8 mL of SIMLANDI contains adalimumab-ryvk (80 mg), polysorbate 80 (0.80 mg), sodium chloride (0.47 mg), sucrose (69.83 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C176",
+    "kind": "label_fact",
+    "text": "Simlandi label (description): Each 0.4 mL of SIMLANDI contains adalimumab-ryvk (40 mg), polysorbate 80 (0.40 mg), sodium chloride (0.23 mg), sucrose (34.9 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "FDA label BLA761299",
+    "source_url": null,
+    "quote": "Each 0.4 mL of SIMLANDI contains adalimumab-ryvk (40 mg), polysorbate 80 (0.40 mg), sodium chloride (0.23 mg), sucrose (34.9 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C177",
+    "kind": "label_fact",
+    "text": "Simlandi label (description): Each 0.2 mL of SIMLANDI contains adalimumab-ryvk (20 mg), polysorbate 80 (0.20 mg), sodium chloride (0.12 mg), sucrose (17.46 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "FDA label BLA761299",
+    "source_url": null,
+    "quote": "Each 0.2 mL of SIMLANDI contains adalimumab-ryvk (20 mg), polysorbate 80 (0.20 mg), sodium chloride (0.12 mg), sucrose (17.46 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C178",
+    "kind": "label_fact",
+    "text": "Simlandi label (description): Each 0.8 mL of Adalimumab-ryvk contains adalimumab-ryvk (80 mg), polysorbate 80 (0.80 mg), sodium chloride (0.47 mg), sucrose (69.83 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "FDA label BLA761299",
+    "source_url": null,
+    "quote": "Each 0.8 mL of Adalimumab-ryvk contains adalimumab-ryvk (80 mg), polysorbate 80 (0.80 mg), sodium chloride (0.47 mg), sucrose (69.83 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C179",
+    "kind": "label_fact",
+    "text": "Simlandi label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "FDA label BLA761299",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C180",
+    "kind": "label_fact",
+    "text": "Simlandi label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "FDA label BLA761299",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C181",
+    "kind": "label_fact",
+    "text": "Yuflyma label does not mention latex: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Yuflyma",
+    "source": "FDA label BLA761219",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C182",
+    "kind": "label_fact",
+    "text": "Yuflyma label (description): Each 0.8 mL of YUFLYMA contains adalimumab-aaty (80 mg), acetic acid (0.13 mg), glycine (15.02 mg), polysorbate 80 (0.8 mg), sodium acetate (0.48 mg) and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Yuflyma",
+    "source": "FDA label BLA761219",
+    "source_url": null,
+    "quote": "Each 0.8 mL of YUFLYMA contains adalimumab-aaty (80 mg), acetic acid (0.13 mg), glycine (15.02 mg), polysorbate 80 (0.8 mg), sodium acetate (0.48 mg) and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C183",
+    "kind": "label_fact",
+    "text": "Yuflyma label (description): Each 0.4 mL of YUFLYMA contains adalimumab-aaty (40 mg), acetic acid (0.06 mg), glycine (7.51 mg), polysorbate 80 (0.4 mg), sodium acetate (0.24 mg) and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Yuflyma",
+    "source": "FDA label BLA761219",
+    "source_url": null,
+    "quote": "Each 0.4 mL of YUFLYMA contains adalimumab-aaty (40 mg), acetic acid (0.06 mg), glycine (7.51 mg), polysorbate 80 (0.4 mg), sodium acetate (0.24 mg) and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C184",
+    "kind": "label_fact",
+    "text": "Yuflyma label (description): Each 0.2 mL of YUFLYMA contains adalimumab-aaty (20 mg), acetic acid (0.03 mg), glycine (3.75 mg), polysorbate 80 (0.2 mg), sodium acetate (0.12 mg) and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Yuflyma",
+    "source": "FDA label BLA761219",
+    "source_url": null,
+    "quote": "Each 0.2 mL of YUFLYMA contains adalimumab-aaty (20 mg), acetic acid (0.03 mg), glycine (3.75 mg), polysorbate 80 (0.2 mg), sodium acetate (0.12 mg) and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C185",
+    "kind": "label_fact",
+    "text": "Yuflyma label (description): Each 0.1 mL of YUFLYMA contains adalimumab-aaty (10 mg), acetic acid (0.02 mg), glycine (1.88 mg), polysorbate 80 (0.1 mg), sodium acetate (0.06 mg) and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Yuflyma",
+    "source": "FDA label BLA761219",
+    "source_url": null,
+    "quote": "Each 0.1 mL of YUFLYMA contains adalimumab-aaty (10 mg), acetic acid (0.02 mg), glycine (1.88 mg), polysorbate 80 (0.1 mg), sodium acetate (0.06 mg) and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C186",
+    "kind": "label_fact",
+    "text": "Yuflyma label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Yuflyma",
+    "source": "FDA label BLA761219",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C187",
+    "kind": "label_fact",
+    "text": "Yuflyma label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Yuflyma",
+    "source": "FDA label BLA761219",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C188",
+    "kind": "label_fact",
+    "text": "Yusimry label (how_supplied): The needle cover is not manufactured from natural rubber latex.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Yusimry",
+    "source": "FDA label BLA761216",
+    "source_url": null,
+    "quote": "The needle cover is not manufactured from natural rubber latex.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "latex",
+    "signal": "EXPLICIT_FREE",
+    "product_signal": "EXPLICIT_FREE"
+   },
+   {
+    "id": "C189",
+    "kind": "label_fact",
+    "text": "Yusimry label (description): Each 0.8 mL of YUSIMRY contains adalimumab-aqvh (40 mg), glycine (9.61 mg), L-histidine (0.51 mg), L-histidine hydrochloride monohydrate (4.34 mg), polysorbate 80 (0.80 mg), sodium chloride (2.06 mg) and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Yusimry",
+    "source": "FDA label BLA761216",
+    "source_url": null,
+    "quote": "Each 0.8 mL of YUSIMRY contains adalimumab-aqvh (40 mg), glycine (9.61 mg), L-histidine (0.51 mg), L-histidine hydrochloride monohydrate (4.34 mg), polysorbate 80 (0.80 mg), sodium chloride (2.06 mg) and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C190",
+    "kind": "label_fact",
+    "text": "Yusimry label (description): Each 0.4 mL of YUSIMRY contains adalimumab-aqvh (40 mg), mannitol (16.8 mg), polysorbate 80 (0.40 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Yusimry",
+    "source": "FDA label BLA761216",
+    "source_url": null,
+    "quote": "Each 0.4 mL of YUSIMRY contains adalimumab-aqvh (40 mg), mannitol (16.8 mg), polysorbate 80 (0.40 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C191",
+    "kind": "label_fact",
+    "text": "Yusimry label (description): Each 0.8 mL of YUSIMRY contains adalimumab-aqvh (80 mg), mannitol (33.6 mg), polysorbate 80 (0.80 mg), and Water for Injection, USP.",
+    "status": "VERIFIED",
+    "citable": true,
+    "subject": "Yusimry",
+    "source": "FDA label BLA761216",
+    "source_url": null,
+    "quote": "Each 0.8 mL of YUSIMRY contains adalimumab-aqvh (80 mg), mannitol (33.6 mg), polysorbate 80 (0.80 mg), and Water for Injection, USP.",
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_80",
+    "signal": "MENTIONED",
+    "product_signal": "MENTIONED"
+   },
+   {
+    "id": "C192",
+    "kind": "label_fact",
+    "text": "Yusimry label does not mention polysorbate 20: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Yusimry",
+    "source": "FDA label BLA761216",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "polysorbate_20",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C193",
+    "kind": "label_fact",
+    "text": "Yusimry label does not mention sorbitol: absence is not proof",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Yusimry",
+    "source": "FDA label BLA761216",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": true,
+    "factor": "sorbitol",
+    "signal": "NOT_MENTIONED"
+   },
+   {
+    "id": "C194",
+    "kind": "product_mentions",
+    "text": "6 PubMed abstract(s) in the evidence store name Abrilada (as Abrilada, PF-06410293, Amsparity, adalimumab-afzb)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Abrilada",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 6,
+    "study_ids": [
+     "PMID:40084239",
+     "PMID:38251497",
+     "PMID:34563243",
+     "PMID:33883254",
+     "PMID:33263165",
+     "PMID:32949384"
+    ]
+   },
+   {
+    "id": "C195",
+    "kind": "product_mentions",
+    "text": "24 PubMed abstract(s) in the evidence store name Amjevita (as Amjevita, ABP 501, Amgevita, adalimumab-atto)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Amjevita",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 24,
+    "study_ids": [
+     "PMID:41954860",
+     "PMID:30922373",
+     "PMID:28755394",
+     "PMID:28291552",
+     "PMID:42891392",
+     "PMID:40042863",
+     "PMID:41069165",
+     "PMID:41464721",
+     "PMID:40023750",
+     "PMID:38922614"
+    ]
+   },
+   {
+    "id": "C196",
+    "kind": "product_mentions",
+    "text": "9 PubMed abstract(s) in the evidence store name Cyltezo (as Cyltezo, BI 695501, adalimumab-adbm)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Cyltezo",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 9,
+    "study_ids": [
+     "PMID:39551590",
+     "PMID:35934770",
+     "PMID:34388360",
+     "PMID:29514803",
+     "PMID:35392668",
+     "PMID:36065786",
+     "PMID:33263165",
+     "PMID:32363771",
+     "PMID:30864505"
+    ]
+   },
+   {
+    "id": "C197",
+    "kind": "product_mentions",
+    "text": "21 PubMed abstract(s) in the evidence store name Hadlima (as Hadlima, SB5, Imraldi, adalimumab-bwwd)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hadlima",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 21,
+    "study_ids": [
+     "PMID:38734866",
+     "PMID:29439289",
+     "PMID:37632666",
+     "PMID:36566364",
+     "PMID:40042863",
+     "PMID:40023750",
+     "PMID:39626886",
+     "PMID:38194436",
+     "PMID:38110655",
+     "PMID:35916302"
+    ]
+   },
+   {
+    "id": "C198",
+    "kind": "product_mentions",
+    "text": "6 PubMed abstract(s) in the evidence store name Hulio (as Hulio, FKB327, adalimumab-fkjp)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hulio",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 6,
+    "study_ids": [
+     "PMID:40493334",
+     "PMID:32852139",
+     "PMID:32371430",
+     "PMID:31831079",
+     "PMID:33263165",
+     "PMID:30712241"
+    ]
+   },
+   {
+    "id": "C199",
+    "kind": "product_mentions",
+    "text": "11 PubMed abstract(s) in the evidence store name Hyrimoz (as Hyrimoz, GP2017, adalimumab-adaz)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Hyrimoz",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 11,
+    "study_ids": [
+     "PMID:39545451",
+     "PMID:36341778",
+     "PMID:33651341",
+     "PMID:29917226",
+     "PMID:40610896",
+     "PMID:41464721",
+     "PMID:37161387",
+     "PMID:34919663",
+     "PMID:36535057",
+     "PMID:33263165"
+    ]
+   },
+   {
+    "id": "C200",
+    "kind": "product_mentions",
+    "text": "4 PubMed abstract(s) in the evidence store name Idacio (as Idacio, MSB11022, adalimumab-aacf)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Idacio",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 4,
+    "study_ids": [
+     "PMID:31206593",
+     "PMID:38932718",
+     "PMID:36535057",
+     "PMID:33263165"
+    ]
+   },
+   {
+    "id": "C201",
+    "kind": "product_mentions",
+    "text": "3 PubMed abstract(s) in the evidence store name Simlandi (as Simlandi, AVT02, Hukyndra, adalimumab-ryvk)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Simlandi",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 3,
+    "study_ids": [
+     "PMID:37204631",
+     "PMID:34657274",
+     "PMID:38268817"
+    ]
+   },
+   {
+    "id": "C202",
+    "kind": "product_mentions",
+    "text": "3 PubMed abstract(s) in the evidence store name Yuflyma (as Yuflyma, CT-P17, adalimumab-aaty)",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Yuflyma",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 3,
+    "study_ids": [
+     "PMID:39932677",
+     "PMID:34142111",
+     "PMID:39322802"
+    ]
+   },
+   {
+    "id": "C203",
+    "kind": "product_mentions",
+    "text": "No PubMed abstract in the evidence store names Yusimry or its codes (Yusimry, CHS-1420, adalimumab-aqvh): an evidence gap, not a negative finding",
+    "status": "COMPUTED",
+    "citable": true,
+    "subject": "Yusimry",
+    "source": "evidence store (code search)",
+    "source_url": null,
+    "quote": null,
+    "as_of": null,
+    "time_sensitive": false,
+    "n_studies": 0,
+    "study_ids": [],
+    "flag": "LOW_RELEVANCE"
+   }
+  ],
+  "gaps": [
+   {
+    "section": "patient_fit",
+    "reason": "No patient factors given: population-level ranking only."
+   },
+   {
+    "section": "switch_strategy",
+    "reason": "The Tree of Thought synthesizer is Phase 8; this run gathers and verifies the evidence only."
+   },
+   {
+    "section": "cost_inputs",
+    "reason": "No nadac benchmark price for Abrilada."
+   },
+   {
+    "section": "cost_inputs",
+    "reason": "No nadac benchmark price for Amjevita."
+   },
+   {
+    "section": "cost_inputs",
+    "reason": "No nadac benchmark price for Hulio."
+   },
+   {
+    "section": "cost_inputs",
+    "reason": "Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies."
+   }
+  ],
+  "studies": [
+   "PMID:29439289",
+   "PMID:35934770",
+   "PMID:37204631",
+   "PMID:39545451",
+   "PMID:39932677",
+   "PMID:41464721",
+   "PMID:41954860",
+   "PMID:42891392"
+  ],
+  "products": {
+   "Abrilada": {
+    "names": [
+     "Abrilada",
+     "PF-06410293",
+     "Amsparity",
+     "adalimumab-afzb"
+    ],
+    "n_studies": 6,
+    "studies": [
+     {
+      "study_id": "PMID:40084239",
+      "design": "rct",
+      "year": "2024",
+      "matched": [
+       "PF-06410293"
+      ]
+     },
+     {
+      "study_id": "PMID:38251497",
+      "design": "rct",
+      "year": "2023",
+      "matched": [
+       "PF-06410293",
+       "adalimumab-afzb"
+      ]
+     },
+     {
+      "study_id": "PMID:34563243",
+      "design": "rct",
+      "year": "2021",
+      "matched": [
+       "PF-06410293"
+      ]
+     },
+     {
+      "study_id": "PMID:33883254",
+      "design": "rct",
+      "year": "2021",
+      "matched": [
+       "PF-06410293",
+       "adalimumab-afzb"
+      ]
+     },
+     {
+      "study_id": "PMID:33263165",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "PF-06410293"
+      ]
+     },
+     {
+      "study_id": "PMID:32949384",
+      "design": "other",
+      "year": "2020",
+      "matched": [
+       "Abrilada",
+       "Amsparity",
+       "PF-06410293"
+      ]
+     }
+    ],
+    "flag": null
+   },
+   "Amjevita": {
+    "names": [
+     "Amjevita",
+     "ABP 501",
+     "Amgevita",
+     "adalimumab-atto"
+    ],
+    "n_studies": 24,
+    "studies": [
+     {
+      "study_id": "PMID:41954860",
+      "design": "rct",
+      "year": "2026",
+      "matched": [
+       "ABP 501",
+       "AMGEVITA",
+       "AMJEVITA",
+       "adalimumab-atto"
+      ]
+     },
+     {
+      "study_id": "PMID:30922373",
+      "design": "rct",
+      "year": "2019",
+      "matched": [
+       "ABP 501"
+      ]
+     },
+     {
+      "study_id": "PMID:28755394",
+      "design": "rct",
+      "year": "2017",
+      "matched": [
+       "ABP 501"
+      ]
+     },
+     {
+      "study_id": "PMID:28291552",
+      "design": "rct",
+      "year": "2017",
+      "matched": [
+       "ABP 501"
+      ]
+     },
+     {
+      "study_id": "PMID:42891392",
+      "design": "other",
+      "year": "2026",
+      "matched": [
+       "Adalimumab-Atto",
+       "Adalimumab-atto",
+       "Amgevita",
+       "adalimumab-atto"
+      ]
+     },
+     {
+      "study_id": "PMID:40042863",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "Amjevita"
+      ]
+     },
+     {
+      "study_id": "PMID:41069165",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "adalimumab-atto"
+      ]
+     },
+     {
+      "study_id": "PMID:41464721",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "adalimumab-atto"
+      ]
+     },
+     {
+      "study_id": "PMID:40023750",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "ABP 501"
+      ]
+     },
+     {
+      "study_id": "PMID:38922614",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "ABP-501"
+      ]
+     },
+     {
+      "study_id": "PMID:36803373",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "Amgevita"
+      ]
+     },
+     {
+      "study_id": "PMID:38221908",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "ABP 501"
+      ]
+     },
+     {
+      "study_id": "PMID:35916302",
+      "design": "other",
+      "year": "2023",
+      "matched": [
+       "ABP501",
+       "Amgevita"
+      ]
+     },
+     {
+      "study_id": "PMID:41821801",
+      "design": "other",
+      "year": "2023",
+      "matched": [
+       "ABP 501"
+      ]
+     },
+     {
+      "study_id": "PMID:34919663",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "Amgevita"
+      ]
+     },
+     {
+      "study_id": "PMID:36294953",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "ABP 501"
+      ]
+     },
+     {
+      "study_id": "PMID:33263165",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "ABP 501"
+      ]
+     },
+     {
+      "study_id": "PMID:33990652",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "ABP501"
+      ]
+     },
+     {
+      "study_id": "PMID:34011212",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "ABP 501"
+      ]
+     },
+     {
+      "study_id": "PMID:34362184",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "ABP 501"
+      ]
+     },
+     {
+      "study_id": "PMID:33207912",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "ABP 501"
+      ]
+     },
+     {
+      "study_id": "PMID:33207902",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "ABP 501"
+      ]
+     },
+     {
+      "study_id": "PMID:30864505",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "ABP501"
+      ]
+     },
+     {
+      "study_id": "PMID:28164249",
+      "design": "other",
+      "year": "2017",
+      "matched": [
+       "ABP 501"
+      ]
+     }
+    ],
+    "flag": null
+   },
+   "Cyltezo": {
+    "names": [
+     "Cyltezo",
+     "BI 695501",
+     "adalimumab-adbm"
+    ],
+    "n_studies": 9,
+    "studies": [
+     {
+      "study_id": "PMID:39551590",
+      "design": "rct",
+      "year": "2024",
+      "matched": [
+       "Cyltezo",
+       "adalimumab-adbm"
+      ]
+     },
+     {
+      "study_id": "PMID:35934770",
+      "design": "rct",
+      "year": "2022",
+      "matched": [
+       "BI 695501"
+      ]
+     },
+     {
+      "study_id": "PMID:34388360",
+      "design": "rct",
+      "year": "2021",
+      "matched": [
+       "BI 695501"
+      ]
+     },
+     {
+      "study_id": "PMID:29514803",
+      "design": "rct",
+      "year": "2018",
+      "matched": [
+       "BI 695501"
+      ]
+     },
+     {
+      "study_id": "PMID:35392668",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "Adalimumab-Adbm",
+       "Adalimumab-adbm",
+       "BI 695501",
+       "adalimumab-adbm"
+      ]
+     },
+     {
+      "study_id": "PMID:36065786",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "BI 695501"
+      ]
+     },
+     {
+      "study_id": "PMID:33263165",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "BI 695501"
+      ]
+     },
+     {
+      "study_id": "PMID:32363771",
+      "design": "other",
+      "year": "2020",
+      "matched": [
+       "Adalimumab-adbm",
+       "adalimumab-adbm"
+      ]
+     },
+     {
+      "study_id": "PMID:30864505",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "BI 695501"
+      ]
+     }
+    ],
+    "flag": null
+   },
+   "Hadlima": {
+    "names": [
+     "Hadlima",
+     "SB5",
+     "Imraldi",
+     "adalimumab-bwwd"
+    ],
+    "n_studies": 21,
+    "studies": [
+     {
+      "study_id": "PMID:38734866",
+      "design": "rct",
+      "year": "2024",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:29439289",
+      "design": "rct",
+      "year": "2018",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:37632666",
+      "design": "trial",
+      "year": "2023",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:36566364",
+      "design": "trial",
+      "year": "2022",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:40042863",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "Imraldi"
+      ]
+     },
+     {
+      "study_id": "PMID:40023750",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:39626886",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "SB5",
+       "adalimumab-bwwd"
+      ]
+     },
+     {
+      "study_id": "PMID:38194436",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:38110655",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:35916302",
+      "design": "other",
+      "year": "2023",
+      "matched": [
+       "Imraldi",
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:34919663",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "Imraldi"
+      ]
+     },
+     {
+      "study_id": "PMID:35155495",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "Imraldi"
+      ]
+     },
+     {
+      "study_id": "PMID:33570142",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:36535057",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:33263165",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:33990652",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:34362184",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:33030281",
+      "design": "other",
+      "year": "2020",
+      "matched": [
+       "SB5",
+       "imraldi"
+      ]
+     },
+     {
+      "study_id": "PMID:31905382",
+      "design": "other",
+      "year": "2020",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:30864505",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "SB5"
+      ]
+     },
+     {
+      "study_id": "PMID:30251234",
+      "design": "other",
+      "year": "2018",
+      "matched": [
+       "Imraldi",
+       "SB5"
+      ]
+     }
+    ],
+    "flag": null
+   },
+   "Hulio": {
+    "names": [
+     "Hulio",
+     "FKB327",
+     "adalimumab-fkjp"
+    ],
+    "n_studies": 6,
+    "studies": [
+     {
+      "study_id": "PMID:40493334",
+      "design": "rct",
+      "year": "2025",
+      "matched": [
+       "Adalimumab-fkjp",
+       "adalimumab-fkjp"
+      ]
+     },
+     {
+      "study_id": "PMID:32852139",
+      "design": "rct",
+      "year": "2020",
+      "matched": [
+       "FKB327"
+      ]
+     },
+     {
+      "study_id": "PMID:32371430",
+      "design": "rct",
+      "year": "2020",
+      "matched": [
+       "FKB327"
+      ]
+     },
+     {
+      "study_id": "PMID:31831079",
+      "design": "rct",
+      "year": "2019",
+      "matched": [
+       "FKB327"
+      ]
+     },
+     {
+      "study_id": "PMID:33263165",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "FKB327"
+      ]
+     },
+     {
+      "study_id": "PMID:30712241",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "FKB327",
+       "Hulio"
+      ]
+     }
+    ],
+    "flag": null
+   },
+   "Hyrimoz": {
+    "names": [
+     "Hyrimoz",
+     "GP2017",
+     "adalimumab-adaz"
+    ],
+    "n_studies": 11,
+    "studies": [
+     {
+      "study_id": "PMID:39545451",
+      "design": "rct",
+      "year": "2024",
+      "matched": [
+       "GP2017"
+      ]
+     },
+     {
+      "study_id": "PMID:36341778",
+      "design": "rct",
+      "year": "2022",
+      "matched": [
+       "GP2017"
+      ]
+     },
+     {
+      "study_id": "PMID:33651341",
+      "design": "rct",
+      "year": "2021",
+      "matched": [
+       "GP2017"
+      ]
+     },
+     {
+      "study_id": "PMID:29917226",
+      "design": "rct",
+      "year": "2018",
+      "matched": [
+       "GP2017"
+      ]
+     },
+     {
+      "study_id": "PMID:40610896",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "Hyrimoz"
+      ]
+     },
+     {
+      "study_id": "PMID:41464721",
+      "design": "other",
+      "year": "2025",
+      "matched": [
+       "adalimumab-adaz"
+      ]
+     },
+     {
+      "study_id": "PMID:37161387",
+      "design": "other",
+      "year": "2023",
+      "matched": [
+       "GP2017"
+      ]
+     },
+     {
+      "study_id": "PMID:34919663",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "Hyrimoz"
+      ]
+     },
+     {
+      "study_id": "PMID:36535057",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "GP2017"
+      ]
+     },
+     {
+      "study_id": "PMID:33263165",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "GP2017"
+      ]
+     },
+     {
+      "study_id": "PMID:30864505",
+      "design": "other",
+      "year": "2019",
+      "matched": [
+       "GP2017"
+      ]
+     }
+    ],
+    "flag": null
+   },
+   "Idacio": {
+    "names": [
+     "Idacio",
+     "MSB11022",
+     "adalimumab-aacf"
+    ],
+    "n_studies": 4,
+    "studies": [
+     {
+      "study_id": "PMID:31206593",
+      "design": "rct",
+      "year": "2020",
+      "matched": [
+       "MSB11022"
+      ]
+     },
+     {
+      "study_id": "PMID:38932718",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "MSB11022"
+      ]
+     },
+     {
+      "study_id": "PMID:36535057",
+      "design": "other",
+      "year": "2022",
+      "matched": [
+       "MSB11022"
+      ]
+     },
+     {
+      "study_id": "PMID:33263165",
+      "design": "other",
+      "year": "2021",
+      "matched": [
+       "MSB11022"
+      ]
+     }
+    ],
+    "flag": null
+   },
+   "Simlandi": {
+    "names": [
+     "Simlandi",
+     "AVT02",
+     "Hukyndra",
+     "adalimumab-ryvk"
+    ],
+    "n_studies": 3,
+    "studies": [
+     {
+      "study_id": "PMID:37204631",
+      "design": "rct",
+      "year": "2023",
+      "matched": [
+       "AVT02"
+      ]
+     },
+     {
+      "study_id": "PMID:34657274",
+      "design": "rct",
+      "year": "2021",
+      "matched": [
+       "AVT02"
+      ]
+     },
+     {
+      "study_id": "PMID:38268817",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "AVT02"
+      ]
+     }
+    ],
+    "flag": null
+   },
+   "Yuflyma": {
+    "names": [
+     "Yuflyma",
+     "CT-P17",
+     "adalimumab-aaty"
+    ],
+    "n_studies": 3,
+    "studies": [
+     {
+      "study_id": "PMID:39932677",
+      "design": "rct",
+      "year": "2025",
+      "matched": [
+       "CT-P17"
+      ]
+     },
+     {
+      "study_id": "PMID:34142111",
+      "design": "rct",
+      "year": "2022",
+      "matched": [
+       "CT-P17"
+      ]
+     },
+     {
+      "study_id": "PMID:39322802",
+      "design": "other",
+      "year": "2024",
+      "matched": [
+       "CT-P17"
+      ]
+     }
+    ],
+    "flag": null
+   },
+   "Yusimry": {
+    "names": [
+     "Yusimry",
+     "CHS-1420",
+     "adalimumab-aqvh"
+    ],
+    "n_studies": 0,
+    "studies": [],
+    "flag": "LOW_RELEVANCE"
+   }
+  }
+ },
+ "scores": [
+  {
+   "product": "Cyltezo",
+   "score": 85.0,
+   "components": {
+    "evidence": 20.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "reasons": {
+    "evidence": "1 verified switching study; best PMID:35934770 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "saves 81.0% of the reference's annual cost at the benchmark (Cyltezo (unbranded adalimumab-adbm, Boehringer Ingelheim Pharmaceuticals)); 2 price rows, best used",
+    "availability": "NDC Directory listing since 2023-07-01; benchmark price exists; two or more NDCs priced"
+   },
+   "labels": [],
+   "credited_studies": [
+    "PMID:35934770"
+   ],
+   "saving_share": 0.8102,
+   "claim_ids": [
+    "C5",
+    "C6",
+    "C51",
+    "C53",
+    "C58",
+    "C83",
+    "C84",
+    "C95"
+   ],
+   "rank": 1,
+   "to_strategy_tree": true,
+   "tied_with": [
+    "Hadlima",
+    "Simlandi",
+    "Yuflyma"
+   ]
+  },
+  {
+   "product": "Hadlima",
+   "score": 85.0,
+   "components": {
+    "evidence": 20.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "reasons": {
+    "evidence": "1 verified switching study; best PMID:29439289 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "saves 85.0% of the reference's annual cost at the benchmark (Hadlima)",
+    "availability": "NDC Directory listing since 2023-07-01; benchmark price exists; two or more NDCs priced"
+   },
+   "labels": [],
+   "credited_studies": [
+    "PMID:29439289"
+   ],
+   "saving_share": 0.8505,
+   "claim_ids": [
+    "C7",
+    "C8",
+    "C60",
+    "C62",
+    "C66",
+    "C85",
+    "C96"
+   ],
+   "rank": 2,
+   "to_strategy_tree": true,
+   "tied_with": [
+    "Cyltezo",
+    "Simlandi",
+    "Yuflyma"
+   ]
+  },
+  {
+   "product": "Simlandi",
+   "score": 85.0,
+   "components": {
+    "evidence": 20.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "reasons": {
+    "evidence": "1 verified switching study; best PMID:37204631 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "saves 85.2% of the reference's annual cost at the benchmark (Simlandi)",
+    "availability": "NDC Directory listing since 2024-05-20; benchmark price exists; two or more NDCs priced"
+   },
+   "labels": [],
+   "credited_studies": [
+    "PMID:37204631"
+   ],
+   "saving_share": 0.852,
+   "claim_ids": [
+    "C15",
+    "C16",
+    "C43",
+    "C45",
+    "C50",
+    "C88",
+    "C102"
+   ],
+   "rank": 3,
+   "to_strategy_tree": true,
+   "tied_with": [
+    "Cyltezo",
+    "Hadlima",
+    "Yuflyma"
+   ]
+  },
+  {
+   "product": "Yuflyma",
+   "score": 85.0,
+   "components": {
+    "evidence": 20.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "reasons": {
+    "evidence": "1 verified switching study; best PMID:39932677 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "saves 85.4% of the reference's annual cost at the benchmark (Yuflyma (unbranded adalimumab, CELLTRION USA)); 2 price rows, best used",
+    "availability": "NDC Directory listing since 2023-05-23; benchmark price exists; two or more NDCs priced"
+   },
+   "labels": [],
+   "credited_studies": [
+    "PMID:39932677"
+   ],
+   "saving_share": 0.8541,
+   "claim_ids": [
+    "C17",
+    "C18",
+    "C21",
+    "C23",
+    "C28",
+    "C89",
+    "C90",
+    "C94"
+   ],
+   "rank": 4,
+   "to_strategy_tree": true,
+   "tied_with": [
+    "Cyltezo",
+    "Hadlima",
+    "Simlandi"
+   ]
+  },
+  {
+   "product": "Hyrimoz",
+   "score": 82.0,
+   "components": {
+    "evidence": 20.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 12.0
+   },
+   "reasons": {
+    "evidence": "1 verified switching study; best PMID:39545451 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "saves 81.1% of the reference's annual cost at the benchmark (Hyrimoz (unbranded adalimumab, Sandoz Inc))",
+    "availability": "NDC Directory listing since 2023-07-01; benchmark price exists"
+   },
+   "labels": [],
+   "credited_studies": [
+    "PMID:39545451"
+   ],
+   "saving_share": 0.811,
+   "claim_ids": [
+    "C11",
+    "C12",
+    "C29",
+    "C31",
+    "C34",
+    "C86",
+    "C97"
+   ],
+   "rank": 5,
+   "to_strategy_tree": false,
+   "tied_with": []
+  },
+  {
+   "product": "Yusimry",
+   "score": 62.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 12.0
+   },
+   "reasons": {
+    "evidence": "no verified switching study names it in this run (no abstract in the store names it)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "saves 85.7% of the reference's annual cost at the benchmark (Yusimry)",
+    "availability": "NDC Directory listing since 2023-07-01; benchmark price exists"
+   },
+   "labels": [
+    "evidence gap"
+   ],
+   "credited_studies": [],
+   "saving_share": 0.8568,
+   "claim_ids": [
+    "C19",
+    "C20",
+    "C91",
+    "C99",
+    "C203"
+   ],
+   "rank": 6,
+   "to_strategy_tree": false,
+   "tied_with": []
+  },
+  {
+   "product": "Amjevita",
+   "score": 52.0,
+   "components": {
+    "evidence": 20.0,
+    "regulatory": 25.0,
+    "cost": 0.0,
+    "availability": 7.0
+   },
+   "reasons": {
+    "evidence": "1 verified switching study; best PMID:41954860 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "no benchmark price",
+    "availability": "NDC Directory listing since 2023-01-31"
+   },
+   "labels": [
+    "cost gap"
+   ],
+   "credited_studies": [
+    "PMID:41954860"
+   ],
+   "saving_share": null,
+   "claim_ids": [
+    "C3",
+    "C4",
+    "C35",
+    "C37",
+    "C42",
+    "C93"
+   ],
+   "rank": 7,
+   "to_strategy_tree": false,
+   "tied_with": [
+    "Idacio"
+   ]
+  },
+  {
+   "product": "Idacio",
+   "score": 52.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 25.0,
+    "availability": 12.0
+   },
+   "reasons": {
+    "evidence": "no verified switching study names it in this run (4 abstract(s) in the store name it but none was extracted and verified)",
+    "regulatory": "licensed biosimilar of Humira, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 74.1% of the reference's annual cost at the benchmark (Idacio (unbranded adalimumab-aacf, Fresenius Kabi USA))",
+    "availability": "NDC Directory listing since 2023-07-01; benchmark price exists"
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable"
+   ],
+   "credited_studies": [],
+   "saving_share": 0.7408,
+   "claim_ids": [
+    "C13",
+    "C14",
+    "C87",
+    "C98",
+    "C200"
+   ],
+   "rank": 8,
+   "to_strategy_tree": false,
+   "tied_with": [
+    "Amjevita"
+   ]
+  },
+  {
+   "product": "Abrilada",
+   "score": 32.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 25.0,
+    "cost": 0.0,
+    "availability": 7.0
+   },
+   "reasons": {
+    "evidence": "no verified switching study names it in this run (6 abstract(s) in the store name it but none was extracted and verified)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "no benchmark price",
+    "availability": "NDC Directory listing since 2023-12-14"
+   },
+   "labels": [
+    "evidence gap",
+    "cost gap"
+   ],
+   "credited_studies": [],
+   "saving_share": null,
+   "claim_ids": [
+    "C1",
+    "C2",
+    "C100",
+    "C194"
+   ],
+   "rank": 9,
+   "to_strategy_tree": false,
+   "tied_with": [
+    "Hulio"
+   ]
+  },
+  {
+   "product": "Hulio",
+   "score": 32.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 25.0,
+    "cost": 0.0,
+    "availability": 7.0
+   },
+   "reasons": {
+    "evidence": "no verified switching study names it in this run (6 abstract(s) in the store name it but none was extracted and verified)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "no benchmark price",
+    "availability": "NDC Directory listing since 2024-04-15"
+   },
+   "labels": [
+    "evidence gap",
+    "cost gap"
+   ],
+   "credited_studies": [],
+   "saving_share": null,
+   "claim_ids": [
+    "C9",
+    "C10",
+    "C101",
+    "C198"
+   ],
+   "rank": 10,
+   "to_strategy_tree": false,
+   "tied_with": [
+    "Abrilada"
+   ]
+  }
+ ],
+ "class_evidence": [
+  {
+   "study_id": "PMID:41464721",
+   "design": "observational",
+   "tier": 1,
+   "outcome": "PASS",
+   "claim_ids": [
+    "C76",
+    "C78",
+    "C81"
+   ]
+  }
+ ]
+}

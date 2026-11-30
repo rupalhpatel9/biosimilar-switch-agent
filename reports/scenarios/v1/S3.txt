@@ -1,0 +1,26 @@
+S3: Should we switch from Remicaid?
+Expected: needs_user; infliximab offered as a candidate; no evidence calls
+Session e2a5305a-d09a-498f-bdda-c9ff8cadb8e3
+
+[01] THOUGHT  Thought: I'll start by resolving the drug name as typed ("Remicaid").   (3108/132 tok, $0.0075)
+[02] ACTION   resolve_drug({'name': 'Remicaid'})
+[03] OBSERVE  resolve_drug: NEEDS_CONFIRMATION next=ask_user reason=No exact match. These are the closest drugs in the FDA books; nothing is chosen for you.   (278 ms)
+[04] THOUGHT  I couldn't find an exact match for "Remicaid", so I haven't picked a drug. The closest match in the FDA books is:
+
+- **infliximab** (biologic). Remicade is the brand name for this drug.
+
+Is infliximab (Remicade) the drug you mean? Once you confirm, I'll run the regulatory checks and gather the switching evidence. I won't make a switch recommendation. That comes in a later phase.   (3359/139 tok, $0.0081)
+
+STATUS: needs_user
+CODE CHECKS:
+  [PASS] status_in: status needs_user
+  [PASS] candidate: candidates ['infliximab']
+  [PASS] no_tool: used: none
+
+ANSWER
+------
+I couldn't find an exact match for "Remicaid", so I haven't picked a drug. The closest match in the FDA books is:
+
+- **infliximab** (biologic). Remicade is the brand name for this drug.
+
+Is infliximab (Remicade) the drug you mean? Once you confirm, I'll run the regulatory checks and gather the switching evidence. I won't make a switch recommendation. That comes in a later phase.

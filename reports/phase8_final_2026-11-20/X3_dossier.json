@@ -1,0 +1,3212 @@
+{
+ "schema": "dossier/v1",
+ "session_id": "1f1efed3-e715-4881-b2c8-ccd4f6e89099",
+ "question": "Should we move patients from Humira to an adalimumab biosimilar?",
+ "drug": {
+  "family": "adalimumab",
+  "path": "biologic",
+  "route": "purple_book",
+  "reference": "Humira",
+  "alternatives": [
+   {
+    "brand": "Abrilada",
+    "generic_name": "adalimumab-afzb",
+    "active": true,
+    "interchangeable": true
+   },
+   {
+    "brand": "Amjevita",
+    "generic_name": "adalimumab-atto",
+    "active": true,
+    "interchangeable": true
+   },
+   {
+    "brand": "Cyltezo",
+    "generic_name": "adalimumab-adbm",
+    "active": true,
+    "interchangeable": true
+   },
+   {
+    "brand": "Hadlima",
+    "generic_name": "adalimumab-bwwd",
+    "active": true,
+    "interchangeable": true
+   },
+   {
+    "brand": "Hulio",
+    "generic_name": "adalimumab-fkjp",
+    "active": true,
+    "interchangeable": true
+   },
+   {
+    "brand": "Hyrimoz",
+    "generic_name": "adalimumab-adaz",
+    "active": true,
+    "interchangeable": true
+   },
+   {
+    "brand": "Idacio",
+    "generic_name": "adalimumab-aacf",
+    "active": true,
+    "interchangeable": false
+   },
+   {
+    "brand": "Simlandi",
+    "generic_name": "adalimumab-ryvk",
+    "active": true,
+    "interchangeable": true
+   },
+   {
+    "brand": "Yuflyma",
+    "generic_name": "adalimumab-aaty",
+    "active": true,
+    "interchangeable": true
+   },
+   {
+    "brand": "Yusimry",
+    "generic_name": "adalimumab-aqvh",
+    "active": true,
+    "interchangeable": true
+   }
+  ],
+  "data_as_of": {
+   "purple_book": "2026-10",
+   "orange_book": "2026-10"
+  }
+ },
+ "recommendation": {
+  "level": "RECOMMEND",
+  "level_reasons": [],
+  "outcome": "SELECTED",
+  "best_overall": {
+   "node_id": "L3-1.4.2",
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Simlandi (pharmacy-level substitution where state law allows) \u2192 Phased by indication, plaque psoriasis first",
+   "product": "Simlandi",
+   "scope": "switch_all",
+   "weighted": 4.35,
+   "tied_with": []
+  },
+  "best_conditions": {
+   "timing": "Switch plaque psoriasis patients first, and bring other indications in only after the committee has reviewed the first results.",
+   "phasing": "Run the indications as separate phases, and treat each later indication as a separate committee decision.",
+   "exclusions": [
+    "Indications with little product-specific switching evidence, such as inflammatory bowel disease and rheumatoid arthritis, until reviewed",
+    "Patients with a prior failed switch",
+    "Patients with unstable disease"
+   ],
+   "monitoring": "Check disease activity and adverse events at the first clinic visit after the switch and compare the indications at each phase review.",
+   "switch_back": "Allow prescriber-led return to the prior product for any patient who worsens, and review the indication-level pattern of returns before opening the next phase."
+  },
+  "lowest_risk": null,
+  "sensitivity": {
+   "weights": {
+    "evidence": 0.225,
+    "regulatory": 0.15,
+    "savings": 0.15,
+    "risk": 0.4,
+    "gaps": 0.075
+   },
+   "winner": "L3-1.4.2",
+   "winner_decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Simlandi (pharmacy-level substitution where state law allows) \u2192 Phased by indication, plaque psoriasis first",
+   "winner_score": 4.263,
+   "flips": false,
+   "ranking": [
+    {
+     "node_id": "L3-1.4.2",
+     "score": 4.263
+    },
+    {
+     "node_id": "L3-1.1.1",
+     "score": 4.175
+    },
+    {
+     "node_id": "L3-1.1.3",
+     "score": 3.975
+    }
+   ]
+  },
+  "defer_reasons": [],
+  "population_only": true
+ },
+ "sections": {
+  "executive_summary": {
+   "text": "Question: should the hospital move adalimumab patients from Humira to a biosimilar? Level: RECOMMEND. The selected strategy is to switch stable current patients and start new patients on Simlandi, phased by indication with plaque psoriasis first. Pharmacy-level substitution applies only where state law allows. The reasons are Simlandi's interchangeable designation [C16], a 550-patient plaque psoriasis switching trial [C38, C42, C45], and a large benchmark price gap [C96]. Main limits: Simlandi's switching evidence is psoriasis only. Prices are unvalidated NADAC benchmarks. The code's own node table also lists a Hyrimoz path with a higher figure than the selected one.",
+   "cited_claims": [
+    "C16",
+    "C38",
+    "C42",
+    "C45",
+    "C96"
+   ],
+   "flags": []
+  },
+  "regulatory_status": {
+   "text": "Nine of the ten products are licensed biosimilars of adalimumab and are designated interchangeable: Abrilada [C1, C2], Amjevita [C3, C4], Cyltezo [C5, C6], Hadlima [C7, C8], Hulio [C9, C10], Hyrimoz [C11, C12], Simlandi [C15, C16], Yuflyma [C17, C18] and Yusimry [C19, C20]. Idacio is licensed but is not designated interchangeable [C13, C14].\n\nThe selected product, Simlandi, is licensed and interchangeable [C15, C16]. That designation is why the strategy names pharmacy-level substitution as a switching mode. The mode only works where state law permits it (see state rules). A prescriber-led switch does not depend on the designation in the same way.\n\nListing: all 10 active biosimilars appear in the FDA NDC Directory, and the earliest listing is Amjevita on 2023-01-31 [C100, C101]. Simlandi has been listed since 2024-05-20 [C110]. Other listing dates are in [C102-C109]. A listing date is not a launch date, so actual market availability is not established by these claims.",
+   "cited_claims": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C100",
+    "C101",
+    "C110"
+   ],
+   "flags": []
+  },
+  "product_comparison": {
+   "text": "Scores run from 0 to 100 and do not include patient fit. They combine evidence, regulatory status, cost and availability.\n\nHyrimoz scores highest at 87.0. It has full marks for evidence, regulatory status and cost, and a lower availability score of 12.0. Cyltezo, Hadlima, Simlandi and Yuflyma tie at 85.0. Each has an evidence score of 20.0, full marks for regulatory status and cost, and an availability score of 15.0. Simlandi's 85.0 is therefore two points below Hyrimoz on the product score alone.\n\nYusimry scores 62.0. It has no cost problem, but its evidence score is 0.0 because no PubMed abstract in the store names it [C211]. This is labelled an evidence gap, not a negative finding.\n\nAmjevita scores 52.0. It has evidence of 20.0, but a cost score of 0.0 and the label 'cost gap'. No benchmark savings claim exists for it. Idacio also scores 52.0. It has an evidence gap and is labelled not interchangeable [C14].\n\nAbrilada and Hulio score 32.0 each. Both carry evidence-gap and cost-gap labels. Abstract counts in the store are Abrilada 6 [C202], Hulio 6 [C206] and Idacio 4 [C208]. No switching study for these three appears in the claims.\n\nNo product carries a risk-signal label. Every label shown is a gap (evidence, cost) or a regulatory status (not interchangeable). A gap means the data are missing. It does not show that a product is unsafe or ineffective.",
+   "cited_claims": [
+    "C14",
+    "C202",
+    "C206",
+    "C208",
+    "C211"
+   ],
+   "flags": []
+  },
+  "switch_strategy": {
+   "text": "Level: RECOMMEND. Selected strategy (L3-1.4.2): switch stable current patients and start new patients on the alternative, phased. The product is Simlandi, with pharmacy-level substitution where state law allows. The phasing is by indication, plaque psoriasis first. Its weighted score is 4.35 of 5. The tree outcome is SELECTED, with width 3, depth 3 and minimum score 2.5.\n\nConditions:\n- Timing: switch plaque psoriasis patients first. Bring other indications in only after the committee reviews the first results.\n- Phasing: run each indication as its own phase. Treat each later indication as a separate committee decision.\n- Exclusions: indications with little product-specific switching evidence (such as inflammatory bowel disease and rheumatoid arthritis) until reviewed; patients with a prior failed switch; patients with unstable disease.\n- Monitoring: check disease activity and adverse events at the first clinic visit after the switch. Compare the indications at each phase review.\n- Switch-back: allow prescriber-led return to the prior product for any patient who worsens. Review the pattern of returns by indication before opening the next phase.\n\nRationale from code: the Simlandi (AVT02) switching evidence comes from plaque psoriasis only [C38, C41, C45]. Other indications rely on extrapolation. The multi-switch inflammatory bowel disease study does not clearly identify the biosimilars used [C48]. Starting where the product-specific evidence sits is the more cautious route. It delays the larger benchmark saving in other indications.\n\nRunner-up and conflict: the node table lists a Hyrimoz path (L3-1.1.1, plaque psoriasis first) at 4.4, above the selected 4.35. A second Hyrimoz path (L3-1.1.3, new starts first, then waves) is listed at 4.3. The tree output does not explain why the Simlandi path was selected over the higher-listed Hyrimoz path. That reason is not established here, and the committee should ask for it. Hyrimoz is the closest alternative on both the product score and the node table.\n\nLowest-risk strategy: the tree does not name a lowest-risk strategy different from the selected one. The rationale describes the plaque-psoriasis-first phasing as the more cautious route. Deferring, which keeps the reference product, is reported as the fallback and was not expanded. The opt-in strategy L1-2 scores lower, at 3.85.\n\nSensitivity: when risk is given a weight of 0.4 in the weighting, the winner does not change.\n\nPruned: at level 3, six of nine nodes were pruned as outside the beam, and three were kept (the selected node, L3-1.1.1 and L3-1.1.3). At level 2, five of eight nodes were pruned by rank: Cyltezo, Hadlima and Simlandi under the opt-in branch, and Cyltezo and Hadlima under the switch branch. Pruning was by rank, not by a safety finding. Cyltezo and Hadlima tied Simlandi on product score.",
+   "cited_claims": [
+    "C38",
+    "C41",
+    "C45",
+    "C48"
+   ],
+   "flags": []
+  },
+  "clinical_evidence": {
+   "text": "All claims below come from abstracts in the store. Studies are listed per product and are not pooled or averaged.\n\nSimlandi (AVT02), the selected product: one randomised trial [C38] in plaque psoriasis [C41]. 550 patients were in the switching comparison [C42]. Patients switched from Humira to AVT02 [C39, C40] over about 52 weeks [C43]. The primary endpoints were pharmacokinetic (AUCtau and Cmax at weeks 26-28) [C44]. The authors concluded that switching had no negative impact [C45]. This is the only Simlandi switching study in the claims, and it covers one indication. Only 3 abstracts in the store name Simlandi [C209].\n\nHyrimoz (GP2017): a randomised trial in plaque psoriasis with 126 patients over about 51 weeks [C30, C33, C34, C35]. The primary endpoint was a PASI 75 response [C36]. Switching ran in both directions, with re-randomisation at week 17 [C31, C32, both partial]. The authors concluded no negative impact [C37]. A second randomised analysis of anti-drug antibody signal-to-noise ratios in psoriasis, about 51 weeks, reached the same conclusion [C78, C79, C80, C81, C82, C83].\n\nCyltezo (BI 695501): a randomised trial in plaque psoriasis with 238 patients [C21, C24, C25]. Patients switched from adalimumab reference product to BI 695501 [C22, C23]. The primary endpoint was pharmacokinetic [C27]. The authors concluded no negative impact [C28]. A discontinuation figure is given for treatment-emergent adverse events in the switching arm only [C29, partial]. Its exact value is not repeated here because the qualifier limits what it covers.\n\nHadlima (SB5): a randomised trial in rheumatoid arthritis with 542 patients over about 52 weeks [C84, C87, C88, C89]. The authors concluded no negative impact [C90]. This is not a psoriasis study.\n\nYuflyma (CT-P17): a randomised repeated-switching trial in plaque psoriasis with 346 patients [C62, C65, C66]. The switching group alternated between CT-P17 and the EU reference product [C63, C64, both partial]. The study period is about 27 weeks, with week-27 findings reported [C67, partial]. The primary endpoint was pharmacokinetic [C68]. The authors concluded no negative impact [C69].\n\nAmjevita (ABP 501): a randomised multiple-switch trial in plaque psoriasis with 425 patients, about 28 weeks [C70, C73, C74, C75 (partial)]. The authors concluded no negative impact [C77]. A separate observational real-world study followed 265 patients switched from Humira to adalimumab-atto [C53, C54, C55, C57]. It covered several indications [C56, partial]. Its primary endpoint was treatment persistence at 12 months [C59]. Discontinuation was reported for the switched patients [C61], and it was higher than the figures reported in the trials above. The designs, populations and endpoints differ, so these figures should not be compared directly.\n\nBiosimilar multi-switch in inflammatory bowel disease: an observational study of 237 patients [C46, C49, C50]. No patients discontinued [C52]. The authors conclude that multiple switches can be undertaken safely [C51, partial]. The switch is to any biosimilar, and the abstract does not identify the products [C48, partial]. This study therefore gives no product-specific support for any product, Simlandi included.\n\nAbrilada, Hulio, Idacio and Yusimry: no switching study appears in the claims. For Yusimry the store holds no abstract at all [C211]. These are evidence gaps, not negative findings.\n\nConflicts: no study in the claims reports a negative switching result. The studies differ in indication, duration (about 27 to 52 weeks) and endpoint type (pharmacokinetic, PASI, persistence). Most primary endpoints are pharmacokinetic rather than clinical, and most studies are in psoriasis. Evidence for other indications is thin.",
+   "cited_claims": [
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C27",
+    "C28",
+    "C30",
+    "C33",
+    "C34",
+    "C35",
+    "C36",
+    "C37",
+    "C38",
+    "C39",
+    "C40",
+    "C41",
+    "C42",
+    "C43",
+    "C44",
+    "C45",
+    "C46",
+    "C49",
+    "C50",
+    "C52",
+    "C53",
+    "C54",
+    "C55",
+    "C57",
+    "C59",
+    "C61",
+    "C62",
+    "C65",
+    "C66",
+    "C68",
+    "C69",
+    "C77",
+    "C78",
+    "C79",
+    "C80",
+    "C81",
+    "C82",
+    "C83",
+    "C84",
+    "C87",
+    "C88",
+    "C89",
+    "C90",
+    "C209",
+    "C211"
+   ],
+   "flags": []
+  },
+  "cost_analysis": {
+   "text": "All prices here are benchmarks. The source is the NADAC benchmark as of 2026-11-18 [C91-C99]. The savings defaults are unvalidated. They are shown before any contract discount. Actual acquisition cost, rebates and contract terms are not in the claims.\n\nSimlandi (selected product): Humira costs $87,562 per patient-year and Simlandi costs $12,962. The benchmark saving is $74,600 per patient-year [C96]. The break-even discount figure for this comparison is none (it costs less) [C96].\n\nOther products at the same benchmark:\n- Hyrimoz (unbranded, Sandoz): $16,549, saving $71,013 [C94].\n- Hadlima: $13,092, saving $74,470 [C93].\n- Cyltezo (unbranded, two labelers): $16,617, saving $70,946 [C91]. The second labeler gives $16,617, saving $70,946 [C92].\n- Yuflyma: $23,513, saving $64,049 [C97]. The unbranded CELLTION version gives $12,774, saving $74,788 [C98].\n- Yusimry: $12,541, saving $75,021 [C99]. It has no switching evidence in the store [C211].\n- Idacio (unbranded): $22,696, saving $64,866 [C95]. It is not interchangeable [C14].\n\nAmjevita, Abrilada and Hulio have no savings claim in this set, so their costs are a gap.\n\nBecause the strategy is phased with plaque psoriasis first, the full benchmark saving applies only once later phases open. The tree notes that this delays the larger saving in other indications.",
+   "cited_claims": [
+    "C14",
+    "C91",
+    "C92",
+    "C93",
+    "C94",
+    "C95",
+    "C96",
+    "C97",
+    "C98",
+    "C99",
+    "C211"
+   ],
+   "flags": []
+  },
+  "state_rules": {
+   "text": "Five states are loaded: CA, FL, NY, PA and TX [C111-C115]. No other state is covered, so rules elsewhere are not established.\n\nThese rules matter when a pharmacist substitutes an interchangeable product at dispensing. They do not govern a prescriber-led switch, where the prescriber writes for the new product directly. The selected strategy uses pharmacy-level substitution only where state law allows.\n\n- NY: substitution of an interchangeable biologic is mandatory. The prescriber can block it. The patient-refusal field is blank. Prescriber notice is due within 5 business days [C113].\n- CA: substitution is permitted. The prescriber can block it. The patient-refusal field is blank. Notice is due within 5 days [C111].\n- FL: substitution is permitted. The prescriber can block it and the patient can refuse. No prescriber notice requirement was found in the current text [C112].\n- PA: substitution is permitted. The prescriber can block it and the patient can refuse. Notice is due within 72 hours of dispensing [C114].\n- TX: substitution is permitted. The prescriber can block it and the patient can refuse. Notice is due no later than the 3rd business day [C115].\n\nThe interchangeable designation of Simlandi [C16] is what allows substitution. The prescriber can block substitution in all five states. Where the claim text is cut off, the full notice rules should be read from the statute.",
+   "cited_claims": [
+    "C16",
+    "C111",
+    "C112",
+    "C113",
+    "C114",
+    "C115"
+   ],
+   "flags": []
+  },
+  "limitations": {
+   "text": "- Simlandi's switching evidence is a single plaque psoriasis trial [C38-C45] with pharmacokinetic primary endpoints [C44]. Other indications rely on extrapolation. This is why the strategy is phased.\n- Several study claims are only partial, with qualifiers: C29, C31, C32, C48, C51, C56, C58, C63, C64, C67 and C75. The multi-switch inflammatory bowel disease study does not identify the biosimilars used [C48].\n- Observational studies [C46, C53] cannot be compared directly with the randomised trials.\n- Evidence gaps for Yusimry [C211], Idacio, Abrilada and Hulio are not negative findings.\n- Prices are NADAC benchmarks dated 2026-11-18, not contract prices. The savings defaults are unvalidated. Amjevita, Abrilada and Hulio have no cost claim.\n- The node table lists a Hyrimoz path above the selected path (4.4 versus 4.35). The tree output does not explain this. The committee should resolve it before approval.\n- NDC listing dates are not launch dates [C100-C110]. Real supply is not established.\n- Only five state rules are loaded. A pharmacist must check the current state substitution law, prescriber-notice duties and patient-refusal rights. They must also confirm formulary status, the actual acquisition cost and contract terms, and exclusions for patients with unstable disease or a prior failed switch.",
+   "cited_claims": [
+    "C44",
+    "C46",
+    "C48",
+    "C53",
+    "C211"
+   ],
+   "flags": []
+  }
+ },
+ "products": [
+  {
+   "rank": 1,
+   "product": "Hyrimoz",
+   "score": 87.0,
+   "components": {
+    "evidence": 25.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 12.0
+   },
+   "labels": [],
+   "reasons": {
+    "evidence": "2 verified switching studies; best PMID:29917226 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "saves 81.1% of the reference's annual cost at the benchmark (Hyrimoz (unbranded adalimumab, Sandoz Inc))",
+    "availability": "NDC Directory listing since 2023-07-01; benchmark price exists"
+   },
+   "credited_studies": [
+    "PMID:29917226",
+    "PMID:39545451"
+   ],
+   "tied_with": [],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 2,
+   "product": "Cyltezo",
+   "score": 85.0,
+   "components": {
+    "evidence": 20.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "labels": [],
+   "reasons": {
+    "evidence": "1 verified switching study; best PMID:35934770 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "saves 81.0% of the reference's annual cost at the benchmark (Cyltezo (unbranded adalimumab-adbm, Boehringer Ingelheim Pharmaceuticals)); 2 price rows, best used",
+    "availability": "NDC Directory listing since 2023-07-01; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [
+    "PMID:35934770"
+   ],
+   "tied_with": [
+    "Hadlima",
+    "Simlandi",
+    "Yuflyma"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 3,
+   "product": "Hadlima",
+   "score": 85.0,
+   "components": {
+    "evidence": 20.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "labels": [],
+   "reasons": {
+    "evidence": "1 verified switching study; best PMID:29439289 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "saves 85.0% of the reference's annual cost at the benchmark (Hadlima)",
+    "availability": "NDC Directory listing since 2023-07-01; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [
+    "PMID:29439289"
+   ],
+   "tied_with": [
+    "Cyltezo",
+    "Simlandi",
+    "Yuflyma"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 4,
+   "product": "Simlandi",
+   "score": 85.0,
+   "components": {
+    "evidence": 20.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "labels": [],
+   "reasons": {
+    "evidence": "1 verified switching study; best PMID:37204631 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "saves 85.2% of the reference's annual cost at the benchmark (Simlandi)",
+    "availability": "NDC Directory listing since 2024-05-20; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [
+    "PMID:37204631"
+   ],
+   "tied_with": [
+    "Cyltezo",
+    "Hadlima",
+    "Yuflyma"
+   ],
+   "to_strategy_tree": true
+  },
+  {
+   "rank": 5,
+   "product": "Yuflyma",
+   "score": 85.0,
+   "components": {
+    "evidence": 20.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 15.0
+   },
+   "labels": [],
+   "reasons": {
+    "evidence": "1 verified switching study; best PMID:39932677 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "saves 85.4% of the reference's annual cost at the benchmark (Yuflyma (unbranded adalimumab, CELLTRION USA)); 2 price rows, best used",
+    "availability": "NDC Directory listing since 2023-05-23; benchmark price exists; two or more NDCs priced"
+   },
+   "credited_studies": [
+    "PMID:39932677"
+   ],
+   "tied_with": [
+    "Cyltezo",
+    "Hadlima",
+    "Simlandi"
+   ],
+   "to_strategy_tree": false
+  },
+  {
+   "rank": 6,
+   "product": "Yusimry",
+   "score": 62.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 25.0,
+    "cost": 25.0,
+    "availability": 12.0
+   },
+   "labels": [
+    "evidence gap"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (no abstract in the store names it)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "saves 85.7% of the reference's annual cost at the benchmark (Yusimry)",
+    "availability": "NDC Directory listing since 2023-07-01; benchmark price exists"
+   },
+   "credited_studies": [],
+   "tied_with": [],
+   "to_strategy_tree": false
+  },
+  {
+   "rank": 7,
+   "product": "Amjevita",
+   "score": 52.0,
+   "components": {
+    "evidence": 20.0,
+    "regulatory": 25.0,
+    "cost": 0.0,
+    "availability": 7.0
+   },
+   "labels": [
+    "cost gap"
+   ],
+   "reasons": {
+    "evidence": "1 verified switching study; best PMID:41954860 (rct, PASS VERIFIED, 20 points)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "no benchmark price",
+    "availability": "NDC Directory listing since 2023-01-31"
+   },
+   "credited_studies": [
+    "PMID:41954860"
+   ],
+   "tied_with": [
+    "Idacio"
+   ],
+   "to_strategy_tree": false
+  },
+  {
+   "rank": 8,
+   "product": "Idacio",
+   "score": 52.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 15.0,
+    "cost": 25.0,
+    "availability": 12.0
+   },
+   "labels": [
+    "evidence gap",
+    "not interchangeable"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (4 abstract(s) in the store name it but none was extracted and verified)",
+    "regulatory": "licensed biosimilar of Humira, not designated interchangeable (prescriber-led switch only)",
+    "cost": "saves 74.1% of the reference's annual cost at the benchmark (Idacio (unbranded adalimumab-aacf, Fresenius Kabi USA))",
+    "availability": "NDC Directory listing since 2023-07-01; benchmark price exists"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Amjevita"
+   ],
+   "to_strategy_tree": false
+  },
+  {
+   "rank": 9,
+   "product": "Abrilada",
+   "score": 32.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 25.0,
+    "cost": 0.0,
+    "availability": 7.0
+   },
+   "labels": [
+    "evidence gap",
+    "cost gap"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (6 abstract(s) in the store name it but none was extracted and verified)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "no benchmark price",
+    "availability": "NDC Directory listing since 2023-12-14"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Hulio"
+   ],
+   "to_strategy_tree": false
+  },
+  {
+   "rank": 10,
+   "product": "Hulio",
+   "score": 32.0,
+   "components": {
+    "evidence": 0.0,
+    "regulatory": 25.0,
+    "cost": 0.0,
+    "availability": 7.0
+   },
+   "labels": [
+    "evidence gap",
+    "cost gap"
+   ],
+   "reasons": {
+    "evidence": "no verified switching study names it (6 abstract(s) in the store name it but none was extracted and verified)",
+    "regulatory": "licensed biosimilar of Humira, designated interchangeable",
+    "cost": "no benchmark price",
+    "availability": "NDC Directory listing since 2024-04-15"
+   },
+   "credited_studies": [],
+   "tied_with": [
+    "Abrilada"
+   ],
+   "to_strategy_tree": false
+  }
+ ],
+ "class_evidence": [
+  {
+   "study_id": "PMID:41464721",
+   "design": "observational",
+   "tier": 1,
+   "outcome": "PASS",
+   "claim_ids": [
+    "C46",
+    "C48",
+    "C51"
+   ]
+  }
+ ],
+ "strategy_tree": [
+  {
+   "node_id": "L1-1",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased",
+   "scope": "switch_all",
+   "product": null,
+   "mode": null,
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.95,
+   "score_runs": [
+    3.8,
+    4.1
+   ],
+   "scores": {
+    "evidence": 3.5,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 2.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Randomised switching studies in plaque psoriasis (reference to BI 695501, GP2017, AVT02, ABP 501) and in rheumatoid arthritis (SB5) concluded that switching had no negative impact, and the tree's candidate products are designated interchangeable and listed in the NDC Directory. The benchmark saving per patient-year is large for every priced candidate, and a wider switch captures more of it. Against this, the randomised evidence is mostly plaque psoriasis with a single rheumatoid arthritis trial, inflammatory bowel disease evidence is observational, and no switch-back or discontinuation rate was applied to the cost figures. The real-world Amgevita cohort reported a notable discontinuation rate, so stable patients across indications carry more uncertainty than new starts.",
+   "conditions": null,
+   "cited_claims": [
+    "C28",
+    "C37",
+    "C45",
+    "C49",
+    "C61",
+    "C90",
+    "C93",
+    "C96"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L1-2",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Start new patients on the alternative; current patients opt in, phased",
+   "scope": "new_starts",
+   "product": null,
+   "mode": null,
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 3.85,
+   "score_runs": [
+    3.7,
+    4.0
+   ],
+   "scores": {
+    "evidence": 3.5,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 4.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Starting new patients on the alternative avoids a switch event in people already stable, and still gains the benchmark saving for each new patient. Current patients who opt in can be moved after seeing the switching evidence: randomised studies, including repeated and multiple switches in plaque psoriasis, found no negative impact, and an observational inflammatory bowel disease cohort reported no discontinuations after multiple switches. The trade-off is a smaller and slower saving than a full switch, and a two-product formulary for longer. Opt-in uptake is unknown, and the evidence does not show how many current patients would accept.",
+   "conditions": null,
+   "cited_claims": [
+    "C51",
+    "C52",
+    "C62",
+    "C69",
+    "C77",
+    "C93",
+    "C96",
+    "C99"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L1-3",
+   "parent": "L0-0",
+   "level": 1,
+   "decision": "Defer: keep the reference product for now and revisit",
+   "scope": "defer",
+   "product": null,
+   "mode": null,
+   "status": "fallback",
+   "reason": "defer is reported as the fallback, not expanded",
+   "note": "defer is the fallback, not scored (8.5)",
+   "weighted": null,
+   "score_runs": null,
+   "scores": null,
+   "flags": [],
+   "rationale": "Deferring keeps the reference product and avoids any switching risk, and it leaves time to fill gaps: the cost inputs have no switch-back rate, and some products lack benchmark prices or have little published evidence (Yusimry has none in the store, though it is not in this tree). Several candidates already have randomised switching data and interchangeable designation, so the evidence for waiting is thin. Deferral gives up a large benchmark saving per patient-year for as long as it lasts.",
+   "conditions": null,
+   "cited_claims": [
+    "C2",
+    "C6",
+    "C8",
+    "C16",
+    "C91",
+    "C93",
+    "C96",
+    "C211"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-2.1",
+   "parent": "L1-2",
+   "level": 2,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Hyrimoz (pharmacy-level substitution where state law allows)",
+   "scope": "new_starts",
+   "product": "Hyrimoz",
+   "mode": "pharmacy_substitution",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 4.0,
+   "score_runs": [
+    4.0,
+    4.0
+   ],
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 4.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Hyrimoz is a licensed biosimilar designated interchangeable, so pharmacy-level substitution is possible where state law allows it (C11, C12, C111, C113). Its switching evidence is in plaque psoriasis: two randomised reports on GP2017 that include switches in both directions, with no negative impact concluded (C31, C32, C33, C37, C83). Under a new-start and opt-in scope fewer current patients are exposed to a switch. The unbranded product costs more at the benchmark than Hadlima or Simlandi, and the branded product has no price in the claims (C94, C93, C96).",
+   "conditions": null,
+   "cited_claims": [
+    "C11",
+    "C12",
+    "C37",
+    "C83",
+    "C93",
+    "C94",
+    "C96",
+    "C113"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-2.2",
+   "parent": "L1-2",
+   "level": 2,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Cyltezo (pharmacy-level substitution where state law allows)",
+   "scope": "new_starts",
+   "product": "Cyltezo",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 6 of 8)",
+   "note": null,
+   "weighted": 3.6,
+   "score_runs": [
+    3.5,
+    3.7
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Cyltezo is a licensed, interchangeable biosimilar with a randomised plaque psoriasis switching study of BI 695501 (238 patients). That study used pharmacokinetics as its primary endpoint and concluded switching had no negative impact (C5, C6, C21, C24, C25, C27, C28). Under opt-in for current patients the pharmacy-substitution mode still depends on state rules, and the prescriber can block substitution in every listed state (C111, C112, C113, C114, C115). The unbranded versions cost more at the benchmark than Hadlima and Simlandi (C91, C92, C93, C96).",
+   "conditions": null,
+   "cited_claims": [
+    "C6",
+    "C21",
+    "C25",
+    "C27",
+    "C28",
+    "C91",
+    "C93",
+    "C96"
+   ],
+   "tie_with": [
+    "L2-2.3"
+   ]
+  },
+  {
+   "node_id": "L2-2.3",
+   "parent": "L1-2",
+   "level": 2,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Hadlima (pharmacy-level substitution where state law allows)",
+   "scope": "new_starts",
+   "product": "Hadlima",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 7 of 8)",
+   "note": null,
+   "weighted": 3.6,
+   "score_runs": [
+    3.5,
+    3.7
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Hadlima is a licensed, interchangeable biosimilar with the largest body of product-named abstracts among the four, and it has a 52-week randomised switch study of SB5 (C7, C8, C205, C84, C89). That study enrolled patients with rheumatoid arthritis, not psoriasis, so evidence for other indications is indirect (C87, C88, C90). It has a larger benchmark saving than Hyrimoz and Cyltezo, and pharmacy substitution depends on state rules (C93, C94, C91, C113).",
+   "conditions": null,
+   "cited_claims": [
+    "C8",
+    "C84",
+    "C87",
+    "C90",
+    "C93",
+    "C94",
+    "C113",
+    "C205"
+   ],
+   "tie_with": [
+    "L2-2.2"
+   ]
+  },
+  {
+   "node_id": "L2-2.4",
+   "parent": "L1-2",
+   "level": 2,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Simlandi (pharmacy-level substitution where state law allows)",
+   "scope": "new_starts",
+   "product": "Simlandi",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 4 of 8)",
+   "note": null,
+   "weighted": 3.9,
+   "score_runs": [
+    3.8,
+    4.0
+   ],
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Simlandi is a licensed, interchangeable biosimilar. Its switching evidence is the largest single randomised study here, in plaque psoriasis over about 52 weeks, with AVT02 and Humira switched and no negative impact concluded (C15, C16, C38, C41, C42, C43, C45). Its NDC listing is the most recent of the four and only 3 abstracts name it, so real-world evidence is thin (C110, C209). It has the largest benchmark saving of the four (C96, C93, C94).",
+   "conditions": null,
+   "cited_claims": [
+    "C16",
+    "C42",
+    "C43",
+    "C45",
+    "C93",
+    "C96",
+    "C110",
+    "C209"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-1.1",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Hyrimoz (pharmacy-level substitution where state law allows)",
+   "scope": "switch_all",
+   "product": "Hyrimoz",
+   "mode": "pharmacy_substitution",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 4.2,
+   "score_runs": [
+    4.1,
+    4.3
+   ],
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 2.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Hyrimoz has the highest product score and is interchangeable. Switching stable current patients matches the evidence on switching from reference adalimumab to GP2017 in plaque psoriasis, from two randomised reports (C12, C79, C80, C81, C83, C31, C37). Both reports were in psoriasis, so a stable-patient switch in other indications relies on extrapolation. The unbranded product costs more at the benchmark than Hadlima or Simlandi, so the saving is smaller (C94, C93, C96).",
+   "conditions": null,
+   "cited_claims": [
+    "C12",
+    "C31",
+    "C37",
+    "C81",
+    "C83",
+    "C93",
+    "C94",
+    "C96"
+   ],
+   "tie_with": [
+    "L2-1.4"
+   ]
+  },
+  {
+   "node_id": "L2-1.2",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Cyltezo (pharmacy-level substitution where state law allows)",
+   "scope": "switch_all",
+   "product": "Cyltezo",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 8 of 8)",
+   "note": null,
+   "weighted": 3.8,
+   "score_runs": [
+    3.8,
+    3.8
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 2.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "A broad switch of stable patients to Cyltezo rests on one randomised psoriasis study of 238 patients with a pharmacokinetic primary endpoint, which concluded switching had no negative impact (C21, C24, C25, C27, C28). Cyltezo is interchangeable, so pharmacy substitution is possible where state law permits. Prescribers can block it, and it is mandatory in NY (C6, C113, C111). The saving at the benchmark is smaller than for Hadlima and Simlandi (C91, C93, C96).",
+   "conditions": null,
+   "cited_claims": [
+    "C6",
+    "C21",
+    "C25",
+    "C27",
+    "C28",
+    "C91",
+    "C96",
+    "C113"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-1.3",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Hadlima (pharmacy-level substitution where state law allows)",
+   "scope": "switch_all",
+   "product": "Hadlima",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 5 of 8)",
+   "note": null,
+   "weighted": 3.9,
+   "score_runs": [
+    3.8,
+    4.0
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 2.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Hadlima is interchangeable and has a 52-week randomised study of switching from reference adalimumab to SB5 in rheumatoid arthritis (542 patients), which concluded no negative impact (C8, C84, C85, C86, C88, C89, C90). Evidence in psoriasis or bowel disease is not shown for this product, so a switch of all stable patients leans on extrapolation. It costs less at the benchmark than Hyrimoz and Cyltezo (C93, C94, C91).",
+   "conditions": null,
+   "cited_claims": [
+    "C8",
+    "C84",
+    "C88",
+    "C89",
+    "C90",
+    "C91",
+    "C93",
+    "C94"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L2-1.4",
+   "parent": "L1-1",
+   "level": 2,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Simlandi (pharmacy-level substitution where state law allows)",
+   "scope": "switch_all",
+   "product": "Simlandi",
+   "mode": "pharmacy_substitution",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 4.2,
+   "score_runs": [
+    4.1,
+    4.3
+   ],
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 2.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Simlandi is interchangeable and has the largest randomised switching study here, 550 psoriasis patients over about 52 weeks, with no negative impact concluded (C16, C38, C41, C42, C43, C45). Only 3 abstracts name it and its NDC listing is the newest of the four, so experience beyond that trial is limited when switching many stable patients (C209, C110). It has the largest benchmark saving of the four (C96, C93, C94).",
+   "conditions": null,
+   "cited_claims": [
+    "C16",
+    "C42",
+    "C45",
+    "C93",
+    "C94",
+    "C96",
+    "C110",
+    "C209"
+   ],
+   "tie_with": [
+    "L2-1.1"
+   ]
+  },
+  {
+   "node_id": "L3-1.1.1",
+   "parent": "L2-1.1",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Hyrimoz (pharmacy-level substitution where state law allows) \u2192 Phased by indication, plaque psoriasis first",
+   "scope": "switch_all",
+   "product": "Hyrimoz",
+   "mode": "pharmacy_substitution",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 4.4,
+   "score_runs": [
+    4.3,
+    4.5
+   ],
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 3.5,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "The Hyrimoz-specific switching trials (GP2017) are in plaque psoriasis, including multiple switches and an immunogenicity analysis, and the authors found no negative impact of switching. Other indications have no Hyrimoz switching data among these claims, so they follow only after review. Hyrimoz is designated interchangeable and listed in the NDC Directory.",
+   "conditions": {
+    "timing": "Convert stable plaque psoriasis patients and start new psoriasis patients on Hyrimoz first, and consider other indications only after a committee review of the first wave.",
+    "phasing": "Wave 1 is psoriasis (new starts and stable patients together); later waves for other indications are released only if wave 1 monitoring shows no signal.",
+    "exclusions": [
+     "Patients with a prior failed switch between adalimumab products",
+     "Patients with unstable or recently flared disease",
+     "Indications with no Hyrimoz switching evidence in the claims, until reviewed"
+    ],
+    "monitoring": "Review disease activity scores, discontinuations and adverse events at each follow-up visit, and track immunogenicity-related loss of response in the first wave.",
+    "switch_back": "Prescribers can return a patient to the prior adalimumab product on loss of response or an adverse event; no switch-back rate was applied in the run, so record each switch-back to build a local rate."
+   },
+   "cited_claims": [
+    "C12",
+    "C30",
+    "C31",
+    "C33",
+    "C37",
+    "C83",
+    "C105",
+    "C207"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-1.1.2",
+   "parent": "L2-1.1",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Hyrimoz (pharmacy-level substitution where state law allows) \u2192 Phased by state substitution rule",
+   "scope": "switch_all",
+   "product": "Hyrimoz",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 7 of 9)",
+   "note": null,
+   "weighted": 4.0,
+   "score_runs": [
+    4.0,
+    4.0
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Substitution rules differ by state: mandatory in NY, permitted in CA, FL, PA and TX, and the prescriber can block it in all five. Hyrimoz is designated interchangeable, so pharmacy-level substitution is legally possible where the rule allows. Sites differ in notice duties and in whether patients can refuse.",
+   "conditions": {
+    "timing": "Start at sites in states that permit or mandate interchangeable substitution, and add other sites once the prescriber-notice workflow works.",
+    "phasing": "Sequence by state: NY (mandatory) and permitted-substitution states first, with patient-refusal handling built in where it applies (FL, PA, TX).",
+    "exclusions": [
+     "Prescribers who have blocked substitution on the prescription",
+     "Patients who have refused substitution where the state allows refusal",
+     "Patients with a prior failed switch"
+    ],
+    "monitoring": "Audit that each substitution generates the required prescriber notice within that state's deadline, and log the number of blocks and refusals.",
+    "switch_back": "Where a prescriber blocks or a patient refuses, keep the prior product; after a clinical problem, a prescriber-written order returns the patient to the prior adalimumab product."
+   },
+   "cited_claims": [
+    "C12",
+    "C105",
+    "C111",
+    "C112",
+    "C113",
+    "C114",
+    "C115"
+   ],
+   "tie_with": [
+    "L3-1.4.3"
+   ]
+  },
+  {
+   "node_id": "L3-1.1.3",
+   "parent": "L2-1.1",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Hyrimoz (pharmacy-level substitution where state law allows) \u2192 New starts first, then stable patients in waves",
+   "scope": "switch_all",
+   "product": "Hyrimoz",
+   "mode": "pharmacy_substitution",
+   "status": "kept",
+   "reason": null,
+   "note": null,
+   "weighted": 4.3,
+   "score_runs": [
+    4.3,
+    4.3
+   ],
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "New starts need no switch, and Hyrimoz has the broadest set of switching abstracts in the claims, with several randomised psoriasis studies and no negative impact reported. Moving stable patients in waves keeps the larger benchmark saving from Hyrimoz achievable while limiting exposure if a problem appears. Evidence in other indications is thin or lacks Hyrimoz-specific data.",
+   "conditions": {
+    "timing": "Default new adalimumab starts to Hyrimoz at once, then convert stable patients in scheduled waves at a routine dosing visit.",
+    "phasing": "Stage 1 is new starts; stage 2 is small cohorts of stable, well-controlled patients; stage 3 widens only after the committee reviews stage 2 outcomes.",
+    "exclusions": [
+     "Patients with a prior failed switch",
+     "Patients with active flare or recent dose escalation",
+     "Patients in indications where the cited multi-switch inflammatory bowel disease data do not confirm Hyrimoz"
+    ],
+    "monitoring": "Check clinical response, adverse events and treatment persistence after each wave and report to the committee before the next wave.",
+    "switch_back": "Define in advance that loss of response or intolerance triggers review and a return to the prior adalimumab product; the run applied no switch-back rate, so count these events."
+   },
+   "cited_claims": [
+    "C12",
+    "C31",
+    "C37",
+    "C48",
+    "C49",
+    "C83",
+    "C94",
+    "C207"
+   ],
+   "tie_with": [
+    "L3-1.4.1"
+   ]
+  },
+  {
+   "node_id": "L3-1.4.1",
+   "parent": "L2-1.4",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Simlandi (pharmacy-level substitution where state law allows) \u2192 New starts first, stable patients in waves",
+   "scope": "switch_all",
+   "product": "Simlandi",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 6 of 9)",
+   "note": null,
+   "weighted": 4.15,
+   "score_runs": [
+    4.3,
+    4.0
+   ],
+   "scores": {
+    "evidence": 3.5,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Simlandi is licensed and designated interchangeable, and it has a randomised switching study from Humira in plaque psoriasis that reported no negative impact from switching. That study's primary endpoint was pharmacokinetic, and Simlandi has been listed in the NDC Directory only since 2024, so a staged start limits exposure while experience builds.",
+   "conditions": {
+    "timing": "Begin new starts on Simlandi at the formulary effective date and move stable patients only after an initial review of the new-start experience.",
+    "phasing": "Move stable patients in several cohorts, with a pause between cohorts to review early outcomes before the next one goes.",
+    "exclusions": [
+     "Patients with a prior failed switch between adalimumab products",
+     "Patients with unstable or recently flared disease",
+     "Patients whose prescriber has blocked substitution"
+    ],
+    "monitoring": "Track disease activity, adverse events and discontinuations for each cohort and report them to the committee before the next cohort moves.",
+    "switch_back": "Agree in advance that a prescriber may return a patient to the prior adalimumab product on loss of response or an adverse event, and record the reason."
+   },
+   "cited_claims": [
+    "C15",
+    "C16",
+    "C38",
+    "C41",
+    "C44",
+    "C45",
+    "C110",
+    "C209"
+   ],
+   "tie_with": [
+    "L3-1.1.3"
+   ]
+  },
+  {
+   "node_id": "L3-1.4.2",
+   "parent": "L2-1.4",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Simlandi (pharmacy-level substitution where state law allows) \u2192 Phased by indication, plaque psoriasis first",
+   "scope": "switch_all",
+   "product": "Simlandi",
+   "mode": "pharmacy_substitution",
+   "status": "selected",
+   "reason": null,
+   "note": null,
+   "weighted": 4.35,
+   "score_runs": [
+    4.5,
+    4.2
+   ],
+   "scores": {
+    "evidence": 3.5,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 4.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "The Simlandi (AVT02) switching evidence comes from plaque psoriasis only. Other indications rely on extrapolation, and the multi-switch inflammatory bowel disease study does not clearly identify the biosimilars used. Starting where the product-specific evidence sits is the more cautious route, but it delays the larger benchmark saving in other indications.",
+   "conditions": {
+    "timing": "Switch plaque psoriasis patients first, and bring other indications in only after the committee has reviewed the first results.",
+    "phasing": "Run the indications as separate phases, and treat each later indication as a separate committee decision.",
+    "exclusions": [
+     "Indications with little product-specific switching evidence, such as inflammatory bowel disease and rheumatoid arthritis, until reviewed",
+     "Patients with a prior failed switch",
+     "Patients with unstable disease"
+    ],
+    "monitoring": "Check disease activity and adverse events at the first clinic visit after the switch and compare the indications at each phase review.",
+    "switch_back": "Allow prescriber-led return to the prior product for any patient who worsens, and review the indication-level pattern of returns before opening the next phase."
+   },
+   "cited_claims": [
+    "C38",
+    "C41",
+    "C45",
+    "C48",
+    "C49",
+    "C96",
+    "C209"
+   ],
+   "tie_with": null
+  },
+  {
+   "node_id": "L3-1.4.3",
+   "parent": "L2-1.4",
+   "level": 3,
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Simlandi (pharmacy-level substitution where state law allows) \u2192 Phased by state substitution rules",
+   "scope": "switch_all",
+   "product": "Simlandi",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 8 of 9)",
+   "note": null,
+   "weighted": 4.0,
+   "score_runs": [
+    4.0,
+    4.0
+   ],
+   "scores": {
+    "evidence": 3.0,
+    "regulatory": 5.0,
+    "savings": 5.0,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Pharmacy-level substitution is mandatory in New York and permitted elsewhere in the listed states. Prescribers can block substitution in every state listed, and patients can refuse in Florida, Pennsylvania and Texas. Each state also has its own prescriber notice requirement, so the rollout needs state-specific workflows. This option rests on Simlandi's interchangeable designation.",
+   "conditions": {
+    "timing": "Start in sites where the state rule and notice workflow are already built, and add other states once their notice process is working.",
+    "phasing": "Order the rollout by state, and within each state keep the new-start and stable-patient steps separate.",
+    "exclusions": [
+     "Prescriptions marked to block substitution",
+     "Patients who refuse substitution where state law allows refusal",
+     "Patients with a prior failed switch"
+    ],
+    "monitoring": "Audit that prescriber notices are sent within each state's deadline and log substitutions, refusals and blocks.",
+    "switch_back": "Give prescribers a route to write a dispense-as-written order returning a patient to the prior product, and record each return for committee review."
+   },
+   "cited_claims": [
+    "C16",
+    "C111",
+    "C112",
+    "C113",
+    "C114",
+    "C115"
+   ],
+   "tie_with": [
+    "L3-1.1.2"
+   ]
+  },
+  {
+   "node_id": "L3-2.1.1",
+   "parent": "L2-2.1",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Hyrimoz (pharmacy-level substitution where state law allows) \u2192 New starts first, then opt-in wave",
+   "scope": "new_starts",
+   "product": "Hyrimoz",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 4 of 9)",
+   "note": null,
+   "weighted": 4.0,
+   "score_runs": [
+    4.0,
+    4.0
+   ],
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 4.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Hyrimoz is licensed and designated interchangeable, and it is listed in the NDC directory, so new starts can begin on it with no switch of existing therapy. Its switching evidence is randomised but in plaque psoriasis, so the later opt-in wave for current patients rests on that narrower base.",
+   "conditions": {
+    "timing": "Begin with new starts once the formulary entry is approved, and open the current-patient opt-in wave only after a review of early new-start experience.",
+    "phasing": "Wave 1 is new starts only; wave 2 is current patients who ask to switch, opened in small groups by clinic.",
+    "exclusions": [
+     "Current patients with a prior failed switch",
+     "Patients with unstable disease",
+     "Indications where no Hyrimoz switching evidence is in the claims"
+    ],
+    "monitoring": "Track disease activity, adverse events and discontinuations at each clinic review, with a check at the first dose after a switch.",
+    "switch_back": "Agree up front that a patient who loses response or has an adverse event returns to Humira through the prescriber, and record each return for the committee."
+   },
+   "cited_claims": [
+    "C11",
+    "C12",
+    "C33",
+    "C81",
+    "C94",
+    "C105",
+    "C207"
+   ],
+   "tie_with": [
+    "L3-2.1.2"
+   ]
+  },
+  {
+   "node_id": "L3-2.1.2",
+   "parent": "L2-2.1",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Hyrimoz (pharmacy-level substitution where state law allows) \u2192 Phased by indication, psoriasis first",
+   "scope": "new_starts",
+   "product": "Hyrimoz",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 5 of 9)",
+   "note": null,
+   "weighted": 4.0,
+   "score_runs": [
+    4.0,
+    4.0
+   ],
+   "scores": {
+    "evidence": 4.0,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 4.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "The Hyrimoz switching data in the claims are in plaque psoriasis, including a study with repeated switches between Hyrimoz and the reference product and a follow-up immunogenicity analysis. Other indications have no Hyrimoz switching evidence in the claims, so extending to them is a gap and not a negative finding.",
+   "conditions": {
+    "timing": "Switch plaque psoriasis patients first and review the results before any other indication is considered.",
+    "phasing": "Move other indications in later phases only if the committee accepts the evidence gap, and do not extrapolate from the psoriasis studies by default.",
+    "exclusions": [
+     "Indications with no Hyrimoz switching evidence until the committee decides on them",
+     "Patients with unstable disease",
+     "Patients with a prior failed switch"
+    ],
+    "monitoring": "Review response and anti-drug antibody or loss-of-response signals at routine visits, and report outcomes by indication.",
+    "switch_back": "If response is lost, the prescriber decides whether to return to Humira, and the case is logged by indication so the committee can pause the next phase."
+   },
+   "cited_claims": [
+    "C31",
+    "C32",
+    "C33",
+    "C37",
+    "C81",
+    "C83",
+    "C207"
+   ],
+   "tie_with": [
+    "L3-2.1.1"
+   ]
+  },
+  {
+   "node_id": "L3-2.1.3",
+   "parent": "L2-2.1",
+   "level": 3,
+   "decision": "Start new patients on the alternative; current patients opt in, phased \u2192 Hyrimoz (pharmacy-level substitution where state law allows) \u2192 State-rule gated pharmacy substitution",
+   "scope": "new_starts",
+   "product": "Hyrimoz",
+   "mode": "pharmacy_substitution",
+   "status": "pruned",
+   "reason": "outside the beam (rank 9 of 9)",
+   "note": null,
+   "weighted": 3.65,
+   "score_runs": [
+    3.5,
+    3.8
+   ],
+   "scores": {
+    "evidence": 3.5,
+    "regulatory": 5.0,
+    "savings": 2.5,
+    "risk": 3.0,
+    "gaps": 5.0
+   },
+   "flags": [],
+   "rationale": "Pharmacy-level substitution is available because Hyrimoz is designated interchangeable. State rules differ: substitution is mandatory in NY and permitted in CA, FL, PA and TX, prescribers can block it in all five, and patients can refuse in FL, PA and TX. The opt-in design for current patients fits the right of refusal, but the notice duties differ by state and add workload.",
+   "conditions": {
+    "timing": "Turn on substitution state by state once the pharmacy notice process for that state is in place.",
+    "phasing": "Start with new prescriptions and opted-in current patients, and add other patients only where state law allows and no prescriber block is recorded.",
+    "exclusions": [
+     "Prescriptions where the prescriber has blocked substitution",
+     "Patients who have refused substitution where the state allows refusal",
+     "Patients with a prior failed switch or unstable disease"
+    ],
+    "monitoring": "Audit that the required prescriber notice is sent in each state and review adverse events and discontinuations after substitution.",
+    "switch_back": "A prescriber block or patient refusal returns the patient to the prior product, and the pharmacy flags that patient so it is not substituted again."
+   },
+   "cited_claims": [
+    "C12",
+    "C94",
+    "C111",
+    "C112",
+    "C113",
+    "C114",
+    "C115"
+   ],
+   "tie_with": null
+  }
+ ],
+ "cost_table": [
+  {
+   "alternative": "Cyltezo (unbranded adalimumab-adbm, Boehringer Ingelheim Pharmaceuticals)",
+   "reference_price": 84.1945,
+   "alternative_price": 15.9774,
+   "per_patient_year_at_benchmark": 70945.79,
+   "reference_cost_per_patient_year": 87562.31,
+   "alternative_cost_per_patient_year": 16616.53,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 70945.79
+    },
+    {
+     "discount": 0.1,
+     "savings": 72607.44
+    },
+    {
+     "discount": 0.2,
+     "savings": 74269.09
+    },
+    {
+     "discount": 0.3,
+     "savings": 75930.75
+    }
+   ],
+   "range": {
+    "low": 3197416.33,
+    "high": 14707048.69
+   },
+   "break_even_discount": null,
+   "claim": "C91",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  },
+  {
+   "alternative": "Cyltezo (unbranded adalimumab-adbm, QUALLENT PHARMACEUTICALS HEALTH LLC)",
+   "reference_price": 84.1945,
+   "alternative_price": 15.9774,
+   "per_patient_year_at_benchmark": 70945.79,
+   "reference_cost_per_patient_year": 87562.31,
+   "alternative_cost_per_patient_year": 16616.53,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 70945.79
+    },
+    {
+     "discount": 0.1,
+     "savings": 72607.44
+    },
+    {
+     "discount": 0.2,
+     "savings": 74269.09
+    },
+    {
+     "discount": 0.3,
+     "savings": 75930.75
+    }
+   ],
+   "range": {
+    "low": 3197416.33,
+    "high": 14707048.69
+   },
+   "break_even_discount": null,
+   "claim": "C92",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  },
+  {
+   "alternative": "Hadlima",
+   "reference_price": 84.1945,
+   "alternative_price": 12.5887,
+   "per_patient_year_at_benchmark": 74470.06,
+   "reference_cost_per_patient_year": 87562.31,
+   "alternative_cost_per_patient_year": 13092.25,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 74470.06
+    },
+    {
+     "discount": 0.1,
+     "savings": 75779.29
+    },
+    {
+     "discount": 0.2,
+     "savings": 77088.51
+    },
+    {
+     "discount": 0.3,
+     "savings": 78397.74
+    }
+   ],
+   "range": {
+    "low": 3354452.35,
+    "high": 14929765.5
+   },
+   "break_even_discount": null,
+   "claim": "C93",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  },
+  {
+   "alternative": "Hyrimoz (unbranded adalimumab, Sandoz Inc)",
+   "reference_price": 84.1945,
+   "alternative_price": 15.913,
+   "per_patient_year_at_benchmark": 71012.84,
+   "reference_cost_per_patient_year": 87562.31,
+   "alternative_cost_per_patient_year": 16549.47,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 71012.84
+    },
+    {
+     "discount": 0.1,
+     "savings": 72667.79
+    },
+    {
+     "discount": 0.2,
+     "savings": 74322.73
+    },
+    {
+     "discount": 0.3,
+     "savings": 75977.68
+    }
+   ],
+   "range": {
+    "low": 3200683.4,
+    "high": 14710838.78
+   },
+   "break_even_discount": null,
+   "claim": "C94",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  },
+  {
+   "alternative": "Idacio (unbranded adalimumab-aacf, Fresenius Kabi USA)",
+   "reference_price": 84.1945,
+   "alternative_price": 21.8232,
+   "per_patient_year_at_benchmark": 64866.13,
+   "reference_cost_per_patient_year": 87562.31,
+   "alternative_cost_per_patient_year": 22696.18,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 64866.13
+    },
+    {
+     "discount": 0.1,
+     "savings": 67135.75
+    },
+    {
+     "discount": 0.2,
+     "savings": 69405.37
+    },
+    {
+     "discount": 0.3,
+     "savings": 71674.99
+    }
+   ],
+   "range": {
+    "low": 2923466.95,
+    "high": 14323596.3
+   },
+   "break_even_discount": null,
+   "claim": "C95",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  },
+  {
+   "alternative": "Simlandi",
+   "reference_price": 84.1945,
+   "alternative_price": 12.4636,
+   "per_patient_year_at_benchmark": 74600.12,
+   "reference_cost_per_patient_year": 87562.31,
+   "alternative_cost_per_patient_year": 12962.19,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 74600.12
+    },
+    {
+     "discount": 0.1,
+     "savings": 75896.34
+    },
+    {
+     "discount": 0.2,
+     "savings": 77192.56
+    },
+    {
+     "discount": 0.3,
+     "savings": 78488.78
+    }
+   ],
+   "range": {
+    "low": 3362469.85,
+    "high": 14969428.58
+   },
+   "break_even_discount": null,
+   "claim": "C96",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  },
+  {
+   "alternative": "Yuflyma",
+   "reference_price": 84.1945,
+   "alternative_price": 22.6091,
+   "per_patient_year_at_benchmark": 64048.86,
+   "reference_cost_per_patient_year": 87562.31,
+   "alternative_cost_per_patient_year": 23513.46,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 64048.86
+    },
+    {
+     "discount": 0.1,
+     "savings": 66400.2
+    },
+    {
+     "discount": 0.2,
+     "savings": 68751.55
+    },
+    {
+     "discount": 0.3,
+     "savings": 71102.89
+    }
+   ],
+   "range": {
+    "low": 2877402.53,
+    "high": 14284966.81
+   },
+   "break_even_discount": null,
+   "claim": "C97",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  },
+  {
+   "alternative": "Yuflyma (unbranded adalimumab, CELLTRION USA)",
+   "reference_price": 84.1945,
+   "alternative_price": 12.283,
+   "per_patient_year_at_benchmark": 74787.95,
+   "reference_cost_per_patient_year": 87562.31,
+   "alternative_cost_per_patient_year": 12774.36,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 74787.95
+    },
+    {
+     "discount": 0.1,
+     "savings": 76065.39
+    },
+    {
+     "discount": 0.2,
+     "savings": 77342.82
+    },
+    {
+     "discount": 0.3,
+     "savings": 78620.26
+    }
+   ],
+   "range": {
+    "low": 3362048.22,
+    "high": 14952321.31
+   },
+   "break_even_discount": null,
+   "claim": "C98",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  },
+  {
+   "alternative": "Yusimry",
+   "reference_price": 84.1945,
+   "alternative_price": 12.0589,
+   "per_patient_year_at_benchmark": 75021.06,
+   "reference_cost_per_patient_year": 87562.31,
+   "alternative_cost_per_patient_year": 12541.26,
+   "per_patient_year_by_discount": [
+    {
+     "discount": 0.0,
+     "savings": 75021.06
+    },
+    {
+     "discount": 0.1,
+     "savings": 76275.18
+    },
+    {
+     "discount": 0.2,
+     "savings": 77529.31
+    },
+    {
+     "discount": 0.3,
+     "savings": 78783.43
+    }
+   ],
+   "range": {
+    "low": 3381454.02,
+    "high": 14963356.51
+   },
+   "break_even_discount": null,
+   "claim": "C99",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "as_of": "2026-11-18"
+  }
+ ],
+ "state_rules": [
+  {
+   "state": "CA",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": null,
+   "prescriber_notice": "Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026",
+   "notice_days": 5,
+   "citation": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+   "as_of": "2026-11-20",
+   "claim": "C111"
+  },
+  {
+   "state": "FL",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "None in the current text found",
+   "notice_days": null,
+   "citation": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+   "as_of": "2026-11-20",
+   "claim": "C112"
+  },
+  {
+   "state": "NY",
+   "substitution": "mandatory",
+   "prescriber_can_block": true,
+   "patient_can_refuse": null,
+   "prescriber_notice": "Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026",
+   "notice_days": 5,
+   "citation": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+   "as_of": "2026-11-20",
+   "claim": "C113"
+  },
+  {
+   "state": "PA",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026",
+   "notice_days": 3,
+   "citation": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+   "as_of": "2026-11-20",
+   "claim": "C114"
+  },
+  {
+   "state": "TX",
+   "substitution": "permitted",
+   "prescriber_can_block": true,
+   "patient_can_refuse": true,
+   "prescriber_notice": "No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026",
+   "notice_days": 3,
+   "citation": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+   "as_of": "2026-11-20",
+   "claim": "C115"
+  }
+ ],
+ "citations": [
+  {
+   "id": "C1",
+   "kind": "regulatory",
+   "text": "Abrilada is a licensed biosimilar of adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C2",
+   "kind": "regulatory",
+   "text": "Abrilada is designated interchangeable with adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C3",
+   "kind": "regulatory",
+   "text": "Amjevita is a licensed biosimilar of adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C4",
+   "kind": "regulatory",
+   "text": "Amjevita is designated interchangeable with adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C5",
+   "kind": "regulatory",
+   "text": "Cyltezo is a licensed biosimilar of adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C6",
+   "kind": "regulatory",
+   "text": "Cyltezo is designated interchangeable with adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C7",
+   "kind": "regulatory",
+   "text": "Hadlima is a licensed biosimilar of adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C8",
+   "kind": "regulatory",
+   "text": "Hadlima is designated interchangeable with adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C9",
+   "kind": "regulatory",
+   "text": "Hulio is a licensed biosimilar of adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C10",
+   "kind": "regulatory",
+   "text": "Hulio is designated interchangeable with adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C11",
+   "kind": "regulatory",
+   "text": "Hyrimoz is a licensed biosimilar of adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C12",
+   "kind": "regulatory",
+   "text": "Hyrimoz is designated interchangeable with adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C13",
+   "kind": "regulatory",
+   "text": "Idacio is a licensed biosimilar of adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C14",
+   "kind": "regulatory",
+   "text": "Idacio is a biosimilar but not designated interchangeable.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C15",
+   "kind": "regulatory",
+   "text": "Simlandi is a licensed biosimilar of adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C16",
+   "kind": "regulatory",
+   "text": "Simlandi is designated interchangeable with adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C17",
+   "kind": "regulatory",
+   "text": "Yuflyma is a licensed biosimilar of adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C18",
+   "kind": "regulatory",
+   "text": "Yuflyma is designated interchangeable with adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C19",
+   "kind": "regulatory",
+   "text": "Yusimry is a licensed biosimilar of adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C20",
+   "kind": "regulatory",
+   "text": "Yusimry is designated interchangeable with adalimumab.",
+   "status": "FDA_TABLE",
+   "source": "FDA Purple Book 2026-10",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-10",
+   "time_sensitive": true
+  },
+  {
+   "id": "C21",
+   "kind": "study_design",
+   "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): design counted as rct",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C22",
+   "kind": "study_field",
+   "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): Patients were switched from adalimumab RP.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+   "quote": "who switched between adalimumab RP and BI 695501",
+   "qualifier": null,
+   "as_of": "2022-09-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C23",
+   "kind": "study_field",
+   "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): Patients were switched to BI 695501.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+   "quote": "who switched between adalimumab RP and BI 695501",
+   "qualifier": null,
+   "as_of": "2022-09-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C24",
+   "kind": "study_field",
+   "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): The study included patients with plaque psoriasis.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+   "quote": "moderate-to-severe chronic plaque psoriasis",
+   "qualifier": null,
+   "as_of": "2022-09-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C25",
+   "kind": "study_field",
+   "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): 238 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+   "quote": "238 patients (mean [standard deviation] age 44.9 [13.8]; 66.0% male) were treated in the switching (n = 118)",
+   "qualifier": null,
+   "as_of": "2022-09-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C27",
+   "kind": "study_field",
+   "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): The primary endpoint was pharmacokinetics parameters, area under the plasma concentration-time curve (AUC\u03c4,30-32) and maximum observed drug plasma concentration (Cmax,30-32).",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+   "quote": "Primary endpoints were pharmacokinetics parameters, area under the plasma concentration-time curve (AUC\u03c4,30-32) and maximum observed drug plasma concentration (Cmax,30-32)",
+   "qualifier": null,
+   "as_of": "2022-09-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C28",
+   "kind": "study_field",
+   "text": "PMID:35934770 (Switching Between Adalimumab Reference Product and BI 695501 in Patien): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/35934770/",
+   "quote": "Pharmacokinetic equivalence was demonstrated, with highly similar efficacy and immunogenicity, and comparable safety observed",
+   "qualifier": null,
+   "as_of": "2022-09-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C30",
+   "kind": "study_design",
+   "text": "PMID:29917226 (Phase III randomized study of the proposed adalimumab biosimilar GP201): design counted as rct",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29917226/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C33",
+   "kind": "study_field",
+   "text": "PMID:29917226 (Phase III randomized study of the proposed adalimumab biosimilar GP201): The study included patients with plaque psoriasis.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29917226/",
+   "quote": "active, clinically stable, moderate-to-severe plaque psoriasis",
+   "qualifier": null,
+   "as_of": "2018-09-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C34",
+   "kind": "study_field",
+   "text": "PMID:29917226 (Phase III randomized study of the proposed adalimumab biosimilar GP201): 126 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29917226/",
+   "quote": "patients were rerandomized to switch (n = 126) or continue (n = 253) treatment",
+   "qualifier": null,
+   "as_of": "2018-09-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C35",
+   "kind": "study_field",
+   "text": "PMID:29917226 (Phase III randomized study of the proposed adalimumab biosimilar GP201): The study period was about 51 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29917226/",
+   "quote": "This 51-week double-blinded, phase III study",
+   "qualifier": null,
+   "as_of": "2018-09-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C36",
+   "kind": "study_field",
+   "text": "PMID:29917226 (Phase III randomized study of the proposed adalimumab biosimilar GP201): The primary endpoint was patients achieving \u2265 75% improvement in Psoriasis Area and Severity Index (PASI 75) at week 16.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29917226/",
+   "quote": "The primary end point was patients achieving \u2265 75% improvement in Psoriasis Area and Severity Index (PASI 75) at week 16",
+   "qualifier": null,
+   "as_of": "2018-09-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C37",
+   "kind": "study_field",
+   "text": "PMID:29917226 (Phase III randomized study of the proposed adalimumab biosimilar GP201): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29917226/",
+   "quote": "switching up to four times between GP2017 and ref-ADMB had no detectable impact on efficacy, safety or immunogenicity.",
+   "qualifier": null,
+   "as_of": "2018-09-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C38",
+   "kind": "study_design",
+   "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): design counted as rct",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C39",
+   "kind": "study_field",
+   "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): Patients were switched from Humira\u00ae.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+   "quote": "participants undergoing repeated switches between Humira\u00ae and AVT02",
+   "qualifier": null,
+   "as_of": "2023-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C40",
+   "kind": "study_field",
+   "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): Patients were switched to AVT02.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+   "quote": "participants undergoing repeated switches between Humira\u00ae and AVT02",
+   "qualifier": null,
+   "as_of": "2023-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C41",
+   "kind": "study_field",
+   "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): The study included patients with plaque psoriasis.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+   "quote": "patients with moderate-to-severe plaque psoriasis",
+   "qualifier": null,
+   "as_of": "2023-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C42",
+   "kind": "study_field",
+   "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): 550 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+   "quote": "In total, 550 participants were randomized to switching (277) and non-switching arms (273).",
+   "qualifier": null,
+   "as_of": "2023-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C43",
+   "kind": "study_field",
+   "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): The study period was about 52 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+   "quote": "with no impact on the trough levels up to 52 weeks",
+   "qualifier": null,
+   "as_of": "2023-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C44",
+   "kind": "study_field",
+   "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): The primary endpoint was AUCtau, W26-28 and Cmax, W26-28.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+   "quote": "for primary endpoints AUCtau, W26-28 and Cmax, W26-28 were within the prespecified limits of 80-125%",
+   "qualifier": null,
+   "as_of": "2023-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C45",
+   "kind": "study_field",
+   "text": "PMID:37204631 (Assessing the Interchangeability of AVT02 and Humira\u00ae in Participants ): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/37204631/",
+   "quote": "is not greater than the risk of using the reference product alone, as required by the FDA for interchangeability designation",
+   "qualifier": null,
+   "as_of": "2023-07-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C46",
+   "kind": "study_design",
+   "text": "PMID:41464721 (Safety and Effectiveness of Multi-Switch Between Adalimumab Originator): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/41464721/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C48",
+   "kind": "study_field",
+   "text": "PMID:41464721 (Safety and Effectiveness of Multi-Switch Between Adalimumab Originator): Patients were switched to any biosimilar.",
+   "status": "PARTIAL",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/41464721/",
+   "quote": "non-medically switched once from adalimumab originator (Humira\u00ae) to any biosimilar",
+   "qualifier": "The claim says switched to any biosimilar. The abstract shows the switch to biosimilars but does not name a specific product for the switch-to field; it says 'any biosimilar' while the study population is adalimumab-adaz or adalimumab-atto. The field asks for the product named, and 'any biosimilar' is a generic term rather than a named product.",
+   "as_of": "2025-12-12",
+   "time_sensitive": false
+  },
+  {
+   "id": "C49",
+   "kind": "study_field",
+   "text": "PMID:41464721 (Safety and Effectiveness of Multi-Switch Between Adalimumab Originator): The study included patients with inflammatory bowel disease.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/41464721/",
+   "quote": "We conducted a retrospective chart review of patients with IBD between 2015 and 2025.",
+   "qualifier": null,
+   "as_of": "2025-12-12",
+   "time_sensitive": false
+  },
+  {
+   "id": "C50",
+   "kind": "study_field",
+   "text": "PMID:41464721 (Safety and Effectiveness of Multi-Switch Between Adalimumab Originator): 237 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/41464721/",
+   "quote": "A total of 237 patients were included in the study.",
+   "qualifier": null,
+   "as_of": "2025-12-12",
+   "time_sensitive": false
+  },
+  {
+   "id": "C52",
+   "kind": "study_field",
+   "text": "PMID:41464721 (Safety and Effectiveness of Multi-Switch Between Adalimumab Originator): 0% of the switched patients discontinued.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/41464721/",
+   "quote": "No treatment-emergent AEs, infections, or treatment discontinuations were reported in either group (0%).",
+   "qualifier": null,
+   "as_of": "2025-12-12",
+   "time_sensitive": false
+  },
+  {
+   "id": "C53",
+   "kind": "study_design",
+   "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): design counted as observational",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C54",
+   "kind": "study_field",
+   "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): Patients were switched from originator adalimumab (Humira\u00ae).",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+   "quote": "patients transitioned from originator adalimumab (Humira\u00ae) to adalimumab-atto biosimilar (Amgevita\u00ae)",
+   "qualifier": null,
+   "as_of": "2026-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C55",
+   "kind": "study_field",
+   "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): Patients were switched to adalimumab-atto biosimilar (Amgevita\u00ae).",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+   "quote": "patients transitioned from originator adalimumab (Humira\u00ae) to adalimumab-atto biosimilar (Amgevita\u00ae)",
+   "qualifier": null,
+   "as_of": "2026-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C57",
+   "kind": "study_field",
+   "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): 265 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+   "quote": "The study included 265 adult patients previously treated with originator adalimumab.",
+   "qualifier": null,
+   "as_of": "2026-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C59",
+   "kind": "study_field",
+   "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): The primary endpoint was treatment persistence at 12 months.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+   "quote": "The primary endpoint was treatment persistence at 12 months.",
+   "qualifier": null,
+   "as_of": "2026-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C61",
+   "kind": "study_field",
+   "text": "PMID:42891392 (Real-World Outcomes of a Non-Medical Switch to Adalimumab-Atto Biosimi): 9.8% of the switched patients discontinued.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/42891392/",
+   "quote": "Twenty-six patients (9.8%) discontinued therapy",
+   "qualifier": null,
+   "as_of": "2026-01-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C62",
+   "kind": "study_design",
+   "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): design counted as rct",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C65",
+   "kind": "study_field",
+   "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): The study included patients with plaque psoriasis.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+   "quote": "adults with moderate-to-severe plaque psoriasis received 80 mg EU-adalimumab on day 1",
+   "qualifier": null,
+   "as_of": "2025-03-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C66",
+   "kind": "study_field",
+   "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): 346 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+   "quote": "Of 367 patients enrolled, 346 were randomized",
+   "qualifier": null,
+   "as_of": "2025-03-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C68",
+   "kind": "study_field",
+   "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): The primary endpoint was area under the concentration-time curve and maximum serum concentration between weeks 25 and 27 (AUCtau,W25-27 and Cmax,W25-27, respectively).",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+   "quote": "The primary endpoints were area under the concentration-time curve and maximum serum concentration between weeks 25 and 27 (AUCtau,W25-27 and Cmax,W25-27, respectively).",
+   "qualifier": null,
+   "as_of": "2025-03-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C69",
+   "kind": "study_field",
+   "text": "PMID:39932677 (Repeated Switching Between CT-P17 and EU Reference Adalimumab in Patie): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39932677/",
+   "quote": "Week 27 primary PK results demonstrated bioequivalence, and the overall study results supported the interchangeability of CT-P17 and EU-adalimumab.",
+   "qualifier": null,
+   "as_of": "2025-03-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C77",
+   "kind": "study_field",
+   "text": "PMID:41954860 (Comparative Study Assessing Multiple Switches Between Biosimilar ABP 5): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/41954860/",
+   "quote": "Overall, results support the interchangeability designation of ABP 501 with adalimumab RP",
+   "qualifier": null,
+   "as_of": "2026-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C78",
+   "kind": "study_design",
+   "text": "PMID:39545451 (Comparing anti-drug antibody signal-to-noise ratios to assess immunoge): design counted as rct",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39545451/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C79",
+   "kind": "study_field",
+   "text": "PMID:39545451 (Comparing anti-drug antibody signal-to-noise ratios to assess immunoge): Patients were switched from reference adalimumab.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39545451/",
+   "quote": "patients who experienced four switches between reference adalimumab and GP2017 (H2H)",
+   "qualifier": null,
+   "as_of": "2024-12-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C80",
+   "kind": "study_field",
+   "text": "PMID:39545451 (Comparing anti-drug antibody signal-to-noise ratios to assess immunoge): Patients were switched to GP2017.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39545451/",
+   "quote": "patients who experienced four switches between reference adalimumab and GP2017 (H2H)",
+   "qualifier": null,
+   "as_of": "2024-12-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C81",
+   "kind": "study_field",
+   "text": "PMID:39545451 (Comparing anti-drug antibody signal-to-noise ratios to assess immunoge): The study included patients with plaque psoriasis.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39545451/",
+   "quote": "ADACCESS was a 51-week trial in patients with moderate-to-severe plaque psoriasis",
+   "qualifier": null,
+   "as_of": "2024-12-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C82",
+   "kind": "study_field",
+   "text": "PMID:39545451 (Comparing anti-drug antibody signal-to-noise ratios to assess immunoge): The study period was about 51 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39545451/",
+   "quote": "ADACCESS was a 51-week trial in patients with moderate-to-severe plaque psoriasis",
+   "qualifier": null,
+   "as_of": "2024-12-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C83",
+   "kind": "study_field",
+   "text": "PMID:39545451 (Comparing anti-drug antibody signal-to-noise ratios to assess immunoge): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39545451/",
+   "quote": "Analysis of ADA S/N ratios showed no increase in immunogenicity following up to four switches between reference adalimumab and GP2017.",
+   "qualifier": null,
+   "as_of": "2024-12-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C84",
+   "kind": "study_design",
+   "text": "PMID:29439289 (Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in ): design counted as rct",
+   "status": "COMPUTED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29439289/",
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C87",
+   "kind": "study_field",
+   "text": "PMID:29439289 (Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in ): The study included patients with rheumatoid arthritis.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29439289/",
+   "quote": "patients with moderate-to-severe rheumatoid arthritis (RA)",
+   "qualifier": null,
+   "as_of": "2018-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C88",
+   "kind": "study_field",
+   "text": "PMID:29439289 (Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in ): 542 patients were randomised or enrolled in the switching comparison.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29439289/",
+   "quote": "The full analysis set population consisted of 542 patients",
+   "qualifier": null,
+   "as_of": "2018-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C89",
+   "kind": "study_field",
+   "text": "PMID:29439289 (Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in ): The study period was about 52 weeks.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29439289/",
+   "quote": "At 24 weeks, patients receiving ADA were rerandomized 1:1 to continue with ADA (ADA/ADA group) or to switch to SB5 (ADA/SB5 group) up to week 52",
+   "qualifier": null,
+   "as_of": "2018-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C90",
+   "kind": "study_field",
+   "text": "PMID:29439289 (Switching From Reference Adalimumab to SB5 (Adalimumab Biosimilar) in ): The authors concluded that switching had no negative impact (non-inferior, equivalent or similar outcomes), with nothing in their conclusion against it.",
+   "status": "VERIFIED",
+   "source": "PubMed abstract",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/29439289/",
+   "quote": "Switching from ADA to SB5 had no treatment-emergent issues such as increased adverse events, increased immunogenicity, or loss of efficacy.",
+   "qualifier": null,
+   "as_of": "2018-06-01",
+   "time_sensitive": false
+  },
+  {
+   "id": "C91",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, Cyltezo (unbranded adalimumab-adbm, Boehringer Ingelheim Pharmaceuticals) costs $16,617 per patient-year against $87,562 for Humira: a saving of $70,946 per patient-year before contract discounts; 100 patients, all scenarios: $3,197,416 to $14,707,049 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C92",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, Cyltezo (unbranded adalimumab-adbm, QUALLENT PHARMACEUTICALS HEALTH LLC) costs $16,617 per patient-year against $87,562 for Humira: a saving of $70,946 per patient-year before contract discounts; 100 patients, all scenarios: $3,197,416 to $14,707,049 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C93",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, Hadlima costs $13,092 per patient-year against $87,562 for Humira: a saving of $74,470 per patient-year before contract discounts; 100 patients, all scenarios: $3,354,452 to $14,929,766 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C94",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, Hyrimoz (unbranded adalimumab, Sandoz Inc) costs $16,549 per patient-year against $87,562 for Humira: a saving of $71,013 per patient-year before contract discounts; 100 patients, all scenarios: $3,200,683 to $14,710,839 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C95",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, Idacio (unbranded adalimumab-aacf, Fresenius Kabi USA) costs $22,696 per patient-year against $87,562 for Humira: a saving of $64,866 per patient-year before contract discounts; 100 patients, all scenarios: $2,923,467 to $14,323,596 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C96",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, Simlandi costs $12,962 per patient-year against $87,562 for Humira: a saving of $74,600 per patient-year before contract discounts; 100 patients, all scenarios: $3,362,470 to $14,969,429 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C97",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, Yuflyma costs $23,513 per patient-year against $87,562 for Humira: a saving of $64,049 per patient-year before contract discounts; 100 patients, all scenarios: $2,877,403 to $14,284,967 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C98",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, Yuflyma (unbranded adalimumab, CELLTRION USA) costs $12,774 per patient-year against $87,562 for Humira: a saving of $74,788 per patient-year before contract discounts; 100 patients, all scenarios: $3,362,048 to $14,952,321 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C99",
+   "kind": "savings",
+   "text": "At the nadac benchmark as of 2026-11-18, Yusimry costs $12,541 per patient-year against $87,562 for Humira: a saving of $75,021 per patient-year before contract discounts; 100 patients, all scenarios: $3,381,454 to $14,963,357 (unvalidated default assumptions)",
+   "status": "COMPUTED",
+   "source": "nadac (NADAC (retail pharmacy acquisition cost survey average), before rebates and contracts)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-18",
+   "time_sensitive": true
+  },
+  {
+   "id": "C100",
+   "kind": "entry_timing",
+   "text": "10 of 10 active biosimilars are currently listed in the FDA NDC Directory (earliest listing date 2023-01-31, Amjevita).",
+   "status": "COMPUTED",
+   "source": "purple_book, fda_ndc_directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C101",
+   "kind": "availability",
+   "text": "Amjevita is listed in the FDA NDC Directory (listing since 2023-01-31; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C110",
+   "kind": "availability",
+   "text": "Simlandi is listed in the FDA NDC Directory (listing since 2024-05-20; a listing date is not a launch date)",
+   "status": "COMPUTED",
+   "source": "FDA NDC Directory",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C111",
+   "kind": "state_rule",
+   "text": "CA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 days: entry of product name and manufacturer in a record the prescriber can access (interoperable EMR, e-prescribing, PBM or pharmacy record); otherwi\u2026 (Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Cal. Bus. & Prof. Code \u00a7 4073.5 (SB 671, Stats. 2015, ch. 545)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C112",
+   "kind": "state_rule",
+   "text": "FL: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: None in the current text found (Fla. Stat. \u00a7 465.0252 (ch. 2013-102))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Fla. Stat. \u00a7 465.0252 (ch. 2013-102)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C113",
+   "kind": "state_rule",
+   "text": "NY: substitution of interchangeable_biologic is mandatory; prescriber can block: True; patient can refuse: None; prescriber notice: Within 5 business days: product name and manufacturer, by an entry the prescriber can access (interoperable EMR, e-prescribing or pharmacy record) or by fax/el\u2026 (N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19))",
+   "status": "AUTHOR_APPROVED",
+   "source": "N.Y. Educ. Law \u00a7 6816-a(3)\u2013(5) (revision of 2022-08-19)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C114",
+   "kind": "state_rule",
+   "text": "PA: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: Within 72 hours of dispensing: product name and manufacturer. An entry in an EHR, e-prescribing, PBM or pharmacy record the prescriber can access counts as not\u2026 (35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18))",
+   "status": "AUTHOR_APPROVED",
+   "source": "35 P.S. \u00a7 960.3(a.1)\u2013(a.3) (SB 514, Act 2016-95, eff. 2016-09-18)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C115",
+   "kind": "state_rule",
+   "text": "TX: substitution of interchangeable_biologic is permitted; prescriber can block: True; patient can refuse: True; prescriber notice: No later than the 3rd business day after dispensing a biological product: product name and manufacturer, by an entry the prescriber can access or by fax, phone\u2026 (Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019))",
+   "status": "AUTHOR_APPROVED",
+   "source": "Tex. Occ. Code \u00a7\u00a7 562.008, 562.009, 562.0051 (HB 751, 2015; expiry repealed by HB 1264, 2019)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": "2026-11-20",
+   "time_sensitive": true
+  },
+  {
+   "id": "C202",
+   "kind": "product_mentions",
+   "text": "6 PubMed abstract(s) in the evidence store name Abrilada (as Abrilada, PF-06410293, Amsparity, adalimumab-afzb)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C206",
+   "kind": "product_mentions",
+   "text": "6 PubMed abstract(s) in the evidence store name Hulio (as Hulio, FKB327, adalimumab-fkjp)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C208",
+   "kind": "product_mentions",
+   "text": "4 PubMed abstract(s) in the evidence store name Idacio (as Idacio, MSB11022, adalimumab-aacf)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C209",
+   "kind": "product_mentions",
+   "text": "3 PubMed abstract(s) in the evidence store name Simlandi (as Simlandi, AVT02, Hukyndra, adalimumab-ryvk)",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  },
+  {
+   "id": "C211",
+   "kind": "product_mentions",
+   "text": "No PubMed abstract in the evidence store names Yusimry or its codes (Yusimry, CHS-1420, adalimumab-aqvh): an evidence gap, not a negative finding",
+   "status": "COMPUTED",
+   "source": "evidence store (code search)",
+   "source_url": null,
+   "quote": null,
+   "qualifier": null,
+   "as_of": null,
+   "time_sensitive": false
+  }
+ ],
+ "gaps": [
+  {
+   "section": "switch_strategy",
+   "reason": "The Tree of Thought synthesizer is Phase 8; this run gathers and verifies the evidence only."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "No nadac benchmark price for Abrilada."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "No nadac benchmark price for Amjevita."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "No nadac benchmark price for Hulio."
+  },
+  {
+   "section": "cost_inputs",
+   "reason": "Switch-back / discontinuation after switching not applied: no rate was passed from the verified switching studies."
+  }
+ ],
+ "labels": {
+  "prices": "benchmark prices (source and date per row), not acquisition cost; savings defaults unvalidated (pharmacist check pending)",
+  "use": "professional decision support for a P&T committee; pharmacist review and sign-off required"
+ },
+ "run": {
+  "engine": "langgraph",
+  "tree_seconds": 68.6,
+  "synthesizer_seconds": 139.5,
+  "synthesizer_cost_usd": 0.3891,
+  "calls": {
+   "generator": 6,
+   "critic": 6,
+   "writer": 2
+  },
+  "retries": {
+   "generator": 1,
+   "critic": 0,
+   "writer": 1
+  },
+  "errors": [],
+  "unresolved": [],
+  "topup": [],
+  "limits": {
+   "width": 3,
+   "depth": 3,
+   "min_score": 2.5,
+   "tie": 0.2,
+   "max_seconds": 150,
+   "max_cost_usd": 0.6
+  }
+ },
+ "research_notes": "**Drug and route.** Humira (adalimumab) is a biologic, checked against the FDA Purple Book. This is decision support only. It is not a switch recommendation.\n\n**Regulatory status (FDA Purple Book 2026-10)**\n- All 10 checked biosimilars are licensed: Abrilada, Amjevita, Cyltezo, Hadlima, Hulio, Hyrimoz, Idacio, Simlandi, Yuflyma and Yusimry.\n- Nine are designated interchangeable. **Idacio's interchangeability claim was CONTRADICTED.** It is licensed but not interchangeable.\n- Please confirm in the live Purple Book before acting.\n\n**Market entry**\n- All 10 biosimilars are listed in the FDA NDC Directory (as of 2026-11-20). The earliest listing is Amjevita on 2023-01-31, and the latest is Simlandi on 2024-05-20.\n- The one barrier still running is orphan exclusivity, which applies to the orphan indication only (2028-02-24).\n- Caveats:\n  - Patent expiry dates are not in the loaded data.\n  - A listing date is not a launch date.\n\n**Clinical switching evidence**\n\n| PMID | Design, size, duration | Outcome and verdict |\n|---|---|---|\n| 37204631 | RCT, n=550, 52 wk. AVT02 vs Humira in plaque psoriasis. | PASS. All fields VERIFIED. |\n| 35934770 | RCT, n=238. VOLTAIRE-X, BI 695501 in plaque psoriasis. | PASS (VERIFIED). Duration (48 wk) was UNSUPPORTED, and a targeted search did not resolve it, so I left it out. The 0.8% discontinuation figure is PARTIAL. It covers only adverse-event discontinuations in the switching arm. |\n| 29917226 | RCT, n=126, 51 wk. GP2017 in plaque psoriasis, with multiple switches. | PASS (VERIFIED). Switch direction fields are PARTIAL because switches ran both ways. |\n| 41464721 | Observational, n=237. SUSTAIN, multi-switch from Humira to adalimumab-adaz or adalimumab-atto in IBD. | 0% discontinuation (VERIFIED). The PASS outcome is PARTIAL because there was no formal equivalence test. |\n| 42891392 | Observational, n=265, 12 months. Non-medical switch to adalimumab-atto (Amgevita). | 9.8% discontinuation (VERIFIED). The PASS outcome was UNSUPPORTED (single-arm, no equivalence test), so I excluded it. Indications are PARTIAL: the cohort had diverse conditions, and the abstract lists only the three most common. |\n\n**Cost scenarios**\n- Price source: NADAC, before rebates and contracts, as of 2026-11-18. NADAC is a survey average and not your acquisition cost.\n- Humira costs $87,562.31 per patient-year, based on 1040 mg a year.\n- Every alternative with a price is cheaper than Humira, so no break-even discount applies.\n- Savings range for 100 patients, at 50\u201390% conversion and 0\u201330% discounts. The low end includes the switch-back proxy (0\u20139.8%).\n\n| Alternative | Savings range | Savings per patient-year, 0% discount | Savings per patient-year, 30% discount |\n|---|---|---|---|\n| Yusimry | $3,381,454\u2013$14,963,357 | $75,021.06 | $78,783.43 |\n| Yuflyma (unbranded, Celltrion) | $3,362,048\u2013$14,952,321 | $74,787.95 | $78,620.26 |\n| Simlandi | $3,362,470\u2013$14,969,429 | $74,600.12 | $78,488.78 |\n| Hadlima | $3,354,452\u2013$14,929,766 | $74,470.06 | $78,397.74 |\n| Hyrimoz (unbranded, Sandoz) | $3,200,683\u2013$14,710,839 | $71,012.84 | $75,977.68 |\n| Cyltezo (unbranded) | $3,197,416\u2013$14,707,049 | $70,945.79 | $75,930.75 |\n| Idacio (unbranded) | $2,923,467\u2013$14,323,596 | $64,866.13 | $71,674.99 |\n| Yuflyma (branded) | $2,877,403\u2013$14,284,967 | $64,048.86 | $71,102.89 |\n\n- The Cyltezo (unbranded) figures are the same for the Boehringer Ingelheim and Quallent products.\n- Conversion rates, discounts and the 1040 mg annual quantity are unvalidated working defaults.\n- The switch-back rates are a proxy. They come from discontinuation rates in PMID:41464721 and PMID:42891392, which are not like-for-like.\n\n**State substitution rules** (interchangeable biologics, as of 2026-11-20)\n- **CA:** substitution permitted. The prescriber can block it and must be notified within 5 days (Cal. Bus. & Prof. Code \u00a74073.5).\n- **FL:** substitution permitted. The prescriber can block it and the patient can refuse. No notice requirement was found (Fla. Stat. \u00a7465.0252).\n- **NY:** substitution mandatory. The prescriber can block it and must be notified within 5 business days (N.Y. Educ. Law \u00a76816-a).\n- **PA:** substitution permitted. The prescriber can block it and the patient can refuse. Notice is due within 72 hours (35 P.S. \u00a7960.3).\n- **TX:** substitution permitted. The prescriber can block it and the patient can refuse. Notice is due by the 3rd business day (Tex. Occ. Code \u00a7\u00a7562.008\u2013.009).\n\n**Flags for the pharmacist**\n- Idacio is not interchangeable, so the state interchangeable-substitution rules above would not apply to it.\n- The PARTIAL qualifiers noted in the table apply.\n- Most of the evidence is in psoriasis, plus one IBD cohort. Rheumatoid arthritis and Crohn's disease studies were found but not extracted.\n\n**Gaps**\n- The plan's gaps: switch strategy and cost inputs.\n- There is no NADAC price for Abrilada, Amjevita or Hulio.\n- Yusimry had no product-specific studies in the evidence search.\n- Only 5 studies were extracted, and they included no head-to-head comparison between biosimilars.\n- Rebates, contracts and formulary details are not included.",
+ "patient_fit": {
+  "screen": {
+   "screened": true,
+   "products": {
+    "Humira": {
+     "status": "REVIEW",
+     "role": "reference",
+     "checks": [
+      {
+       "factor": "latex",
+       "status": "REVIEW",
+       "signal": "MIXED",
+       "reason": "label says some presentations contain natural rubber latex and others do not; choose a presentation free of it",
+       "quotes": [
+        {
+         "signal": "MENTIONED",
+         "section": "dosage_and_administration",
+         "quote": "NOTE: Instruct patients sensitive to latex not to handle the needle cover of the HUMIRA 40 mg/0.8 mL Pen and 40 mg/0.8 mL prefilled syringe because it may contain natural rubber latex [see How Supplied/Storage and Handling ( 16 ) ] ."
+        },
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "how_supplied",
+         "quote": "The black needle cover is not made with natural rubber latex."
+        },
+        {
+         "signal": "MENTIONED",
+         "section": "how_supplied",
+         "quote": "The needle cover may contain natural rubber latex."
+        }
+       ]
+      }
+     ]
+    },
+    "Abrilada": {
+     "status": "CLEARS",
+     "role": "alternative",
+     "checks": [
+      {
+       "factor": "latex",
+       "status": "CLEARS",
+       "signal": "EXPLICIT_FREE",
+       "reason": "label states it is free of natural rubber latex: no conflict found",
+       "quotes": [
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "how_supplied",
+         "quote": "The ABRILADA prefilled syringe and prefilled pen are not made with natural rubber latex."
+        },
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "how_supplied",
+         "quote": "The vial stopper is not made with natural rubber latex."
+        }
+       ]
+      }
+     ]
+    },
+    "Amjevita": {
+     "status": "CLEARS",
+     "role": "alternative",
+     "checks": [
+      {
+       "factor": "latex",
+       "status": "CLEARS",
+       "signal": "EXPLICIT_FREE",
+       "reason": "label states it is free of natural rubber latex: no conflict found",
+       "quotes": [
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "how_supplied",
+         "quote": "The AMJEVITA prefilled syringe and prefilled SureClick autoinjector are not made with natural rubber latex."
+        }
+       ]
+      }
+     ]
+    },
+    "Cyltezo": {
+     "status": "FLAGGED",
+     "role": "alternative",
+     "checks": [
+      {
+       "factor": "latex",
+       "status": "FLAGGED",
+       "signal": "MENTIONED",
+       "reason": "label states the product contains or may contain natural rubber latex",
+       "quotes": [
+        {
+         "signal": "MENTIONED",
+         "section": "dosage_and_administration",
+         "quote": "NOTE: Instruct patients sensitive to latex not to handle the needle cap of the CYLTEZO 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0.4 mL, and 10 mg/0.2 mL prefilled syringe because they contain natural rubber latex [see How Supplied/Storage and Handling (16) ] ."
+        },
+        {
+         "signal": "MENTIONED",
+         "section": "how_supplied",
+         "quote": "The needle cap contains natural rubber latex."
+        },
+        {
+         "signal": "MENTIONED",
+         "section": "dosage_and_administration",
+         "quote": "NOTE: Instruct patients sensitive to latex not to handle the needle cap of the Adalimumab-adbm 40 mg/0.8 mL and 40 mg/0.4 mL Pen or 40 mg/0.8 mL, 40 mg/0.4 mL, 20 mg/0.4 mL, and 10 mg/0.2 mL prefilled syringe because they contain natural rubber latex [see How Supplied/Storage and Handling (16) ] ."
+        }
+       ]
+      }
+     ]
+    },
+    "Hadlima": {
+     "status": "REVIEW",
+     "role": "alternative",
+     "checks": [
+      {
+       "factor": "latex",
+       "status": "REVIEW",
+       "signal": "NOT_MENTIONED",
+       "reason": "label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)",
+       "quotes": []
+      }
+     ]
+    },
+    "Hulio": {
+     "status": "REVIEW",
+     "role": "alternative",
+     "checks": [
+      {
+       "factor": "latex",
+       "status": "REVIEW",
+       "signal": "NOT_MENTIONED",
+       "reason": "label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)",
+       "quotes": []
+      }
+     ]
+    },
+    "Hyrimoz": {
+     "status": "CLEARS",
+     "role": "alternative",
+     "checks": [
+      {
+       "factor": "latex",
+       "status": "CLEARS",
+       "signal": "EXPLICIT_FREE",
+       "reason": "label states it is free of natural rubber latex: no conflict found",
+       "quotes": [
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "how_supplied",
+         "quote": "prefilled syringe with a fixed 29 gauge, \u00bd inch needle Carton of 2 NDC 61314-509-64 Prefilled syringes and injection devices are not made with natural rubber latex."
+        },
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "how_supplied",
+         "quote": "prefilled syringe with a fixed 29 gauge, \u00bd inch needle Carton of 2 NDC 61314-391-64 Prefilled syringes and injection devices are not made with natural rubber latex."
+        },
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "how_supplied",
+         "quote": "prefilled syringe with a fixed 29 gauge, \u00bd inch needle Carton of 2 NDC 83457-110-01 Prefilled syringes and injection devices are not made with natural rubber latex."
+        }
+       ]
+      }
+     ]
+    },
+    "Idacio": {
+     "status": "CLEARS",
+     "role": "alternative",
+     "checks": [
+      {
+       "factor": "latex",
+       "status": "CLEARS",
+       "signal": "EXPLICIT_FREE",
+       "reason": "label states it is free of natural rubber latex: no conflict found",
+       "quotes": [
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "dosage_and_administration",
+         "quote": "The IDACIO syringe plunger stopper and needle cover are not made with natural rubber latex."
+        },
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "dosage_and_administration",
+         "quote": "The IDACIO vial and syringe stopper are not made with natural rubber latex."
+        },
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "how_supplied",
+         "quote": "The syringe plunger stopper and needle cover are not made with natural rubber latex."
+        }
+       ]
+      }
+     ]
+    },
+    "Simlandi": {
+     "status": "CLEARS",
+     "role": "alternative",
+     "checks": [
+      {
+       "factor": "latex",
+       "status": "CLEARS",
+       "signal": "EXPLICIT_FREE",
+       "reason": "label states it is free of natural rubber latex: no conflict found",
+       "quotes": [
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "how_supplied",
+         "quote": "The SIMLANDI autoinjector is not made with natural rubber latex."
+        },
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "how_supplied",
+         "quote": "The gray needle cover is not made with natural rubber latex."
+        },
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "how_supplied",
+         "quote": "The Adalimumab-ryvk autoinjector is not made with natural rubber latex."
+        }
+       ]
+      }
+     ]
+    },
+    "Yuflyma": {
+     "status": "REVIEW",
+     "role": "alternative",
+     "checks": [
+      {
+       "factor": "latex",
+       "status": "REVIEW",
+       "signal": "NOT_MENTIONED",
+       "reason": "label does not mention natural rubber latex; absence is not proof (check device parts and the package insert)",
+       "quotes": []
+      }
+     ]
+    },
+    "Yusimry": {
+     "status": "CLEARS",
+     "role": "alternative",
+     "checks": [
+      {
+       "factor": "latex",
+       "status": "CLEARS",
+       "signal": "EXPLICIT_FREE",
+       "reason": "label states it is free of natural rubber latex: no conflict found",
+       "quotes": [
+        {
+         "signal": "EXPLICIT_FREE",
+         "section": "how_supplied",
+         "quote": "The needle cover is not manufactured from natural rubber latex."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "note": null,
+   "factors_used": [
+    "allergies"
+   ]
+  },
+  "best_for_patient": {
+   "fit": {
+    "Hyrimoz": "CLEARS",
+    "Cyltezo": "FLAGGED",
+    "Hadlima": "REVIEW",
+    "Simlandi": "CLEARS"
+   },
+   "never_for_this_patient": [
+    "Cyltezo"
+   ],
+   "node_id": "L3-1.1.1",
+   "decision": "Switch stable current patients and start new patients on the alternative, phased \u2192 Hyrimoz (pharmacy-level substitution where state law allows) \u2192 Phased by indication, plaque psoriasis first",
+   "product": "Hyrimoz",
+   "fit_status": "CLEARS",
+   "in_tree": true,
+   "callout": {
+    "safest_for_this_patient": "Hyrimoz",
+    "gained": "Hyrimoz (CLEARS for this patient) instead of Simlandi (CLEARS)",
+    "traded_off": "product score 87.0 against 85.0"
+   }
+  }
+ }
+}

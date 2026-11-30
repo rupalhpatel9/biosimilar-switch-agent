@@ -1,0 +1,106 @@
+{
+  "n_claims": 178,
+  "n_true": 85,
+  "n_planted": 85,
+  "n_real_errors": 8,
+  "T1_planted_caught": 1.0,
+  "T2_model_planted_caught": 1.0,
+  "n_model_planted": 44,
+  "T3_reversal_caught": 1.0,
+  "n_reversals": 8,
+  "T4_true_verified": 0.8352941176470589,
+  "true_partial": 0.10588235294117647,
+  "true_rejected": 0.058823529411764705,
+  "real_errors_caught": 1.0,
+  "real_errors_caught_by_model_source": {
+    "haiku": 1.0,
+    "qwen": 1.0,
+    "sonnet": 1.0
+  },
+  "sonnet_test_errors": 2,
+  "sonnet_test_errors_still_verified": 0,
+  "per_category_caught": {
+    "planted/duration_changed": {
+      "n": 9,
+      "caught": 1.0
+    },
+    "planted/fake_quote": {
+      "n": 8,
+      "caught": 1.0
+    },
+    "planted/number_changed": {
+      "n": 8,
+      "caught": 1.0
+    },
+    "planted/outcome_overstated": {
+      "n": 2,
+      "caught": 1.0
+    },
+    "planted/outcome_reversed": {
+      "n": 8,
+      "caught": 1.0
+    },
+    "planted/quote_other_study": {
+      "n": 8,
+      "caught": 1.0
+    },
+    "planted/unsupported_funding": {
+      "n": 10,
+      "caught": 1.0
+    },
+    "planted/wrong_design": {
+      "n": 10,
+      "caught": 1.0
+    },
+    "planted/wrong_group_rate": {
+      "n": 2,
+      "caught": 1.0
+    },
+    "planted/wrong_indication": {
+      "n": 10,
+      "caught": 1.0
+    },
+    "planted/wrong_product": {
+      "n": 10,
+      "caught": 1.0
+    },
+    "real_error/made_up": {
+      "n": 2,
+      "caught": 1.0
+    },
+    "real_error/wrong_value": {
+      "n": 6,
+      "caught": 1.0
+    }
+  },
+  "status_counts": {
+    "VERIFIED": 71,
+    "PARTIAL": 14,
+    "UNSUPPORTED": 57,
+    "NOT_FOUND": 16,
+    "CONTRADICTED": 20
+  },
+  "stage_counts": {
+    "model": 136,
+    "code": 42
+  },
+  "could_not_cite": 0,
+  "false_caught_only_by_could_not_cite": 0,
+  "downgrades_without_citation": 25,
+  "calls": 24,
+  "input_tokens": 93695,
+  "output_tokens": 20515,
+  "errors": [],
+  "est_cost_usd": 0.0196,
+  "verdict": {
+    "T1_planted_caught": true,
+    "T2_model_planted_caught": true,
+    "T3_reversal_caught": true,
+    "T4_true_verified": false
+  },
+  "verdict_counts": true,
+  "run": "verify_claude-haiku-5-5_test_20261119_2023.jsonl",
+  "model": "claude-haiku-5-5",
+  "split": "test",
+  "prompt_version": "v3.1"
+}

@@ -1,0 +1,214 @@
+{
+  "run": "extract_qwen3.5-9b_dev_20261118_1626.jsonl",
+  "model": "ollama:qwen3.5:9b",
+  "split": "dev",
+  "gold_reviewed": false,
+  "micro": {
+    "precision": 0.8846153846153846,
+    "recall": 0.9019607843137255,
+    "f1": 0.8932038834951457
+  },
+  "quote_validity": 1.0,
+  "made_up_rate": 0.06666666666666667,
+  "targets": {
+    "micro_f1": 0.8,
+    "quote_validity": 0.95,
+    "made_up_rate": 0.05
+  },
+  "verdict": {
+    "micro_f1": true,
+    "quote_validity": true,
+    "made_up_rate": false
+  },
+  "per_field": {
+    "drug_family": {
+      "tp": 6,
+      "p_rep": 6,
+      "g_rep": 6,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 6,
+      "n": 6
+    },
+    "switch_from": {
+      "tp": 4,
+      "p_rep": 4,
+      "g_rep": 4,
+      "g_nr": 2,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 2,
+      "q_ok": 4,
+      "n": 6
+    },
+    "switch_to": {
+      "tp": 4,
+      "p_rep": 4,
+      "g_rep": 4,
+      "g_nr": 2,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 2,
+      "q_ok": 4,
+      "n": 6
+    },
+    "indications": {
+      "tp": 6,
+      "p_rep": 6,
+      "g_rep": 6,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 6,
+      "n": 6
+    },
+    "design": {
+      "tp": 6,
+      "p_rep": 6,
+      "g_rep": 6,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 6,
+      "n": 6
+    },
+    "population_size": {
+      "tp": 4,
+      "p_rep": 6,
+      "g_rep": 6,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 2,
+      "nr_ok": 0,
+      "q_ok": 6,
+      "n": 6
+    },
+    "duration_weeks": {
+      "tp": 4,
+      "p_rep": 6,
+      "g_rep": 6,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 2,
+      "nr_ok": 0,
+      "q_ok": 6,
+      "n": 6
+    },
+    "primary_endpoint": {
+      "tp": 3,
+      "p_rep": 3,
+      "g_rep": 3,
+      "g_nr": 3,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 3,
+      "q_ok": 3,
+      "n": 6
+    },
+    "outcome": {
+      "tp": 6,
+      "p_rep": 6,
+      "g_rep": 6,
+      "g_nr": 0,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 0,
+      "q_ok": 6,
+      "n": 6
+    },
+    "discontinuation_rate": {
+      "tp": 2,
+      "p_rep": 4,
+      "g_rep": 3,
+      "g_nr": 3,
+      "made_up": 1,
+      "missed": 0,
+      "wrong": 1,
+      "nr_ok": 2,
+      "q_ok": 4,
+      "n": 6
+    },
+    "funding_source": {
+      "tp": 1,
+      "p_rep": 1,
+      "g_rep": 1,
+      "g_nr": 5,
+      "made_up": 0,
+      "missed": 0,
+      "wrong": 0,
+      "nr_ok": 5,
+      "q_ok": 1,
+      "n": 6
+    }
+  },
+  "indication_keys": {
+    "tp": 16,
+    "p": 16,
+    "g": 16
+  },
+  "status_counts": {
+    "ok": 51,
+    "not_reported": 14,
+    "retried_ok": 1
+  },
+  "mean_seconds": 19.885,
+  "input_tokens": 16022,
+  "output_tokens": 2772,
+  "mismatches": [
+    {
+      "study_id": "PMID:28502609",
+      "field": "population_size",
+      "gold": 482,
+      "model": 408,
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:28502609",
+      "field": "discontinuation_rate",
+      "gold": 3.0,
+      "model": 4.0,
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:27117698",
+      "field": "population_size",
+      "gold": 174,
+      "model": 86,
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:27117698",
+      "field": "duration_weeks",
+      "gold": 102.0,
+      "model": 40.0,
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:29368188",
+      "field": "duration_weeks",
+      "gold": 52.2,
+      "model": 43.05,
+      "why": "wrong value"
+    },
+    {
+      "study_id": "PMID:21095484",
+      "field": "discontinuation_rate",
+      "gold": "not reported",
+      "model": 13.5,
+      "why": "made up (gold: not reported)"
+    }
+  ]
+}
